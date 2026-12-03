@@ -31,6 +31,12 @@ function projectHeads(
   return out;
 }
 
+/** Last framing decision (DEV only): which subjects drove the dolly. */
+export const frameDbg: { n: number; skewed: number; dist: number } = { n: 0, skewed: 1, dist: 0 };
+if (import.meta.env.DEV) {
+  (window as unknown as { __jyFrameDbg?: unknown }).__jyFrameDbg = frameDbg;
+}
+
 /** Nudge and dolly an authored (pos, look) in place. Mutates both vectors. */
 export function frameShot(
   pos: THREE.Vector3, look: THREE.Vector3, fov: number,
@@ -63,6 +69,11 @@ export function frameShot(
       let worst = 1;
       for (const p of ndc) {
         worst = Math.max(worst, Math.abs(p.x) / 0.62, p.y / 0.72, -p.y / 0.62);
+      }
+      if (import.meta.env.DEV) {
+        frameDbg.n = ndc.length;
+        frameDbg.skewed = worst;
+        frameDbg.dist = dist;
       }
       return worst;
     };

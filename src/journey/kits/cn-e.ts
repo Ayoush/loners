@@ -49,7 +49,7 @@ function soldierGeo(): THREE.BufferGeometry {
 export const historyWall: SceneBuilder = (ctx) => {
   const DUR = 22;
   const shots = [
-    crane(0, 8, [0, 1.5, -4], 10, 15),
+    tracking(0, 8, [0, 1.5, -4], 10, 6, 1.8),
     // the march passes in front of the wall, tower and flame beyond
     tracking(8, 15, [-3, 1.2, -4], 9, 5, 2.0),
     lowAngle(15, DUR, [4, 0.8, 3], [-2, 3.4, -8], 1.6),

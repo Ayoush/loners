@@ -17,7 +17,7 @@ The goal is simple: help people meet, and help them understand each other's cult
 Needs Node 22 or newer.
 
 ```bash
-npm install
+npm ci
 cp .dev.vars.example .dev.vars   # local-only settings; sign-in codes print in the terminal
 npm run play                     # builds, then serves http://localhost:8795
 ```

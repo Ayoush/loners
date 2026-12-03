@@ -18,7 +18,7 @@ A pull request that breaks these rules will be declined, however good the code i
 ## Getting started
 
 ```bash
-npm install
+npm ci
 cp .dev.vars.example .dev.vars
 npm run play          # http://localhost:8795
 ```
@@ -49,11 +49,25 @@ Open an issue first for anything large, so nobody builds the same thing twice.
 - Do not commit secrets, `.dev.vars`, or large generated files other than narration audio.
 - By opening a pull request you agree to the [Contributor Licence Agreement](CLA.md).
 
+## Keys and services
+
+Nothing needs a key to build, test or play locally. If you want to regenerate narration audio you need your own Google Cloud project; sound effects need your own ElevenLabs account. Keep any key in `.dev.vars` (git-ignored). Never commit one.
+
+## Using AI assistants
+
+Welcome, with care. Point your assistant at [AGENTS.md](AGENTS.md); it carries these same rules. You are responsible for everything you submit, including what an AI wrote: check the facts and the sources yourself.
+
+## How your pull request is reviewed
+
+- Only the maintainer merges, publishes and deploys.
+- CI builds and tests your code in a sandbox. A guard reads your diff and flags risky changes (CI, dependencies, shell commands, hidden code, new network calls, map data, sensitive wording). A flag is not an accusation; it means the maintainer will read that part closely. See [SECURITY.md](SECURITY.md).
+- Pull requests that touch `.github/`, dependencies, licences or map data need a prior issue and a very good reason.
+
 ## Reporting problems
 
 - Bugs and ideas: open an issue.
 - A factual error or something hurtful in a narration: open an issue titled "Content:" with the place and the line. These are fixed first.
-- Security problems: do not open a public issue. Email the address on the maintainer's GitHub profile.
+- Security problems: see [SECURITY.md](SECURITY.md). Do not open a public issue.
 
 ## Behaviour
 

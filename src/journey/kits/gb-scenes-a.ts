@@ -18,7 +18,7 @@ import {
 /** Sheep drift through a wall gap, collie weaving, shepherds waving. */
 export const welcomeSheep: SceneBuilder = (ctx: SceneCtx) =>
   makeScene(ctx, 18, [
-    crane(0, 6, [0, 1, -2]),
+    tracking(0, 6, [0, 1.2, -2], 12, 7),
     tracking(6, 12, [2, 1, -3], 9, 7),
     pushIn(12, 18, [4, 0.8, -3], 9, 5.5, 1.2),
   ], () => {

@@ -66,7 +66,7 @@ export const welcomeBeach: SceneBuilder = (ctx: SceneCtx) => {
     shots: [
       shot(0, 6, V3(-9, 7, 16), V3(-5, 2.6, 10), V3(0, 1, 0), V3(0, 1, 0)),
       shot(6, 11, V3(8.5, 1.3, 5.5), V3(5.8, 1.1, 2.8), V3(-1, 0.9, 0.2), V3(4.5, 0.8, -2)),
-      shot(11, 18, V3(2, 3.2, 13), V3(-6, 4.5, 15), V3(-4.5, 1.2, 4), V3(0, 1, 0)),
+      shot(11, 18, V3(1, 2.2, 8.5), V3(-3.5, 3, 9.5), V3(-2, 1, 1.5), V3(1, 1, -0.5)),
     ],
     start() {
       try { ctx.say(seller, ctx.phrase.local); } catch { /* decorative */ }

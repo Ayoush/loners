@@ -394,6 +394,7 @@ export function mountJourney(el: HTMLElement, o: JourneyOpts): Mounted {
     if (import.meta.env.DEV) {
       (window as unknown as { __jyCam?: unknown }).__jyCam = {
         x: camera.position.x, y: camera.position.y, z: camera.position.z,
+        lx: lookAt.x, ly: lookAt.y, lz: lookAt.z, fov: camera.fov,
         label: stage.activeLabel(),
       };
     }

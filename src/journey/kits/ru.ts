@@ -42,7 +42,7 @@ function floraCaches(): void {
   bushGeo = new THREE.IcosahedronGeometry(0.55, 1);
   bushGeo.scale(1, 0.72, 1);
   snowGeo = new THREE.SphereGeometry(0.9, 8, 6);
-  snowGeo.scale(1, 0.35, 1);
+  snowGeo.scale(1, 0.22, 1);
   const blade = new THREE.PlaneGeometry(0.5, 0.55);
   blade.translate(0, 0.27, 0);
   const blade2 = blade.clone().rotateY(Math.PI / 2);
@@ -140,14 +140,15 @@ function flora(
     dummy.scale.set(s, s, s);
     dummy.updateMatrix();
   }, (i) => { tint.set(greens[(i + 1) % greens.length]!).multiplyScalar(0.9); });
+  const snows = ['#f4f7f5', '#e8eef4', '#dfe8f0'];
   put(snowGeo!, snowMat!, 42, () => {
     const x = along(), z = side();
-    dummy.position.set(x, heightAt(x, z), z);
+    dummy.position.set(x, heightAt(x, z) - 0.12, z);
     dummy.rotation.set(0, rng() * 6.28, 0);
     const s = 0.6 + rng() * 1.4;
     dummy.scale.set(s, 1, s * (0.7 + rng() * 0.6));
     dummy.updateMatrix();
-  });
+  }, (i) => { tint.set(snows[i % snows.length]!); });
   put(tuftGeo!, tuftMat!, 130, () => {
     const x = along(), z = side();
     dummy.position.set(x, heightAt(x, z), z);

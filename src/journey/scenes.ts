@@ -45,8 +45,6 @@ interface Active {
 
 const _v = new THREE.Vector3();
 const _d = new THREE.Vector3();
-// Last staged eye in world space (refreshed every shotPose): speakers turn to it.
-const _lastCam = new THREE.Vector3(0, 2, 10);
 const _camLocal = new THREE.Vector3();
 
 function ease(k: number): number {
@@ -133,16 +131,10 @@ export function createStage(o: {
           b.spr.material.depthTest = false;
           rig.root.add(b.spr);
           bubbles.push({ spr: b.spr, tick: b.tick, dispose: b.dispose, until: performance.now() / 1000 + seconds });
-          // Face the walker: the speaker addresses the camera, eased in below.
+          // Face the walker: mark the speaker; the live shot resolves the
+          // camera-facing yaw every frame (and snaps it in ff captures).
           // (Preview builds share this ctx shape: only steer the live scene.)
-          if (active && active.rigs.includes(rig)) {
-            active.root.updateMatrixWorld(true);
-            _camLocal.copy(_lastCam);
-            active.root.worldToLocal(_camLocal);
-            const yaw = Math.atan2(
-              _camLocal.x - rig.root.position.x, _camLocal.z - rig.root.position.z);
-            active.turns.set(rig, yaw);
-          }
+          if (active && active.rigs.includes(rig)) active.turns.set(rig, 0);
         } catch { /* decorative */ }
       },
       sound(name) {
@@ -366,7 +358,16 @@ export function createStage(o: {
     try {
       frameShot(pos, look, fov, a.rigs, a.root.position.y, a.spheres);
     } catch { /* authored framing stands */ }
-    _lastCam.copy(pos);
+    // Speakers address the walker: resolve their yaw from this fresh eye.
+    try {
+      a.root.updateMatrixWorld(true);
+      for (const r of a.turns.keys()) {
+        _camLocal.copy(pos);
+        a.root.worldToLocal(_camLocal);
+        a.turns.set(r, Math.atan2(
+          _camLocal.x - r.root.position.x, _camLocal.z - r.root.position.z));
+      }
+    } catch { /* authored facing stands */ }
     return { pos, look, fov };
   }
 

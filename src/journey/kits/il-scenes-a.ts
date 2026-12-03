@@ -55,8 +55,8 @@ export function welcomeCliffs(ctx: SceneCtx): StagedScene {
   for (const c of b.crits) ctx.root.add(c.g);
 
   b.rigs.push(...cast(ctx, [
-    { look: kidLook(0), x: 1.5, z: 3.5, ry: -0.4 },
-    { look: { base: 'grandma', coat: COATS.indigo, hat: '#f3e6cf', skin: SKIN.b }, x: 3.2, z: 4.2, ry: -0.2 },
+    { look: kidLook(0), x: 0.5, z: 1.0, ry: 0.2 },
+    { look: { base: 'grandma', coat: COATS.indigo, hat: '#f3e6cf', skin: SKIN.b }, x: 2.2, z: 1.8, ry: 0.2 },
   ]));
 
   const land = new THREE.Vector3(6.2, 0, -3.2);
@@ -65,7 +65,7 @@ export function welcomeCliffs(ctx: SceneCtx): StagedScene {
   return {
     duration,
     shots: [
-      craneShot(0, 6, -2, -4, 9, 2.4, 16, 7),
+      craneShot(0, 6, -1, -2, 8, 2.6, 13, 8),
       pushShot(6, 12, 6, -3.4, 0.6, 9, 4.5, 0.4),
       lowShot(12, 16, -3.5, -3.2, -6, -5.4),
       orbitShot(16, 20, 0, -3, 11, 0.3, 1.4, 3),

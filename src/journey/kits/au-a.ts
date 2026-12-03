@@ -24,7 +24,7 @@ function groundDisc(ctx: SceneCtx, junk: { dispose(): void }[], c0: string, c1: 
 export const welcomeOutback: SceneBuilder = (ctx) => {
   const DUR = 18;
   const shots = [
-    crane(P(-13, 9, 15), P(7, 3.5, 11), P(0, 1, -2), P(0, 1.2, 0), 0, 7),
+    crane(P(-9, 5, 11), P(4, 2.4, 7.5), P(0, 1, -2), P(0, 1.2, 0), 0, 7),
     pushIn(P(6, 1.6, 9), P(1.5, 1.3, 4.5), P(-2, 1.2, -3), 7, 13),
     lowAngle(P(-6, 0.7, 7), P(-4, 1.5, -4), P(4, 1.2, -6), 13, DUR),
   ];
@@ -41,7 +41,7 @@ export const welcomeOutback: SceneBuilder = (ctx) => {
     const mesa = batch(parts);
     if (mesa) { ctx.root.add(mesa); junk.push(mesa.geometry); }
     // sunrise glow card low in the east
-    const sunMat = new THREE.MeshBasicMaterial({ color: '#ffe9b8', transparent: true, opacity: 0.85, fog: false });
+    const sunMat = new THREE.MeshBasicMaterial({ color: '#ffe9b8', transparent: true, opacity: 0.4, fog: false });
     junk.push(sunMat);
     const sunGeo = new THREE.CircleGeometry(2.2, 20);
     junk.push(sunGeo);
@@ -72,7 +72,7 @@ export const welcomeOutback: SceneBuilder = (ctx) => {
           b.g.position.x = 9 - k * 12 + i * 2.5;
           b.update(t);
         }
-        sunMat.opacity = 0.7 + Math.sin(t * 0.8) * 0.1;
+        sunMat.opacity = 0.35 + Math.sin(t * 0.8) * 0.05;
       },
     };
   });

@@ -1,0 +1,28 @@
+# Reports risky pull requests to the maintainer.
+# SAFE BY DESIGN: runs on pull_request_target but checks out ONLY the base branch and never
+# installs, builds or executes anything from the pull request. It reads the diff through the API.
+name: PR guard
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node .github/guard.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          OWNER_LOGIN: ${{ github.repository_owner }}

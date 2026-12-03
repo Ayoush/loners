@@ -211,6 +211,24 @@ export class B {
 
 // ---- weather + sparks ----
 
+let snowDot: THREE.CanvasTexture | null = null;
+/** Round snow sprite: flakes read as dots, never confetti squares. */
+function snowTexture(): THREE.CanvasTexture {
+  if (!snowDot) {
+    const c = document.createElement('canvas');
+    c.width = c.height = 32;
+    const g = c.getContext('2d')!;
+    const grad = g.createRadialGradient(16, 16, 2, 16, 16, 15);
+    grad.addColorStop(0, 'rgba(255,255,255,1)');
+    grad.addColorStop(0.7, 'rgba(255,255,255,1)');
+    grad.addColorStop(1, 'rgba(255,255,255,0)');
+    g.fillStyle = grad;
+    g.fillRect(0, 0, 32, 32);
+    snowDot = new THREE.CanvasTexture(c);
+  }
+  return snowDot;
+}
+
 /** Soft falling snow, one draw call, a pure function of t (scrub-safe). */
 export function makeSnow(b: B, n = 220, area = 17, h = 9, speed = 0.9): void {
   const pos = new Float32Array(n * 3);
@@ -225,7 +243,8 @@ export function makeSnow(b: B, n = 220, area = 17, h = 9, speed = 0.9): void {
   g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
   b.dis.push(g);
   const m = new THREE.PointsMaterial({
-    color: '#ffffff', size: 0.14, transparent: true, opacity: 0.9, depthWrite: false,
+    color: '#ffffff', size: 0.16, map: snowTexture(),
+    transparent: true, opacity: 0.9, depthWrite: false,
   });
   b.dis.push(m);
   const p = new THREE.Points(g, m);

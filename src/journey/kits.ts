@@ -72,13 +72,13 @@ const PALETTE: Record<string, { p: SkyPalette; sunI: number; hemiI: number; envI
   FR: { p: 'morning', sunI: 2.2, hemiI: 0.72, envI: 0.55, fog: ['#e8dcc4', 60, 260] },
   CN: { p: 'mist', sunI: 1.7, hemiI: 0.85, envI: 0.6, fog: ['#dfe0d2', 40, 200] },
   RU: { p: 'mist', sunI: 1.6, hemiI: 0.9, envI: 0.6, fog: ['#dcdccf', 40, 200] },
-  BR: { p: 'noon', sunI: 2.6, hemiI: 0.6, envI: 0.45, fog: ['#d8e8ea', 70, 280] },
-  AU: { p: 'noon', sunI: 2.6, hemiI: 0.62, envI: 0.45, fog: ['#ecd3ae', 70, 280] },
-  AE: { p: 'noon', sunI: 2.7, hemiI: 0.6, envI: 0.45, fog: ['#f0dfbe', 70, 300] },
+  BR: { p: 'noon', sunI: 2.3, hemiI: 0.65, envI: 0.45, fog: ['#d8e8ea', 70, 280] },
+  AU: { p: 'noon', sunI: 2.3, hemiI: 0.65, envI: 0.45, fog: ['#ecd3ae', 70, 280] },
+  AE: { p: 'noon', sunI: 2.4, hemiI: 0.62, envI: 0.45, fog: ['#f0dfbe', 70, 300] },
   US: { p: 'golden', sunI: 2.4, hemiI: 0.65, envI: 0.5, fog: ['#f0d0a4', 60, 260] },
   IL: { p: 'golden', sunI: 2.4, hemiI: 0.65, envI: 0.5, fog: ['#f2d8b0', 60, 260] },
   GB: { p: 'overcast', sunI: 1.6, hemiI: 0.9, envI: 0.65, fog: ['#d4d4cc', 50, 230] },
-  EG: { p: 'dusk', sunI: 2.0, hemiI: 0.8, envI: 0.55, fog: ['#eec9a4', 50, 240] },
+  EG: { p: 'golden', sunI: 2.2, hemiI: 0.72, envI: 0.5, fog: ['#eed0a8', 60, 260] },
 };
 
 /** A LandDef driven entirely by the country's kit. */
