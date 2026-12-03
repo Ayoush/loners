@@ -1,0 +1,208 @@
+{
+  "masada": [
+    {
+      "id": "masada-welcome",
+      "kind": "welcome",
+      "title": "Hello from the salt sea",
+      "text": "Welcome to the shore of the salt sea. Behind us the Dead Sea glitters turquoise between white salt flowers, and above it rises the flat topped rock of Masada. Ibex pick their way along the cliffs, date palms rustle in the hot wind, and the water is so salty you cannot sink. Float a while, traveller, and look up at the fortress.",
+      "source": "https://artsandculture.google.com/entity/m02cnp"
+    },
+    {
+      "id": "masada-history",
+      "kind": "history",
+      "title": "Herod's desert fortress",
+      "text": "Above us stands the desert fortress of King Herod, built more than two thousand years ago on a rock four hundred metres over the plain. Storerooms, palaces, and baths cling to the flat top, six hundred metres long and three hundred wide, kept perfect by the dry air. UNESCO listed Masada in two thousand and one as a treasure of the whole world. We climb it to watch the sun rise.",
+      "source": "https://www.britannica.com/place/Masada"
+    },
+    {
+      "id": "masada-beauty",
+      "kind": "beauty",
+      "title": "The lowest water on earth",
+      "text": "You are floating on the lowest water on earth. The surface of the Dead Sea lies more than four hundred and thirty metres below the sea, the deepest salty lake anywhere, and nine times saltier than the ocean. White salt grows into flowers and mushrooms along the shore, and the light turns everything to glass. Lie back, and let the water hold you like a hand.",
+      "source": "https://artsandculture.google.com/entity/m02cnp"
+    },
+    {
+      "id": "masada-invention",
+      "kind": "invention",
+      "title": "Drink drop by drop",
+      "text": "This desert taught the world how to drink drop by drop. In the nineteen sixties engineer Simcha Blass and the farmers of Kibbutz Hatzerim turned a leaking pipe into an idea: tiny drippers that feed each plant exactly what it needs. They called the company Netafim, and today their drippers water crops in more than a hundred countries. Our date palms sip, and none is wasted.",
+      "source": "https://irrigationleadermagazine.com/how-kibbutz-hatzerim-helped-pioneer-drip-irrigation/"
+    },
+    {
+      "id": "masada-today",
+      "kind": "today",
+      "title": "New beds by the salt sea",
+      "text": "Fresh building news from March of twenty twenty five. On our shore at Ein Bokek, builders opened a grand new events hall and started a huge hotel and conference quarter, the first new beds in about twenty years. A finished promenade already links the beaches for walkers and cyclists. The salt sea that healed travellers for centuries is welcoming them in comfort now.",
+      "source": "https://en.globes.co.il/en/article.aspx?did=1001509950"
+    },
+    {
+      "id": "masada-people",
+      "kind": "people",
+      "title": "People of the oasis",
+      "text": "We are people of the oasis. At Ein Gedi, the spring in the desert, we walk the trails beside the ibex with their great curved horns, hundreds strong where once they nearly vanished, the largest herd in the country. They drink at the waterfalls and pose on the cliffs without fear. When the desert gives you water, you share it, and the ibex remind us every day.",
+      "source": "https://www.deadsea.co.il/ambassadors/ein-gedi-nature-reserve-2/?lang=en"
+    },
+    {
+      "id": "masada-game",
+      "kind": "game",
+      "title": "Gogaim, the apricot pits",
+      "text": "Our desert game is gogaim, played with apricot pits. When summer brings the harvest, children save the smooth pits and flick them at a target pit, or toss them through the holes of a shoebox, big holes worth little and little holes worth much. Sweet pits are currency, and the child with the fullest pocket at dusk wins the day.",
+      "source": "https://www.scouts.org.uk/activities/gogo-im/"
+    }
+  ],
+  "telaviv": [
+    {
+      "id": "telaviv-welcome",
+      "kind": "welcome",
+      "title": "Hello from the White City",
+      "text": "Welcome to the White City by the sea. Tel Aviv began in nineteen hundred and nine, when families drew lots for plots on the sand dunes, and grew into streets of white Bauhaus curves. Fig trees shade the boulevards, bougainvillea spills over balconies, and the promenade hums with bicycles and matkot paddles. Come as you are, and the city will keep up.",
+      "source": "https://www.telavivguide.net/history/"
+    },
+    {
+      "id": "telaviv-history",
+      "kind": "history",
+      "title": "Four thousand white houses",
+      "text": "Look up and you will see why UNESCO listed our White City in two thousand and three. More than four thousand buildings from the nineteen thirties rise in white curves and long balconies, a garden city drawn by Scottish planner Patrick Geddes and built by architects trained at the Bauhaus. Nowhere else on earth holds so many, and we live, work, and nap in every one.",
+      "source": "https://www.britannica.com/place/Tel-Aviv-Yafo/City-layout"
+    },
+    {
+      "id": "telaviv-beauty",
+      "kind": "beauty",
+      "title": "Golden hour on the sand",
+      "text": "Our beauty is the beach at golden hour. Kilometres of promenade run from Jaffa to the port, past surfers, drummers, and old men playing backgammon in the shade. Above the sand the matkot players keep our unofficial national sport alive, pop pop pop, a sound Tel Aviv hears in its sleep. Bring nothing, find everything, and stay till the sun drops into the sea.",
+      "source": "https://israelpedia.org/article/matkot"
+    },
+    {
+      "id": "telaviv-invention",
+      "kind": "invention",
+      "title": "The little flower that pinged",
+      "text": "The whole world learned to say uh oh because of us. In nineteen ninety six four young programmers in a small Tel Aviv startup called Mirabilis released ICQ, the first chat program the whole internet used, with its flower logo and its famous sound. Strangers became friends one ping at a time. Every message app you tap today grew from that little flower.",
+      "source": "https://techcrunch.com/2016/11/15/happy-20th-birthday-icq/"
+    },
+    {
+      "id": "telaviv-today",
+      "kind": "today",
+      "title": "Forty five thousand runners",
+      "text": "Fleet footed news from February of twenty twenty five. More than forty five thousand runners poured through our streets for the Tel Aviv marathon, the biggest race of the year, from Jaffa's old lanes to the sea promenade and back. Hundreds flew in from abroad, elites chased the record, and the rest of us just cheered. The city ran as one, and the sea clapped.",
+      "source": "https://telavivglobal.org/press/press/page/2/"
+    },
+    {
+      "id": "telaviv-people",
+      "kind": "people",
+      "title": "The city that never stops",
+      "text": "We are the city that never stops, and we mean it kindly. On Friday afternoons the whole town drifts to the sand with paddles, drums, and somebody's guitar. Strangers join the matkot rally, children dig harbours for the waves, and nobody checks the time. Work can wait till Sunday. The sea cannot.",
+      "source": "https://israelpedia.org/article/matkot"
+    },
+    {
+      "id": "telaviv-game",
+      "kind": "game",
+      "title": "Machanayim, two camps",
+      "text": "Our dodge game is machanayim, two camps. The court is split in two, each team holds its half, and brave runners called delegates hide behind enemy lines. One ball, thrown hard, can burn you out, but catch it clean and the thrower walks instead. We play it in schoolyards from Haifa to Eilat, shouting in two languages at once.",
+      "source": "https://www.israelkonnect.com/israel-post/6-timeless-israeli-childhood-games"
+    }
+  ],
+  "galilee": [
+    {
+      "id": "galilee-welcome",
+      "kind": "welcome",
+      "title": "Hello from the lake",
+      "text": "Welcome to the lake that sits below the sea. The Sea of Galilee spreads blue between green hills, with fishing boats, banana groves, and white egrets along the shore. Eucalyptus trees whisper where pioneers planted them, and the Golan heights stand guard to the east. Sit with us in the shade, and watch the light walk on the water.",
+      "source": "https://en.wikipedia.org/wiki/Sea_of_Galilee"
+    },
+    {
+      "id": "galilee-history",
+      "kind": "history",
+      "title": "The springs of Hamat",
+      "text": "Two thousand years ago Romans soaked in the hot springs at Hamat, where seventeen mineral springs bubble up by the shore. Fishermen have cast the same round nets ever since, and the little silver musht still crowd the shallows. Empires came and went above these hills, but the lake kept its rhythm. We still swim where they swam.",
+      "source": "https://en.parks.org.il/reserve-park/hamat-tiberias-national-park/"
+    },
+    {
+      "id": "galilee-beauty",
+      "kind": "beauty",
+      "title": "Below the sea",
+      "text": "Ours is the lowest sweet water lake on earth, more than two hundred metres below the sea, twenty one kilometres long and thirteen wide. In autumn half a billion wings beat over the valley on the way to Africa, and white storks rest in our fields. At dusk the hills turn violet and the water turns to hammered copper. Bring bread, and share it with the catfish.",
+      "source": "https://en.wikipedia.org/wiki/Sea_of_Galilee"
+    },
+    {
+      "id": "galilee-invention",
+      "kind": "invention",
+      "title": "Where the kibbutz was born",
+      "text": "Beside this lake the kibbutz was born. In nineteen ten twelve young pioneers, ten men and two women, settled the shore south of the water and called it Degania, after the grain they grew. They shared everything, work, meals, decisions, and children, and hundreds of villages followed their path. We still farm together here, and argue together louder.",
+      "source": "https://www.knowisrael.org/explainers/the-kibbutz-and-the-moshav"
+    },
+    {
+      "id": "galilee-today",
+      "kind": "today",
+      "title": "The lake rises",
+      "text": "Happy tidings from February of twenty twenty four. After weeks of winter storms our lake rose by almost a metre in a single month, climbing to within an arm's length of full. Fishermen grinned, and the beach guards smiled, and the gulls acted as if they owned the place. Rain is our favourite visitor, and that winter it stayed for dinner.",
+      "source": "https://en.globes.co.il/en/article-wet-winter-sees-kinneret-nearing-maximum-level-1001472784"
+    },
+    {
+      "id": "galilee-people",
+      "kind": "people",
+      "title": "We live by the lake's moods",
+      "text": "We live by the lake's moods. We eat the little musht fish grilled with lemon, we pick olives and bananas within sight of the water, and we read the wind before we launch a boat. When the lake is calm we are calm, and when it wrinkles we hurry home. The Kinneret feeds us, and we praise it at every table.",
+      "source": "https://en.wikipedia.org/wiki/Sea_of_Galilee"
+    },
+    {
+      "id": "galilee-game",
+      "kind": "game",
+      "title": "Dag maluach, the salty fish",
+      "text": "Our statues game is dag maluach, the salty fish. One child is the fisherman at the wall while the rest creep up behind, and when the fisherman spins around everyone must freeze. Anyone caught wiggling is sent back to start the voyage again. The first to reach the wall becomes the fisherman, and the sea fills with giggles.",
+      "source": "https://en.wikipedia.org/wiki/Statues_(game)"
+    }
+  ],
+  "_games": {
+    "masada": {
+      "id": "gogaim",
+      "engine": "toss",
+      "name": "Gogaim",
+      "localName": "גוגואים",
+      "blurb": "Flick apricot pits at the target pit. Sweet pits are currency.",
+      "how": [
+        "Flick your pit at the target pit to knock it from its mark.",
+        "Each knockout scores one and you shoot again from where your pit stops.",
+        "Outside the mark means back to the line. Most pits at the whistle wins."
+      ],
+      "opts": { "mode": "marble" },
+      "seats": [1, 8],
+      "fill": 4,
+      "secs": 180,
+      "source": "https://www.scouts.org.uk/activities/gogo-im/"
+    },
+    "telaviv": {
+      "id": "machanayim",
+      "engine": "dodge",
+      "name": "Machanayim",
+      "localName": "מחניים",
+      "blurb": "Dodge the ball in two camps, or catch it and turn the tables.",
+      "how": [
+        "Walk into a loose ball to pick it up. Drag back and let go to throw.",
+        "Hits send rivals to the end zones, but they can still throw from there.",
+        "Tap Catch as a ball reaches you to send the thrower off instead. Last team standing wins."
+      ],
+      "opts": {},
+      "seats": [2, 16],
+      "fill": 8,
+      "secs": 150,
+      "source": "https://www.israelkonnect.com/israel-post/6-timeless-israeli-childhood-games"
+    },
+    "galilee": {
+      "id": "dagmaluach",
+      "engine": "statues",
+      "name": "Dag Maluach",
+      "localName": "דג מלוח",
+      "blurb": "Creep up on the fisherman. Freeze when he turns.",
+      "how": [
+        "Walk toward the caller while the counting lasts.",
+        "Freeze when he turns and faces you. Movers go back to the start line.",
+        "First to touch the caller wins. Nothing to tap, feet only."
+      ],
+      "opts": { "call": "Dag maluach!", "local": "דג מלוח!" },
+      "seats": [1, 16],
+      "fill": 6,
+      "secs": 100,
+      "source": "https://en.wikipedia.org/wiki/Statues_(game)"
+    }
+  }
+}

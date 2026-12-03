@@ -1,0 +1,728 @@
+{
+  "chapters": [
+    {
+      "id": "welcome",
+      "lines": [
+        {
+          "text": "Welcome to Brazil, half of South America wrapped in sunshine, forest, and song.",
+          "t": {
+            "pt": "Bem-vindo ao Brasil, metade da América do Sul embrulhada em sol, floresta e canção."
+          }
+        },
+        {
+          "cue": "waves_crash",
+          "text": "Seven thousand kilometres of warm Atlantic beach curve along the coast, with coconut palms and fishing boats.",
+          "t": {
+            "pt": "Sete mil quilômetros de praia atlântica morna contornam a costa, com coqueiros e barcos de pesca."
+          }
+        },
+        {
+          "text": "Every stretch of sand has its own football game, its own coconut seller, and its own applauded sunset.",
+          "t": {
+            "pt": "Cada pedaço de areia tem seu futebol, seu vendedor de coco e seu pôr do sol aplaudido."
+          }
+        },
+        {
+          "text": "From the green ocean of the Amazon to the grass seas of the pampas, one country holds a whole world.",
+          "t": {
+            "pt": "Do oceano verde da Amazônia aos mares de capim do pampa, um país guarda um mundo inteiro."
+          }
+        },
+        {
+          "text": "The country is named after the redwood pau-brasil tree, whose dye once coloured the robes of distant kings.",
+          "t": {
+            "pt": "O país tem o nome do pau-brasil vermelho, cujo corante já tingiu as vestes de reis distantes."
+          }
+        },
+        {
+          "cue": "toucan",
+          "text": "Toucans flash through city parks while monkeys chatter above quiet streets, because nature never left town.",
+          "t": {
+            "pt": "Tucanos cruzam os parques da cidade enquanto macacos conversam nas ruas calmas, pois a natureza nunca saiu."
+          }
+        },
+        {
+          "text": "More than two hundred million neighbours live here, and nearly all will greet you with a warm Bem-vindo.",
+          "t": {
+            "pt": "Mais de duzentos milhões de vizinhos moram aqui, e quase todos recebem você com um caloroso bem-vindo."
+          }
+        },
+        {
+          "text": "Come hungry and curious, bring your dancing feet, and leave room in your heart for new cousins.",
+          "t": {
+            "pt": "Venha com fome e curiosidade, traga os pés dançantes e guarde espaço no coração para novos primos."
+          }
+        },
+        {
+          "text": "You arrived a visitor, traveller, and Brazil will make sure you leave as family.",
+          "t": {
+            "pt": "Você chegou visitante, viajante, e o Brasil vai garantir que você parta como família."
+          }
+        }
+      ],
+      "title": "Half a continent in one breath",
+      "title_t": {
+        "pt": "Meio continente em um só fôlego"
+      }
+    },
+    {
+      "id": "languages",
+      "lines": [
+        {
+          "text": "Brazil is the only country in the Americas where Portuguese is the mother tongue of nearly everyone.",
+          "t": {
+            "pt": "O Brasil é o único país das Américas onde o português é a língua materna de quase todos."
+          }
+        },
+        {
+          "cue": "samba_parade",
+          "text": "It sings a little softer here, open and musical, like a slow bossa nova on a warm evening.",
+          "t": {
+            "pt": "Ele canta mais suave aqui, aberto e musical, como uma bossa nova lenta numa noite morna."
+          }
+        },
+        {
+          "text": "Ask someone to teach you saudade, the beautiful aching word for missing a person or a time.",
+          "t": {
+            "pt": "Peça para ensinarem saudade, a linda palavra dolorida para sentir falta de alguém ou de um tempo."
+          }
+        },
+        {
+          "text": "Around two hundred indigenous languages still echo through forests and villages, older than the country by millennia.",
+          "t": {
+            "pt": "Cerca de duzentas línguas indígenas ainda ecoam por florestas e aldeias, milênios mais velhas que o país."
+          }
+        },
+        {
+          "text": "Tikuna children along the great river learn first words from grandmothers, then carry them to village schools.",
+          "t": {
+            "pt": "Crianças ticunas à beira do grande rio aprendem as primeiras palavras com as avós e as levam à escola."
+          }
+        },
+        {
+          "text": "In the southern hills whole towns still greet you in the German and Italian of great-grandparents.",
+          "t": {
+            "pt": "Nas colinas do Sul, cidades inteiras ainda saúdam você no alemão e no italiano dos bisavós."
+          }
+        },
+        {
+          "text": "Deaf children study in Libras, the language of Brazilian hands, recognised by law since two thousand and two.",
+          "t": {
+            "pt": "Crianças surdas estudam em Libras, a língua das mãos brasileiras, reconhecida por lei desde dois mil e dois."
+          }
+        },
+        {
+          "text": "Even thank you notices you here, since men say obrigado and women say obrigada, each agreeing with themselves.",
+          "t": {
+            "pt": "Até o obrigado repara em você aqui, pois homens dizem obrigado e mulheres dizem obrigada."
+          }
+        },
+        {
+          "cue": "greeting_bow",
+          "text": "Learn those two small grateful words, use them everywhere smiling, and watch how many doors swing open.",
+          "t": {
+            "pt": "Aprenda essas duas palavrinhas gratas, use-as sorrindo por toda parte e veja quantas portas se abrem."
+          }
+        }
+      ],
+      "title": "One tongue, two hundred echoes",
+      "title_t": {
+        "pt": "Uma língua, duzentos ecos"
+      }
+    },
+    {
+      "id": "diversity",
+      "lines": [
+        {
+          "text": "Twenty six states plus a capital district gather into five great regions, each cooking and cheering differently.",
+          "t": {
+            "pt": "Vinte e seis estados mais o Distrito Federal se juntam em cinco regiões, cada uma cozinhando e torcendo à sua maneira."
+          }
+        },
+        {
+          "text": "About two million Japanese Brazilians form the largest Japanese family outside Japan, first arriving to pick coffee in nineteen eight.",
+          "t": {
+            "pt": "Cerca de dois milhões de nipo-brasileiros formam a maior família japonesa fora do Japão, chegados para colher café em mil novecentos e oito."
+          }
+        },
+        {
+          "cue": "lanterns_rise",
+          "text": "São Paulo's Liberdade glows with lanterns and ramen steam, the most Japanese street outside the islands themselves.",
+          "t": {
+            "pt": "A Liberdade em São Paulo brilha de lanternas e vapor de lámen, a rua mais japonesa fora do Japão."
+          }
+        },
+        {
+          "text": "Millions more trace roots to Italy, Spain, Germany, Lebanon, and Africa, and São Paulo's pizzerias prove the Italian half.",
+          "t": {
+            "pt": "Milhões traçam raízes na Itália, Espanha, Alemanha, Líbano e África, e as pizzarias paulistanas provam a metade italiana."
+          }
+        },
+        {
+          "cue": "drum_circle",
+          "text": "In Salvador the drums of Africa never stopped, and the baianas still sell peppery acarajé dressed in white lace.",
+          "t": {
+            "pt": "Em Salvador os tambores da África nunca pararam, e as baianas ainda vendem acarajé apimentado de renda branca."
+          }
+        },
+        {
+          "text": "The Pantanal spreads as the largest tropical wetland on the planet, where jaguars, capybaras, and blue macaws share the flood.",
+          "t": {
+            "pt": "O Pantanal se espalha como a maior planície alagada do planeta, onde onças, capivaras e araras-azuis dividem a cheia."
+          }
+        },
+        {
+          "cue": "macaws",
+          "text": "Three fifths of the Amazon's green ocean lies inside Brazil, breathing for the whole planet every single day.",
+          "t": {
+            "pt": "Três quintos do oceano verde da Amazônia ficam no Brasil, respirando pelo planeta inteiro todos os dias."
+          }
+        },
+        {
+          "text": "Every wave of newcomers added a dish to the table, a rhythm to the drums, and a trick to the football.",
+          "t": {
+            "pt": "Cada onda de recém-chegados somou um prato à mesa, um ritmo aos tambores e um drible ao futebol."
+          }
+        },
+        {
+          "cue": "picnic",
+          "text": "Different faces under one flag, and everybody, absolutely everybody, shares the same long table.",
+          "t": {
+            "pt": "Rostos diferentes sob uma bandeira, e todo mundo, absolutamente todo mundo, divide a mesma mesa comprida."
+          }
+        }
+      ],
+      "title": "Every root, one garden",
+      "title_t": {
+        "pt": "Toda raiz, um só jardim"
+      }
+    },
+    {
+      "id": "traditions",
+      "lines": [
+        {
+          "cue": "samba_parade",
+          "text": "Rio's samba schools flood the Sambadrome with thousands of dancers and feathered floats, each telling one story.",
+          "t": {
+            "pt": "As escolas de samba do Rio lotam a Sapucaí com milhares de passistas e carros de penas, cada uma contando uma história."
+          }
+        },
+        {
+          "text": "Street blocos rehearse drums in the squares all year, then pull the whole neighbourhood dancing behind them till dawn.",
+          "t": {
+            "pt": "Os blocos ensaiam nas praças o ano todo e depois arrastam o bairro inteiro dançando até o amanhecer."
+          }
+        },
+        {
+          "cue": "capoeira_circle",
+          "text": "Capoeira players spin inside the circle, dodging by a finger's width, in the most beautiful almost-fight on earth.",
+          "t": {
+            "pt": "Capoeiristas giram dentro da roda, esquivando por um dedo, na mais bela quase-luta da Terra."
+          }
+        },
+        {
+          "text": "The berimbau's single string commands the game while two friends play and the circle sings along.",
+          "t": {
+            "pt": "A corda única do berimbau comanda o jogo enquanto dois amigos jogam e a roda canta junto."
+          }
+        },
+        {
+          "cue": "fireworks",
+          "text": "Every June the bonfires of Festa Junina light quadrilha dances, corn cakes, and couples in patched farm clothes.",
+          "t": {
+            "pt": "Todo junho as fogueiras de Festa Junina iluminam quadrilhas, bolos de milho e casais de roupa caipira remendada."
+          }
+        },
+        {
+          "text": "In Recife frevo dancers spin tiny umbrellas to frantic brass, a whirlwind UNESCO honoured in twenty twelve.",
+          "t": {
+            "pt": "No Recife passistas giram sombrinhas ao som do frevo frenético, redemoinho que a Unesco celebrou em dois mil e doze."
+          }
+        },
+        {
+          "text": "Each October millions carpet Belém with flowers as the little saint sails past on shoulders and on boats.",
+          "t": {
+            "pt": "Todo outubro milhões forram Belém de flores enquanto a santinha passa nos ombros e nos barcos."
+          }
+        },
+        {
+          "text": "In Parintins red and blue sing the ox back to life across three nights of giant puppets and thundering song.",
+          "t": {
+            "pt": "Em Parintins vermelho e azul ressuscitam o boi em três noites de bonecos gigantes e cantoria trovejante."
+          }
+        },
+        {
+          "text": "Every festival ends the same way, with sweaty strangers hugging like cousins until next year.",
+          "t": {
+            "pt": "Toda festa termina igual, com desconhecidos suados se abraçando como primos até o ano que vem."
+          }
+        }
+      ],
+      "title": "A calendar of drums",
+      "title_t": {
+        "pt": "Um calendário de tambores"
+      }
+    },
+    {
+      "id": "food",
+      "lines": [
+        {
+          "text": "Saturday lunch means feijoada, slow black beans with pork shared at a long table with family and friends.",
+          "t": {
+            "pt": "Sábado é dia de feijoada, feijão preto com carne dividido na mesa comprida com família e amigos."
+          }
+        },
+        {
+          "text": "Orange slices, buttery greens, and toasted farinha march alongside, and the talk stretches till football starts.",
+          "t": {
+            "pt": "Fatias de laranja, couve na manteiga e farofa marcham junto, e a conversa se estica até começar o futebol."
+          }
+        },
+        {
+          "text": "Pão de queijo arrives golden from Minas Gerais ovens, crisp outside and chewy inside, and nobody eats just one.",
+          "t": {
+            "pt": "O pão de queijo chega dourado dos fornos mineiros, crocante por fora e macio por dentro, e ninguém come um só."
+          }
+        },
+        {
+          "text": "Belém eats açaí thick and unsweetened with fish and farinha, while faraway surfers blend it with banana.",
+          "t": {
+            "pt": "Belém toma açaí grosso e sem açúcar com peixe e farinha, enquanto surfistas distantes o batem com banana."
+          }
+        },
+        {
+          "cue": "spice_market",
+          "text": "The baianas fry acarajé cakes in red dendê oil, split them open, and pile the shrimp high.",
+          "t": {
+            "pt": "As baianas fritam acarajé no azeite de dendê vermelho, abrem no meio e empilham o camarão."
+          }
+        },
+        {
+          "text": "Brigadeiros of condensed milk and cocoa roll through every birthday party, leaving chocolate on every small nose.",
+          "t": {
+            "pt": "Brigadeiros de leite condensado e chocolate rolam em cada aniversário, deixando chocolate em cada narizinho."
+          }
+        },
+        {
+          "cue": "tea_pour",
+          "text": "A tiny sweet cafezinho appears wherever you sit down, offered with insistence, because refusal is simply impossible.",
+          "t": {
+            "pt": "Um cafezinho pequeno e doce aparece onde quer que você sente, oferecido com insistência, pois recusar é impossível."
+          }
+        },
+        {
+          "text": "Churrasco skewers circle the table endlessly until you hide your plate and happily surrender.",
+          "t": {
+            "pt": "Espetos de churrasco rondam a mesa sem parar até você esconder o prato e se render feliz."
+          }
+        },
+        {
+          "text": "Come hungry, traveller, because here affection is measured in second helpings and desserts you never ordered.",
+          "t": {
+            "pt": "Venha com fome, viajante, pois aqui o carinho se mede em repetições e sobremesas que você não pediu."
+          }
+        }
+      ],
+      "title": "Love in second helpings",
+      "title_t": {
+        "pt": "Amor em porções dobradas"
+      }
+    },
+    {
+      "id": "history",
+      "lines": [
+        {
+          "text": "By the Ipiranga river a joyful cry rang out, and the seventh of September eighteen twenty two became Brazil's birthday.",
+          "t": {
+            "pt": "Às margens do Ipiranga um grito alegre ecoou, e o sete de setembro de mil oitocentos e vinte e dois virou o aniversário do Brasil."
+          }
+        },
+        {
+          "text": "Coffee hills drew newcomers from far away, and their songs blended into samba, frevo, and bossa nova.",
+          "t": {
+            "pt": "As colinas de café atraíram gente de longe, e suas canções viraram samba, frevo e bossa nova."
+          }
+        },
+        {
+          "text": "From nineteen fifty seven to nineteen sixty workers raised Brasília on the empty plateau, a white concrete airplane forever taking off.",
+          "t": {
+            "pt": "De mil novecentos e cinquenta e sete a sessenta operários ergueram Brasília no planalto vazio, um avião de concreto sempre decolando."
+          }
+        },
+        {
+          "text": "Niemeyer's curves still look like tomorrow, and UNESCO listed the whole daring city in nineteen eighty seven.",
+          "t": {
+            "pt": "As curvas de Niemeyer ainda parecem amanhã, e a Unesco tombou a cidade ousada em mil novecentos e oitenta e sete."
+          }
+        },
+        {
+          "text": "Christ the Redeemer opened his arms over Rio in nineteen thirty one, paid for coin by coin by ordinary people.",
+          "t": {
+            "pt": "O Cristo Redentor abriu os braços sobre o Rio em mil novecentos e trinta e um, pago moedinha por moedinha pelo povo."
+          }
+        },
+        {
+          "text": "In two thousand and seven the world named him one of the new seven wonders, and nobody in Rio was surprised.",
+          "t": {
+            "pt": "Em dois mil e sete o mundo o elegeu uma das novas sete maravilhas, e ninguém no Rio se surpreendeu."
+          }
+        },
+        {
+          "cue": "fireworks",
+          "text": "Rio lit the first South American Olympics in twenty sixteen, with volunteers grinning through every language on earth.",
+          "t": {
+            "pt": "O Rio acendeu a primeira Olimpíada sul-americana em dois mil e dezesseis, com voluntários sorrindo em todas as línguas."
+          }
+        },
+        {
+          "text": "Each chapter cost tears and taught the country to sing louder, and the songs remember what books forget.",
+          "t": {
+            "pt": "Cada capítulo custou lágrimas e ensinou o país a cantar mais alto, e as canções lembram o que os livros esquecem."
+          }
+        },
+        {
+          "cue": "drum_circle",
+          "text": "The past lives here not behind museum glass, but in the streets, the drums, the recipes, and the grandmothers.",
+          "t": {
+            "pt": "O passado mora aqui não atrás de vidros de museu, mas nas ruas, nos tambores, nas receitas e nas avós."
+          }
+        }
+      ],
+      "title": "Tears that learned to sing",
+      "title_t": {
+        "pt": "Lágrimas que aprenderam a cantar"
+      }
+    },
+    {
+      "id": "genius",
+      "lines": [
+        {
+          "text": "Santos-Dumont flew sixty metres before a Paris crowd in nineteen hundred and six, winning the prize with his box-kite 14-bis.",
+          "t": {
+            "pt": "Santos-Dumont voou sessenta metros diante de Paris em mil novecentos e seis, vencendo o prêmio com seu 14-bis."
+          }
+        },
+        {
+          "text": "His little flying box proved dreams can take off under their own power, and every schoolchild knows his name.",
+          "t": {
+            "pt": "Sua caixinha voadora provou que sonhos decolam sozinhos, e toda criança na escola sabe o nome dele."
+          }
+        },
+        {
+          "text": "Embraer builds planes that link small cities on every continent, and test pilots fly each new wing with pride.",
+          "t": {
+            "pt": "A Embraer fabrica aviões que ligam cidades pequenas em todo continente, e pilotos de teste voam cada asa nova com orgulho."
+          }
+        },
+        {
+          "text": "Itaipu's twenty giants, built with Paraguay on one shared river, still light millions of homes in two countries.",
+          "t": {
+            "pt": "Os vinte gigantes de Itaipu, construídos com o Paraguai num rio dividido, ainda iluminam milhões de lares em dois países."
+          }
+        },
+        {
+          "text": "Doctor Chagas traced a whole tropical disease alone, its parasite, its insect, and its victims.",
+          "t": {
+            "pt": "O doutor Chagas desvendou sozinho uma doença tropical inteira, seu parasita, seu inseto e suas vítimas."
+          }
+        },
+        {
+          "cue": "samba_parade",
+          "text": "Rio slowed the samba to a whisper called bossa nova, and soon the whole planet swayed to its heartbeat.",
+          "t": {
+            "pt": "O Rio desacelerou o samba num sussurro chamado bossa nova, e logo o planeta inteiro balançou no seu compasso."
+          }
+        },
+        {
+          "cue": "football_kids",
+          "text": "Five golden stars shine on the national shirt, won with dancing feet.",
+          "t": {
+            "pt": "Cinco estrelas douradas brilham na camisa, ganhas com pés que dançam."
+          }
+        },
+        {
+          "text": "Senna danced his car through rain and fast corners to three world crowns, and every child learned his name.",
+          "t": {
+            "pt": "Senna dançou com o carro na chuva e nas curvas rápidas até três títulos, e toda criança aprendeu seu nome."
+          }
+        },
+        {
+          "text": "From the cane fields came clean fuel, and today flexible engines drink it at every filling station in the land.",
+          "t": {
+            "pt": "Dos canaviais veio o combustível limpo, e hoje motores flexíveis o bebem em cada posto do país."
+          }
+        }
+      ],
+      "title": "Dreams that take off",
+      "title_t": {
+        "pt": "Sonhos que decolam"
+      }
+    },
+    {
+      "id": "today",
+      "lines": [
+        {
+          "text": "From the tenth to the twenty first of November twenty twenty five, Belém hosted the world's climate talks at the forest's edge.",
+          "t": {
+            "pt": "De dez a vinte e um de novembro de dois mil e vinte e cinco, Belém sediou a cúpula do clima na beira da floresta."
+          }
+        },
+        {
+          "text": "Satellite watchers reported Amazon clearing down thirty percent in a year, the gentlest footprint in nine long years.",
+          "t": {
+            "pt": "Satélites registraram queda de trinta por cento no desmate da Amazônia, a marca mais suave em nove anos."
+          }
+        },
+        {
+          "text": "Rangers plant new trees daily, firefighters watch the skies, and the great green forest breathes a little easier.",
+          "t": {
+            "pt": "Guardas plantam árvores novas todo dia, bombeiros vigiam o céu, e a grande floresta respira aliviada."
+          }
+        },
+        {
+          "cue": "fireworks",
+          "text": "On the third of May twenty twenty five, a pop star sang free on Copacabana for about two and a half million people.",
+          "t": {
+            "pt": "Em três de maio de dois mil e vinte e cinco, uma estrela pop cantou de graça em Copacabana para dois milhões e meio de pessoas."
+          }
+        },
+        {
+          "cue": "picnic",
+          "text": "Families picnicked from noon with sandwiches and flags, and the whole city sang together until the sky ran out of stars.",
+          "t": {
+            "pt": "Famílias fizeram piquenique desde o meio-dia com sanduíches e bandeiras, e a cidade cantou junta até acabarem as estrelas."
+          }
+        },
+        {
+          "text": "Riverside towns strung lanterns along the water, and the whole city drummed the forest awake.",
+          "t": {
+            "pt": "Cidades ribeirinhas penduraram lanternas na água, e a cidade inteira acordou a floresta nos tambores."
+          }
+        },
+        {
+          "text": "The forest keeps recovering, the beaches keep singing, and the future keeps arriving by boat, by plane, and by samba.",
+          "t": {
+            "pt": "A floresta segue se recuperando, as praias seguem cantando, e o futuro chega de barco, de avião e de samba."
+          }
+        },
+        {
+          "text": "Brazil is writing its next chapter right now, and if you listen closely it smells of rain on warm earth.",
+          "t": {
+            "pt": "O Brasil escreve seu próximo capítulo agora, e se você escutar de perto ele cheira a chuva em terra morna."
+          }
+        },
+        {
+          "text": "Come and witness it with your own eyes, traveller, because the best pages are still being written today.",
+          "t": {
+            "pt": "Venha testemunhar com seus olhos, viajante, pois as melhores páginas ainda estão sendo escritas hoje."
+          }
+        }
+      ],
+      "title": "The next chapter, right now",
+      "title_t": {
+        "pt": "O próximo capítulo, agora"
+      }
+    },
+    {
+      "id": "world",
+      "lines": [
+        {
+          "text": "One shared river powers two countries, and engineers from both banks tend its turbines together.",
+          "t": {
+            "pt": "Um rio dividido ilumina dois países, e engenheiros das duas margens cuidam juntos das turbinas."
+          }
+        },
+        {
+          "cue": "football_kids",
+          "text": "Bossa nova records sailed in sailors' bags, and soon faraway cafes swayed to its heartbeat.",
+          "t": {
+            "pt": "Discos de bossa nova viajaram em malas de marinheiros, e logo cafés distantes balançaram no seu compasso."
+          }
+        },
+        {
+          "text": "Embrapa's researchers learned to grow food in tropical soils, then shared that science across Africa and Latin America.",
+          "t": {
+            "pt": "Pesquisadores da Embrapa aprenderam a plantar em solos tropicais e dividiram a ciência com a África e a América Latina."
+          }
+        },
+        {
+          "text": "Cotton, grasses, and grains now thrive where little grew before, and Brazilian seeds travel in many farmers' pockets.",
+          "t": {
+            "pt": "Algodão, capins e grãos agora vingam onde pouco nascia, e sementes brasileiras viajam nos bolsos de agricultores."
+          }
+        },
+        {
+          "text": "School meals arrive warm every morning, served by neighbours who know every child's name.",
+          "t": {
+            "pt": "A merenda chega quentinha toda manhã, servida por vizinhos que sabem o nome de cada criança."
+          }
+        },
+        {
+          "text": "Village food banks share the harvest, and small farmers feed their towns first.",
+          "t": {
+            "pt": "Bancos de alimentos dividem a colheita, e pequenos agricultores alimentam suas cidades primeiro."
+          }
+        },
+        {
+          "cue": "capoeira_circle",
+          "text": "Capoeira mestres now teach the circle in more than a hundred countries, from Lisbon gyms to Los Angeles parks.",
+          "t": {
+            "pt": "Mestres de capoeira ensinam a roda em mais de cem países, de academias em Lisboa a parques em Los Angeles."
+          }
+        },
+        {
+          "text": "Strangers become friends one dodge at a time, bowing to the music before they learn each other's names.",
+          "t": {
+            "pt": "Desconhecidos viram amigos uma esquiva de cada vez, saudando a música antes de saberem os nomes."
+          }
+        },
+        {
+          "text": "Brazil offers the world its music, its goals, its harvests, and above all its wide open arms.",
+          "t": {
+            "pt": "O Brasil oferece ao mundo sua música, seus gols, suas colheitas e, acima de tudo, seus braços bem abertos."
+          }
+        }
+      ],
+      "title": "Music, goals, and open arms",
+      "title_t": {
+        "pt": "Música, gols e braços abertos"
+      }
+    },
+    {
+      "id": "beliefs",
+      "lines": [
+        {
+          "text": "Millions walk to Aparecida, the small clay mother pulled from a river by fishermen long ago.",
+          "t": {
+            "pt": "Milhões caminham até Aparecida, a pequena mãe de barro pescada do rio por pescadores há muito tempo."
+          }
+        },
+        {
+          "text": "Her basilica welcomes whole towns arriving singing on pilgrimage buses.",
+          "t": {
+            "pt": "Sua basílica recebe cidades inteiras que chegam cantando em ônibus de romeiros."
+          }
+        },
+        {
+          "cue": "drum_circle",
+          "text": "On one Salvador street church bells, sacred drums, and open-door hymns share the very same warm air.",
+          "t": {
+            "pt": "Numa rua de Salvador sinos, tambores sagrados e hinos de porta aberta dividem o mesmo ar morno."
+          }
+        },
+        {
+          "text": "The constitution protects every faith, and better still, most neighbours protect each other's holidays.",
+          "t": {
+            "pt": "A constituição protege cada fé e, melhor ainda, os vizinhos protegem os feriados uns dos outros."
+          }
+        },
+        {
+          "text": "Godparents are chosen with enormous care and become true second parents, present at every birthday and scrape.",
+          "t": {
+            "pt": "Padrinhos são escolhidos com enorme carinho e viram segundos pais de verdade, presentes em cada aniversário e ralado."
+          }
+        },
+        {
+          "cue": "picnic",
+          "text": "Sunday lunch gathers three generations around grandmother's table, where nobody is ever allowed to hurry or to diet.",
+          "t": {
+            "pt": "O almoço de domingo junta três gerações na mesa da avó, onde ninguém pode ter pressa nem fazer dieta."
+          }
+        },
+        {
+          "text": "Young capoeira players bow low to the old mestres before the first note, because here age means music.",
+          "t": {
+            "pt": "Jovens capoeiristas se curvam aos velhos mestres antes da primeira nota, pois aqui idade significa música."
+          }
+        },
+        {
+          "text": "One day the berimbau will pass to small hands too, and the circle will teach them patience first.",
+          "t": {
+            "pt": "Um dia o berimbau passará para mãos pequenas também, e a roda ensinará paciência primeiro."
+          }
+        },
+        {
+          "text": "Different prayers rise from this wide land, and every single one of them wishes its neighbour well.",
+          "t": {
+            "pt": "Orações diferentes sobem desta terra larga, e cada uma delas deseja o bem ao vizinho."
+          }
+        }
+      ],
+      "title": "Many prayers, one kindness",
+      "title_t": {
+        "pt": "Muitas rezas, uma bondade"
+      }
+    },
+    {
+      "id": "hospitality",
+      "lines": [
+        {
+          "text": "Brazilians say a guest is a gift the day has given you, so expect to be celebrated, not merely received.",
+          "t": {
+            "pt": "Brasileiros dizem que visita é um presente que o dia deu, então espere ser celebrado, não só recebido."
+          }
+        },
+        {
+          "cue": "tea_pour",
+          "text": "The cafezinho arrives before you even ask, tiny and sweet and insistent, because refusing it is simply impossible.",
+          "t": {
+            "pt": "O cafezinho chega antes mesmo de você pedir, pequeno, doce e insistente, pois recusar é simplesmente impossível."
+          }
+        },
+        {
+          "text": "Down south one gourd of bitter chimarrão circles the whole group on a single straw, wiped by nobody at all.",
+          "t": {
+            "pt": "No Sul uma cuia de chimarrão amargo circula no grupo inteiro num só canudo, sem ninguém limpar."
+          }
+        },
+        {
+          "text": "Sharing that straw means trusting the entire circle, and the circle, once joined, is never broken.",
+          "t": {
+            "pt": "Dividir esse canudo é confiar na roda inteira, e a roda, uma vez abraçada, nunca se quebra."
+          }
+        },
+        {
+          "text": "When a neighbour's roof needs fixing, the mutirão gathers, finishes the work by noon, and starts the samba by one.",
+          "t": {
+            "pt": "Quando o telhado do vizinho precisa de conserto, o mutirão se junta, termina ao meio-dia e começa o samba à uma."
+          }
+        },
+        {
+          "cue": "picnic",
+          "text": "Nobody is paid and nobody keeps count, then everybody feasts together when the last nail is hammered home.",
+          "t": {
+            "pt": "Ninguém é pago e ninguém conta, e depois todos festejam juntos quando o último prego é pregado."
+          }
+        },
+        {
+          "cue": "beach_lifeguards",
+          "text": "On the beach a stranger will share shade, coconut water, sunscreen, and surprisingly detailed life advice.",
+          "t": {
+            "pt": "Na praia um desconhecido divide sombra, água de coco, protetor e conselhos de vida surpreendentemente detalhados."
+          }
+        },
+        {
+          "text": "You will be fed, hugged, teased, and invited back long before you ever reach the front door.",
+          "t": {
+            "pt": "Você será alimentado, abraçado, provocado e convidado a voltar bem antes de chegar à porta."
+          }
+        },
+        {
+          "text": "All one human family here, traveller, and Brazil simply hugs a little tighter than most.",
+          "t": {
+            "pt": "Somos todos uma família humana aqui, viajante, e o Brasil apenas abraça um pouco mais apertado."
+          }
+        }
+      ],
+      "title": "The house is yours too",
+      "title_t": {
+        "pt": "A casa também é sua"
+      }
+    }
+  ],
+  "phrase": {
+    "latin": "Bem-vindo",
+    "local": "Bem-vindo",
+    "meaning": "welcome, come on in"
+  }
+}

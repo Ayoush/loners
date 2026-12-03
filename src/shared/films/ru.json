@@ -1,0 +1,1012 @@
+{
+  "karelia": {
+    "phrase": {
+      "local": "Добро пожаловать",
+      "latin": "Dobro pozhalovat",
+      "meaning": "welcome, come on in"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "The Birch Lake",
+        "title_t": {
+          "ru": "Берёзовое озеро"
+        },
+        "lines": [
+          {
+            "text": "Welcome to Karelia, the northwestern land of forests and shining lakes.",
+            "t": {
+              "ru": "Добро пожаловать в Карелию, северо-западный край лесов и сверкающих озёр."
+            }
+          },
+          {
+            "text": "Lake Onega spreads nearby, the second largest lake in Europe.",
+            "cue": "snowfall",
+            "t": {
+              "ru": "Рядом лежит Онежское озеро, второе по величине озеро Европы."
+            }
+          },
+          {
+            "text": "On Kizhi island a village of wooden churches rises from the shore.",
+            "cue": "fishing_boats_return",
+            "t": {
+              "ru": "На острове Кижи над берегом поднимается село деревянных церквей."
+            }
+          },
+          {
+            "text": "Ancient pine woods ring the water, dark green against the silver waves.",
+            "t": {
+              "ru": "Древний сосновый лес обступил воду, тёмная зелень на серебряных волнах."
+            }
+          },
+          {
+            "text": "The white summer nights never quite turn dark, so walk the shore slowly.",
+            "t": {
+              "ru": "Летние белые ночи так и не темнеют, так что гуляйте по берегу медленно."
+            }
+          },
+          {
+            "text": "White nights last all June here, with sunset shaking hands with sunrise.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "ru": "Белые ночи стоят здесь весь июнь, и закат пожимает руку рассвету."
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "The Twenty Two Domes",
+        "title_t": {
+          "ru": "Двадцать два купола"
+        },
+        "lines": [
+          {
+            "text": "Three centuries ago skilled carpenters raised a wonder on Kizhi island.",
+            "t": {
+              "ru": "Три века назад умелые плотники построили чудо на острове Кижи."
+            }
+          },
+          {
+            "text": "The Church of the Transfiguration was finished in seventeen fourteen.",
+            "t": {
+              "ru": "Церковь Преображения достроили в тысяча семьсот четырнадцатом году."
+            }
+          },
+          {
+            "text": "Its twenty two aspen domes climb thirty seven metres into the northern sky.",
+            "t": {
+              "ru": "Её двадцать два осиновых купола уходят на тридцать семь метров в северное небо."
+            }
+          },
+          {
+            "text": "The old story says they joined it all without a single nail.",
+            "t": {
+              "ru": "Старики говорят, что собрали её всю без единого гвоздя."
+            }
+          },
+          {
+            "text": "In nineteen ninety the whole pogost joined the World Heritage List.",
+            "t": {
+              "ru": "В тысяча девятьсот девяностом году весь погост внесли в список Всемирного наследия."
+            }
+          },
+          {
+            "text": "Forty years of careful work give the old domes back their gleam.",
+            "cue": "diya_lamps",
+            "t": {
+              "ru": "Сорок лет кропотливой работы вернули старым куполам блеск."
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "Russia's First Spa",
+        "title_t": {
+          "ru": "Первый курорт России"
+        },
+        "lines": [
+          {
+            "text": "Russia learned to take the waters right here in Karelia.",
+            "cue": "tea_pour",
+            "t": {
+              "ru": "Лечиться водами Россия научилась именно здесь, в Карелии."
+            }
+          },
+          {
+            "text": "In seventeen nineteen Peter the Great decreed the first resort at Martial Waters.",
+            "t": {
+              "ru": "В тысяча семьсот девятнадцатом году Пётр Великий повелел открыть первый курорт на Марциальных водах."
+            }
+          },
+          {
+            "text": "Iron rich springs bubble from the ground, rusty and strong.",
+            "cue": "waterfall_mist",
+            "t": {
+              "ru": "Из земли бьют железистые родники, рыжие на вкус и сильные."
+            }
+          },
+          {
+            "text": "Tired travellers drank from the healing spring and walked the pine paths.",
+            "t": {
+              "ru": "Уставшие путники пили из целебного родника и гуляли по сосновым тропам."
+            }
+          },
+          {
+            "text": "The whole country has taken spa holidays ever since that decree.",
+            "t": {
+              "ru": "С того самого указа вся страна ездит отдыхать на воды."
+            }
+          },
+          {
+            "text": "The waters are named for Mars, for the iron hidden in their depths.",
+            "t": {
+              "ru": "Воды названы в честь Марса, за железо, скрытое в их глубинах."
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "We Sing the Old Runes",
+        "title_t": {
+          "ru": "Мы поём древние руны"
+        },
+        "lines": [
+          {
+            "text": "Children grow up with the songs of the Kalevala, the great northern epic.",
+            "cue": "folk_dance",
+            "t": {
+              "ru": "Дети растут с песнями Калевалы, великого северного эпоса."
+            }
+          },
+          {
+            "text": "Its heroes sail and sing and shape the world with words alone.",
+            "t": {
+              "ru": "Её герои плавают и поют, и творят мир одними лишь словами."
+            }
+          },
+          {
+            "text": "Grandmothers learned the verses from the old rune singers of the forests.",
+            "t": {
+              "ru": "Бабушки выучили эти строки от старых лесных рунопевцев."
+            }
+          },
+          {
+            "text": "They are people of pine and water, singing softly by the fire.",
+            "cue": "fireflies",
+            "t": {
+              "ru": "Они народ сосны и воды, и поют у костра тихо."
+            }
+          },
+          {
+            "text": "Keep the old songs alive by singing them, as the saying goes.",
+            "t": {
+              "ru": "Старые песни живут, пока их поют, как говорится."
+            }
+          },
+          {
+            "text": "Elias Lonnrot gathers the poems into one great book of songs.",
+            "t": {
+              "ru": "Элиас Лённрот собирает стихи в одну великую книгу песен."
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "The Hermitage Comes North",
+        "title_t": {
+          "ru": "Эрмитаж приезжает на север"
+        },
+        "lines": [
+          {
+            "text": "In September twenty twenty five Petrozavodsk hosted its first Hermitage Days.",
+            "cue": "market_wakes",
+            "t": {
+              "ru": "В сентябре две тысячи двадцать пятого года в Петрозаводске впервые прошли Дни Эрмитажа."
+            }
+          },
+          {
+            "text": "The great museum brought Made by Peter to the Museum of Fine Arts.",
+            "t": {
+              "ru": "Великий музей привёз выставку Сделано Петром в Музей изобразительных искусств."
+            }
+          },
+          {
+            "text": "Icons and fabrics were restored before everyone's eyes daily.",
+            "t": {
+              "ru": "Иконы и ткани реставрировали прямо на глазах у всех каждый день."
+            }
+          },
+          {
+            "text": "A Hermitage School of Communications opened its doors for young students.",
+            "cue": "greeting_bow",
+            "t": {
+              "ru": "Школа коммуникаций Эрмитажа открыла двери для юных студентов."
+            }
+          },
+          {
+            "text": "The halls stayed full every day, and pride filled every corner.",
+            "t": {
+              "ru": "Залы были полны каждый день, и гордость наполняла каждый уголок."
+            }
+          },
+          {
+            "text": "The Days run the fourteenth to the twenty first of September.",
+            "t": {
+              "ru": "Дни проходят с четырнадцатого по двадцать первое сентября."
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Gorodki, the Town Knocking Game",
+        "title_t": {
+          "ru": "Городки, старинная игра"
+        },
+        "lines": [
+          {
+            "text": "Gorodki is the old town knocking game, played for centuries in yards.",
+            "cue": "picnic",
+            "t": {
+              "ru": "Городки — старинная игра с битой и чурками, в неё играют во дворах уже много веков."
+            }
+          },
+          {
+            "text": "Kids draw a square town and stand little wooden pins inside it.",
+            "t": {
+              "ru": "Ребята чертят квадратный город и ставят в него маленькие деревянные чурки."
+            }
+          },
+          {
+            "text": "The pins stand in clever figures with funny names.",
+            "t": {
+              "ru": "Чурки стоят хитрыми фигурами со смешными народными названиями."
+            }
+          },
+          {
+            "text": "Hurl the long bat and knock every pin out of the square.",
+            "t": {
+              "ru": "Метните длинную биту и выбейте все чурки из квадрата."
+            }
+          },
+          {
+            "text": "The fewest throws wins, so aim like a carpenter measures.",
+            "t": {
+              "ru": "Побеждает тот, кто метнул меньше раз, так что цельтесь, как плотник меряет."
+            }
+          },
+          {
+            "text": "Fifteen figures wait in the square, each with its own tricky name.",
+            "t": {
+              "ru": "Пятнадцать фигур ждут в городе, у каждой своё хитрое имя."
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "A song shared by the fire",
+        "title_t": {
+          "ru": "Песня у костра для всех"
+        },
+        "lines": [
+          {
+            "text": "Here kindness is a song shared by the fire with whoever sits near.",
+            "cue": "fireflies",
+            "t": {
+              "ru": "Здесь доброта — это песня у костра, которую делишь со всяким, кто сидит рядом."
+            }
+          },
+          {
+            "text": "Nobody lets a guest sit silent while the old verses go around.",
+            "cue": "greeting_bow",
+            "t": {
+              "ru": "Никому не дадут молчать в гостях, пока по кругу идут старые строки."
+            }
+          },
+          {
+            "text": "Neighbors share the catch from the lake and the warmest bench.",
+            "t": {
+              "ru": "Соседи делятся уловом с озера и самой тёплой лавкой."
+            }
+          },
+          {
+            "text": "What the forest gives, the village shares, that is the quiet rule.",
+            "t": {
+              "ru": "Что лес даёт, тем село делится, таково тихое правило."
+            }
+          },
+          {
+            "text": "Pine or palm, snow or sand, one human family keeps singing.",
+            "t": {
+              "ru": "Сосна или пальма, снег или песок, одна человеческая семья продолжает петь."
+            }
+          },
+          {
+            "text": "The oldest pine woods in the region guard the quiet water.",
+            "t": {
+              "ru": "Старейшие сосновые леса всего края стерегут тихую воду озёр."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "moscow": {
+    "phrase": {
+      "local": "Здравствуйте",
+      "latin": "Zdravstvuyte",
+      "meaning": "hello, I wish you health"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "Welcome to Moscow",
+        "title_t": {
+          "ru": "Добро пожаловать в Москву"
+        },
+        "lines": [
+          {
+            "text": "Welcome to Moscow, the riverside capital of golden domes and wide boulevards.",
+            "t": {
+              "ru": "Добро пожаловать в Москву, речную столицу золотых куполов и широких бульваров."
+            }
+          },
+          {
+            "text": "Red Square spreads before the old Kremlin walls, busy and bright.",
+            "t": {
+              "ru": "Перед старыми стенами Кремля раскинулась Красная площадь, шумная и яркая."
+            }
+          },
+          {
+            "text": "Saint Basil's swirls of color rise at the very edge.",
+            "cue": "fireworks",
+            "t": {
+              "ru": "У самого её края взмывают разноцветные купола собора Василия Блаженного."
+            }
+          },
+          {
+            "text": "The Moskva river bends in a silver loop around the old hills.",
+            "t": {
+              "ru": "Москва-река серебряной петлёй огибает старые холмы в самом сердце города."
+            }
+          },
+          {
+            "text": "Every embankment invites an evening walk, so come and wander slowly.",
+            "cue": "starry_sky",
+            "t": {
+              "ru": "Каждая набережная зовёт на вечернюю прогулку, так что приходите побродить не спеша."
+            }
+          },
+          {
+            "text": "A floating bridge reaches seventy metres over the river for the birthday.",
+            "t": {
+              "ru": "Парящий мост тянется на семьдесят метров над рекой к празднику."
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "Nine Centuries by the River",
+        "title_t": {
+          "ru": "Девять веков у реки"
+        },
+        "lines": [
+          {
+            "text": "The city first appears in the chronicles in eleven forty seven.",
+            "t": {
+              "ru": "Город впервые упомянут в летописях в тысяча сто сорок седьмом году."
+            }
+          },
+          {
+            "text": "Prince Yuri Dolgoruky feasted an ally here, and the name stuck.",
+            "cue": "greeting_bow",
+            "t": {
+              "ru": "Князь Юрий Долгорукий пировал здесь с союзником, и название прижилось."
+            }
+          },
+          {
+            "text": "Four centuries later Saint Basil's rose on Red Square, all swirls and colour.",
+            "t": {
+              "ru": "Четыре века спустя на Красной площади поднялся собор Василия Блаженного, весь в завитках и красках."
+            }
+          },
+          {
+            "text": "It was built from fifteen fifty five to fifteen sixty one, brick by bright brick.",
+            "t": {
+              "ru": "Его строили с тысяча пятьсот пятьдесят пятого по тысяча пятьсот шестьдесят первый год, кирпичик за ярким кирпичиком."
+            }
+          },
+          {
+            "text": "In nineteen ninety the Kremlin and the square joined the World Heritage List.",
+            "t": {
+              "ru": "В тысяча девятьсот девяностом году Кремль и площадь внесли в список Всемирного наследия."
+            }
+          },
+          {
+            "text": "Eight hundred seventy candles mark the birthday in twenty seventeen.",
+            "cue": "fireworks",
+            "t": {
+              "ru": "Восемьсот семьдесят свечей отмечают день рождения в две тысячи семнадцатом году."
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "The Tower of Crossed Steel",
+        "title_t": {
+          "ru": "Башня из скрещённой стали"
+        },
+        "lines": [
+          {
+            "text": "Moscow taught the world to build tall with almost nothing at all.",
+            "t": {
+              "ru": "Москва научила мир строить высоко почти из ничего."
+            }
+          },
+          {
+            "text": "In nineteen twenty two engineer Vladimir Shukhov finished his steel lattice tower.",
+            "t": {
+              "ru": "В тысяча девятьсот двадцать втором году инженер Владимир Шухов достроил свою стальную сетчатую башню."
+            }
+          },
+          {
+            "text": "It rises one hundred sixty metres, crisscrossed like a spun thread.",
+            "t": {
+              "ru": "Она взмывает на сто шестьдесят метров, переплетённая, как кручёная нить."
+            }
+          },
+          {
+            "text": "It was the first hyperboloid tower ever built anywhere on earth.",
+            "t": {
+              "ru": "Это была первая гиперболоидная башня, построенная где-либо на земле."
+            }
+          },
+          {
+            "text": "Its light strong shape still guides every tall mast raised since.",
+            "t": {
+              "ru": "Её лёгкая крепкая форма до сих пор подсказывает, как строить высокие мачты."
+            }
+          },
+          {
+            "text": "Shukhov invents the hyperboloid in eighteen ninety, curves from straight lines.",
+            "cue": "fireworks",
+            "t": {
+              "ru": "Шухов изобретает гиперболоид в тысяча восемьсот девяностом году, кривые из прямых линий."
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "Weekends at the Dacha",
+        "title_t": {
+          "ru": "Выходные на даче"
+        },
+        "lines": [
+          {
+            "text": "Many live in the towers all winter, but weekends smell of pine.",
+            "cue": "picnic",
+            "t": {
+              "ru": "Многие всю зиму живут в многоэтажках, а выходные пахнут сосной."
+            }
+          },
+          {
+            "text": "Almost every family keeps a small wooden dacha outside the city.",
+            "t": {
+              "ru": "Почти у каждой семьи есть маленькая деревянная дача за городом."
+            }
+          },
+          {
+            "text": "The garden grows cucumbers and currants, and the woods give mushrooms and berries.",
+            "t": {
+              "ru": "В огороде растут огурцы и смородина, а лес дарит грибы и ягоды."
+            }
+          },
+          {
+            "text": "Summer evenings smell of pine smoke and grilled supper with friends.",
+            "cue": "bread_oven",
+            "t": {
+              "ru": "Летние вечера пахнут сосновым дымком и ужином с друзьями у костра."
+            }
+          },
+          {
+            "text": "Monday finds everyone back at desks, rested and ready.",
+            "t": {
+              "ru": "А в понедельник все снова за своими столами, отдохнувшие и бодрые."
+            }
+          },
+          {
+            "text": "Whole families flee the city every Friday, back by Monday night.",
+            "t": {
+              "ru": "Целые семьи бегут из города каждую пятницу и возвращаются к ночи понедельника."
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "A New Metro Line",
+        "title_t": {
+          "ru": "Новая линия метро"
+        },
+        "lines": [
+          {
+            "text": "In September twenty twenty four a brand new metro line opens.",
+            "cue": "train",
+            "t": {
+              "ru": "В сентябре две тысячи двадцать четвёртого года открылась совсем новая линия метро."
+            }
+          },
+          {
+            "text": "The first stretch runs eight kilometers with four new stations southwest.",
+            "t": {
+              "ru": "Первый участок тянется восемь километров с четырьмя новыми станциями на юго-западе."
+            }
+          },
+          {
+            "text": "That year the city built seventeen kilometers of metro and eight stations.",
+            "t": {
+              "ru": "За тот год город построил семнадцать километров метро и восемь станций."
+            }
+          },
+          {
+            "text": "New trains glide quietly now through the morning dark.",
+            "cue": "tram",
+            "t": {
+              "ru": "Новые поезда теперь тихо скользят сквозь утреннюю темноту."
+            }
+          },
+          {
+            "text": "The commute many make each morning grows shorter and kinder.",
+            "t": {
+              "ru": "Дорога, которой многие ездят каждое утро, становится короче и приятнее."
+            }
+          },
+          {
+            "text": "The eleventh of September opens the first stretch, four stations to the southwest.",
+            "t": {
+              "ru": "Одиннадцатого сентября открывается первый участок, четыре станции на юго-западе."
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Klassiki, Our Hopscotch",
+        "title_t": {
+          "ru": "Классики, любимая игра дворов"
+        },
+        "lines": [
+          {
+            "text": "Klassiki is the chalk hopping game every Moscow courtyard knows.",
+            "t": {
+              "ru": "Классики — игра с мелком и прыжками, её знает каждый московский двор."
+            }
+          },
+          {
+            "text": "Kids draw ten numbered squares on the warm asphalt.",
+            "cue": "football_kids",
+            "t": {
+              "ru": "Ребята рисуют на тёплом асфальте десять пронумерованных клеточек."
+            }
+          },
+          {
+            "text": "Toss a flat stone into the first square to begin.",
+            "t": {
+              "ru": "Бросьте плоский камешек в первую клеточку, и начинаем."
+            }
+          },
+          {
+            "text": "Hop there and back on one foot, pushing the stone along.",
+            "t": {
+              "ru": "Прыгайте туда и обратно на одной ноге, толкая камешек вперёд."
+            }
+          },
+          {
+            "text": "Clear all ten classes without touching a line, and the win is yours.",
+            "t": {
+              "ru": "Пройдите все десять классов, не задев ни одной линии, и победа ваша."
+            }
+          },
+          {
+            "text": "Ten squares, one stone, and the whole courtyard holds its breath.",
+            "t": {
+              "ru": "Десять клеточек, один камешек, и весь двор затаил дыхание."
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "A basket left on the bench",
+        "title_t": {
+          "ru": "Корзинка на скамейке соседа"
+        },
+        "lines": [
+          {
+            "text": "Here kindness is a basket of cucumbers left on a neighbor's bench.",
+            "t": {
+              "ru": "Здесь доброта — это корзинка огурцов, оставленная на скамейке соседа."
+            }
+          },
+          {
+            "text": "Dacha gardens overflow in August, and no harvest is eaten alone.",
+            "cue": "greeting_bow",
+            "t": {
+              "ru": "В августе дачные огороды ломятся, и никакой урожай не едят в одиночку."
+            }
+          },
+          {
+            "text": "Mushroom pickers share their secret spots with whoever asks nicely.",
+            "t": {
+              "ru": "Грибники делятся заветными местами со всяким, кто вежливо попросит."
+            }
+          },
+          {
+            "text": "Strangers are fed at the wooden table before a single question.",
+            "cue": "picnic",
+            "t": {
+              "ru": "Незнакомца сначала кормят за деревянным столом, а вопросы потом."
+            }
+          },
+          {
+            "text": "Tower or dacha, winter or spring, one human family shares it all.",
+            "t": {
+              "ru": "Башня или дача, зима или весна, одна человеческая семья делится всем."
+            }
+          },
+          {
+            "text": "August tables bend under cucumbers, and every neighbour takes some home.",
+            "t": {
+              "ru": "Августовские столы ломятся от огурцов, и каждый сосед уносит домой."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "baikal": {
+    "phrase": {
+      "local": "Сайн байна",
+      "latin": "Sain baina",
+      "meaning": "hello, may you be well"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "Welcome to the Sacred Sea",
+        "title_t": {
+          "ru": "Добро пожаловать на Священное море"
+        },
+        "lines": [
+          {
+            "text": "Welcome to Baikal, the Sacred Sea of Siberia, old and deep.",
+            "t": {
+              "ru": "Добро пожаловать на Байкал, Священное море Сибири, древнее и глубокое."
+            }
+          },
+          {
+            "text": "The lake is twenty five million years old, cradled between snowy ridges.",
+            "cue": "snowfall",
+            "t": {
+              "ru": "Озеру двадцать пять миллионов лет, оно лежит в колыбели снежных хребтов."
+            }
+          },
+          {
+            "text": "On Olkhon island the holy cliffs rise straight from the waves.",
+            "cue": "waves_crash",
+            "t": {
+              "ru": "На острове Ольхон святые скалы поднимаются прямо из волн."
+            }
+          },
+          {
+            "text": "Stand on the shore and feel how small and lucky you are.",
+            "t": {
+              "ru": "Постойте на берегу и почувствуйте, какие вы маленькие и счастливые."
+            }
+          },
+          {
+            "text": "The water is among the clearest anywhere, blue beyond believing.",
+            "t": {
+              "ru": "Вода здесь одна из самых прозрачных на свете, синяя до неправдоподобия."
+            }
+          },
+          {
+            "text": "It holds a fifth of the world's fresh water, and runs a mile deep.",
+            "t": {
+              "ru": "В нём пятая часть пресной воды мира, а глубина — целая миля."
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "Ivanov Reaches the Sea",
+        "title_t": {
+          "ru": "Курбат Иванов выходит к морю"
+        },
+        "lines": [
+          {
+            "text": "Long before maps Buryat ancestors called this water the Sacred Sea.",
+            "t": {
+              "ru": "Задолго до карт бурятские предки звали эту воду Священным морем."
+            }
+          },
+          {
+            "text": "They left offerings on its shores and spoke of it softly.",
+            "t": {
+              "ru": "Они оставляли подношения на его берегах и говорили о нём тихо."
+            }
+          },
+          {
+            "text": "In sixteen forty three Kurbat Ivanov sailed up the Lena with seventy four men.",
+            "cue": "fishing_boats_return",
+            "t": {
+              "ru": "В тысяча шестьсот сорок третьем году Курбат Иванов поднялся по Лене с семьюдесятью четырьмя людьми."
+            }
+          },
+          {
+            "text": "He gazed across to Olkhon island and drew the first chart.",
+            "t": {
+              "ru": "Он взглянул через воду на остров Ольхон и начертил первую карту."
+            }
+          },
+          {
+            "text": "That year the lake entered the story of the whole country.",
+            "t": {
+              "ru": "В тот год озеро вошло в историю всей страны."
+            }
+          },
+          {
+            "text": "The seal here lives nowhere else, a freshwater mystery with whiskers.",
+            "cue": "seals",
+            "t": {
+              "ru": "Тюлень здесь не живёт больше нигде, пресноводная загадка с усами."
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "The Railway on the Cliffs",
+        "title_t": {
+          "ru": "Железная дорога на скалах"
+        },
+        "lines": [
+          {
+            "text": "A wonder of iron and stone hugs the cliffs above the surf.",
+            "cue": "train",
+            "t": {
+              "ru": "Чудо из железа и камня жмётся к скалам над прибоем."
+            }
+          },
+          {
+            "text": "Builders cut the Circum Baikal railway along the cliffs from nineteen two.",
+            "t": {
+              "ru": "Строители рубили Кругобайкальскую дорогу вдоль скал с тысяча девятьсот второго года."
+            }
+          },
+          {
+            "text": "They bored dozens of tunnels and raised stone viaducts over the waves.",
+            "t": {
+              "ru": "Они пробили десятки туннелей и подняли каменные виадуки над волнами."
+            }
+          },
+          {
+            "text": "Its little trains joined the great Siberian line around the southern shore.",
+            "cue": "snowfall",
+            "t": {
+              "ru": "Её маленькие поезда влились в великую Сибирскую магистраль вдоль южного берега."
+            }
+          },
+          {
+            "text": "The little trains still hug the cliffs, whistling above the waves.",
+            "t": {
+              "ru": "Маленькие поезда до сих пор жмутся к скалам, свистя над волнами."
+            }
+          },
+          {
+            "text": "Dozens of tunnels open by nineteen five, stone lace above the waves.",
+            "t": {
+              "ru": "К тысяча девятьсот пятому году открыты десятки туннелей, каменное кружево над волнами."
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "We Call It Dalai Nor",
+        "title_t": {
+          "ru": "Мы зовём его Далай-Нор"
+        },
+        "lines": [
+          {
+            "text": "They call it Dalai Nor, the Sacred Sea, and they mean the name.",
+            "cue": "greeting_bow",
+            "t": {
+              "ru": "Его зовут Далай-Нор, Священное море, и это имя не шутка."
+            }
+          },
+          {
+            "text": "Bright ribbons flutter on the poles at the holy capes.",
+            "t": {
+              "ru": "Яркие ленточки трепещут на столбах у святых мысов."
+            }
+          },
+          {
+            "text": "No Buryat will speak a rude word on these shores, ever.",
+            "t": {
+              "ru": "Ни один бурят никогда не скажет грубого слова на этих берегах."
+            }
+          },
+          {
+            "text": "Shamans here ask the spirits for safe passage for every boat.",
+            "t": {
+              "ru": "Шаманы здесь просят духов о безопасном пути для каждой лодки."
+            }
+          },
+          {
+            "text": "Guests are sacred too, so come hungry and come thirsty.",
+            "cue": "samovar_tea",
+            "t": {
+              "ru": "Гости тоже священны, так что приходите голодными и приходите жаждущими."
+            }
+          },
+          {
+            "text": "Fishing villages dot the shore, and offering stones crown the capes.",
+            "t": {
+              "ru": "Рыбацкие деревни усеяли берег, а жертвенные камни венчают мысы."
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "Catching Ghost Particles",
+        "title_t": {
+          "ru": "Ловля частиц-призраков"
+        },
+        "lines": [
+          {
+            "text": "In April twenty twenty four the deep water telescope grows again.",
+            "cue": "starry_sky",
+            "t": {
+              "ru": "В апреле две тысячи двадцать четвёртого года глубоководный телескоп снова вырос."
+            }
+          },
+          {
+            "text": "Scientists lowered a new cluster of light sensing strings into the lake.",
+            "t": {
+              "ru": "Учёные опустили в озеро новую гроздь нитей, чутких к свету."
+            }
+          },
+          {
+            "text": "It watches for ghostly particles arriving from the distant stars.",
+            "t": {
+              "ru": "Он высматривает частицы-призраки, прилетающие с далёких звёзд."
+            }
+          },
+          {
+            "text": "It is now the largest such catcher in the northern half of the world.",
+            "cue": "snowfall",
+            "t": {
+              "ru": "Теперь это самый большой такой ловец в северной половине мира."
+            }
+          },
+          {
+            "text": "Right here beneath these waves, the universe is being heard.",
+            "t": {
+              "ru": "Прямо здесь, под этими глубокими волнами, внимательно слушают вселенную."
+            }
+          },
+          {
+            "text": "Seven tenths of a cubic kilometre watch the stars from underwater.",
+            "t": {
+              "ru": "Семь десятых кубического километра смотрят на звёзды из-под воды."
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Cossacks and Robbers",
+        "title_t": {
+          "ru": "Казаки-разбойники"
+        },
+        "lines": [
+          {
+            "text": "Kazaki Razboyniki is the great hide and chase game of summer days.",
+            "cue": "football_kids",
+            "t": {
+              "ru": "Казаки-разбойники — великая игра в прятки и погоню летних дней."
+            }
+          },
+          {
+            "text": "The robbers invent a secret password and scatter off to hide.",
+            "t": {
+              "ru": "Разбойники придумывают тайный пароль и разбегаются прятаться по дворам."
+            }
+          },
+          {
+            "text": "They leave chalk arrows behind them for the seekers to follow.",
+            "t": {
+              "ru": "Они оставляют за собой меловые стрелки, чтобы ищущие шли по следу."
+            }
+          },
+          {
+            "text": "The seekers run them down and walk the caught ones back to base.",
+            "t": {
+              "ru": "Ищущие их догоняют и отводят пойманных на базу."
+            }
+          },
+          {
+            "text": "A free robber dashing into prison sets everybody gloriously loose.",
+            "t": {
+              "ru": "Вольный разбойник врывается в тюрьму и славно освобождает всех."
+            }
+          },
+          {
+            "text": "Caught robbers sit in prison till a free friend breaks them out.",
+            "t": {
+              "ru": "Пойманные разбойники сидят в тюрьме, пока вольный друг их не выручит."
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "Hot tea for the traveller",
+        "title_t": {
+          "ru": "Горячий чай для путника"
+        },
+        "lines": [
+          {
+            "text": "Here kindness starts with hot tea pressed into a traveller's cold hands.",
+            "cue": "samovar_tea",
+            "t": {
+              "ru": "Здесь доброта начинается с горячего чая, вложенного в холодные руки путника."
+            }
+          },
+          {
+            "text": "Guests are sacred, so the table fills before the questions begin.",
+            "cue": "greeting_bow",
+            "t": {
+              "ru": "Гости священны, поэтому стол накрывают раньше, чем начинаются расспросы."
+            }
+          },
+          {
+            "text": "Nobody walks these shores hungry while the bread stays warm.",
+            "t": {
+              "ru": "Никто не ходит по этим берегам голодным, пока хлеб тёплый."
+            }
+          },
+          {
+            "text": "Ribbons are tied for every boat, even for strangers passing through.",
+            "t": {
+              "ru": "Ленточки вяжут ради каждой лодки, даже ради мимо проходящих незнакомцев."
+            }
+          },
+          {
+            "text": "Sacred Sea or distant ocean, one human family stands ashore.",
+            "t": {
+              "ru": "Священное море или дальний океан, одна человеческая семья стоит на берегу."
+            }
+          },
+          {
+            "text": "Bread stays warm here, because the oven feeds the road as well.",
+            "t": {
+              "ru": "Хлеб здесь не остывает, потому что печь кормит и дорогу."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

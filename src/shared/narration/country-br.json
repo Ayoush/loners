@@ -1,0 +1,368 @@
+{
+  "br": [
+    {
+      "id": "br-welcome-1",
+      "kind": "welcome",
+      "title": "Half a continent in one country",
+      "text": "Brazil covers half of South America, the largest country on the continent, stretching from the Amazon forest to the pampas grasslands. It holds about three fifths of the Amazon rainforest within its borders. One country, and it feels like a whole world.",
+      "source": "https://www.worldwildlife.org/places/amazon"
+    },
+    {
+      "id": "br-welcome-2",
+      "kind": "welcome",
+      "title": "Two hundred million neighbours",
+      "text": "More than two hundred million people call Brazil home, making it among the most populous nations on earth. Nearly everyone greets you in Portuguese with a smile and a Bem-vindo. You will never feel like a stranger for long.",
+      "source": "https://www.britannica.com/place/Brazil"
+    },
+    {
+      "id": "br-welcome-3",
+      "kind": "welcome",
+      "title": "Seven thousand kilometres of beach",
+      "text": "Brazil's Atlantic coastline runs for about seven thousand five hundred kilometres, lined with coconut palms, dunes, and fishing villages. Copacabana and Ipanema are just the famous beginning. Every stretch of sand has its own football game and its own coconut seller.",
+      "source": "https://www.britannica.com/place/Brazil"
+    },
+    {
+      "id": "br-welcome-4",
+      "kind": "welcome",
+      "title": "Named after a tree",
+      "text": "The country is named after pau-brasil, the redwood tree whose dye coloured the robes of European kings. When the Portuguese arrived in fifteen hundred, the forests glowed red with it. Brazilians still plant it proudly in parks and schoolyards.",
+      "source": "https://www.britannica.com/place/Brazil"
+    },
+    {
+      "id": "br-languages-1",
+      "kind": "languages",
+      "title": "The Portuguese of the Americas",
+      "text": "Brazil is the only country in the Americas where Portuguese is the national language, spoken by nearly everyone. It sings a little differently here, softer and more open than across the ocean. Ask a Brazilian to teach you saudade, the beautiful sadness of missing someone.",
+      "source": "https://www.britannica.com/place/Brazil"
+    },
+    {
+      "id": "br-languages-2",
+      "kind": "languages",
+      "title": "Two hundred first languages",
+      "text": "Before Portuguese arrived, hundreds of languages echoed through the forests, and around two hundred indigenous languages are still spoken today. Tikuna, near the Amazon river, is the largest, with tens of thousands of speakers. Children learn them at home and now in village schools too.",
+      "source": "https://en.wikipedia.org/wiki/Languages_of_Brazil"
+    },
+    {
+      "id": "br-languages-3",
+      "kind": "languages",
+      "title": "Hands that speak",
+      "text": "Brazil gave its sign language, Libras, full legal recognition in two thousand and two, so deaf children can study in the language of their hands. News broadcasts carry a Libras window in the corner. Watch one, and you will see Portuguese dance without a sound.",
+      "source": "https://en.wikipedia.org/wiki/Brazilian_Sign_Language"
+    },
+    {
+      "id": "br-languages-4",
+      "kind": "languages",
+      "title": "Villages that speak German and Italian",
+      "text": "In the southern hills, whole towns still speak the German and Italian dialects their great-grandparents brought across the sea. Pomerode teaches German in its schools, and Serafina Correa treasures its Talian dialect. Brazil keeps every language its guests arrived with.",
+      "source": "https://en.wikipedia.org/wiki/Languages_of_Brazil"
+    },
+    {
+      "id": "br-languages-5",
+      "kind": "languages",
+      "title": "Obrigado and obrigada",
+      "text": "Even thank you changes with the speaker here: men say obrigado and women say obrigada, each agreeing with themselves. It is a small daily reminder that the language notices you. Learn those two words and use them everywhere, and doors will open.",
+      "source": "https://www.britannica.com/place/Brazil"
+    },
+    {
+      "id": "br-diversity-1",
+      "kind": "diversity",
+      "title": "Five regions, twenty six states",
+      "text": "Brazil is a federation of twenty six states plus a federal district, grouped into five great regions. The rainy North, the sunny Northeast, the Central West plains, the coffee Southeast, and the European-rooted South each cook, dance, and speak a little differently. Travelling between them feels like visiting friendly cousins.",
+      "source": "https://www.britannica.com/place/Brazil"
+    },
+    {
+      "id": "br-diversity-2",
+      "kind": "diversity",
+      "title": "The largest Japanese family outside Japan",
+      "text": "About two million people of Japanese descent live in Brazil, the largest Japanese community outside Japan itself. They arrived from nineteen hundred and eight to work the coffee fields, and São Paulo's Liberdade district is the most Japanese neighbourhood on earth outside Japan. Come hungry for ramen and pastel at once.",
+      "source": "https://en.wikipedia.org/wiki/Japanese_Brazilians"
+    },
+    {
+      "id": "br-diversity-3",
+      "kind": "diversity",
+      "title": "Everyone came, everyone stayed",
+      "text": "Millions of Brazilians trace their families to Italy, Spain, Germany, Lebanon, and Africa as well as Portugal. São Paulo holds one of the largest Italian-descendant populations in the world, and its pizzerias prove it. Every wave of newcomers added a dish, a song, and a football trick.",
+      "source": "https://www.britannica.com/place/Brazil"
+    },
+    {
+      "id": "br-diversity-4",
+      "kind": "diversity",
+      "title": "Africa's heartbeat in Bahia",
+      "text": "Salvador in Bahia is the heart of Afro-Brazilian culture, where drums, dance, and the orixá traditions crossed the ocean and bloomed. The baianas in white lace sell acarajé on the streets as their mothers did. Brazil's African roots are not history here, they are lunch.",
+      "source": "https://artsandculture.google.com/story/PAVhywVNu8BXLg"
+    },
+    {
+      "id": "br-diversity-5",
+      "kind": "diversity",
+      "title": "The world's largest wetland",
+      "text": "The Pantanal, spread across the Central West, is the largest tropical wetland on the planet, a seasonal sea of grass where jaguars, capybaras, and hyacinth macaws gather. When the floods come, the whole plain turns to mirror. Fishermen, cowboys, and caimans share it peacefully.",
+      "source": "https://www.britannica.com/place/Pantanal"
+    },
+    {
+      "id": "br-traditions-1",
+      "kind": "traditions",
+      "title": "The greatest show on earth",
+      "text": "Every year Rio's samba schools parade down the Sambadrome with thousands of dancers, drummers, and handmade floats, each school telling one story in feathers and rhythm. Neighbourhood blocos rehearse all year in the squares. When carnival comes, the whole city dances behind them till dawn.",
+      "source": "https://whc.unesco.org/en/list/1100"
+    },
+    {
+      "id": "br-traditions-2",
+      "kind": "traditions",
+      "title": "A fight hidden in a dance",
+      "text": "Enslaved Africans in Bahia disguised their training as play, with music and the berimbau's single string, and called it capoeira. In twenty fourteen UNESCO listed the capoeira circle as heritage of humanity. To watch two players spin and dodge without touching is to hold your breath.",
+      "source": "https://ich.unesco.org/en/RL/capoeira-circle-00892"
+    },
+    {
+      "id": "br-traditions-3",
+      "kind": "traditions",
+      "title": "June belongs to the bonfires",
+      "text": "Every June Brazil throws Festa Junina, countryside festivals for the saints with bonfires, quadrilha dancing, and corn cakes. Everyone dresses as farm folk, couples dance in cowboy hats, and children bob for prizes. It is Christmas energy in winter coats, with peanuts instead of snow.",
+      "source": "https://en.wikipedia.org/wiki/Festa_Junina"
+    },
+    {
+      "id": "br-traditions-4",
+      "kind": "traditions",
+      "title": "Umbrellas that dance",
+      "text": "In Recife and Olinda carnival means frevo, a whirling dance where performers spin tiny umbrellas to frantic brass bands. UNESCO listed it in twenty twelve. The steps were born from streetfighters showing off, and the umbrellas came from dodging the rain. Now nothing can rain on their parade.",
+      "source": "https://ich.unesco.org/en/state/brazil-BR?info=elements-on-the-lists"
+    },
+    {
+      "id": "br-traditions-5",
+      "kind": "traditions",
+      "title": "The saint who sails the river",
+      "text": "Every October millions fill Belém for the Círio de Nazaré, carrying the statue of the Virgin through streets carpeted with flowers. UNESCO listed the festival in twenty thirteen. Boats escort her along the river first, because in Pará even saints travel by water.",
+      "source": "https://ich.unesco.org/en/state/brazil-BR?info=elements-on-the-lists"
+    },
+    {
+      "id": "br-traditions-6",
+      "kind": "traditions",
+      "title": "The ox that dances back to life",
+      "text": "In Parintins two teams tell the story of the resurrected ox, Bumba Meu Boi, in a three-night festival of giant puppets and toadas sung by thousands. UNESCO listed it in twenty nineteen. Half the stadium dresses red, half dresses blue, and the river carries the singing for miles.",
+      "source": "https://ich.unesco.org/en/state/brazil-BR?info=elements-on-the-lists"
+    },
+    {
+      "id": "br-food-1",
+      "kind": "food",
+      "title": "Saturday smells of beans",
+      "text": "Feijoada, a slow black bean stew with pork, is the classic Saturday lunch, shared at long tables with family and friends. Orange slices, collard greens, and toasted farinha come alongside. Saturdays smell of beans, and lunch stretches till the football starts.",
+      "source": "https://www.britannica.com/place/Brazil"
+    },
+    {
+      "id": "br-food-2",
+      "kind": "food",
+      "title": "Cheese bread from Minas",
+      "text": "Pão de queijo, little golden cheese breads made with cassava flour, were born in Minas Gerais and conquered the whole country. They are crisp outside, chewy inside, and impossible to eat just one of. Every bakery, bus stop, and grandmother has her own recipe, and all of them are right.",
+      "source": "https://www.britannica.com/place/Brazil"
+    },
+    {
+      "id": "br-food-3",
+      "kind": "food",
+      "title": "The berry of Pará",
+      "text": "Açaí, the purple berry of the Amazon palm, fuels Belém's mornings, eaten thick with fish and farinha rather than as dessert. Athletes and surfers spread it worldwide with granola and banana. In Pará they will tell you, kindly, that everyone else eats it wrong.",
+      "source": "https://en.wikipedia.org/wiki/A%C3%A7a%C3%AD_palm"
+    },
+    {
+      "id": "br-food-4",
+      "kind": "food",
+      "title": "The baianas' shrimp cakes",
+      "text": "Acarajé, black-eyed pea cakes fried in hot dendê oil and stuffed with shrimp and vatapá, are sold by the baianas in white lace, a craft listed as heritage of Brazil. Their recipe crossed the ocean from West Africa. When the pepper hits, you will hear the whole street laugh with joy.",
+      "source": "https://www.aarpinternational.org/the-journal/past-editions/serving-up-tradition"
+    },
+    {
+      "id": "br-food-5",
+      "kind": "food",
+      "title": "The little birthday bomb",
+      "text": "Brigadeiro, fudge balls of condensed milk, cocoa, and sprinkles, appear at every Brazilian birthday, named for a nineteen forties air force brigadier. Children negotiate for the corner pieces first. No party is official until someone has chocolate on their nose.",
+      "source": "https://en.wikipedia.org/wiki/Brigadeiro"
+    },
+    {
+      "id": "br-history-1",
+      "kind": "history",
+      "title": "The cry by the river",
+      "text": "On the seventh of September eighteen twenty two, Dom Pedro raised his sword by the Ipiranga river and cried Independence or death. Brazil became its own empire without a long war, and every September the whole country celebrates. Schoolchildren still learn exactly where he stood.",
+      "source": "https://www.britannica.com/place/Brazil"
+    },
+    {
+      "id": "br-history-2",
+      "kind": "history",
+      "title": "The golden law",
+      "text": "On the thirteenth of May eighteen eighty eight, Princess Isabel signed the Lei Áurea, the golden law that freed the enslaved people of Brazil. Brazil was the last nation in the Western Hemisphere to abolish slavery. Every May, Salvador's drums remember both the pain and the freedom.",
+      "source": "https://www.britannica.com/place/Brazil"
+    },
+    {
+      "id": "br-history-3",
+      "kind": "history",
+      "title": "A capital built from nothing",
+      "text": "Between nineteen fifty seven and nineteen sixty, Brazil raised a brand new capital on the empty central plateau: Brasília, drawn by Lúcio Costa and Oscar Niemeyer in curves of white concrete. UNESCO listed it in nineteen eighty seven. From above the city is shaped like an airplane, forever taking off.",
+      "source": "https://whc.unesco.org/en/list/445"
+    },
+    {
+      "id": "br-history-4",
+      "kind": "history",
+      "title": "The arms over the city",
+      "text": "High above Rio stands Christ the Redeemer, thirty metres tall with arms twenty eight metres wide, raised by public subscription through the nineteen twenties and opened in nineteen thirty one. In two thousand and seven the world named him one of the new seven wonders. He belongs to every Brazilian, believer or not.",
+      "source": "https://www.britannica.com/topic/Christ-the-Redeemer"
+    },
+    {
+      "id": "br-history-5",
+      "kind": "history",
+      "title": "The games come south",
+      "text": "In twenty sixteen Rio hosted the Olympic and Paralympic Games, the first ever held in South America. The Maracanã glowed, the volunteers grinned through every language, and the Paralympics filled stadiums with cheering schoolchildren. Brazil showed the world it could throw a party for the whole planet.",
+      "source": "https://olympics.com/en/olympic-games/rio-2016"
+    },
+    {
+      "id": "br-genius-1",
+      "kind": "genius",
+      "title": "The man who flew in Paris",
+      "text": "Brazilian Alberto Santos-Dumont flew his box-kite 14-bis about sixty metres before a cheering crowd at Bagatelle, Paris, on the twenty third of October nineteen hundred and six, winning the Archdeacon prize. Every Brazilian schoolchild knows his name, and the country's airports are full of little 14-bis models.",
+      "source": "https://www.smithsonianmag.com/air-space-magazine/in-the-museum-13297330/"
+    },
+    {
+      "id": "br-genius-2",
+      "kind": "genius",
+      "title": "The third planemaker",
+      "text": "Embraer, founded in nineteen sixty nine, grew into the third largest maker of civil aircraft on earth, after Boeing and Airbus. Its regional jets link small cities on every continent, and its farm planes dust Brazil's crops. A country once famous for coffee now sells wings to the world.",
+      "source": "https://en.wikipedia.org/wiki/Embraer"
+    },
+    {
+      "id": "br-genius-3",
+      "kind": "genius",
+      "title": "The stone that sings",
+      "text": "Brazil and Paraguay built the Itaipu dam together on the Paraná river, and when its twenty giants began to turn it was the largest power station on earth. Its fourteen thousand megawatts still light millions of homes in two countries. Two nations, one river, and enough clean power to share.",
+      "source": "https://spectrum.ieee.org/itaipu-dam-hydropower-ieee-milestone"
+    },
+    {
+      "id": "br-genius-4",
+      "kind": "genius",
+      "title": "The doctor who solved a disease alone",
+      "text": "In nineteen hundred and nine Brazilian doctor Carlos Chagas, working for Oswaldo Cruz's institute, fully described a tropical disease: its parasite, its insect carrier, and its victims. No other researcher has ever traced a whole disease single-handed. His institute, Fiocruz, still guards Brazil's health today.",
+      "source": "https://en.wikipedia.org/wiki/Carlos_Chagas"
+    },
+    {
+      "id": "br-genius-5",
+      "kind": "genius",
+      "title": "The softest music",
+      "text": "In the late nineteen fifties Rio's young players slowed the samba to a whisper and called it bossa nova, new wave. João Gilberto's guitar found its heartbeat, and Getz and Gilberto's nineteen sixty four record won album of the year at the Grammys. The Girl from Ipanema is still walking by.",
+      "source": "https://en.wikipedia.org/wiki/Getz/Gilberto"
+    },
+    {
+      "id": "br-genius-6",
+      "kind": "genius",
+      "title": "Five stars on the shirt",
+      "text": "Brazil has won the men's football World Cup five times, in nineteen fifty eight, sixty two, seventy, ninety four, and two thousand and two, more than any other nation. Pelé, aged seventeen in fifty eight, remains the only player to lift it three times. Ayrton Senna added three Formula One crowns for the drivers.",
+      "source": "https://www.ussoccer.com/stories/2018/09/five-things-to-know-about-brazil"
+    },
+    {
+      "id": "br-today-1",
+      "kind": "today",
+      "title": "The world meets in Belém",
+      "text": "From the tenth to the twenty first of November twenty twenty five, Belém on the Amazon hosted COP30, the United Nations climate conference. The world came to the edge of the forest to decide its future. Brazil set the table where the air itself is the guest of honour.",
+      "source": "https://www.un.org/en/climatechange/events/cop-30"
+    },
+    {
+      "id": "br-today-2",
+      "kind": "today",
+      "title": "The forest gets a breather",
+      "text": "Wonderful news from November of twenty twenty four: satellite watchers reported Amazon clearing had fallen thirty point six percent in a year, to six thousand two hundred and eighty eight square kilometres, the lowest in nine years. Rangers pushed the loggers back, and the rain did the rest.",
+      "source": "https://www.wwf.org.br/en/?90200/"
+    },
+    {
+      "id": "br-today-3",
+      "kind": "today",
+      "title": "Two and a half million voices",
+      "text": "On the third of May twenty twenty five, Lady Gaga sang a free concert on Copacabana beach before about two and a half million people, the biggest crowd any woman has ever drawn. Families arrived with picnics at noon, and the whole city sang till late. The sand is still sparkling.",
+      "source": "https://news.pollstar.com/2025/05/05/lady-gaga-sets-record-with-2-5-million-attendees-for-rio-concert/"
+    },
+    {
+      "id": "br-today-4",
+      "kind": "today",
+      "title": "Nineteen flags over Rio",
+      "text": "On the eighteenth and nineteenth of November twenty twenty four, Rio hosted the G20 summit of the world's largest economies, chaired by Brazil. Leaders launched a global alliance against hunger and poverty from the Museum of Modern Art. The city that parties best also plans best.",
+      "source": "https://en.wikipedia.org/wiki/2024_G20_Rio_de_Janeiro_summit"
+    },
+    {
+      "id": "br-world-1",
+      "kind": "world",
+      "title": "Thirteen years of blue helmets",
+      "text": "Brazil commanded the United Nations mission in Haiti for thirteen years, from two thousand and four to twenty seventeen, with tens of thousands of its soldiers serving as peacekeepers. They patrolled, rebuilt, and played football with the children. When the mission ended, Haiti asked them to stay friends.",
+      "source": "https://peacekeeping.un.org/en/mission/minustah"
+    },
+    {
+      "id": "br-world-2",
+      "kind": "world",
+      "title": "Farming science for the tropics",
+      "text": "Brazil's farm researchers at Embrapa learned to grow food in poor tropical soils, then shared that science with partners across Africa and Latin America. Cotton, soy, and grasses now thrive where little grew before. A country that once feared hunger now teaches harvests.",
+      "source": "https://www.embrapa.br/en/international"
+    },
+    {
+      "id": "br-world-3",
+      "kind": "world",
+      "title": "A plate for every table",
+      "text": "At its G20 presidency Brazil launched a global alliance against hunger and poverty, joined by dozens of countries. School meals, small farmers, and food banks are its tools. Brazil knows what an empty plate feels like, and it wants no child anywhere to learn that lesson.",
+      "source": "https://en.wikipedia.org/wiki/2024_G20_Rio_de_Janeiro_summit"
+    },
+    {
+      "id": "br-world-4",
+      "kind": "world",
+      "title": "Capoeira belongs to everyone now",
+      "text": "The capoeira circle UNESCO honoured is now played in more than a hundred countries, taught by Brazilian mestres who carried the berimbau abroad. From Lisbon gyms to Los Angeles parks, strangers become friends one dodge at a time. Brazil's gentlest fight became the world's shared game.",
+      "source": "https://ich.unesco.org/en/RL/capoeira-circle-00892"
+    },
+    {
+      "id": "br-beliefs-1",
+      "kind": "beliefs",
+      "title": "The mother of Brazil",
+      "text": "Millions honour Our Lady of Aparecida, the small clay Virgin found by fishermen in seventeen seventeen, now Brazil's patroness. Her basilica, among the largest churches on earth, welcomes whole towns on pilgrimage. Whether you pray or simply watch, the faith of the crowd will move you.",
+      "source": "https://en.wikipedia.org/wiki/Basilica_of_the_National_Shrine_of_Our_Lady_of_Aparecida"
+    },
+    {
+      "id": "br-beliefs-2",
+      "kind": "beliefs",
+      "title": "Many faiths, one street",
+      "text": "On one Salvador street you may pass a Catholic church, a Candomblé terreiro honouring African orixás, and an evangelical service singing behind open doors. The constitution of nineteen eighty eight protects every belief, and most Brazilians protect their neighbour's too. Respect here is a daily habit, not a rule.",
+      "source": "https://www.britannica.com/place/Brazil"
+    },
+    {
+      "id": "br-beliefs-3",
+      "kind": "beliefs",
+      "title": "The godparents' promise",
+      "text": "Brazilians choose padrinhos, godparents, for their children with great care, and they become true second parents for life. Sunday lunch at grandmother's gathers three generations around one table. Family is not who you visit at holidays, it is who eats with you every week.",
+      "source": "https://www.britannica.com/place/Brazil"
+    },
+    {
+      "id": "br-beliefs-4",
+      "kind": "beliefs",
+      "title": "The masters we bow to",
+      "text": "In capoeira the oldest teachers, the mestres, are greeted with a bow and a song before any game begins. Age here means wisdom you can still dodge. Children learn young that the elders carry the music, and one day the music will be theirs to carry.",
+      "source": "https://ich.unesco.org/en/RL/capoeira-circle-00892"
+    },
+    {
+      "id": "br-hospitality-1",
+      "kind": "hospitality",
+      "title": "The little coffee that never ends",
+      "text": "Wherever you enter in Brazil, shop, office, or home, someone will offer you a cafezinho, a tiny sweet coffee. Refusing is nearly impossible, and accepting means you are family for ten minutes. The cup is small because the welcome is refilled, not because it is short.",
+      "source": "https://www.britannica.com/place/Brazil"
+    },
+    {
+      "id": "br-hospitality-2",
+      "kind": "hospitality",
+      "title": "One gourd for the whole circle",
+      "text": "In the south friends share chimarrão, bitter mate tea passed hand to hand in one gourd with one straw. Whoever pours is the host, and everyone drinks in turn without wiping the straw. To share the gourd is to say you trust the whole circle.",
+      "source": "https://en.wikipedia.org/wiki/Mate_(drink)"
+    },
+    {
+      "id": "br-hospitality-3",
+      "kind": "hospitality",
+      "title": "Many hands, light work",
+      "text": "When a neighbour's roof needs fixing or a street party needs cooking, Brazilians call a mutirão, a gathering where everyone works and everyone feasts after. Nobody is paid and nobody keeps count. The work ends by noon, the samba starts by one, and the friendship lasts for years.",
+      "source": "https://en.wikipedia.org/wiki/Mutir%C3%A3o"
+    },
+    {
+      "id": "br-hospitality-4",
+      "kind": "hospitality",
+      "title": "You arrived a visitor, you leave family",
+      "text": "Brazilians say a guest is a present the day has given you, so expect to be fed, hugged, and invited back before you leave. Stay for one more song, one more coffee, one more story. We are all one human family, and Brazil just hugs a little tighter.",
+      "source": "https://www.britannica.com/place/Brazil"
+    }
+  ]
+}

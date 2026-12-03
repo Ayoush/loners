@@ -1,0 +1,376 @@
+{
+  "chapters": [
+    {
+      "id": "welcome",
+      "lines": [
+        {
+          "text": "Flying over America, you cross an ocean of wheat, a canyon a mile deep, and deserts that bloom after rain.",
+          "cue": "sunrise_sweep"
+        },
+        {
+          "text": "Fifty states stretch from Atlantic surf to Pacific cliffs, with Alaska's glaciers and Hawaii's volcanoes beyond."
+        },
+        {
+          "text": "The Mississippi rolls two thousand three hundred and twenty miles down the middle, barges and blues riding together."
+        },
+        {
+          "text": "The five Great Lakes hold a fifth of the planet's fresh surface water, inland seas with waves and shipwrecks."
+        },
+        {
+          "cue": "whale_breach",
+          "text": "Whales breach off both coasts while dolphins race the bow, showing off for absolutely nobody but you."
+        },
+        {
+          "cue": "bison",
+          "text": "Wild bison shake the Yellowstone plains while bald eagles patrol the river winds high above them."
+        },
+        {
+          "text": "Autumn sets the whole northeast on fire in red and gold, and everyone drives somewhere just to look."
+        },
+        {
+          "text": "Hawaii's islands were born of volcanoes and are still growing, new black sand cooling every morning."
+        },
+        {
+          "text": "This is America, and it waves you over like a neighbour: come on in, the porch light is on."
+        }
+      ],
+      "title": "Sea to shining sea"
+    },
+    {
+      "id": "languages",
+      "lines": [
+        {
+          "text": "At least three hundred and fifty languages are spoken in American homes, from Spanish to Tagalog to Yiddish."
+        },
+        {
+          "text": "One city block can hold a dozen mother tongues, and the corner store cheerfully speaks most of them."
+        },
+        {
+          "text": "Spanish is the second language, sung and spoken from Texas to New York in millions of homes."
+        },
+        {
+          "text": "Bilingual story hours fill the libraries, and tacos now belong to every city, no questions asked."
+        },
+        {
+          "cue": "drum_circle",
+          "text": "Navajo, the most-spoken Native language, carries old songs across the desert Southwest today."
+        },
+        {
+          "text": "Today children learn it again in immersion schools, and the elders smile wide to hear it back."
+        },
+        {
+          "cue": "greeting_bow",
+          "text": "Aloha means hello, goodbye, and love in Hawaii, which honestly covers most of daily life."
+        },
+        {
+          "text": "Listen closely: America speaks with many voices, but it laughs together in one big room."
+        }
+      ],
+      "title": "Three hundred and fifty voices"
+    },
+    {
+      "id": "diversity",
+      "lines": [
+        {
+          "text": "Yellowstone became the world's first national park in eighteen seventy two, and the whole idea spread worldwide."
+        },
+        {
+          "cue": "eagle",
+          "text": "Today sixty three national parks and four hundred sites span eighty five million acres of playground."
+        },
+        {
+          "text": "The Grand Canyon winds two hundred and seventy seven miles through Arizona, a mile deep in red and gold."
+        },
+        {
+          "cue": "fireworks",
+          "text": "The Statue of Liberty, a gift from France, lifted her torch on the twenty eighth of October eighteen eighty six."
+        },
+        {
+          "text": "Her poem still promises the world a welcome, and new citizens swear their oaths in her shadow."
+        },
+        {
+          "text": "Five hundred and seventy four Native nations keep their own governments, languages, and powwows today."
+        },
+        {
+          "text": "Their drums open rodeos, fairs, and feast days, and absolutely everyone is invited to listen."
+        },
+        {
+          "text": "Desert, tundra, swamp and skyline: pick a highway and watch the whole channel change."
+        },
+        {
+          "text": "Different plates, different prayers, same table: that is how fifty states fit in one room."
+        }
+      ],
+      "title": "Fifty states, one sky"
+    },
+    {
+      "id": "traditions",
+      "lines": [
+        {
+          "text": "At Thanksgiving tables gather for turkey and pumpkin pie, a harvest feast reaching back to sixteen twenty one."
+        },
+        {
+          "text": "Every table saves one chair for a surprise guest, because someone always knows someone lonely."
+        },
+        {
+          "text": "Name your blessings before the meal: gratitude is the national prayer, said aloud in every tongue."
+        },
+        {
+          "cue": "fireworks",
+          "text": "Every Fourth of July the sky lights up for seventeen seventy six, town by town, river by river."
+        },
+        {
+          "text": "Small towns parade their fire trucks, and the biggest blooms burst above the rivers and cornfields."
+        },
+        {
+          "cue": "drum_circle",
+          "text": "Jazz was born in New Orleans and became America's gift to the music of the entire world."
+        },
+        {
+          "text": "Brass bands still parade joy into every occasion, because joy belongs everywhere, even at farewells."
+        },
+        {
+          "text": "The calendar runs on harvests and homecomings, and every single season brings its own parade."
+        }
+      ],
+      "title": "Thankful tables and fireworks"
+    },
+    {
+      "id": "food",
+      "lines": [
+        {
+          "cue": "picnic",
+          "text": "Thanksgiving dinner stacks turkey, corn, cranberries, and pumpkin pie on one happily groaning table."
+        },
+        {
+          "text": "Every family argues lovingly about whose recipe is true, and year after year nobody ever wins."
+        },
+        {
+          "text": "Barbecue means wood smoke and patience, from Texas brisket to slow Carolina pork and secret sauce."
+        },
+        {
+          "text": "Pitmasters wake before dawn, and by noon whole towns are following their noses down the street."
+        },
+        {
+          "text": "Apple pie cools on windowsills from Vermont to Washington, and orchards open their gates each fall."
+        },
+        {
+          "cue": "picnic",
+          "text": "At potluck suppers every neighbour brings one dish and leaves carrying ten new recipes home."
+        },
+        {
+          "text": "Church halls, fire stations, and county fairs all run on shared food and borrowed folding chairs."
+        },
+        {
+          "text": "Come hungry, praise the cook, and take a plate home for someone who could not come."
+        }
+      ],
+      "title": "Bring a dish"
+    },
+    {
+      "id": "history",
+      "lines": [
+        {
+          "text": "The Declaration of seventeen seventy six and the Constitution of seventeen eighty seven still stand today."
+        },
+        {
+          "text": "Schoolchildren read them aloud in class, and courts still argue over every single comma."
+        },
+        {
+          "cue": "train",
+          "text": "In eighteen sixty nine a golden spike joined the continent by rail out in Utah."
+        },
+        {
+          "text": "Six days of travel replaced six months, and the whistle changed every town it touched."
+        },
+        {
+          "text": "France gave the Statue of Liberty for the first hundred years, dedicated in eighteen eighty six."
+        },
+        {
+          "text": "She holds her torch above the harbour, and tired travellers still look up and breathe easier."
+        },
+        {
+          "cue": "starry_sky",
+          "text": "In July nineteen sixty nine two Americans walked on the Moon while the whole world held its breath."
+        },
+        {
+          "text": "The past is not lived in here, but it waves from every water tower."
+        }
+      ],
+      "title": "A promise on paper"
+    },
+    {
+      "id": "genius",
+      "lines": [
+        {
+          "text": "On the seventeenth of December nineteen oh three, the Wright brothers flew one hundred and twenty feet at Kitty Hawk."
+        },
+        {
+          "text": "Twelve seconds with two bicycle mechanics aboard, and the professors watching had to admit defeat."
+        },
+        {
+          "text": "Edison's lamp lit Menlo Park, and he filed over a thousand patents in his restless lifetime."
+        },
+        {
+          "text": "He tested ten thousand filaments before one glowed, and he kept every single notebook."
+        },
+        {
+          "text": "Jonas Salk announced his polio vaccine in nineteen fifty five and gave it freely to the world."
+        },
+        {
+          "text": "Church halls became clinics overnight, and children lined up with sugar cubes and rolled sleeves."
+        },
+        {
+          "text": "In nineteen sixty nine two computers exchanged the first internet message, which promptly crashed after two letters."
+        },
+        {
+          "text": "From light bulbs to moon boots, the future loves being built in a garage."
+        },
+        {
+          "text": "It crashed after two letters, which is exactly how every great thing modestly starts."
+        }
+      ],
+      "title": "Twelve seconds that changed everything"
+    },
+    {
+      "id": "today",
+      "lines": [
+        {
+          "text": "On the eighth of April twenty twenty four a total eclipse crossed fifteen states from Texas to Maine."
+        },
+        {
+          "text": "Thirty one point six million people lived in its path, sharing glasses with strangers on highway shoulders."
+        },
+        {
+          "cue": "starry_sky",
+          "text": "On the twenty second of February twenty twenty four a phone-booth-sized craft touched the Moon."
+        },
+        {
+          "text": "Odysseus was the first commercial landing ever, and America's first Moon landing since nineteen seventy two."
+        },
+        {
+          "text": "In October twenty twenty four Europa Clipper launched toward Jupiter's icy moon and its hidden ocean."
+        },
+        {
+          "text": "In August twenty twenty four Team USA topped the Paris table with one hundred and twenty six medals."
+        },
+        {
+          "cue": "football_kids",
+          "text": "From June to July twenty twenty six eleven American cities host World Cup matches, the final on the nineteenth."
+        },
+        {
+          "text": "The final lands on the nineteenth of July in New York and New Jersey, with the whole world watching."
+        },
+        {
+          "text": "In July twenty twenty six America turns two hundred and fifty, with tall ships and fairs nationwide."
+        }
+      ],
+      "title": "America right now"
+    },
+    {
+      "id": "world",
+      "lines": [
+        {
+          "cue": "starry_sky",
+          "text": "The Artemis Accords united fifty five nations by May twenty twenty five for a peaceful, shared Moon."
+        },
+        {
+          "text": "Up there all nations agree the craters belong to science, and science belongs to everyone."
+        },
+        {
+          "text": "Since nineteen sixty one over two hundred and forty thousand Peace Corps volunteers have taught and farmed abroad."
+        },
+        {
+          "text": "More than three thousand were still serving across sixty one countries in twenty twenty four."
+        },
+        {
+          "text": "In twenty twenty four neighbours shared meals, books, and blankets from sea to shining sea."
+        },
+        {
+          "text": "Food banks, scholarships, and rescue dogs all send grateful thanks back."
+        },
+        {
+          "text": "Clara Barton founded the American Red Cross in eighteen eighty one, and its teams still rush worldwide."
+        },
+        {
+          "text": "One world, one neighbourhood: the whole message in four small words, practised daily."
+        }
+      ],
+      "title": "A hand to hold"
+    },
+    {
+      "id": "beliefs",
+      "lines": [
+        {
+          "text": "All men are created equal: those words from seventeen seventy six are still being grown into."
+        },
+        {
+          "text": "Every generation gets to widen their meaning a little further, and so far every generation has."
+        },
+        {
+          "text": "E pluribus unum, out of many one, has sealed American documents since seventeen eighty two."
+        },
+        {
+          "text": "Thirteen letters for thirteen colonies, with room left over for fifty states and more."
+        },
+        {
+          "text": "Thanksgiving asks everyone to name blessings before the meal, carrying grief and gratitude together."
+        },
+        {
+          "text": "Gratitude is the national prayer here, said in churches, mosques, temples, and kitchens alike."
+        },
+        {
+          "cue": "picnic",
+          "text": "Churches, synagogues, mosques, and temples share the same streets and fill the same food drives."
+        },
+        {
+          "text": "Food drives fill the same shelves from churches, mosques, and temples every single winter."
+        },
+        {
+          "text": "Belief here is not argued but lived: in casseroles delivered, trails kept clean, strangers helped."
+        }
+      ],
+      "title": "What we hold dear"
+    },
+    {
+      "id": "hospitality",
+      "lines": [
+        {
+          "text": "Front porches face the street with swings and cold lemonade, because neighbours are made for waving at."
+        },
+        {
+          "text": "Sit down and you will know the whole block by sunset, with three dinner invitations."
+        },
+        {
+          "cue": "picnic",
+          "text": "At Thanksgiving there is always one more plate ready, in case someone lonely knocks."
+        },
+        {
+          "cue": "picnic",
+          "text": "Casseroles travel both directions on the street, and wisely nobody keeps score."
+        },
+        {
+          "text": "In the national parks rangers greet every trail like it is their own garden."
+        },
+        {
+          "text": "They will lend you a map, a warning, and a story, strictly in that order."
+        },
+        {
+          "text": "Break down on an American road and three cars stop before the tow truck ever does."
+        },
+        {
+          "text": "The welcome mat says wipe your feet, but the warm hug says stay for supper."
+        },
+        {
+          "text": "You arrived a stranger and leave a neighbour: that is the whole trick, and now you know it."
+        }
+      ],
+      "title": "The porch light is on"
+    }
+  ],
+  "phrase": {
+    "latin": "Howdy",
+    "local": "Howdy",
+    "meaning": "hello, neighbour, pull up a chair"
+  }
+}

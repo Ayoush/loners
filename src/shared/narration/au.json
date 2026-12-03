@@ -1,0 +1,205 @@
+{
+  "sydney": [
+    {
+      "id": "sydney-welcome",
+      "kind": "welcome",
+      "title": "The harbour park",
+      "text": "Welcome to the harbour park, where the ferries draw white lines across the blue. Jacaranda blooms purple in spring, kookaburras laugh from the old fig trees, and beach umbrellas pop up like flowers. Pick a patch of grass with a view. The white sails of the Opera House shine across the water.",
+      "source": "https://www.heritage.world/sites/sydney-opera-house/"
+    },
+    {
+      "id": "sydney-history",
+      "kind": "history",
+      "title": "The sails on the point",
+      "text": "The Opera House opened on the twentieth of October, nineteen seventy three, its white sails drawn by the Dane Jorn Utzon. He won the design contest at thirty eight, young and almost unknown. In two thousand and seven UNESCO called it a masterpiece of the twentieth century.",
+      "source": "https://ww3.rics.org/uk/en/modus/built-environment/commercial-real-estate/buildings-that-elevated-cities--sydney-opera-house.html"
+    },
+    {
+      "id": "sydney-beauty",
+      "kind": "beauty",
+      "title": "Wings over the gardens",
+      "text": "At dusk the grey headed flying foxes stream out from the old fig trees, thousands of wings against the pink sky. The Moreton Bay figs were planted in eighteen forty seven and still rule the gardens. Stand under the roots and listen to the harbour breathe.",
+      "source": "https://dictionaryofsydney.org/entry/bats"
+    },
+    {
+      "id": "sydney-invention",
+      "kind": "invention",
+      "title": "The Sydney trick inside WiFi",
+      "text": "The WiFi in your pocket was born in Sydney, in the labs of the science agency CSIRO. In nineteen ninety three John O'Sullivan and his team patented the trick that made wireless fast and reliable. Their idea now lives inside more than fifteen billion gadgets.",
+      "source": "https://www.csiro.au/en/research/technology-space/it/wireless-lan"
+    },
+    {
+      "id": "sydney-today",
+      "kind": "today",
+      "title": "Trains under the harbour",
+      "text": "In August twenty twenty four Sydney's new driverless metro opened under the harbour, the first trains sliding from Sydenham to Chatswood before dawn. Six new stations glow like cathedrals underground. A quarter of a million people a day are expected to ride it, reading the news above the waves.",
+      "source": "https://www.urban-transport-magazine.com/en/australias-first-metro-line-reaches-the-centre-of-sydney/"
+    },
+    {
+      "id": "sydney-people",
+      "kind": "people",
+      "title": "How we see it",
+      "text": "We are harbour people, and we plan our days around the water. We swim before work, we argue about the best beach for the swell, and we will tell you our coffee order like it matters. Come for a week and the ferry crew will know your face.",
+      "source": "local voice"
+    },
+    {
+      "id": "sydney-game",
+      "kind": "game",
+      "title": "Brandy",
+      "text": "Brandy is Australia's schoolyard dodgeball, played with a tennis ball that stings enough to leave its mark. Dodge the throws or catch one clean, and anyone hit joins the throwers, until the last kid standing takes the brandy crown.",
+      "source": "http://taggedwiki.zubiaga.org/new_content/25d5d488c5025f730a84c869e596e784"
+    }
+  ],
+  "uluru": [
+    {
+      "id": "uluru-welcome",
+      "kind": "welcome",
+      "title": "The red centre",
+      "text": "Welcome to the red centre, where the sand glows rust and the spinifex shimmers silver. Kangaroos rest in the shade of desert oaks, and emus stride past like old men in a hurry. We look at the great rock from far away, and that is close enough.",
+      "source": "https://www.environment.gov.au/topics/national-parks/uluru-kata-tjuta-national-park/"
+    },
+    {
+      "id": "uluru-history",
+      "kind": "history",
+      "title": "Handed back",
+      "text": "For thousands of years Anangu have cared for this country, reading its water, plants, and stories. On the twenty sixth of October, nineteen eighty five, the title deeds were handed back to them. Now Anangu and Parks Australia manage the park together, as agreed for ninety nine years.",
+      "source": "https://digital-classroom.nma.gov.au/defining-moments/handback-uluru-anangu"
+    },
+    {
+      "id": "uluru-beauty",
+      "kind": "beauty",
+      "title": "The rock at sunrise",
+      "text": "At sunrise the far rock catches fire, glowing red, then orange, then soft purple as the light moves. By day the desert oaks throw thin shade and the air smells of spinifex resin. At night the Milky Way burns so bright it casts a shadow.",
+      "source": "https://www.environment.gov.au/topics/national-parks/uluru-kata-tjuta-national-park/"
+    },
+    {
+      "id": "uluru-invention",
+      "kind": "invention",
+      "title": "Painting the desert",
+      "text": "In nineteen seventy one the men of Papunya began painting their sand stories on boards and canvas, helped by their schoolteacher. Dots, lines, circles, and tracks became a new art the whole world knows. It started at a desert school two hundred and fifty kilometres west of Alice Springs.",
+      "source": "https://www.nma.gov.au/explore/collection/highlights/papunya-collection"
+    },
+    {
+      "id": "uluru-today",
+      "kind": "today",
+      "title": "Forty years of handback",
+      "text": "In October twenty twenty five Anangu and visitors celebrated forty years since handback, with the theme fire of the past lighting the hearts of the future. There was dance, art, and music at the sunrise viewing place. The Governor General came herself to say thank you for sharing it. Forty years of caring for country, together.",
+      "source": "https://www.pm.gov.au/media/marking-40-years-handback-uluru"
+    },
+    {
+      "id": "uluru-people",
+      "kind": "people",
+      "title": "How we see it",
+      "text": "We are Anangu, and this country holds us the way we hold it. We read the tracks in the sand, we teach our children which plants feed and which heal, and we welcome visitors who walk gently. Look, listen, and leave only footprints. The rock teaches patience, and patience teaches everything.",
+      "source": "local voice"
+    },
+    {
+      "id": "uluru-game",
+      "kind": "game",
+      "title": "Gorri",
+      "text": "Gorri is a bowling game from central Australia, recorded in the Yulunga collection of traditional games. One player rolls a disc or ball while the rest throw to strike it as it moves, and hitting the rolling target makes the crowd cheer your name.",
+      "source": "https://www.goodforkids.nsw.gov.au/media/2123/traditional-indigenous-games-fact-sheet.pdf"
+    }
+  ],
+  "whitsundays": [
+    {
+      "id": "whitsundays-welcome",
+      "kind": "welcome",
+      "title": "The reef beach",
+      "text": "Welcome to the reef beach, where the sand is almost pure white silica and squeaks under your feet. Sea turtles cruise the shallows past the red surf flags, and the water glows turquoise over coral. Leave every shell where it lies. This beach sits inside the Great Barrier Reef World Heritage Area.",
+      "source": "https://parks.qld.gov.au/parks/whitsunday-islands/attractions/whitehaven-beach-day-use-area"
+    },
+    {
+      "id": "whitsundays-history",
+      "kind": "history",
+      "title": "The canoe people",
+      "text": "The Ngaro people lived among these islands for more than nine thousand years, true seafarers of the reef. They crossed open water in canoes sewn from bark, fishing the reefs as far as the outer Barrier. Their rock art and stone fish traps still line these shores.",
+      "source": "https://parks.qld.gov.au/things-to-do/activities/first-nations-culture"
+    },
+    {
+      "id": "whitsundays-beauty",
+      "kind": "beauty",
+      "title": "The whitest sand",
+      "text": "Whitehaven Beach runs seven kilometres of white that stays cool under bare feet, even at noon. From the lookout the sand and sea swirl together like marble cake. Stingrays and small sharks glide the shallows, in no hurry at all. It is often called the whitest beach in the world, and your eyes will agree.",
+      "source": "https://www.hamiltonisland.com.au/things-to-do/whitehaven-beach"
+    },
+    {
+      "id": "whitsundays-invention",
+      "kind": "invention",
+      "title": "The Queensland vaccine",
+      "text": "In Brisbane, Professor Ian Frazer and Doctor Jian Zhou invented the vaccine that stops the virus behind most cervical cancers. Their nineteen ninety one discovery became Gardasil, now used in more than a hundred and twenty countries. Frazer was named Australian of the Year in two thousand and six, and he is still fighting. A Queensland lab protecting girls everywhere.",
+      "source": "https://australian.museum/publications/200-treasures/100-people/professor-ian-frazer/"
+    },
+    {
+      "id": "whitsundays-today",
+      "kind": "today",
+      "title": "The reef can heal",
+      "text": "In August twenty twenty four marine scientists reported the highest coral cover since records began in nineteen eighty five. The northern and central reef had bounced back to record highs. Divers surveyed ninety four reefs across the north, centre, and south. The reef still needs care, but it showed the world it can heal.",
+      "source": "https://www.aims.gov.au/sites/default/files/2024-08/Media%20release%20AIMS%20LTMP%20Report%202024.pdf"
+    },
+    {
+      "id": "whitsundays-people",
+      "kind": "people",
+      "title": "How we see it",
+      "text": "We are Queenslanders, and the reef is our backyard and our promise. We slip on a shirt before the sun bites, we wave the stingers off in summer, and we will take you snorkelling before breakfast. Look after the coral and the coral looks after us.",
+      "source": "local voice"
+    },
+    {
+      "id": "whitsundays-game",
+      "kind": "game",
+      "title": "Beach Flags",
+      "text": "Beach Flags is the sprint of the surf lifesavers, raced by nippers as young as eight. Lie face down in the sand, leap up at the whistle, and grab a flag, but there is always one flag fewer than racers, so missing out means cheering from the towel line.",
+      "source": "https://www.morningtonlsc.com.au/nipper-events"
+    }
+  ],
+  "_games": [
+    {
+      "id": "brandy",
+      "name": "Brandy",
+      "blurb": "Dodge the tennis ball or catch it clean. Hits leave their mark.",
+      "how": [
+        "Walk into a loose ball to pick it up. Drag back and let go to throw.",
+        "Hits send rivals to the sideline, but they can still throw from there.",
+        "Tap Catch as a ball reaches you to send the thrower off instead. Last team standing wins."
+      ],
+      "engine": "dodge",
+      "opts": {},
+      "seats": [2, 16],
+      "fill": 8,
+      "secs": 150,
+      "source": "http://taggedwiki.zubiaga.org/new_content/25d5d488c5025f730a84c869e596e784"
+    },
+    {
+      "id": "gorri",
+      "name": "Gorri",
+      "blurb": "A Yulunga target game from central Australia: strike the rolling target.",
+      "how": [
+        "On your turn, pull back and let go to throw. The throw flies on release.",
+        "Arrow keys nudge your aim, Space throws as aimed.",
+        "Hitting the rolling target takes three, close by takes one. Three throws a turn, three rounds."
+      ],
+      "engine": "toss",
+      "opts": { "mode": "pitch" },
+      "seats": [1, 8],
+      "fill": 4,
+      "secs": 180,
+      "source": "https://www.goodforkids.nsw.gov.au/media/2123/traditional-indigenous-games-fact-sheet.pdf"
+    },
+    {
+      "id": "frenchcricket",
+      "name": "French Cricket",
+      "blurb": "The beach batter defends their legs. Hit them or catch them out.",
+      "how": [
+        "The batter stands in the circle with the bat guarding their legs.",
+        "Fielders take turns throwing the ball underarm at the batter's legs.",
+        "Legs hit or a clean catch ends the turn and the thrower takes the bat. Most turns survived wins."
+      ],
+      "engine": "dodge",
+      "opts": {},
+      "seats": [2, 16],
+      "fill": 8,
+      "secs": 150,
+      "source": "https://en.wikipedia.org/wiki/French_cricket"
+    }
+  ]
+}

@@ -1,0 +1,1015 @@
+{
+  "dubai": {
+    "phrase": {
+      "local": "مرحبا",
+      "latin": "mar-HA-ba",
+      "meaning": "Hello, you are most welcome"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "Where Dubai began",
+        "title_t": {
+          "ar": "حيث بدأت دبي"
+        },
+        "lines": [
+          {
+            "text": "Welcome to the Creek, where Dubai began, fourteen kilometres of sheltered blue water.",
+            "cue": "dhow_sail",
+            "t": {
+              "ar": "أهلاً بك في الخور، حيث بدأت دبي، أربعة عشر كيلومتراً من الماء الأزرق المحمي."
+            }
+          },
+          {
+            "text": "Wooden abras ferry people across for a single dirham, while dhows unload beside the old souks.",
+            "cue": "market_wakes",
+            "t": {
+              "ar": "تعبر العبرات الخشبية الناس بدرهم واحد، بينما تفرغ السفن الشراعية حمولتها بجوار الأسواق القديمة."
+            }
+          },
+          {
+            "text": "Wind towers rise over lanes of coral stone houses, and the air smells of spice, salt, and diesel.",
+            "cue": "spice_market",
+            "t": {
+              "ar": "ترتفع أبراج الرياح فوق أزقة بيوت الحجر المرجاني، والهواء يفوح بالبهار والملح والديزل."
+            }
+          },
+          {
+            "text": "Stand on the wharf at dusk. This is the old heart beating inside a new city.",
+            "t": {
+              "ar": "قف على الرصيف وقت الغروب. هذا هو القلب القديم ينبض داخل مدينة جديدة."
+            }
+          },
+          {
+            "text": "Dhows once moved pearls and cloth along this water, and wooden abras still cross today.",
+            "t": {
+              "ar": "كانت السفن الشراعية تنقل اللؤلؤ والقماش على هذا الماء، وما تزال العبرات الخشبية تعبر اليوم."
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "Pearls and trade winds",
+        "title_t": {
+          "ar": "اللؤلؤ ورياح التجارة"
+        },
+        "lines": [
+          {
+            "text": "Dubai grew from this creek, a sheltered inlet where pearl beds glittered below.",
+            "cue": "dhow_sail",
+            "t": {
+              "ar": "نمت دبي من هذا الخور، مدخل محمي كانت تتلألأ تحته محاربات اللؤلؤ."
+            }
+          },
+          {
+            "text": "A Venetian pearl merchant wrote about them as early as fifteen eighty seven.",
+            "t": {
+              "ar": "كتب تاجر لؤلؤ من البندقية عنها منذ عام ألف وخمسمئة وسبعة وثمانين."
+            }
+          },
+          {
+            "text": "In eighteen thirty three, some eight hundred Bani Yas tribespeople settled these banks.",
+            "t": {
+              "ar": "في عام ألف وثمانمئة وثلاثة وثلاثين، استقرت نحو ثمانمئة من قبيلة بني ياس على هذه الضفاف."
+            }
+          },
+          {
+            "text": "Pearls and trade winds turned a fishing village into a port the whole Gulf knew.",
+            "cue": "fishing_boats_return",
+            "t": {
+              "ar": "حوّل اللؤلؤ ورياح التجارة قرية صيد إلى ميناء عرفه الخليج كله."
+            }
+          },
+          {
+            "text": "Every skyscraper you see is rooted in this muddy, marvellous creek.",
+            "t": {
+              "ar": "كل ناطحة سحاب تراها جذورها في هذا الخور الطيني العجيب."
+            }
+          },
+          {
+            "text": "The creek itself is why Dubai exists, a port born before the towers.",
+            "t": {
+              "ar": "الخور نفسه هو سبب وجود دبي، ميناء وُلد قبل الأبراج."
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "Chocolate from camel milk",
+        "title_t": {
+          "ar": "شوكولاتة من حليب الإبل"
+        },
+        "lines": [
+          {
+            "text": "Dubai invented a new kind of chocolate, and the secret walks on four legs.",
+            "cue": "camel_caravan",
+            "t": {
+              "ar": "ابتكرت دبي نوعاً جديداً من الشوكولاتة، والسر يمشي على أربع."
+            }
+          },
+          {
+            "text": "In two thousand eight, a Dubai company spent four years learning to turn camel milk into smooth milk chocolate.",
+            "cue": "tea_pour",
+            "t": {
+              "ar": "في عام ألفين وثمانية، أمضت شركة من دبي أربعة أعوام تتعلم تحويل حليب الإبل إلى شوكولاتة ناعمة بالحليب."
+            }
+          },
+          {
+            "text": "The first of its kind anywhere, made from camels on a local farm.",
+            "t": {
+              "ar": "الأولى من نوعها في أي مكان، مصنوعة من إبل مزرعة محلية."
+            }
+          },
+          {
+            "text": "The bars now travel the world as the taste of the desert.",
+            "t": {
+              "ar": "تسافر الألواح اليوم حول العالم سفيرةً لمذاق الصحراء الأصيل."
+            }
+          },
+          {
+            "text": "Sweet, creamy, and slightly sandy in spirit, if not in fact.",
+            "t": {
+              "ar": "حلوة وكريمية، ورملية الروح إن لم تكن في الحقيقة."
+            }
+          },
+          {
+            "text": "Three thousand camels on one farm supply the milk for every bar.",
+            "t": {
+              "ar": "ثلاثة آلاف جمل في مزرعة واحدة تمد الحليب لكل لوح."
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "Children of the creek",
+        "title_t": {
+          "ar": "نحن أبناء الخور"
+        },
+        "lines": [
+          {
+            "text": "They are children of the creek and the sea, traders and hosts by habit.",
+            "cue": "market_wakes",
+            "t": {
+              "ar": "إنهم أبناء الخور والبحر، تجار ومضيفون بالعادة والفطرة والكرم."
+            }
+          },
+          {
+            "text": "The day starts with dates and Arabic coffee, dark, sweet, and shared.",
+            "cue": "spice_market",
+            "t": {
+              "ar": "يبدأ اليوم بالتمر والقهوة العربية، داكنة وحلوة يتشاركها الجميع."
+            }
+          },
+          {
+            "text": "Deals close with a handshake and a story, never with hurry.",
+            "t": {
+              "ar": "تُختم الصفقات بمصافحة وحكاية تُروى على مهل، دون عجلة أبداً."
+            }
+          },
+          {
+            "text": "Old Dubai holds the memory, and new Dubai holds the pride, both loved the same.",
+            "t": {
+              "ar": "دبي القديمة تحمل الذاكرة ودبي الجديدة تحمل الفخر، ويحبهما الجميع بالقدر نفسه."
+            }
+          },
+          {
+            "text": "At the creek's head, thousands of flamingos feed in the shallows with skyscrapers behind them.",
+            "cue": "flamingos",
+            "t": {
+              "ar": "عند رأس الخور تتغذى آلاف طيور الفلامينغو في المياه الضحلة وخلفها ناطحات السحاب."
+            }
+          },
+          {
+            "text": "A guest becomes family within the hour. It has always been the creek way.",
+            "cue": "dhow_sail",
+            "t": {
+              "ar": "الضيف يصبح عائلة خلال ساعة. هكذا كانت طريقة الخور دائماً."
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "A reef for the future",
+        "title_t": {
+          "ar": "شعاب مرجانية للمستقبل"
+        },
+        "lines": [
+          {
+            "text": "In April of twenty twenty four, Dubai launched the largest reef project of its kind in the world.",
+            "cue": "waves_crash",
+            "t": {
+              "ar": "في أبريل عام ألفين وأربعة وعشرين، أطلقت دبي أكبر مشروع شعاب من نوعه في العالم."
+            }
+          },
+          {
+            "text": "Twenty thousand specially shaped reef modules will be lowered into the sea over four years.",
+            "t": {
+              "ar": "سيتم إنزال عشرين ألف وحدة شعاب مصممة خصيصاً إلى البحر على مدى أربعة أعوام."
+            }
+          },
+          {
+            "text": "They give fish and coral new homes where the old ones faded.",
+            "cue": "fish_jump",
+            "t": {
+              "ar": "تمنح الأسماك والمرجان بيوتاً جديدة حيث ذبلت القديمة."
+            }
+          },
+          {
+            "text": "Underwater footage from July of twenty twenty five already shows sea life settling in.",
+            "t": {
+              "ar": "تُظهر لقطات تحت الماء من يوليو عام ألفين وخمسة وعشرين كائنات البحر تستقر بالفعل."
+            }
+          },
+          {
+            "text": "The city that built towers in the clouds is now building gardens under the sea.",
+            "t": {
+              "ar": "المدينة التي بنت الأبراج في الغيوم تبني اليوم حدائق تحت البحر."
+            }
+          },
+          {
+            "text": "By July twenty twenty five, three thousand six hundred modules already rest in the sea.",
+            "t": {
+              "ar": "بحلول يوليو عام ألفين وخمسة وعشرين، كانت ثلاثة آلاف وستمئة وحدة تستقر في البحر."
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Al Ghommaidah",
+        "title_t": {
+          "ar": "لعبة الغميضة"
+        },
+        "lines": [
+          {
+            "text": "Al Ghommaidah is the Gulf's blindfold chase, played by children across the Emirates for generations.",
+            "t": {
+              "ar": "الغميضة مطاردة الخليج معصوبة العينين، يلعبها الأطفال عبر الإمارات منذ أجيال."
+            }
+          },
+          {
+            "text": "One child covers their eyes while the others clap, sing, and call out to confuse them.",
+            "cue": "drum_circle",
+            "t": {
+              "ar": "يغطي طفل عينيه بيديه بينما يصفق الآخرون ويغنون وينادون من حوله لتشتيته."
+            }
+          },
+          {
+            "text": "You must listen like a falcon and pounce like a cat.",
+            "cue": "falcon",
+            "t": {
+              "ar": "يجب أن تصغي بأذنيك كالصقر وتنقض بسرعة كالقط."
+            }
+          },
+          {
+            "text": "Whoever gets caught takes the blindfold next, so the chase never rests.",
+            "t": {
+              "ar": "من يُمسك يأخذ العصابة بعده، فلا ترتاح المطاردة أبداً."
+            }
+          },
+          {
+            "text": "The best listeners never stay blindfolded for long. Ears win here, not legs.",
+            "t": {
+              "ar": "أفضل المستمعين لا يبقون معصوبين طويلاً. هنا تفوز الآذان لا الأرجل."
+            }
+          },
+          {
+            "text": "Sharp ears beat fast feet here, so even the smallest player can win.",
+            "t": {
+              "ar": "الآذان الحادة تتفوق على الأقدام السريعة هنا، حتى أصغر لاعب يمكنه الفوز."
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "The creek way",
+        "title_t": {
+          "ar": "طريقة الخور"
+        },
+        "lines": [
+          {
+            "text": "Here is how the creek cares. A guest becomes family within the hour.",
+            "t": {
+              "ar": "هكذا يعتني الخور. الضيف يصبح عائلة خلال ساعة."
+            }
+          },
+          {
+            "text": "Dates and coffee arrive before your name is asked, and refusal is not accepted.",
+            "t": {
+              "ar": "يصل التمر والقهوة قبل أن يُسأل عن اسمك، والرفض غير مقبول."
+            }
+          },
+          {
+            "text": "Traders here will walk you through three souks to find what you need, then wish you luck.",
+            "cue": "spice_market",
+            "t": {
+              "ar": "سيرافقك التجار هنا عبر ثلاثة أسواق ليجدوا ما تحتاجه، ثم يتمنون لك التوفيق."
+            }
+          },
+          {
+            "text": "If you are lost, you are found. If you are hungry, you are fed.",
+            "t": {
+              "ar": "إن تهت في الأزقة فقد وُجدت. وإن جعت فقد أُطعمت وشربت."
+            }
+          },
+          {
+            "text": "From this creek to every harbour on earth, one family sails one warm sea.",
+            "cue": "dhow_sail",
+            "t": {
+              "ar": "من هذا الخور إلى كل ميناء على الأرض، عائلة واحدة تبحر في بحر واحد دافئ."
+            }
+          },
+          {
+            "text": "The Gold Souk glitters next door, and traders walk guests there themselves.",
+            "t": {
+              "ar": "يلمع سوق الذهب بجوار الخور، ويرافق التجار الضيوف إليه بأنفسهم."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "abudhabi": {
+    "phrase": {
+      "local": "شكراً",
+      "latin": "SHOOK-ran",
+      "meaning": "Thank you, truly"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "The cultural shore",
+        "title_t": {
+          "ar": "الشاطئ الثقافي"
+        },
+        "lines": [
+          {
+            "text": "Welcome to Abu Dhabi's cultural shore, where a floating lace dome rises from the sea.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "ar": "أهلاً بك في شاطئ أبوظبي الثقافي، حيث ترتفع قبة دانتيل عائمة من البحر."
+            }
+          },
+          {
+            "text": "The Corniche curves past white sand and calm water, and mangrove channels hide herons and crabs.",
+            "t": {
+              "ar": "ينحني الكورنيش أمام الرمل الأبيض والماء الهادئ، وتخفي قنوات القرم طيور البلشون والسلطعون."
+            }
+          },
+          {
+            "text": "Beyond the city, pink flamingos crowd the wetlands, thousands strong against the desert.",
+            "cue": "flamingos",
+            "t": {
+              "ar": "خلف المدينة تزدحم طيور الفلامينغو الوردية في الأراضي الرطبة، بالآلاف أمام الصحراء."
+            }
+          },
+          {
+            "text": "The galleries invite slow looking, so walk softly here, look closely, and let the city set your pace.",
+            "t": {
+              "ar": "تدعوك القاعات إلى التأمل البطيء، فامشِ بهدوء هنا، وانظر عن قرب، ودع المدينة تضبط إيقاعك."
+            }
+          },
+          {
+            "text": "Breathe with the tide. You are exactly where you should be.",
+            "t": {
+              "ar": "تنفس مع المد. أنت في المكان الذي يجب أن تكون فيه تماماً."
+            }
+          },
+          {
+            "text": "Kayaks glide through mangrove channels, past herons fishing in the green shade.",
+            "t": {
+              "ar": "تنزلق قوارب الكاياك عبر قنوات القرم، أمام بلشون يصطاد في الظل الأخضر."
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "The white fort",
+        "title_t": {
+          "ar": "الحصن الأبيض"
+        },
+        "lines": [
+          {
+            "text": "The city's oldest building is Qasr Al Hosn, a coral stone watchtower from around the seventeen nineties.",
+            "t": {
+              "ar": "أقدم مباني المدينة هو قصر الحصن، برج مراقبة من الحجر المرجاني من تسعينيات القرن الثامن عشر تقريباً."
+            }
+          },
+          {
+            "text": "The Bani Yas tribe built it to guard the island's only fresh water well.",
+            "cue": "waterfall_mist",
+            "t": {
+              "ar": "بنته قبيلة بني ياس لحراسة بئر الماء العذب الوحيدة في الجزيرة."
+            }
+          },
+          {
+            "text": "The whole settlement grew up in its shade, house by house, palm by palm.",
+            "t": {
+              "ar": "نمت المستوطنة كلها في ظله، بيتاً بيتاً ونخلة نخلة."
+            }
+          },
+          {
+            "text": "In twenty eighteen the fort reopened as a museum, and its sun hardened walls still tell the story.",
+            "cue": "desert_wind",
+            "t": {
+              "ar": "في عام ألفين وثمانية عشر أُعيد فتح الحصن متحفاً، وما تزال جدرانه المقساة بالشمس تروي الحكاية."
+            }
+          },
+          {
+            "text": "Every old city keeps one building that remembers everything, and here it stands.",
+            "t": {
+              "ar": "كل مدينة عريقة تحتفظ بمبنى واحد يذكر كل شيء، وهو يقف هنا شامخاً."
+            }
+          },
+          {
+            "text": "The Inner Fort rises in seventeen ninety five, guarding the well behind stone.",
+            "t": {
+              "ar": "ارتفع الحصن الداخلي عام ألف وسبعمئة وخمسة وتسعين، يحرس البئر خلف الحجر."
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "A museum like rain",
+        "title_t": {
+          "ar": "متحف مثل المطر"
+        },
+        "lines": [
+          {
+            "text": "Abu Dhabi built the Arab world's first universal museum, opened in twenty seventeen.",
+            "t": {
+              "ar": "بنت أبوظبي أول متحف عالمي في العالم العربي، وافتُتح عام ألفين وسبعة عشر."
+            }
+          },
+          {
+            "text": "Its vast silvery dome, a hundred and eighty metres across, floats over white galleries.",
+            "t": {
+              "ar": "قبته الفضية الواسعة، بمئة وثمانين متراً، تطفو فوق قاعات بيضاء."
+            }
+          },
+          {
+            "text": "Sunlight falls through the pattern like rain through palm fronds, onto the visitors below.",
+            "cue": "passing_shower",
+            "t": {
+              "ar": "يسقط ضوء الشمس عبر النقش كالمطر عبر سعف النخيل، على الزوار في الأسفل."
+            }
+          },
+          {
+            "text": "The art inside tells one shared human story, from every continent and century.",
+            "t": {
+              "ar": "يحكي الفن في الداخل حكاية إنسانية واحدة مشتركة، من كل قارة وقرن."
+            }
+          },
+          {
+            "text": "Stand under the dome at noon, and you stand under falling light.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "ar": "قف تحت القبة وقت الظهيرة، وستقف تحت ضوء يتساقط."
+            }
+          },
+          {
+            "text": "It opens on the eleventh of November, twenty seventeen, as the first Louvre outside France.",
+            "t": {
+              "ar": "افتُتح في الحادي عشر من نوفمبر عام ألفين وسبعة عشر، أول لوفر خارج فرنسا."
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "The majlis habit",
+        "title_t": {
+          "ar": "عادة المجلس"
+        },
+        "lines": [
+          {
+            "text": "The majlis habit lives on. The door stays open, the coffee stays hot, the conversation stays long.",
+            "cue": "tea_pour",
+            "t": {
+              "ar": "ما تزال عادة المجلس حية. الباب مفتوح، والقهوة ساخنة، والحديث طويل لا ينتهي."
+            }
+          },
+          {
+            "text": "They are sea people and desert people at once, measuring wealth in guests, not things.",
+            "t": {
+              "ar": "إنهم أهل بحر وأهل صحراء معاً، يقيسون الغنى بالضيوف والكرم لا بالأشياء."
+            }
+          },
+          {
+            "text": "Sit down for a while, and you will hear about pearl divers and poets in the same hour.",
+            "cue": "dhow_sail",
+            "t": {
+              "ar": "اجلس قليلاً للراحة وستسمع حكايات غواصي اللؤلؤ والشعراء في الساعة نفسها."
+            }
+          },
+          {
+            "text": "You will leave with sand in your shoes and three new invitations.",
+            "t": {
+              "ar": "ستغادر ورمل في حذائك وثلاث دعوات جديدة لبيوت عامرة."
+            }
+          },
+          {
+            "text": "That is the majlis way. Come empty, leave full.",
+            "t": {
+              "ar": "هذه طريقة المجلس وأهله. تعال فارغاً، واغادر ممتلئاً بالخير."
+            }
+          },
+          {
+            "text": "The coffee pot never empties here, because guests keep arriving like the tide.",
+            "t": {
+              "ar": "دلة القهوة لا تفرغ هنا أبداً، لأن الضيوف يتوالون مثل المد."
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "Clean power day and night",
+        "title_t": {
+          "ar": "طاقة نظيفة ليل نهار"
+        },
+        "lines": [
+          {
+            "text": "In September of twenty twenty four, the fourth reactor at Barakah switched on.",
+            "t": {
+              "ar": "في سبتمبر عام ألفين وأربعة وعشرين، اشتغل المفاعل الرابع في براكة."
+            }
+          },
+          {
+            "text": "It completed a clean power station by the sea, humming quietly by the Gulf.",
+            "t": {
+              "ar": "أكملت محطة طاقة نظيفة بجانب البحر، تهمس بهدوء بجوار الخليج।"
+            }
+          },
+          {
+            "text": "The four units now supply about a quarter of the country's electricity, without any smoke.",
+            "t": {
+              "ar": "تزود الوحدات الأربع اليوم نحو ربع كهرباء البلاد، دون أي دخان."
+            }
+          },
+          {
+            "text": "It is enough clean power for some sixteen million electric cars, and it runs day and night.",
+            "cue": "starry_sky",
+            "t": {
+              "ar": "إنها طاقة نظيفة تكفي نحو ستة عشر مليون سيارة كهربائية، وتعمل ليل نهار."
+            }
+          },
+          {
+            "text": "The same sun that warms the corniche now has a hardworking little sister.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "ar": "الشمس نفسها التي تدفئ الكورنيش كل صباح صار لها أخت صغيرة مجتهدة."
+            }
+          },
+          {
+            "text": "Five point six gigawatts make it a giant clean source of power for the country.",
+            "t": {
+              "ar": "خمسة وستة أعشار غيغاواط تجعلها مصدراً عملاقاً للطاقة النظيفة للبلاد।"
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Al Teela",
+        "title_t": {
+          "ar": "لعبة التيلة"
+        },
+        "lines": [
+          {
+            "text": "Al Teela is the Emirates' marble game, played in dust circles for generations.",
+            "cue": "picnic",
+            "t": {
+              "ar": "التيلة لعبة الدواحل الإماراتية، تُلعب في دوائر التراب منذ أجيال."
+            }
+          },
+          {
+            "text": "Children crouch low, steady one hand on the ground, and flick their shooter with care.",
+            "t": {
+              "ar": "يجثو الأطفال منخفضين، ويثبتون يداً على الأرض، ويقذفون مدحلهم بعناية."
+            }
+          },
+          {
+            "text": "Knock a marble clean out of the ring, and it is yours.",
+            "t": {
+              "ar": "أخرج دوحلة من الحلقة بضربة نظيفة، وتصبح لك."
+            }
+          },
+          {
+            "text": "It takes focus and a steady hand, not a strong arm.",
+            "t": {
+              "ar": "تحتاج اللعبة إلى تركيز ويد ثابتة هادئة، لا إلى ذراع قوية."
+            }
+          },
+          {
+            "text": "The steadiest thumb in the dust earns the loudest cheer.",
+            "cue": "desert_wind",
+            "t": {
+              "ar": "الإبهام الأثبت في التراب ينال أعلى هتاف من الجميع حوله."
+            }
+          },
+          {
+            "text": "Aim and hand control win here, so small fingers often beat big ones.",
+            "t": {
+              "ar": "التصويب والتحكم باليد يفوزان هنا، فالأصابع الصغيرة تتفوق على الكبيرة غالباً."
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "The door never closes",
+        "title_t": {
+          "ar": "الباب لا يُغلق أبداً"
+        },
+        "lines": [
+          {
+            "text": "Here is how Abu Dhabi cares. The majlis door never closes, not even at midnight.",
+            "cue": "tea_pour",
+            "t": {
+              "ar": "هكذا تعتني أبوظبي. باب المجلس لا يُغلق أبداً، حتى في منتصف الليل."
+            }
+          },
+          {
+            "text": "Coffee is poured before greetings finish, and your cup is never allowed to empty.",
+            "t": {
+              "ar": "تُسكب القهوة قبل أن تنتهي التحيات، ولا يُسمح لكأسك أن تفرغ أبداً."
+            }
+          },
+          {
+            "text": "A traveller with nowhere to sleep is a story the whole street will solve together.",
+            "cue": "market_wakes",
+            "t": {
+              "ar": "المسافر الذي لا مأوى له حكاية يحلها الشارع كله معاً."
+            }
+          },
+          {
+            "text": "Guests are fed first and asked later, with dates packed for the road.",
+            "t": {
+              "ar": "يُطعَم الضيوف أولاً ويُسألون لاحقاً، مع تمر معبأ لطريقهم الطويل."
+            }
+          },
+          {
+            "text": "From this open majlis to every living room on earth, one family lives under one roof of sky.",
+            "cue": "lanterns_rise",
+            "t": {
+              "ar": "من هذا المجلس المفتوح إلى كل غرفة معيشة على الأرض، عائلة واحدة تعيش تحت سقف واحد من السماء."
+            }
+          },
+          {
+            "text": "No cup empties here, because watching a guest's cup is the host's honour.",
+            "t": {
+              "ar": "لا يفرغ كأس هنا أبداً، لأن مراقبة كأس الضيف شرف المضيف."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "liwa": {
+    "phrase": {
+      "local": "هلا",
+      "latin": "HA-la",
+      "meaning": "Welcome in, come and sit"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "Deep in Bedouin country",
+        "title_t": {
+          "ar": "في عمق بلاد البدو"
+        },
+        "lines": [
+          {
+            "text": "Welcome to Liwa, a green ribbon of farms at the edge of the great Empty Quarter.",
+            "cue": "desert_wind",
+            "t": {
+              "ar": "أهلاً بك في ليوا، شريط أخضر من المزارع على حافة الربع الخالي العظيم."
+            }
+          },
+          {
+            "text": "Orange dunes rise behind the palm gardens like frozen waves, and camels cross at their own pace.",
+            "cue": "camel_caravan",
+            "t": {
+              "ar": "ترتفع الكثبان البرتقالية خلف حدائق النخيل كأمواج متجمدة، وتعبر الإبل على مهلها."
+            }
+          },
+          {
+            "text": "Tel Moreeb, the tallest dune, rises more than three hundred metres, and festival races climb its face.",
+            "t": {
+              "ar": "تل مرعب، أطول كثيب، يرتفع أكثر من ثلاثمئة متر، وتتسلق السباقات وجهه."
+            }
+          },
+          {
+            "text": "The air smells of dust and dates, and the quiet stretches for miles.",
+            "t": {
+              "ar": "يفوح الهواء بعبق الغبار والتمر، ويمتد الصمت الهادئ لأميال طويلة."
+            }
+          },
+          {
+            "text": "You are deep in Bedouin country now. Walk softly, and look far.",
+            "t": {
+              "ar": "أنت في عمق بلاد البدو الآن. امشِ بهدوء، وانظر بعيداً."
+            }
+          },
+          {
+            "text": "Drag races roar at the dune festival, engines loud against the silent sand.",
+            "t": {
+              "ar": "تزأر سباقات السرعة في مهرجان الكثيب، والمحركات صاخبة أمام الرمل الصامت."
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "The oasis of roots",
+        "title_t": {
+          "ar": "واحة الجذور العريقة"
+        },
+        "lines": [
+          {
+            "text": "Liwa is the ancestral home of the Bani Yas tribes, who farmed dates here from the fifteen hundreds.",
+            "cue": "camel_caravan",
+            "t": {
+              "ar": "ليوا الموطن الأصلي لقبائل بني ياس، الذين زرعوا التمر هنا منذ القرن السادس عشر."
+            }
+          },
+          {
+            "text": "They found water hidden under the sand, and coaxed gardens from the dunes.",
+            "cue": "waterfall_mist",
+            "t": {
+              "ar": "وجدوا الماء مختبئاً تحت الرمل، واستدرجوا الحدائق من الكثبان."
+            }
+          },
+          {
+            "text": "The ruling families of both Abu Dhabi and Dubai trace their roots to this oasis.",
+            "t": {
+              "ar": "تعود جذور الأسر الحاكمة في أبوظبي ودبي معاً إلى هذه الواحة."
+            }
+          },
+          {
+            "text": "In seventeen sixty one, tribesmen travelling from Liwa found fresh water on Abu Dhabi island.",
+            "t": {
+              "ar": "في عام ألف وسبعمئة وواحد وستين، وجد رجال قبائل مسافرون من ليوا ماءً عذباً في جزيرة أبوظبي."
+            }
+          },
+          {
+            "text": "The coast's great story began here, under these very palms.",
+            "t": {
+              "ar": "بدأت حكاية الساحل العظيمة هنا، تحت هذه النخيل بالذات."
+            }
+          },
+          {
+            "text": "Hidden aquifers sleep under the sand, feeding gardens older than the cities.",
+            "t": {
+              "ar": "تنام طبقات ماء جوفية تحت الرمل، تغذي حدائق أقدم من المدن."
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "Robots on racing camels",
+        "title_t": {
+          "ar": "روبوتات على إبل السباق"
+        },
+        "lines": [
+          {
+            "text": "Camel racing here is steered by robots, tiny riders with remote controls.",
+            "cue": "camel_caravan",
+            "t": {
+              "ar": "سباقات الإبل هنا يقودها روبوتات، فرسان صغار بأجهزة تحكم عن بعد."
+            }
+          },
+          {
+            "text": "Since two thousand five, small remote controlled riders have sat on the racing camels.",
+            "t": {
+              "ar": "منذ عام ألفين وخمسة، يجلس فرسان صغار يعملون بالتحكم عن بعد على إبل السباق."
+            }
+          },
+          {
+            "text": "Their owners drive alongside the track, working the controls like video game champions.",
+            "t": {
+              "ar": "يقود أصحابها بمحاذاة المضمار، يشغّلون الأجهزة كأبطال ألعاب الفيديو."
+            }
+          },
+          {
+            "text": "Engineers in the Gulf built them to keep the ancient sport alive in modern hands.",
+            "t": {
+              "ar": "بناهم مهندسون في الخليج ليبقوا الرياضة العريقة حية في أيدٍ حديثة."
+            }
+          },
+          {
+            "text": "The camels run as fast as ever, and the whole oasis holds its breath.",
+            "cue": "desert_wind",
+            "t": {
+              "ar": "تركض الإبل بسرعتها كما كانت دائماً، والواحة كلها تحبس أنفاسها."
+            }
+          },
+          {
+            "text": "A two thousand five law protects young riders, and robots take their place.",
+            "t": {
+              "ar": "قانون عام ألفين وخمسة يحمي الفرسان الصغار، والروبوتات تأخذ مكانهم."
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "Oasis people",
+        "title_t": {
+          "ar": "أهل الواحة"
+        },
+        "lines": [
+          {
+            "text": "Oasis people know every palm in the garden and every camel by name.",
+            "cue": "camel_caravan",
+            "t": {
+              "ar": "أهل الواحة يعرفون كل نخلة في الحديقة وكل جمل بالاسم."
+            }
+          },
+          {
+            "text": "Dates and coffee greet you before anyone even asks your name.",
+            "cue": "tea_pour",
+            "t": {
+              "ar": "يستقبلك التمر والقهوة قبل أن يسألك أحد عن اسمك."
+            }
+          },
+          {
+            "text": "The desert teaches patience, and the harvest teaches sharing.",
+            "t": {
+              "ar": "تعلّم الصحراء أهلها الصبر، ويعلّم الحصاد الكرم والمشاركة مع الجميع."
+            }
+          },
+          {
+            "text": "Stay for dinner is not an invitation here. It is a timetable.",
+            "t": {
+              "ar": "ابقَ للعشاء ليس دعوة هنا. بل موعد ثابت."
+            }
+          },
+          {
+            "text": "Nobody leaves this garden hungry, thirsty, or unhugged.",
+            "t": {
+              "ar": "لا يغادر أحد هذه الحديقة جائعاً أو عطشاناً أو دون عناق."
+            }
+          },
+          {
+            "text": "The garden feeds the table here, and the table never turns anyone away.",
+            "t": {
+              "ar": "الحديقة تطعم المائدة هنا، والمائدة لا ترد أحداً أبداً."
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "The date festival",
+        "title_t": {
+          "ar": "مهرجان التمر"
+        },
+        "lines": [
+          {
+            "text": "In July of twenty twenty five, Liwa City hosted the twenty first date festival.",
+            "cue": "market_wakes",
+            "t": {
+              "ar": "في يوليو عام ألفين وخمسة وعشرين، استضافت مدينة ليوا مهرجان التمر الحادي والعشرين."
+            }
+          },
+          {
+            "text": "Farmers showed prize bunches of Khalas, Dabbas, and Fard dates, heavy as gold.",
+            "t": {
+              "ar": "عرض المزارعون عناقيد الخلاص والدباس والفرد، ثقيلة كالذهب."
+            }
+          },
+          {
+            "text": "Auctions, crafts, and a falcon show celebrated the harvest with the whole oasis.",
+            "cue": "falcon",
+            "t": {
+              "ar": "احتفى بالحصاد مزادات وحرف وعرض صقور مع الواحة كلها।"
+            }
+          },
+          {
+            "text": "The whole oasis came to taste, compare, and argue about the perfect date.",
+            "cue": "picnic",
+            "t": {
+              "ar": "جاءت الواحة كلها لتتذوق وتقارن وتتجادل حول التمرة المثالية."
+            }
+          },
+          {
+            "text": "The date palm feeds everyone, shades everyone, and still brings all together.",
+            "t": {
+              "ar": "نخلة التمر تطعم الجميع وتظلل الجميع، وما تزال تجمع الكل معاً."
+            }
+          },
+          {
+            "text": "Twenty four contests run from the fourteenth to the twenty seventh of July.",
+            "t": {
+              "ar": "تقام أربع وعشرون مسابقة من الرابع عشر إلى السابع والعشرين من يوليو."
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Al Dasees",
+        "title_t": {
+          "ar": "لعبة الدسيس"
+        },
+        "lines": [
+          {
+            "text": "Al Dasees is the Emirates' own hide and seek, played in groups of three or more.",
+            "t": {
+              "ar": "الدسيس غميضة الإمارات الخاصة، تُلعب في مجموعات من ثلاثة أو أكثر."
+            }
+          },
+          {
+            "text": "One child searches and tries to catch the others, among dunes and houses.",
+            "t": {
+              "ar": "يبحث طفل ويحاول إمساك الآخرين، بين الكثبان والبيوت."
+            }
+          },
+          {
+            "text": "Everyone else hides, dodges, and runs, barefoot and breathless.",
+            "t": {
+              "ar": "ويختبئ الباقون ويتفادون ويركضون هناك، حفاة ولاهثين من التعب."
+            }
+          },
+          {
+            "text": "The dunes of Liwa make the hiding very good and the seeking very hard.",
+            "cue": "desert_wind",
+            "t": {
+              "ar": "كثبان ليوا تجعل الاختباء جيداً جداً والبحث صعباً جداً."
+            }
+          },
+          {
+            "text": "Get caught and you join the seeker, till only the cleverest shadow remains.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "ar": "إن أُمسكت انضممت إلى الباحث، حتى لا يبقى إلا أذكى ظل."
+            }
+          },
+          {
+            "text": "Three players can start a game, and the dunes always welcome one more.",
+            "t": {
+              "ar": "يمكن لثلاثة لاعبين بدء اللعبة، والكثبان ترحب دائماً بلاعب إضافي."
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "The whole law of Liwa",
+        "title_t": {
+          "ar": "كل قانون ليوا"
+        },
+        "lines": [
+          {
+            "text": "Here is how the oasis cares. Dates and coffee come before names, always.",
+            "cue": "tea_pour",
+            "t": {
+              "ar": "هكذا تعتني الواحة. التمر والقهوة قبل الأسماء، دائماً."
+            }
+          },
+          {
+            "text": "Staying for dinner is meant sincerely here, and the pot is already on.",
+            "t": {
+              "ar": "البقاء للعشاء دعوة صادقة هنا، والقدر على النار بالفعل."
+            }
+          },
+          {
+            "text": "A traveller's camel is watered before its rider is asked a single question.",
+            "cue": "camel_caravan",
+            "t": {
+              "ar": "يُسقى جمل المسافر قبل أن يُسأل راكبه سؤالاً واحداً."
+            }
+          },
+          {
+            "text": "What the harvest gives, the harvest shares. That is the whole law of Liwa.",
+            "t": {
+              "ar": "ما تعطيه الحصاد يتشاركه الحصاد. هذا هو كل قانون ليوا."
+            }
+          },
+          {
+            "text": "From these dunes to every desert on earth, one family drinks from one well.",
+            "t": {
+              "ar": "من هذه الكثبان إلى كل صحراء على الأرض، عائلة واحدة تشرب من بئر واحدة."
+            }
+          },
+          {
+            "text": "The well never runs dry here, because sharing keeps it full.",
+            "t": {
+              "ar": "البئر لا تجف هنا أبداً، لأن المشاركة تبقيها ممتلئة."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

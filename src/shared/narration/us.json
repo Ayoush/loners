@@ -1,0 +1,206 @@
+{
+  "redrock": [
+    {
+      "id": "redrock-welcome",
+      "kind": "welcome",
+      "title": "Red rock country",
+      "text": "Welcome to red rock country, where the cliffs glow rust red in the morning sun. Look ahead and you will see Delicate Arch standing alone on the rim, the largest free arch in the park. Tie your shoes tight, the slickrock trail climbs, and the whole desert spreads out below you.",
+      "source": "https://www.nps.gov/arch/planyourvisit/delicate-arch.htm"
+    },
+    {
+      "id": "redrock-history",
+      "kind": "history",
+      "title": "Two thousand arches",
+      "text": "This became a national park in nineteen seventy one, though it was first protected as a monument in nineteen twenty nine. Rangers have counted more than two thousand stone arches here, the thickest collection on earth. Delicate Arch is the most loved, its opening forty six feet high and thirty two feet across.",
+      "source": "https://home.nps.gov/articles/arch-quick-facts.htm"
+    },
+    {
+      "id": "redrock-beauty",
+      "kind": "beauty",
+      "title": "A sky full of stars",
+      "text": "Stay out late and look up, because Arches was named a dark sky park in twenty nineteen. Far from city lights the Milky Way pours across the black like spilled sugar. By day the red fins and towers glow, and at sunset Delicate Arch burns gold against the blue.",
+      "source": "https://home.nps.gov/arch/learn/news/news070519.htm"
+    },
+    {
+      "id": "redrock-invention",
+      "kind": "invention",
+      "title": "A heart made by hands",
+      "text": "In December nineteen eighty two, surgeons at the University of Utah gave a dying dentist named Barney Clark a new heart made by human hands. The Jarvik Seven was the first permanent artificial heart ever placed in a person, and he lived with it for a hundred and twelve days. Every artificial heart since owes something to that snowy night in Salt Lake City.",
+      "source": "https://americanhistory.si.edu/collections/object/nmah_334924"
+    },
+    {
+      "id": "redrock-today",
+      "kind": "today",
+      "title": "The lake is climbing back",
+      "text": "In May twenty twenty four the Great Salt Lake stood about six feet higher than its record low, lifted by two winters of heavy snow. Water covered lakebed that had lain bare and dusty, and pelicans returned to rest. People here still save every drop, because the lake has a long climb ahead.",
+      "source": "https://www.usu.edu/ilwa/reports/2024/water/"
+    },
+    {
+      "id": "redrock-people",
+      "kind": "people",
+      "title": "How we see it",
+      "text": "We are desert people, and we measure distance in arches and weekends. Ask us where we were on Saturday and we will name a trailhead, not a mall. We wave every car through the one lane roadworks, we share our water, and we believe the best air conditioning ever made is shade and a breeze.",
+      "source": "local voice"
+    },
+    {
+      "id": "redrock-game",
+      "kind": "game",
+      "title": "Red Light, Green Light",
+      "text": "Red Light Green Light has filled American schoolyards for generations, one caller and a crowd creeping closer. Run while the caller looks away, freeze the instant you hear red light, and the first to touch the caller wins.",
+      "source": "https://www.sportonearth.com/games/gym-class/red-light-green-light/"
+    }
+  ],
+  "newyork": [
+    {
+      "id": "newyork-welcome",
+      "kind": "welcome",
+      "title": "The harbor park",
+      "text": "Welcome to the harbor park, where the ferry slides past the green lady with her torch held high. She was a gift from France, dedicated in eighteen eighty six, and her flame is covered in real gold leaf. Find a bench, watch the gulls, and count the sails going by.",
+      "source": "https://www.nps.gov/npnh/learn/news/fact-sheet-stli.htm"
+    },
+    {
+      "id": "newyork-history",
+      "kind": "history",
+      "title": "A gift across the sea",
+      "text": "France gave America the statue to honour friendship, and it was dedicated on the twenty eighth of October, eighteen eighty six. Its frame was built by Gustave Eiffel, the tower man of Paris. The torch you see today is a nineteen eighty six replacement, its copper flame coated in twenty four karat gold.",
+      "source": "https://artsandculture.google.com/story/UgVxZjbApt0sfQ"
+    },
+    {
+      "id": "newyork-beauty",
+      "kind": "beauty",
+      "title": "October in the park",
+      "text": "Come in October, when the park maples turn red and gold and the paths crunch underfoot. The oaks drop acorns for the fat squirrels, and the pond wears a skin of fallen leaves. Save the reddest leaf you find and press it inside your book.",
+      "source": "https://www.nps.gov/npnh/learn/news/fact-sheet-stli.htm"
+    },
+    {
+      "id": "newyork-invention",
+      "kind": "invention",
+      "title": "The word game from Queens",
+      "text": "In nineteen thirty eight an out of work architect in Jackson Heights, Queens, mixed a crossword with a game of luck and made Scrabble. Alfred Butts counted letter tiles by hand to decide their scores, so Q is worth ten and E is worth one. His word game is now a family favorite around the world.",
+      "source": "https://empirestateplaza.ny.gov/innovation-new-york-scrabbles-origins"
+    },
+    {
+      "id": "newyork-today",
+      "kind": "today",
+      "title": "Oysters back in the bay",
+      "text": "In July twenty twenty four the state joined the Billion Oyster Project to plant fifty thousand young oysters in Jamaica Bay, part of a plan for twenty million. Each oyster filters the water as it grows, and the reefs give small fish a home. The harbor is slowly turning alive again.",
+      "source": "https://www.governor.ny.gov/news/governor-hochul-announces-major-milestone-billion-oyster-projects-efforts-jamaica-bay"
+    },
+    {
+      "id": "newyork-people",
+      "kind": "people",
+      "title": "How we see it",
+      "text": "We are harbor people, five boroughs stitched by bridges and ferries. We eat breakfast from a cart, we give up our subway seat, and we will give you directions even when we are late. Ask us where home is and we will tell you the train line.",
+      "source": "local voice"
+    },
+    {
+      "id": "newyork-game",
+      "kind": "game",
+      "title": "Capture the Flag",
+      "text": "Capture the Flag rules American summer camps, two teams, two flags, and a jail for caught sneakers. Dash across, grab their flag, and carry it home without being tagged, while a free teammate can spring the whole jail with one touch.",
+      "source": "https://en.wikipedia.org/wiki/Capture_the_flag"
+    }
+  ],
+  "ohio": [
+    {
+      "id": "ohio-welcome",
+      "kind": "welcome",
+      "title": "Fair week",
+      "text": "Welcome to fair week, when the whole county rolls in for pie contests, prize pigs, and the Ferris wheel. The barns smell of hay and popcorn, the midway glitters, and every kid saves tickets all year. Ride to the top and you can see the corn standing tall for miles.",
+      "source": "https://rove.me/to/ohio/cuyahoga-county-fair"
+    },
+    {
+      "id": "ohio-history",
+      "kind": "history",
+      "title": "The great snake of earth",
+      "text": "In the south of Ohio a winding snake of earth runs nearly half a kilometer along a ridge. Serpent Mound was raised about a thousand years ago by the Fort Ancient people, and nobody knows its full meaning. Walk its coils and you walk one of the oldest artworks in America.",
+      "source": "https://whc.unesco.org/en/tentativelists/5248/"
+    },
+    {
+      "id": "ohio-beauty",
+      "kind": "beauty",
+      "title": "Fireflies over the corn",
+      "text": "On warm summer nights the fields blink with fireflies, thousands of tiny lanterns over the corn. By August the stalks stand taller than your dad and rustle like paper in the breeze. Lie back on a blanket after supper and watch the lights drift, it beats television.",
+      "source": "https://summitcountyfarmbureau.org/2015/07/08/summer-gardening-tips-july-action-list/"
+    },
+    {
+      "id": "ohio-invention",
+      "kind": "invention",
+      "title": "Two bicycles and the sky",
+      "text": "Two bicycle mechanics from Dayton, Wilbur and Orville Wright, taught the world to fly. From their repair shop they studied birds and wind, then flew a powered aeroplane at Kitty Hawk on the seventeenth of December, nineteen oh three. Twelve seconds that changed every map.",
+      "source": "https://www.nps.gov/wrbr/learn/historyculture/theroadtothefirstflight.htm"
+    },
+    {
+      "id": "ohio-today",
+      "kind": "today",
+      "title": "The day the sun went out",
+      "text": "In April twenty twenty four the moon's shadow swept over Ohio, the state's first total eclipse since eighteen oh six and its last until twenty ninety nine. More than a hundred and fifty thousand people watched from state parks alone. For four minutes the birds went quiet and the stars came out.",
+      "source": "https://wmanfm.iheart.com/content/2024-04-16-150k-people-enjoyed-total-solar-eclipse-at-ohio-state-parks-wildlife-areas/"
+    },
+    {
+      "id": "ohio-people",
+      "kind": "people",
+      "title": "How we see it",
+      "text": "We are county fair people, and we show up for each other. We bring a covered dish when someone moves, we cheer for every kid's hog at the show ring, and we hold strong opinions about pie. Ask us for directions and we will draw you a map on a napkin.",
+      "source": "local voice"
+    },
+    {
+      "id": "ohio-game",
+      "kind": "game",
+      "title": "Cornhole",
+      "text": "Cornhole is the cookout game of the Midwest, two slanted boards and a bag of corn kernels in each hand. Lob your bag onto the board, slide it into the hole for three points, and first past twenty one takes the bragging rights.",
+      "source": "https://en.m.wikipedia.org/wiki/Cornhole"
+    }
+  ],
+  "keys": [
+    {
+      "id": "keys-welcome",
+      "kind": "welcome",
+      "title": "The lighthouse key",
+      "text": "Welcome to the lighthouse key, where the road hops from island to island over open sea. The water turns every shade of blue, the old lighthouse keeps watch, and pelicans dive like stones for their supper. Kick off your shoes, you will not need them much.",
+      "source": "https://myfloridahistory.org/date-in-history/january-22-1912/completion-overseas-railroad"
+    },
+    {
+      "id": "keys-history",
+      "kind": "history",
+      "title": "Flagler's railway over the sea",
+      "text": "In nineteen twelve Henry Flagler's railroad finally reached Key West, more than a hundred miles of track over open water. People called it Flagler's Folly until the first train rolled in on the twenty second of January. It tied the last island to the mainland by rail.",
+      "source": "https://www.loc.gov/item/today-in-history/january-22"
+    },
+    {
+      "id": "keys-beauty",
+      "kind": "beauty",
+      "title": "Clapping the sun down",
+      "text": "Every evening the town gathers at Mallory Square to applaud the sunset, a habit the artists started in the nineteen sixties. Musicians, jugglers, and tightrope walkers perform while the sun melts into the gulf. The sea turns to hammered gold, and the whole crowd claps the sun down.",
+      "source": "https://www.sunsetcelebration.org/history.htm"
+    },
+    {
+      "id": "keys-invention",
+      "kind": "invention",
+      "title": "Our pie, the state pie",
+      "text": "Our pie was born here, from tiny sour limes, sweet condensed milk, and egg yolks set in a crumb crust. Sailors and sponge fishermen carried the limes, and Key West cooks made them sing. In two thousand and six Florida named it the official state pie.",
+      "source": "https://www.flsenate.gov/Session/Bill/2006/676/BillText/e2/PDF"
+    },
+    {
+      "id": "keys-today",
+      "kind": "today",
+      "title": "Planting the reef back",
+      "text": "In February twenty twenty five divers planted tough young corals at Carysfort Reef off Key Largo, marking five years of Mission Iconic Reefs. Scientists chose strains that survived the hot summer, giving the reef its best fighters. The goal is a quarter of the reef alive with coral again.",
+      "source": "https://missioniconicreefs.org/marking-fifth-anniversary-with-heat-resistant-corals/"
+    },
+    {
+      "id": "keys-people",
+      "kind": "people",
+      "title": "How we see it",
+      "text": "We are Conchs, born here or here long enough to earn the name. We wave at every sunset even when we have seen a thousand, we share our dock with the pelicans, and we fix your flat tire before you ask. Slow down, stay for pie, and you are one of us.",
+      "source": "local voice"
+    },
+    {
+      "id": "keys-game",
+      "kind": "game",
+      "title": "Sharks and Minnows",
+      "text": "Sharks and Minnows fills American pools and playgrounds every summer, a line of minnows and a hungry middle. Cross from shore to shore without being tagged, and the caught join the sharks, until the last minnow swimming wins the sea.",
+      "source": "https://www.playworks.org/resource/the-game-of-the-week-sharks-and-minnows/"
+    }
+  ]
+}

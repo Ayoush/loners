@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>IL kit stage</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #000; font-family: sans-serif; }
+  #app { position: fixed; inset: 0; }
+  #ui { position: fixed; top: 8px; left: 8px; z-index: 5; background: rgba(10,14,20,.72); color: #fff;
+       padding: 8px 10px; border-radius: 10px; font-size: 12px; max-width: 330px; }
+  #ui select, #ui button, #ui input { font-size: 12px; margin: 2px; }
+  #ui input[type=range] { width: 290px; }
+  #stats { margin-top: 4px; font-variant-numeric: tabular-nums; }
+  .bar { position: fixed; left: 0; right: 0; height: 7vh; background: #000; z-index: 4;
+         transition: transform .5s ease; }
+  #barT { top: 0; transform: translateY(-100%); }
+  #barB { bottom: 0; transform: translateY(100%); }
+  body.cine #barT { transform: none; }
+  body.cine #barB { transform: none; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div class="bar" id="barT"></div>
+<div class="bar" id="barB"></div>
+<div id="ui">
+  <div><select id="ch"></select> <button id="prev">|&#9664;</button><button id="next">&#9654;|</button></div>
+  <div><button id="play">&#10074;&#10074;</button><button id="replay">&#8635;</button>
+    <span id="shot">-</span></div>
+  <div><input id="scrub" type="range" min="0" max="20" step="0.1" value="0" /></div>
+  <div id="stats">-</div>
+  <div id="log"></div>
+</div>
+<script type="module">
+import * as THREE from 'three';
+import { kit } from '/src/journey/kits/il.ts';
+import { makeCharacter } from '/src/place/characters.ts';
+import { mulberry32 } from '/src/noise.ts';
+
+const qs = new URLSearchParams(location.search);
+const app = document.getElementById('app');
+const ui = {
+  ch: document.getElementById('ch'), prev: document.getElementById('prev'), next: document.getElementById('next'),
+  play: document.getElementById('play'), replay: document.getElementById('replay'), shot: document.getElementById('shot'),
+  scrub: document.getElementById('scrub'), stats: document.getElementById('stats'), log: document.getElementById('log'),
+};
+
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
+app.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(kit.land.sky.top);
+scene.fog = new THREE.Fog(new THREE.Color(kit.land.sky.top), 60, 240);
+const camera = new THREE.PerspectiveCamera(55, 1, 0.1, 900);
+
+const hemi = new THREE.HemisphereLight(0xbcd6f5, 0x7a6a45, 0.75);
+scene.add(hemi);
+const sun = new THREE.DirectionalLight(0xfff0d0, 2.4);
+sun.position.set(30, 42, 24);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+sun.shadow.camera.left = -30; sun.shadow.camera.right = 30;
+sun.shadow.camera.top = 30; sun.shadow.camera.bottom = -30;
+scene.add(sun);
+scene.add(new THREE.AmbientLight(0xfff2e0, 0.25));
+
+// stand-in stage: big ground, the road along X at z=+R
+const R = 14;
+const stageGround = new THREE.Mesh(
+  new THREE.CircleGeometry(130, 48).rotateX(-Math.PI / 2),
+  new THREE.MeshStandardMaterial({ color: kit.land.ground[0], roughness: 1 }));
+stageGround.receiveShadow = true;
+scene.add(stageGround);
+const road = new THREE.Mesh(
+  new THREE.BoxGeometry(240, 0.1, 3.6),
+  new THREE.MeshStandardMaterial({ color: kit.land.road, roughness: 1 }));
+road.position.set(0, 0.02, R);
+road.receiveShadow = true;
+scene.add(road);
+const floraG = new THREE.Group(); scene.add(floraG);
+kit.land.flora(floraG, -110, 110, mulberry32(7), () => 0);
+const horG = new THREE.Group(); scene.add(horG);
+if (kit.land.horizon) kit.land.horizon(horG);
+
+// scene context
+const bubbles = [];
+function say(rig, text, seconds = 3) {
+  const c = document.createElement('canvas'); c.width = 256; c.height = 96;
+  const g = c.getContext('2d');
+  g.fillStyle = '#fbf4e4';
+  g.beginPath(); g.roundRect(6, 6, 244, 66, 18); g.fill();
+  g.fillStyle = '#17212b'; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.font = '700 34px "Baloo 2", sans-serif';
+  g.fillText(text, 128, 40);
+  const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace;
+  const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, depthWrite: false }));
+  sp.scale.set(2.2, 0.82, 1);
+  rig.root.add(sp);
+  sp.position.set(0, rig.headHeight + 0.55, 0);
+  bubbles.push({ sp, until: perfT + seconds });
+}
+const sndLog = [];
+function sound(name) { sndLog.push(name); }
+let root = null;
+let staged = null;
+let perfT = 0;
+let playT = 0;
+let playing = qs.get('play') !== '0';
+let started = false;
+
+const chapters = Object.keys(kit.scenes);
+for (const c of chapters) {
+  const o = document.createElement('option'); o.value = c; o.textContent = c; ui.ch.appendChild(o);
+}
+let chIdx = Math.max(0, chapters.indexOf(qs.get('ch') || 'welcome'));
+let scIdx = Number(qs.get('i') || '0') || 0;
+ui.ch.selectedIndex = chIdx;
+
+const wantBorder = qs.get('border') === '1';
+function current() {
+  if (wantBorder) return kit.border;
+  const list = kit.scenes[chapters[chIdx]];
+  scIdx = Math.max(0, Math.min(list.length - 1, scIdx));
+  return list[scIdx];
+}
+function mount() {
+  if (staged) { staged.dispose(); }
+  if (root) { scene.remove(root); }
+  for (const b of bubbles) { b.sp.parent?.remove(b.sp); b.sp.material.map.dispose(); b.sp.material.dispose(); }
+  bubbles.length = 0;
+  root = new THREE.Group();
+  root.userData.n = 'scene';
+  scene.add(root);
+  const ctx = {
+    root, heightAt: () => 0, makeCharacter,
+    phrase: { local: 'שלום', latin: 'Shalom' },
+    say, sound, rng: mulberry32(99 + chIdx * 31 + scIdx * 7), radius: R,
+  };
+  staged = current()(ctx);
+  ui.scrub.max = String(staged.duration);
+  playT = Number(qs.get('t') || '0') || 0;
+  if (qs.get('t') != null) playing = false;
+  staged.start();
+  if (qs.get('t') != null) {
+    // Scrub mode: drop the opening says so screenshots show the highlight moment.
+    for (const b2 of bubbles) { b2.sp.parent?.remove(b2.sp); b2.sp.material.map.dispose(); b2.sp.material.dispose(); }
+    bubbles.length = 0;
+  }
+  started = true;
+  updatePlayBtn();
+}
+function updatePlayBtn() { ui.play.innerHTML = playing ? '&#10074;&#10074;' : '&#9654;'; }
+ui.ch.onchange = () => { chIdx = ui.ch.selectedIndex; scIdx = 0; mount(); };
+ui.prev.onclick = () => { scIdx = Math.max(0, scIdx - 1); mount(); };
+ui.next.onclick = () => {
+  const list = kit.scenes[chapters[chIdx]];
+  scIdx = Math.min(list.length - 1, scIdx + 1); mount();
+};
+ui.play.onclick = () => { playing = !playing; updatePlayBtn(); };
+ui.replay.onclick = () => { playT = 0; staged.start(); playing = true; updatePlayBtn(); };
+ui.scrub.oninput = () => { playT = Number(ui.scrub.value); playing = false; updatePlayBtn(); };
+
+function resize() {
+  const w = innerWidth, h = innerHeight;
+  renderer.setSize(w, h, false);
+  camera.aspect = w / h; camera.updateProjectionMatrix();
+}
+addEventListener('resize', resize); resize();
+mount();
+
+const wide = { pos: new THREE.Vector3(20, 9, 26), look: new THREE.Vector3(0, 1.5, -3) };
+let last = performance.now();
+function frame(now) {
+  requestAnimationFrame(frame);
+  const dt = Math.min(0.05, (now - last) / 1000); last = now;
+  perfT += dt;
+  if (playing && started) {
+    playT += dt;
+    if (playT >= staged.duration) { playT = 0; staged.start(); }
+  }
+  staged.update(playT, playing || ui.scrub.matches(':active') ? dt : 0.0001);
+  if (!playing && document.activeElement !== ui.scrub) { /* scrub holds */ }
+  // camera: active shot or wide
+  const shot = staged.shots.find((s) => playT >= s.from && playT < s.to);
+  document.body.classList.toggle('cine', !!shot);
+  if (shot) {
+    const c = shot.cam(playT);
+    camera.position.copy(c.pos);
+    camera.lookAt(c.look);
+    if (c.fov) { camera.fov = c.fov; camera.updateProjectionMatrix(); }
+    else if (camera.fov !== 55) { camera.fov = 55; camera.updateProjectionMatrix(); }
+    ui.shot.textContent = `shot ${staged.shots.indexOf(shot) + 1}/${staged.shots.length}`;
+  } else {
+    camera.position.copy(wide.pos); camera.lookAt(wide.look);
+    if (camera.fov !== 55) { camera.fov = 55; camera.updateProjectionMatrix(); }
+    ui.shot.textContent = 'wide';
+  }
+  // expire bubbles
+  for (let i = bubbles.length - 1; i >= 0; i--) {
+    if (perfT >= bubbles[i].until) {
+      const b2 = bubbles[i];
+      b2.sp.parent?.remove(b2.sp); b2.sp.material.map.dispose(); b2.sp.material.dispose();
+      bubbles.splice(i, 1);
+    }
+  }
+  ui.scrub.value = String(playT);
+  renderer.render(scene, camera);
+  const info = renderer.info;
+  ui.stats.textContent = `t=${playT.toFixed(1)}/${staged.duration.toFixed(0)} calls=${info.render.calls} tris=${info.render.triangles} snd=[${sndLog.slice(-3).join(',')}]`;
+  window.__kit = { calls: info.render.calls, tris: info.render.triangles, t: playT, dur: staged.duration, ch: chapters[chIdx], i: scIdx, cine: document.body.className, bubbles: bubbles.length };
+window.__mesh = () => {
+  const m = { meshes: 0, sprites: 0, scene: 0, stage: 0, icons: 0, bubbles: 0 };
+  scene.traverse((o) => {
+    if (!o.visible) return;
+    let p = o;
+    while (p.parent && p.parent !== scene) p = p.parent;
+    const top = p === scene ? 'stage' : 'scene';
+    if (o.isMesh) { m.meshes++; m[top]++; }
+    if (o.isSprite) {
+      m.sprites++;
+      const isIcon = (o.scale.x || 0) < 1;
+      if (isIcon) m.icons++; else m.bubbles++;
+    }
+  });
+  return m;
+};
+}
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

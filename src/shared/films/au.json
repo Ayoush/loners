@@ -1,0 +1,185 @@
+{
+  "sydney": {
+    "phrase": { "local": "G'day", "latin": "G'day", "meaning": "hello, good to see you" },
+    "chapters": [
+      { "id": "arrive", "title": "The harbour park", "lines": [
+        { "text": "Welcome to the harbour park, where ferries draw white lines on the blue.", "cue": "fishing_boats_return" },
+        { "text": "Jacaranda blooms purple in springtime, shaking petals over the paths.", "cue": "blossom_fall" },
+        { "text": "Kookaburras laugh from the old fig trees at your very best jokes." },
+        { "text": "Beach umbrellas pop up like flowers along the sunny grass." },
+        { "text": "Pick a patch of grass with a view of the white sails." },
+        { "text": "Grey headed flying foxes stream out nightly from the botanic gardens." }
+      ] },
+      { "id": "history", "title": "The sails on the point", "lines": [
+        { "text": "The Opera House opened on the twentieth of October, nineteen seventy three.", "cue": "fireworks" },
+        { "text": "Its white sails were drawn by the young Dane Jorn Utzon." },
+        { "text": "He won the design contest at thirty eight, almost unknown." },
+        { "text": "In two thousand and seven UNESCO called it a twentieth century masterpiece." },
+        { "text": "Sailors say the shells glow at dusk, and the sailors are right.", "cue": "fishing_boats_return" },
+        { "text": "Sixteen years of building grow from one young Dane's pencil sketch." }
+      ] },
+      { "id": "invention", "title": "The Sydney trick inside WiFi", "lines": [
+        { "text": "The WiFi in your pocket was born right here in Sydney." },
+        { "text": "In nineteen ninety three John O'Sullivan and his team patented the trick." },
+        { "text": "They made wireless fast and reliable in the labs of CSIRO." },
+        { "text": "Their idea now lives inside more than fifteen billion gadgets.", "cue": "market_wakes" },
+        { "text": "Every video call you make owes them a small thank you." },
+        { "text": "Nineteen ninety three: the patent lands, and the world quietly changes." }
+      ] },
+      { "id": "life", "title": "How we see it", "lines": [
+        { "text": "Harbour people plan whole days around the water.", "cue": "picnic" },
+        { "text": "Swimming happens before work, whatever the season, and the best beach gets argued over." },
+        { "text": "The coffee order gets told like it truly matters." },
+        { "text": "Come for a week and the ferry crew will know your face.", "cue": "fishing_boats_return" },
+        { "text": "Salt air first, worries later, that is the Sydney promise." },
+        { "text": "Picnics pack the grass by noon, and the gulls audit every sandwich." }
+      ] },
+      { "id": "today", "title": "Trains under the harbour", "lines": [
+        { "text": "In August twenty twenty four new trains slid under the harbour before dawn.", "cue": "train" },
+        { "text": "Sydney opened its first driverless metro, gliding from Sydenham to Chatswood." },
+        { "text": "Six new stations glow underground like quiet cathedrals of tile and light." },
+        { "text": "A quarter of a million people a day are expected to ride." },
+        { "text": "Read the news above the waves, then pop up in the sunshine.", "cue": "sunrise_sweep" },
+        { "text": "Fifteen point five kilometres link Sydenham to Chatswood under the waves." }
+      ] },
+      { "id": "game", "title": "Brandy", "lines": [
+        { "text": "Brandy is Australia's schoolyard dodgeball, played with a stinging tennis ball." },
+        { "text": "Dodge the throws bravely, or catch one clean out of the air.", "cue": "cricket_kids" },
+        { "text": "Anyone hit joins the throwers, so the throwers keep on growing." },
+        { "text": "The last kid standing takes the brandy crown for the day.", "cue": "football_kids" },
+        { "text": "It stings a little, which is exactly why legends are made." },
+        { "text": "The ball leaves its mark, and the mark earns the name." }
+      ] },
+      { "id": "kindness", "title": "A shady spot kept for you", "lines": [
+        { "text": "Here kindness is saving a shady spot on the grass for latecomers." },
+        { "text": "New swimmers get walked to the calm end of the pool.", "cue": "greeting_bow" },
+        { "text": "Nobody watches a visitor puzzle over the ferry map for long." },
+        { "text": "Sunscreen, shade, and the secret swimming cove get shared around.", "cue": "beach_lifeguards" },
+        { "text": "Many beaches, one harbor, one human family floating together." },
+        { "text": "The ferry map gets read aloud here, with a finger tracing the way." }
+      ] }
+    ]
+  },
+  "uluru": {
+    "phrase": { "local": "Palya", "latin": "Palya", "meaning": "welcome, come in peace" },
+    "chapters": [
+      { "id": "arrive", "title": "The red centre", "lines": [
+        { "text": "Welcome to the red centre, where the sand glows rust and silver spinifex.", "cue": "kangaroos" },
+        { "text": "Kangaroos rest in the thin shade of the desert oaks." },
+        { "text": "Emus stride past like old men in a very great hurry.", "cue": "emus" },
+        { "text": "Visitors view the great rock from far away, and that is close enough." },
+        { "text": "At night the Milky Way burns so bright it casts a shadow.", "cue": "starry_sky" },
+        { "text": "Red sand, rust and silver: the centre announces itself from far away." }
+      ] },
+      { "id": "history", "title": "Handed back", "lines": [
+        { "text": "For thousands of years Anangu have cared for this desert country." },
+        { "text": "They read its water, its plants, and its stories like a book." },
+        { "text": "On the twenty sixth of October, nineteen eighty five, the deeds came home." },
+        { "text": "The land was handed back to its first caretakers in joy.", "cue": "fireworks" },
+        { "text": "Now Anangu and rangers manage the park side by side as partners." },
+        { "text": "Ninety nine year lease, and the keys stay in Anangu hands." }
+      ] },
+      { "id": "invention", "title": "Painting the desert", "lines": [
+        { "text": "In nineteen seventy one the men of Papunya began a new art." },
+        { "text": "They painted their desert sand stories onto boards and canvas.", "cue": "market_wakes" },
+        { "text": "Dots and lines, circles and tracks, all learned from their schoolteacher friend." },
+        { "text": "It began at a desert school two hundred and fifty kilometres west of Alice Springs." },
+        { "text": "Now the whole world knows the desert by its dots." },
+        { "text": "A schoolteacher named Bardon brings the boards, and the desert does the rest." }
+      ] },
+      { "id": "life", "title": "How we see it", "lines": [
+        { "text": "Anangu call this country home, held by it as they hold it." },
+        { "text": "Tracks in the sand read like morning news.", "cue": "kangaroos" },
+        { "text": "Children learn which plants feed and which ones heal." },
+        { "text": "Every visitor who walks gently gets welcomed warmly here." },
+        { "text": "Look closely, listen deeply, and leave nothing behind but footprints." },
+        { "text": "Dawn paints the rock a deeper red, and the day begins in silence.", "cue": "sunrise_sweep" }
+      ] },
+      { "id": "today", "title": "Forty years of handback", "lines": [
+        { "text": "In October twenty twenty five Anangu celebrated forty years since handback.", "cue": "folk_dance" },
+        { "text": "The theme was fire of the past lighting the hearts of the future." },
+        { "text": "There was dance and art and music at the sunrise viewing place.", "cue": "sunrise_sweep" },
+        { "text": "The Governor General came herself to say thank you for sharing." },
+        { "text": "Forty years of caring for country, hand in hand together.", "cue": "fireworks" },
+        { "text": "Arts markets sell dot paintings while the inma songs rise." }
+      ] },
+      { "id": "game", "title": "Gorri", "lines": [
+        { "text": "Gorri is a bowling game from central Australia, old and loved." },
+        { "text": "One player rolls a disc while the rest take careful aim.", "cue": "picnic" },
+        { "text": "Throw to strike it as it moves, and hear the crowd roar." },
+        { "text": "Hitting the rolling target makes the whole camp cheer your name." },
+        { "text": "It comes from the Yulunga collection of traditional games." },
+        { "text": "Yulunga means playing, and the whole camp comes to play." }
+      ] },
+      { "id": "kindness", "title": "Walking very gently", "lines": [
+        { "text": "Here kindness is a welcome for everyone who walks very gently." },
+        { "text": "Elders share which plants feed and which ones heal, so all may thrive.", "cue": "greeting_bow" },
+        { "text": "Stories are told slowly, so even the youngest visitor can follow." },
+        { "text": "Country looks after visitors, and visitors look after country." },
+        { "text": "Red sand or green field, one human family on one earth." },
+        { "text": "Sit a while, hear a story, and walk a little gentler after." }
+      ] }
+    ]
+  },
+  "whitsundays": {
+    "phrase": { "local": "No worries", "latin": "No worries", "meaning": "all is well, take it slow" },
+    "chapters": [
+      { "id": "arrive", "title": "The reef beach", "lines": [
+        { "text": "Welcome to the reef beach, where the sand squeaks white under your feet." },
+        { "text": "It is almost pure silica, cool even at the hottest noon." },
+        { "text": "Sea turtles cruise the shallows past the red and yellow flags.", "cue": "sea_turtle" },
+        { "text": "The water glows turquoise over coral, clearer than glass.", "cue": "waves_crash" },
+        { "text": "Leave every shell where it lies, since this beach is World Heritage." },
+        { "text": "Seven kilometres of silica sand, ninety eight percent pure." }
+      ] },
+      { "id": "history", "title": "The canoe people", "lines": [
+        { "text": "The Ngaro people lived among these islands for more than nine thousand years." },
+        { "text": "They were true seafarers of the reef, brave beyond the horizon.", "cue": "fishing_boats_return" },
+        { "text": "They crossed open water in canoes carefully sewn from bark." },
+        { "text": "They fished the outer Barrier reefs their grandmothers had shown them.", "cue": "fishing_boats_return" },
+        { "text": "Their rock art and stone fish traps still line these quiet shores." },
+        { "text": "Shell middens line the camps where the canoes came home." }
+      ] },
+      { "id": "invention", "title": "The Queensland vaccine", "lines": [
+        { "text": "In Brisbane two scientists invented a vaccine that protects girls everywhere." },
+        { "text": "Professor Ian Frazer and Doctor Jian Zhou made their discovery in nineteen ninety one." },
+        { "text": "It stops the virus behind most cancers of the cervix." },
+        { "text": "Their vaccine is now used in more than a hundred and twenty countries." },
+        { "text": "Frazer was named Australian of the Year in two thousand and six.", "cue": "fireworks" },
+        { "text": "Two scientists, one lab bench, and a shield for girls everywhere." }
+      ] },
+      { "id": "life", "title": "How we see it", "lines": [
+        { "text": "The reef serves as backyard and promise both." },
+        { "text": "Shirts go on before the fierce sun can bite." },
+        { "text": "Summer stingers get waved off, and swimming stays between the flags.", "cue": "beach_lifeguards" },
+        { "text": "Snorkelling trips leave before breakfast, turtles guaranteed on every tour.", "cue": "surf_lesson" },
+        { "text": "Look after the coral, and the coral will look after you." },
+        { "text": "Stingers season means suits and flags, and nobody complains." }
+      ] },
+      { "id": "today", "title": "The reef can heal", "lines": [
+        { "text": "In August twenty twenty four marine scientists brought wonderful news.", "cue": "fish_jump" },
+        { "text": "The reef held the highest coral cover since records began in nineteen eighty five." },
+        { "text": "The northern and central reefs had bounced back to record highs." },
+        { "text": "Divers surveyed ninety four reefs across the north, centre, and south." },
+        { "text": "It still needs care, but it showed the world it can heal." },
+        { "text": "Thirty nine point five percent up north, the highest ever counted." }
+      ] },
+      { "id": "game", "title": "Beach Flags", "lines": [
+        { "text": "Beach Flags is the sprint of the surf lifesavers, fast and sandy.", "cue": "beach_lifeguards" },
+        { "text": "Even nippers as young as eight race it on carnival days." },
+        { "text": "Lie face down in the sand and leap up at the whistle." },
+        { "text": "Grab a flag, but there is always one flag fewer than racers." },
+        { "text": "Miss out and you cheer from the towel line, loudly." },
+        { "text": "Fewer flags than racers in every single heat." }
+      ] },
+      { "id": "kindness", "title": "Looking after the coral", "lines": [
+        { "text": "Here kindness is looking after the coral like a neighbor." },
+        { "text": "Volunteers count turtles, lift rubbish, and teach visitors the gentle way.", "cue": "greeting_bow" },
+        { "text": "Nobody takes a shell, and everybody leaves the beach cleaner." },
+        { "text": "Wonder gets returned daily with buckets and gloves.", "cue": "beach_lifeguards" },
+        { "text": "Coral or pine, reef or fell, one human family." },
+        { "text": "Rubbish out, turtles in: the daily arithmetic of care." }
+      ] }
+    ]
+  }
+}

@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CN kit stage</title>
+<style>
+  html,body{margin:0;background:#0b0e14;color:#fbf4e4;font-family:sans-serif}
+  #app{width:1280px;height:720px;position:relative}
+  #hud{position:absolute;left:8px;top:8px;background:rgba(10,14,20,.72);padding:8px 10px;border-radius:8px;font-size:12px;line-height:1.7}
+  #hud input[type=range]{width:420px}
+  #hud button{margin-right:6px}
+  #bars{position:absolute;left:0;right:0;height:0;pointer-events:none}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="hud">
+  <div><span id="title">loading…</span> <span id="perf"></span></div>
+  <div id="shots"></div>
+  <div><input id="scrub" type="range" min="0" max="1000" value="0"> <span id="tt">0.0s</span></div>
+</div>
+<script type="module">
+import * as THREE from 'three';
+import { makeCharacter } from '/src/place/characters.ts';
+import { kit } from '/src/journey/kits/cn.ts';
+
+const q = new URLSearchParams(location.search);
+const app = document.getElementById('app');
+
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+const shadowsOn = q.get('shadows') !== '0';
+renderer.shadowMap.enabled = shadowsOn;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
+renderer.setSize(1280, 720);
+app.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(kit.land.sky.horizon);
+scene.fog = new THREE.Fog(new THREE.Color(kit.land.sky.horizon), 60, 260);
+const camera = new THREE.PerspectiveCamera(55, 1280 / 720, 0.1, 900);
+
+const sun = new THREE.DirectionalLight('#ffedc8', 2.2);
+sun.position.set(-30, 42, 25);
+sun.castShadow = shadowsOn;
+sun.shadow.mapSize.set(2048, 2048);
+sun.shadow.camera.left = -30; sun.shadow.camera.right = 30;
+sun.shadow.camera.top = 30; sun.shadow.camera.bottom = -30;
+sun.shadow.camera.far = 140;
+scene.add(sun);
+scene.add(new THREE.HemisphereLight('#bcd8ff', '#4a6a44', 0.7));
+
+const R = 14;
+// stand-in road along X at z=+R: dark clay ribbon + green ground
+{
+  const g = new THREE.CircleGeometry(60, 48);
+  g.rotateX(-Math.PI / 2);
+  const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: '#5d9a48', roughness: 1 }));
+  m.receiveShadow = true;
+  scene.add(m);
+  const road = new THREE.Mesh(
+    new THREE.PlaneGeometry(220, 5).rotateX(-Math.PI / 2),
+    new THREE.MeshStandardMaterial({ color: kit.land.road, roughness: 1 }));
+  road.position.set(0, 0.02, R);
+  road.receiveShadow = true;
+  scene.add(road);
+}
+
+const rng = (() => { let a = 1234567; return () => {
+  a |= 0; a = (a + 0x6d2b79f5) | 0;
+  let t = Math.imul(a ^ (a >>> 15), 1 | a);
+  t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+  return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; })();
+const heightAt = () => 0;
+
+function bubble(text) {
+  const c = document.createElement('canvas');
+  c.width = 512; c.height = 128;
+  const g = c.getContext('2d');
+  g.fillStyle = '#fbf4e4';
+  g.beginPath(); g.roundRect(6, 6, 500, 100, 22); g.fill();
+  g.strokeStyle = '#17212b'; g.lineWidth = 5; g.stroke();
+  g.fillStyle = '#17212b'; g.font = '600 44px sans-serif';
+  g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.fillText(text.slice(0, 18), 256, 58);
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, depthTest: false }));
+  sp.scale.set(2.6, 0.65, 1);
+  scene.add(sp);
+  return sp;
+}
+
+if (q.get('flora') === '1') {
+  document.getElementById('title').textContent = 'flora stretch';
+  kit.land.flora(scene, -100, 100, rng, heightAt);
+  kit.land.horizon?.(scene);
+  camera.position.set(-40, 26, 70);
+  camera.lookAt(0, 2, 0);
+  renderer.render(scene, camera);
+  window.I = { calls: renderer.info.render.calls, tris: renderer.info.render.triangles };
+  document.getElementById('perf').textContent =
+    `calls=${renderer.info.render.calls} tris=${renderer.info.render.triangles}`;
+} else if (q.get('probe') !== null) {
+  const n = Number(q.get('probe') ?? '6');
+  document.getElementById('title').textContent = `probe rigs=${n}`;
+  const looks = [
+    { base: 'fisher', coat: '#c9442f', hat: 'none', skin: '#f3e6cf' },
+    { base: 'kid', coat: '#2f6fb2', hat: 'none', skin: '#e8b4a0' },
+    { base: 'grandma', coat: '#3d7a57', hat: 'none', skin: '#f3e6cf' },
+    { base: 'sailor', coat: '#7a4fb5', hat: 'none', skin: '#c98d5e' },
+  ];
+  for (let i = 0; i < n; i++) {
+    const rig = makeCharacter(looks[i % looks.length]);
+    rig.root.position.set((i - n / 2) * 2.2, 0, 0);
+    scene.add(rig.root);
+    rig.update(0, 0.016, 0);
+  }
+  camera.position.set(0, 2, 10);
+  camera.lookAt(0, 1, 0);
+  renderer.render(scene, camera);
+  window.I = { calls: renderer.info.render.calls, tris: renderer.info.render.triangles };
+  document.getElementById('perf').textContent =
+    `calls=${renderer.info.render.calls} tris=${renderer.info.render.triangles}`;
+} else {
+  const ch = q.get('ch') ?? 'welcome';
+  const idx = Number(q.get('i') ?? '0');
+  const builders = q.get('border') === '1' ? [kit.border] : kit.scenes[ch];
+  const label = q.get('border') === '1' ? 'border' : `${ch}[${idx}]`;
+  if (!builders || !builders[idx]) {
+    document.getElementById('title').textContent = `missing scene ${label}`;
+  } else {
+    const root = new THREE.Group();
+    scene.add(root);
+    const ctx = {
+      root, heightAt,
+      makeCharacter: (look) => makeCharacter(look),
+      phrase: { local: '你好', latin: 'Ni hao' },
+      say: (rig, text, seconds) => {
+        const sp = bubble(text);
+        const p = new THREE.Vector3();
+        rig.root.getWorldPosition(p);
+        sp.position.set(p.x, 2.4, p.z);
+        setTimeout(() => { scene.remove(sp); sp.material.map.dispose(); sp.material.dispose(); }, (seconds ?? 4) * 1000);
+      },
+      sound: () => {},
+      rng, radius: R,
+    };
+    const sc = builders[idx](ctx);
+    document.getElementById('title').textContent = `${label} dur=${sc.duration}s`;
+    const btns = document.getElementById('shots');
+    let t = Number(q.get('t') ?? '0');
+    sc.shots.forEach((s, i) => {
+      const b = document.createElement('button');
+      b.textContent = `shot${i} ${s.from}-${s.to}`;
+      b.onclick = () => { t = s.from + 0.01; };
+      btns.appendChild(b);
+    });
+    const scrub = document.getElementById('scrub');
+    const tt = document.getElementById('tt');
+    let shot = -1;
+    sc.start();
+    const clock = new THREE.Clock();
+    let first = true;
+    function frame() {
+      requestAnimationFrame(frame);
+      const dt = Math.min(clock.getDelta(), 0.05);
+      if (document.activeElement !== scrub) {
+        t += dt;
+        if (t > sc.duration) t = 0;
+      } else {
+        t = (Number(scrub.value) / 1000) * sc.duration;
+      }
+      sc.update(t, dt);
+      // pick current shot
+      let cur = sc.shots.findIndex((s) => t >= s.from && t <= s.to);
+      if (cur < 0) cur = t < sc.shots[0].from ? 0 : sc.shots.length - 1;
+      if (cur !== shot || first) { shot = cur; }
+      const f = sc.shots[shot].cam(Math.min(Math.max(t, sc.shots[shot].from), sc.shots[shot].to));
+      camera.position.copy(f.pos);
+      camera.lookAt(f.look);
+      if (f.fov) { camera.fov = f.fov; camera.updateProjectionMatrix(); }
+      renderer.render(scene, camera);
+      if (first) {
+        first = false;
+        let meshes = 0, casters = 0, sprites = 0;
+        scene.traverse((o) => {
+          if (o.visible) {
+            if (o.isMesh) { meshes++; if (o.castShadow) casters++; }
+            if (o.isSprite) sprites++;
+          }
+        });
+        window.I = { calls: renderer.info.render.calls, tris: renderer.info.render.triangles, meshes, casters, sprites };
+        document.getElementById('perf').textContent =
+          `calls=${renderer.info.render.calls} tris=${renderer.info.render.triangles}`;
+      }
+      scrub.value = String(Math.round((t / sc.duration) * 1000));
+      tt.textContent = `${t.toFixed(1)}s`;
+    }
+    frame();
+  }
+}
+</script>
+</body>
+</html>

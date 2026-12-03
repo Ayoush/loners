@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>EG kit stage</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #111; font: 13px system-ui; }
+  #app { position: fixed; inset: 0; }
+  #bar { position: fixed; top: 8px; left: 8px; right: 8px; display: flex; gap: 8px; align-items: center;
+    background: rgba(20,16,10,.78); color: #fbf4e4; padding: 8px 10px; border-radius: 10px; flex-wrap: wrap; }
+  #bar select, #bar button { font: inherit; padding: 4px 8px; border-radius: 6px; border: 1px solid #888; }
+  #t { flex: 1; min-width: 120px; }
+  #hud { font-variant-numeric: tabular-nums; }
+  #hud.bad { color: #ff9a8a; } #hud.ok { color: #9ae6a0; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="bar">
+  <select id="ch"></select>
+  <select id="idx"></select>
+  <button id="play">⏸</button>
+  <input id="t" type="range" min="0" max="24" step="0.1" value="0">
+  <span id="clock">0.0s</span>
+  <span id="hud">…</span>
+</div>
+<script type="module">
+import * as THREE from 'three';
+import { kit } from '/src/journey/kits/eg.ts';
+import { makeCharacter } from '/src/place/characters.ts';
+import { mulberry32 } from '/src/noise.ts';
+
+const q = new URLSearchParams(location.search);
+const app = document.getElementById('app');
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+app.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(kit.land.sky.horizon);
+scene.fog = new THREE.Fog(new THREE.Color(kit.land.sky.horizon), 60, 220);
+const hemi = new THREE.HemisphereLight('#bcd6f5', '#8a6a3a', 0.9);
+scene.add(hemi);
+const sun = new THREE.DirectionalLight('#fff2dc', 2.2);
+sun.position.set(30, 40, 20);
+sun.castShadow = true;
+sun.shadow.camera.left = -30; sun.shadow.camera.right = 30;
+sun.shadow.camera.top = 30; sun.shadow.camera.bottom = -30;
+sun.shadow.mapSize.set(2048, 2048);
+scene.add(sun);
+const camera = new THREE.PerspectiveCamera(55, innerWidth / innerHeight, 0.1, 600);
+
+// Ground: sand base + green Nile-side strip + stand-in road along X at z=+15.
+const R = 15;
+const heightAt = (x, z) => Math.sin(x * 0.15) * 0.25 + Math.cos(z * 0.2) * 0.2;
+{
+  const g = new THREE.CircleGeometry(120, 40);
+  g.rotateX(-Math.PI / 2);
+  const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: kit.land.ground[1], roughness: 1 }));
+  m.receiveShadow = true;
+  scene.add(m);
+  const strip = new THREE.PlaneGeometry(240, 16);
+  strip.rotateX(-Math.PI / 2);
+  const sm = new THREE.Mesh(strip, new THREE.MeshStandardMaterial({ color: kit.land.ground[0], roughness: 1 }));
+  sm.position.set(0, 0.03, 2);
+  sm.receiveShadow = true;
+  scene.add(sm);
+  const road = new THREE.PlaneGeometry(240, 3.4);
+  road.rotateX(-Math.PI / 2);
+  const rm = new THREE.Mesh(road, new THREE.MeshStandardMaterial({ color: kit.land.road, roughness: 1 }));
+  rm.position.set(0, 0.06, R);
+  rm.receiveShadow = true;
+  scene.add(rm);
+}
+if (kit.land.horizon) kit.land.horizon(scene);
+
+// Mock SceneCtx.
+function makeCtx(root, seed) {
+  const rng = mulberry32(seed);
+  const bubbles = [];
+  return {
+    root, heightAt, rng, radius: R,
+    phrase: { local: 'أهلاً', latin: 'Ahlan' },
+    makeCharacter: (look) => makeCharacter(look),
+    say(rig, text, seconds = 4) {
+      const c = document.createElement('canvas');
+      c.width = 256; c.height = 96;
+      const g2 = c.getContext('2d');
+      g2.fillStyle = '#fbf4e4';
+      g2.beginPath();
+      g2.roundRect(4, 4, 248, 72, 18);
+      g2.fill();
+      g2.fillStyle = '#17212b';
+      g2.font = '600 34px system-ui';
+      g2.textAlign = 'center';
+      g2.fillText(text, 128, 54);
+      const tex = new THREE.CanvasTexture(c);
+      const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, depthTest: false }));
+      sp.scale.set(2.4, 0.9, 1);
+      sp.position.y = rig.headHeight + 0.7;
+      rig.root.add(sp);
+      bubbles.push({ sp, until: performance.now() / 1000 + seconds, rig });
+    },
+    sound() {},
+    _bubbles: bubbles,
+  };
+}
+
+const chSel = document.getElementById('ch');
+const idxSel = document.getElementById('idx');
+const tSlider = document.getElementById('t');
+const clock = document.getElementById('clock');
+const hud = document.getElementById('hud');
+const playBtn = document.getElementById('play');
+
+const chapters = [...Object.keys(kit.scenes), 'border', 'flora'];
+for (const c of chapters) {
+  const o = document.createElement('option');
+  o.value = c; o.textContent = c;
+  chSel.appendChild(o);
+}
+let staged = null; // { api, dur, root, ctx, bubbles }
+let playing = q.get('still') !== '1';
+playBtn.textContent = playing ? '⏸' : '▶';
+
+function build() {
+  if (staged) {
+    staged.api.dispose();
+    scene.remove(staged.root);
+    for (const b of staged.ctx._bubbles) { b.rig.root.remove(b.sp); b.sp.material.map.dispose(); b.sp.material.dispose(); }
+  }
+  const ch = chSel.value, i = +idxSel.value;
+  if (ch === 'flora') {
+    const root = new THREE.Group();
+    scene.add(root);
+    kit.land.flora(root, -100, 100, mulberry32(7), heightAt);
+    const dur = 10;
+    const api = {
+      duration: dur,
+      shots: [{ from: 0, to: 10, cam: (t) => {
+        const k = t / dur;
+        return {
+          pos: new THREE.Vector3(-90 + k * 60, 14, 34),
+          look: new THREE.Vector3(-40 + k * 50, 1, 0),
+        };
+      } }],
+      start() {},
+      update() {},
+      dispose() { scene.remove(root); },
+    };
+    staged = { api, dur, root, ctx: { _bubbles: [] } };
+    tSlider.max = String(dur);
+    tSlider.value = q.get('t') ?? '5';
+    clock.textContent = (+tSlider.value).toFixed(1) + 's';
+    return;
+  }
+  const root = new THREE.Group();
+  scene.add(root);
+  const ctx = makeCtx(root, 1234 + i * 77);
+  const builder = ch === 'border' ? kit.border : kit.scenes[ch][i];
+  const api = builder(ctx);
+  api.start();
+  staged = { api, dur: api.duration, root, ctx };
+  tSlider.max = String(api.duration);
+  const t0 = parseFloat(q.get('t') ?? '0');
+  tSlider.value = String(Math.min(t0, api.duration));
+  clock.textContent = (+tSlider.value).toFixed(1) + 's';
+}
+function refillIdx() {
+  idxSel.innerHTML = '';
+  const n = chSel.value === 'border' || chSel.value === 'flora' ? 1 : kit.scenes[chSel.value].length;
+  for (let i = 0; i < n; i++) {
+    const o = document.createElement('option');
+    o.value = String(i); o.textContent = 'scene ' + (i + 1);
+    idxSel.appendChild(o);
+  }
+  idxSel.value = q.get('i') ?? '0';
+}
+chSel.value = chapters.includes(q.get('ch')) ? q.get('ch') : chapters[0];
+refillIdx();
+chSel.onchange = () => { refillIdx(); build(); };
+idxSel.onchange = build;
+playBtn.onclick = () => { playing = !playing; playBtn.textContent = playing ? '⏸' : '▶'; };
+tSlider.oninput = () => { clock.textContent = (+tSlider.value).toFixed(1) + 's'; };
+
+build();
+
+const clockT = new THREE.Clock();
+function frame() {
+  requestAnimationFrame(frame);
+  if (!staged) return;
+  const dt = Math.min(clockT.getDelta(), 0.05);
+  let t = +tSlider.value;
+  if (playing) {
+    t = (t + dt) % staged.dur;
+    tSlider.value = String(t);
+    clock.textContent = t.toFixed(1) + 's';
+  }
+  staged.api.update(t, dt);
+  // Expire speech bubbles.
+  const now = performance.now() / 1000;
+  const bb = staged.ctx._bubbles;
+  for (let i = bb.length - 1; i >= 0; i--) {
+    if (bb[i].until < now) {
+      const b = bb.splice(i, 1)[0];
+      b.rig.root.remove(b.sp);
+      b.sp.material.map.dispose();
+      b.sp.material.dispose();
+    }
+  }
+  const sh = staged.api.shots.find((s) => t >= s.from && t < s.to) ?? staged.api.shots[staged.api.shots.length - 1];
+  const c = sh.cam(t);
+  camera.position.copy(c.pos);
+  camera.lookAt(c.look);
+  if (c.fov !== undefined) { camera.fov = c.fov; camera.updateProjectionMatrix(); }
+  else if (camera.fov !== 55) { camera.fov = 55; camera.updateProjectionMatrix(); }
+  renderer.render(scene, camera);
+  const info = renderer.info.render;
+  const ok = info.calls <= 40 && info.triangles <= 90000;
+  hud.textContent = `${info.calls} calls · ${(info.triangles / 1000).toFixed(0)}k tris ${ok ? '✓' : '✗'}`;
+  hud.className = ok ? 'ok' : 'bad';
+  window.__calls = info.calls;
+  window.__tris = info.triangles;
+}
+frame();
+</script>
+</body>
+</html>

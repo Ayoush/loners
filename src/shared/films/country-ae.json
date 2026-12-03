@@ -1,0 +1,727 @@
+{
+  "chapters": [
+    {
+      "id": "welcome",
+      "lines": [
+        {
+          "cue": "sunrise_sweep",
+          "text": "Welcome to the Emirates, seven emirates under one flag, where desert, mountain, and sea share a single sunrise.",
+          "t": {
+            "ar": "أهلاً بك في الإمارات، سبع إمارات تحت علم واحد، حيث تتشارك الصحراء والجبل والبحر شروقاً واحداً."
+          }
+        },
+        {
+          "text": "They united in nineteen seventy one, and every December fireworks and parades remember the handshake.",
+          "t": {
+            "ar": "اتحدت في ألف وتسعمائة وواحد وسبعين، وفي كل ديسمبر تتذكر الألعاب النارية والمسيرات تلك المصافحة."
+          }
+        },
+        {
+          "text": "Ten million people live here from two hundred nations, and nine in ten arrived from abroad.",
+          "t": {
+            "ar": "يعيش هنا عشرة ملايين إنسان من مائتي دولة، وتسعة من كل عشرة قدموا من الخارج."
+          }
+        },
+        {
+          "text": "One street may hold Arabic, English, Hindi, Tagalog, and Farsi before you finish your lunch.",
+          "t": {
+            "ar": "قد يجمع شارع واحد العربية والإنجليزية والهندية والتاغالوغية والفارسية قبل أن تُنهي غداءك."
+          }
+        },
+        {
+          "cue": "desert_wind",
+          "text": "Orange dunes roll in the great Empty Quarter while mangroves hide small crabs a short drive away.",
+          "t": {
+            "ar": "تتدحرج الكثبان البرتقالية في الربع الخالي العظيم بينما تختبئ السرطانات الصغيرة في القرم على مقربة."
+          }
+        },
+        {
+          "cue": "oryx",
+          "text": "Oryx roam the reserves and falcons circle the cliffs, wild and proud as ever.",
+          "t": {
+            "ar": "تجوب المها المحميات وتحوم الصقور حول المنحدرات، برية وفخورة كما كانت دائماً."
+          }
+        },
+        {
+          "cue": "dhow_sail",
+          "text": "Wooden abras still cross the old creek for a coin, past dhows, souks, and wind towers.",
+          "t": {
+            "ar": "لا تزال العبرات الخشبية تعبر الخور القديم بدرهم، أمام السفن والأسواق وأبراج الرياح."
+          }
+        },
+        {
+          "text": "Stand on the wharf at dusk and breathe spice, salt, and diesel, the perfume of old Dubai.",
+          "t": {
+            "ar": "قف على الرصيف عند الغروب وتنفس البهارات والملح والديزل، عطر دبي القديمة."
+          }
+        },
+        {
+          "text": "Winter brings perfect weather, and the whole country eats outdoors for months on end.",
+          "t": {
+            "ar": "يجلب الشتاء طقساً مثالياً، وتأكل البلاد كلها في الهواء الطلق شهوراً متتالية."
+          }
+        }
+      ],
+      "title": "Seven emirates, one welcome",
+      "title_t": {
+        "ar": "سبع إمارات وترحيب واحد"
+      }
+    },
+    {
+      "id": "languages",
+      "lines": [
+        {
+          "text": "Arabic is the voice of the land, and the Emirati dialect carries desert poetry in its rhythms.",
+          "t": {
+            "ar": "العربية هي صوت الأرض، واللهجة الإماراتية تحمل شعر الصحراء العريق في إيقاعاتها."
+          }
+        },
+        {
+          "text": "Nabati poets praise rain, camels, and generous hosts, and greetings ask after your whole family.",
+          "t": {
+            "ar": "يمدح شعراء النبط المطر والجمال والكرماء، والتحيات تسأل عن عائلتك كلها."
+          }
+        },
+        {
+          "text": "English flows through business, schools, and souks, so visitors are rarely lost for words.",
+          "t": {
+            "ar": "تجري الإنجليزية في الأعمال والمدارس والأسواق، فقلما يحتار الزوار في الكلام."
+          }
+        },
+        {
+          "text": "Children switch between Arabic and English without noticing, the way grandparents switched between harbours.",
+          "t": {
+            "ar": "يتنقل الأطفال بين العربية والإنجليزية دون انتباه، كما تنقل الأجداد بين الموانئ."
+          }
+        },
+        {
+          "cue": "market_wakes",
+          "text": "Hindi, Urdu, Tagalog, and Farsi fill the markets, and radio sings in a dozen tongues.",
+          "t": {
+            "ar": "تملأ الهندية والأردية والتاغالوغية والفارسية الأسواق، والإذاعة تغني بعشرات الألسنة."
+          }
+        },
+        {
+          "text": "The fish seller may greet you in four languages before you even choose your hammour.",
+          "t": {
+            "ar": "قد يحييك بائع السمك بأربع لغات قبل أن تختار سمكة الهامور."
+          }
+        },
+        {
+          "cue": "greeting_bow",
+          "text": "Marhaba opens every door and ahlan wa sahlan opens every heart in the Emirates.",
+          "t": {
+            "ar": "مرحباً تفتح كل باب، وأهلاً وسهلاً تفتح كل قلب في الإمارات."
+          }
+        },
+        {
+          "text": "Answer with peace upon you too, and mean it deeply, because here people always mean it.",
+          "t": {
+            "ar": "أجب وعليكم السلام أيضاً، وقصدْها بصدق، فالناس هنا يقصدونها دائماً."
+          }
+        },
+        {
+          "text": "Greetings stretch long and warm, asking after family, health, and the whole journey.",
+          "t": {
+            "ar": "تمتد التحيات طويلة ودافئة، تسأل عن العائلة والصحة والرحلة كلها."
+          }
+        }
+      ],
+      "title": "Poetry in every greeting",
+      "title_t": {
+        "ar": "شعر في كل تحية"
+      }
+    },
+    {
+      "id": "diversity",
+      "lines": [
+        {
+          "text": "Each emirate keeps its own flavour, and an hour's drive changes the skyline, the accent, and lunch.",
+          "t": {
+            "ar": "لكل إمارة نكهتها الخاصة، وساعة واحدة بالسيارة تغير الأفق واللهجة ووجبة الغداء."
+          }
+        },
+        {
+          "text": "Liwa farms dates beneath the dunes while coastal sailors once read the monsoon winds.",
+          "t": {
+            "ar": "تزرع ليوا التمر تحت الكثبان بينما كان بحارة الساحل يقرأون رياح الموسم يوماً."
+          }
+        },
+        {
+          "text": "Desert patience and sailor daring raised the same children, and the towers grew from both wisdoms.",
+          "t": {
+            "ar": "صبر الصحراء وجرأة البحارة ربّيا نفس الأطفال، ومن الحكمين نمت الأبراج."
+          }
+        },
+        {
+          "text": "Churches, temples, and mosques stand side by side, and good neighbours visit each other.",
+          "t": {
+            "ar": "تقف الكنائس والمعابد والمساجد جنباً إلى جنب، والجيران الطيبون يزورون بعضهم."
+          }
+        },
+        {
+          "text": "The region's first stone Hindu temple opened in Abu Dhabi in twenty twenty four, carved by hand.",
+          "t": {
+            "ar": "افتُتح أول معبد هندوسي حجري في المنطقة بأبوظبي في ألفين وأربعة وعشرين، منحوتاً باليد."
+          }
+        },
+        {
+          "cue": "folk_dance",
+          "text": "Global Village gathers ninety cultures each winter, and families travel the world on foot all evening.",
+          "t": {
+            "ar": "تجمع القرية العالمية تسعين ثقافة كل شتاء، وتسافر العائلات حول العالم سيراً طوال المساء."
+          }
+        },
+        {
+          "cue": "fireworks",
+          "text": "Everyone performs, everyone tastes, and everyone leaves as friends before the fireworks end.",
+          "t": {
+            "ar": "الجميع يؤدي والجميع يتذوق، والجميع يغادر أصدقاء قبل نهاية الألعاب النارية."
+          }
+        },
+        {
+          "text": "You are from somewhere and you belong here, both at once, like everybody else.",
+          "t": {
+            "ar": "أنت من مكان ما وتنتمي إلى هنا، الاثنان معاً، مثل الجميع."
+          }
+        },
+        {
+          "cue": "picnic",
+          "text": "Different roots, one flag, and every long table keeps a chair with your name on it.",
+          "t": {
+            "ar": "جذور مختلفة وعلم واحد، وكل مائدة طويلة تحتفظ بكرسي يحمل اسمك."
+          }
+        }
+      ],
+      "title": "Seven flavours, one family",
+      "title_t": {
+        "ar": "سبع نكهات وعائلة واحدة"
+      }
+    },
+    {
+      "id": "traditions",
+      "lines": [
+        {
+          "cue": "falconry",
+          "text": "Falcons have flown with Bedouin for thousands of years, and they travel on passports today.",
+          "t": {
+            "ar": "تحلق الصقور مع البدو منذ آلاف السنين، وتسافر اليوم بجوازات سفر।"
+          }
+        },
+        {
+          "text": "The great falcon hospital heals thousands of birds a year, the largest of its kind on earth.",
+          "t": {
+            "ar": "يشفي مستشفى الصقور الكبير آلاف الطيور سنوياً، وهو الأكبر من نوعه على الأرض."
+          }
+        },
+        {
+          "cue": "camel_ride",
+          "text": "Camel races are steered by small robots now, keeping the ancient sport alive in modern hands.",
+          "t": {
+            "ar": "تُدار سباقات الهجن بروبوتات صغيرة اليوم، فيبقي الرياضة العريقة حية بأيدٍ حديثة."
+          }
+        },
+        {
+          "text": "Pearl divers once held their breath for minutes, gathering oysters that built a city's fortune.",
+          "t": {
+            "ar": "كان غواصو اللؤلؤ يحبسون أنفاسهم دقائق، يجمعون المحار الذي بنى ثروة مدينة."
+          }
+        },
+        {
+          "cue": "drum_circle",
+          "text": "Al Ayala dancers sway in facing lines, chanting while drums beat time at weddings.",
+          "t": {
+            "ar": "يتمايل راقصو العيالة في صفوف متقابلة، يهتفون بينما تدق الطبول في الأعراس."
+          }
+        },
+        {
+          "text": "UNESCO honoured the swaying lines in twenty fourteen, and the drums will teach your feet.",
+          "t": {
+            "ar": "كرّمت اليونسكو الصفوف المتمايلة في ألفين وأربعة عشر، وستعلم الطبول قدميك."
+          }
+        },
+        {
+          "text": "Women weave Sadu geometry on ground looms, red and black stripes remembering desert journeys.",
+          "t": {
+            "ar": "تنسج النساء هندسة السدو على الأنوال الأرضية، خطوط حمراء وسوداء تتذكر رحلات الصحراء."
+          }
+        },
+        {
+          "text": "Mothers teach daughters finger by finger, and UNESCO listed the craft in twenty twenty five.",
+          "t": {
+            "ar": "تعلم الأمهات البنات إصبعاً بإصبع، وأدرجت اليونسكو الحرفة في ألفين وخمسة وعشرين."
+          }
+        },
+        {
+          "text": "Old ways are not museum pieces here, they race, dance, and weave beside you.",
+          "t": {
+            "ar": "العادات القديمة ليست قطع متاحف هنا، بل تتسابق وترقص وتنسج بجانبك."
+          }
+        }
+      ],
+      "title": "Falcons, drums, and looms",
+      "title_t": {
+        "ar": "صقور وطبول وأنوال"
+      }
+    },
+    {
+      "id": "food",
+      "lines": [
+        {
+          "text": "Harees of wheat and meat, beaten to silk, feeds whole neighbourhoods from one great wedding pot.",
+          "t": {
+            "ar": "الهريس من القمح واللحم، مخفوق كالحرير، يطعم أحياء كاملة من قدر عرس واحد عظيم."
+          }
+        },
+        {
+          "text": "Grandmothers judge every spoonful strictly, and the host who runs out is teased for a year.",
+          "t": {
+            "ar": "تحكم الجدات على كل ملعقة بصرامة، والمضيف الذي ينفد طعامه يُمازَح سنة كاملة."
+          }
+        },
+        {
+          "text": "Machboos piles sailor-spiced rice with fish, fragrant with the dried lime of long voyages.",
+          "t": {
+            "ar": "يرص المجبوس أرزاً متبلاً ببهارات البحارة مع السمك، عاطراً بالليمون المجفف من الرحلات الطويلة."
+          }
+        },
+        {
+          "text": "Friday lunch without it is barely Friday, and every family guards the truest recipe.",
+          "t": {
+            "ar": "غداء الجمعة بدونه يكاد لا يكون جمعة، وكل عائلة تحرس الوصفة الأصدق."
+          }
+        },
+        {
+          "text": "Luqaimat arrive golden and crisp, drizzled with date syrup, and children swing their legs with joy.",
+          "t": {
+            "ar": "تصل اللقيمات ذهبية ومقرمشة، مغطاة بدبس التمر، ويأرجح الأطفال أرجلهم فرحاً."
+          }
+        },
+        {
+          "cue": "spice_market",
+          "text": "The khalas date stars at the harvest festival each July in Liwa, honeyed and golden.",
+          "t": {
+            "ar": "تمر الخلاص نجم مهرجان الحصاد كل يوليو في ليوا، معسّل وذهبي।"
+          }
+        },
+        {
+          "text": "Dates open every meal and fuel every journey, sweetening guests before they even sit.",
+          "t": {
+            "ar": "يفتتح التمر كل وجبة ويزود كل رحلة، يحلّي الضيوف قبل أن يجلسوا."
+          }
+        },
+        {
+          "text": "Come hungry, traveller, for the host watches your plate like a friendly hawk.",
+          "t": {
+            "ar": "تعال جائعاً أيها المسافر، فالمضيف يراقب طبقك كصقر ودود."
+          }
+        },
+        {
+          "text": "Regag bread cooks paper-thin on hot plates, topped with cheese, eggs, or honey.",
+          "t": {
+            "ar": "يُخبز خبز الرقاق رقيقاً كالورق على الصاجات الساخنة، مغطى بالجبن أو البيض أو العسل."
+          }
+        }
+      ],
+      "title": "Sweetness before sitting",
+      "title_t": {
+        "ar": "حلاوة قبل الجلوس"
+      }
+    },
+    {
+      "id": "history",
+      "lines": [
+        {
+          "text": "A coral tower rose in the seventeen nineties to guard the island's only sweet water well.",
+          "t": {
+            "ar": "برز برج مرجاني في تسعينيات القرن الثامن عشر ليحرس بئر الماء العذب الوحيد في الجزيرة."
+          }
+        },
+        {
+          "text": "The settlement grew in its shade, and the white fort now tells the story as a museum.",
+          "t": {
+            "ar": "نمت المستوطنة في ظل البرج، والحصن الأبيض يروي اليوم الحكاية كاملة كمتحف."
+          }
+        },
+        {
+          "text": "Six emirates joined hands in nineteen seventy one, the seventh following weeks later.",
+          "t": {
+            "ar": "تشابكت ست إمارات في ألف وتسعمائة وواحد وسبعين، ولحقت السابعة بعد أسابيع."
+          }
+        },
+        {
+          "text": "Seven flags became one in nineteen seventy one, and schools and gardens grew across the sand.",
+          "t": {
+            "ar": "أصبحت الرايات السبع واحدة في ألف وتسعمائة وواحد وسبعين، ونمت المدارس والحدائق عبر الرمال।"
+          }
+        },
+        {
+          "text": "Monks prayed on Sir Bani Yas around six hundred AD, a thousand years before the towers.",
+          "t": {
+            "ar": "صلّى الرهبان في صير بني ياس حوالي سنة ستمائة ميلادية، قبل الأبراج بألف عام."
+          }
+        },
+        {
+          "cue": "oryx",
+          "text": "Oryx graze there today where prayers once rose, wildlife and history sharing one island.",
+          "t": {
+            "ar": "ترعى المها اليوم حيث ارتفعت الصلوات يوماً، فتتقاسم الحياة البرية والتاريخ جزيرة واحدة."
+          }
+        },
+        {
+          "text": "Eight hundred settlers chose the creek banks in eighteen thirty three, and trade winds did the rest.",
+          "t": {
+            "ar": "اختار ثمانمائة مستوطن ضفاف الخور في ألف وثمانمائة وثلاثة وثلاثين، وتولت رياح التجارة الباقي."
+          }
+        },
+        {
+          "text": "Wind towers caught the sea breeze and poured it indoors, cooling homes without a single wire.",
+          "t": {
+            "ar": "كانت أبراج الرياح تصطاد نسيم البحر وتسكبه في الداخل، فتبرد البيوت دون سلك واحد."
+          }
+        },
+        {
+          "cue": "dhow_sail",
+          "text": "The creek's dhows still sail to distant ports, carrying everything from spices to cars.",
+          "t": {
+            "ar": "لا تزال سفن الخور تبحر إلى موانئ بعيدة، تحمل كل شيء من البهارات إلى السيارات."
+          }
+        }
+      ],
+      "title": "Towers from memory",
+      "title_t": {
+        "ar": "أبراج من الذاكرة"
+      }
+    },
+    {
+      "id": "genius",
+      "lines": [
+        {
+          "text": "The Burj Khalifa rises eight hundred twenty eight metres, the tallest thing humans have ever built.",
+          "t": {
+            "ar": "يرتفع برج خليفة ثمانمائة وثمانية وعشرين متراً، أطول شيء بناه البشر على الإطلاق."
+          }
+        },
+        {
+          "text": "It has held the sky record since twenty ten, while its fountains dance a hundred metres high.",
+          "t": {
+            "ar": "يحمل الرقم القياسي منذ ألفين وعشرة، بينما ترقص نوافيره على ارتفاع مائة متر."
+          }
+        },
+        {
+          "cue": "shooting_star",
+          "text": "Hope braked twenty seven minutes to kiss Mars in twenty twenty one, the first Arab mission outward.",
+          "t": {
+            "ar": "كبح مسبار الأمل سبعاً وعشرين دقيقة ليعانق المريخ في ألفين وواحد وعشرين، أول مهمة عربية إلى الخارج."
+          }
+        },
+        {
+          "text": "It mapped the red skies and sent every picture home free for all the world's scientists.",
+          "t": {
+            "ar": "رسم خرائط السماء الحمراء وأرسل كل صورة مجاناً لعلماء العالم أجمعين."
+          }
+        },
+        {
+          "text": "Sultan floated outside the station for seven hours in twenty twenty three, the first Arab spacewalk.",
+          "t": {
+            "ar": "سبح سلطان خارج المحطة سبع ساعات في ألفين وثلاثة وعشرين، أول سير عربي في الفضاء."
+          }
+        },
+        {
+          "text": "His crewmates were American and Russian, and up there they shared everything, even the view.",
+          "t": {
+            "ar": "كان زملاؤه أمريكياً وروسياً، وهناك في الأعلى تشاركوا كل شيء، حتى المنظر."
+          }
+        },
+        {
+          "cue": "starry_sky",
+          "text": "Barakah's four reactors hum with clean power for millions of homes, day and night without smoke.",
+          "t": {
+            "ar": "تدندن مفاعلات براكة الأربعة بطاقة نظيفة لملايين البيوت، ليلاً ونهاراً دون دخان."
+          }
+        },
+        {
+          "text": "Palm islands rose from the sea where imagination drew them, and satellites photograph them for postcards.",
+          "t": {
+            "ar": "برزت جزر النخلة من البحر حيث رسمها الخيال، وتصورها الأقمار الصناعية للبطاقات البريدية."
+          }
+        },
+        {
+          "text": "Masdar City tests car-free streets and wind towers, an old idea made futuristic.",
+          "t": {
+            "ar": "تختبر مدينة مصدر شوارع بلا سيارات وأبراج رياح، فكرة قديمة بروح المستقبل."
+          }
+        }
+      ],
+      "title": "Reaching for Mars",
+      "title_t": {
+        "ar": "نحو المريخ"
+      }
+    },
+    {
+      "id": "today",
+      "lines": [
+        {
+          "cue": "waves_crash",
+          "text": "In April twenty twenty four Dubai launched the world's largest reef-building project beneath the waves.",
+          "t": {
+            "ar": "في أبريل ألفين وأربعة وعشرين أطلقت دبي أكبر مشروع لبناء الشعاب في العالم تحت الأمواج."
+          }
+        },
+        {
+          "text": "Twenty thousand reef homes will sink over four years, and fish already move in with joy.",
+          "t": {
+            "ar": "ستغوص عشرون ألف بيت مرجاني خلال أربع سنوات، والأسماك تسكنها بفرح مسبقاً."
+          }
+        },
+        {
+          "text": "In September twenty twenty four new clean power woke by the Gulf, bringing steady light day and night.",
+          "t": {
+            "ar": "في سبتمبر ألفين وأربعة وعشرين استيقظت طاقة نظيفة جديدة عند الخليج، تجلب ضوءاً ثابتاً ليلاً ونهاراً।"
+          }
+        },
+        {
+          "text": "In February twenty twenty four a hand-carved stone temple opened its doors to all faiths in Abu Dhabi.",
+          "t": {
+            "ar": "في فبراير ألفين وأربعة وعشرين فتح معبد حجري منحوت باليد أبوابه لكل الأديان في أبوظبي."
+          }
+        },
+        {
+          "text": "Harmony here is built in pink sandstone, not merely spoken, and everyone is invited inside.",
+          "t": {
+            "ar": "الانسجام هنا مبني بالحجر الرملي الوردي، لا يُقال فقط، والجميع مدعو للداخل."
+          }
+        },
+        {
+          "cue": "tea_pour",
+          "text": "In February twenty twenty three a mosque, a church, and a synagogue opened around one shared garden.",
+          "t": {
+            "ar": "في فبراير ألفين وثلاثة وعشرين افتُتح مسجد وكنيسة وكنيس حول حديقة مشتركة واحدة."
+          }
+        },
+        {
+          "text": "Neighbours of different prayers meet there for tea, talk, and tours every single day.",
+          "t": {
+            "ar": "يلتقي جيران الصلوات المختلفة هناك على الشاي والحديث والجولات كل يوم."
+          }
+        },
+        {
+          "text": "In July twenty twenty five Liwa celebrated its finest harvest dates, golden bunches heavy with honey.",
+          "t": {
+            "ar": "في يوليو ألفين وخمسة وعشرين احتفت ليوا بأجود تمور الموسم، عناقيد ذهبية ثقيلة بالعسل।"
+          }
+        },
+        {
+          "text": "New museums open on Saadiyat every season, and the galleries stay busy till late.",
+          "t": {
+            "ar": "تفتتح متاحف جديدة في السعديات كل موسم، وتبقى القاعات عامرة حتى وقت متأخر."
+          }
+        }
+      ],
+      "title": "Built yesterday, blooming today",
+      "title_t": {
+        "ar": "بُني أمس ويزهر اليوم"
+      }
+    },
+    {
+      "id": "world",
+      "lines": [
+        {
+          "cue": "starry_sky",
+          "text": "Hope's Martian maps travel free to every scientist on earth, a gift from a young country.",
+          "t": {
+            "ar": "تسافر خرائط الأمل المريخية مجاناً لكل علماء الأرض، هدية من بلد شاب."
+          }
+        },
+        {
+          "text": "Its data centre welcomes students worldwide, because the red planet belongs to all homework.",
+          "t": {
+            "ar": "يرحب مركز بياناته بالطلاب حول العالم، لأن الكوكب الأحمر ملك لواجبات الجميع."
+          }
+        },
+        {
+          "text": "Abu Dhabi hosts the world's clean energy agency, where nations gather to plan clean power together.",
+          "t": {
+            "ar": "تستضيف أبوظبي وكالة الطاقة النظيفة العالمية، حيث تجتمع الدول لتخطط للطاقة النظيفة معاً."
+          }
+        },
+        {
+          "text": "Emirati solar and wind farms rise on many continents, so desert sunshine lights distant homes.",
+          "t": {
+            "ar": "ترتفع مزارع شمس ورياح إماراتية في قارات كثيرة، فتضيء شمس الصحراء بيوتاً بعيدة."
+          }
+        },
+        {
+          "text": "Aid convoys and field hospitals hurry to floods and quakes, among the most generous giving per person.",
+          "t": {
+            "ar": "تسرع قوافل الإغاثة والمستشفيات الميدانية إلى الفيضانات والزلازل، من أكرم العطاء للفرد."
+          }
+        },
+        {
+          "text": "Volunteers fly out within days, give quietly, and stay until the wells run clean.",
+          "t": {
+            "ar": "يطير المتطوعون خلال أيام، ويعطون بصمت، ويبقون حتى تجري الآبار نظيفة."
+          }
+        },
+        {
+          "cue": "shooting_star",
+          "text": "Emirati hands help build a moon station airlock with partners from many nations, and will fly there too.",
+          "t": {
+            "ar": "تساعد الأيادي الإماراتية في بناء غرفة معادلة لمحطة القمر مع شركاء من دول كثيرة، وستطير إلى هناك أيضاً."
+          }
+        },
+        {
+          "text": "The road to the moon is paved with friendship, and every flag on board is welcome.",
+          "t": {
+            "ar": "الطريق إلى القمر مرصوف بالصداقة، وكل علم على متنه مرحب به."
+          }
+        },
+        {
+          "text": "The Emirates gives the world reefs, watts, data, and open doors, all with a smile.",
+          "t": {
+            "ar": "تعطي الإمارات العالم شعاباً وواطات وبيانات وأبواباً مفتوحة، كلها بابتسامة."
+          }
+        }
+      ],
+      "title": "Gifts from the desert",
+      "title_t": {
+        "ar": "هدايا من الصحراء"
+      }
+    },
+    {
+      "id": "beliefs",
+      "lines": [
+        {
+          "text": "Twenty nineteen was named the Year of Tolerance, and respect became policy and daily practice.",
+          "t": {
+            "ar": "سُمي ألفان وتسعة عشر عام التسامح، فأصبح الاحترام سياسة وممارسة يومية."
+          }
+        },
+        {
+          "text": "A mosque, a church, and a synagogue share one Saadiyat garden, and the sea breeze carries every prayer kindly.",
+          "t": {
+            "ar": "يتشارك مسجد وكنيسة وكنيس حديقة سعديات واحدة، ونسيم البحر يحمل كل صلاة بلطف."
+          }
+        },
+        {
+          "text": "Charity to neighbours and care for orphans stand among the highest values for all faiths here.",
+          "t": {
+            "ar": "الصدقة للجيران ورعاية الأيتام من أعلى القيم الإنسانية لكل الأديان هنا।"
+          }
+        },
+        {
+          "cue": "picnic",
+          "text": "Ramadan shares millions of meals, teaching generosity that lasts the whole year through.",
+          "t": {
+            "ar": "يشارك رمضان ملايين الوجبات، معلماً كرماً يدوم طوال العام."
+          }
+        },
+        {
+          "text": "Elders are greeted first and seated highest, and grey hair here is a crown.",
+          "t": {
+            "ar": "يُحيّا الكبار أولاً ويُجلسون في الأعلى، والشعر الرمادي هنا تاج."
+          }
+        },
+        {
+          "text": "Their stories settle disputes and their blessings open weddings, so the young compete to serve them.",
+          "t": {
+            "ar": "قصصهم تحسم الخلافات وبركاتهم تفتتح الأعراس، فيتنافس الصغار على خدمتهم."
+          }
+        },
+        {
+          "cue": "tea_pour",
+          "text": "The open majlis welcomes neighbours and strangers to rest, talk, and drink coffee together.",
+          "t": {
+            "ar": "يرحب المجلس المفتوح بالجيران والغرباء للراحة والحديث وشرب القهوة معاً."
+          }
+        },
+        {
+          "text": "No one is turned away, and every community keeps one, as every heart keeps one too.",
+          "t": {
+            "ar": "لا يُرد أحد، وكل مجتمع يحتفظ بواحد، كما يحتفظ كل قلب بواحد أيضاً."
+          }
+        },
+        {
+          "text": "Different faiths, one garden, and every prayer wishes its neighbour well.",
+          "t": {
+            "ar": "أديان مختلفة وحديقة واحدة، وكل صلاة تتمنى الخير لجارها."
+          }
+        }
+      ],
+      "title": "Respect is the policy",
+      "title_t": {
+        "ar": "الاحترام سياسة"
+      }
+    },
+    {
+      "id": "hospitality",
+      "lines": [
+        {
+          "cue": "tea_pour",
+          "text": "Gahwa arrives before anything else, poured from a long golden pot into tiny waiting cups.",
+          "t": {
+            "ar": "تصل القهوة قبل كل شيء، تُسكب من دلة ذهبية طويلة في فناجين صغيرة منتظرة."
+          }
+        },
+        {
+          "text": "Sweet dates stand beside it, and UNESCO calls the whole ritual a symbol of generosity.",
+          "t": {
+            "ar": "يقف التمر الحلو بجانبها، وتسمي اليونسكو الطقس كله رمزاً للكرم."
+          }
+        },
+        {
+          "text": "Three cups are the custom, and the third one quietly means you are family.",
+          "t": {
+            "ar": "العادة ثلاثة فناجين، والثالث يعني بهدوء أنك من العائلة."
+          }
+        },
+        {
+          "text": "The majlis door stays open, the coffee stays hot, and the conversation stays long.",
+          "t": {
+            "ar": "يبقى باب المجلس مفتوحاً دائماً، والقهوة ساخنة، والحديث طويلاً لا ينتهي."
+          }
+        },
+        {
+          "text": "Wealth is measured in guests, not things, and stories flow sweeter than the syrup.",
+          "t": {
+            "ar": "تُقاس الثروة بالضيوف لا بالأشياء، والحكايات تتدفق أحلى من القطر."
+          }
+        },
+        {
+          "text": "You will be fed before you can explain you already ate, so save your breath and eat.",
+          "t": {
+            "ar": "ستُطعم قبل أن تشرح أنك أكلت وشبع، فوفر أنفاسك واجلس وكُل."
+          }
+        },
+        {
+          "cue": "camel_caravan",
+          "text": "Cross by abra, slide down tall dunes, count stars from the fort wall, then stay for dinner.",
+          "t": {
+            "ar": "اعبر بالعبرة، وتزحلق على الكثبان العالية، وعُدّ النجوم من سور الحصن، ثم ابقَ للعشاء."
+          }
+        },
+        {
+          "text": "City friends happily share garden harvests: dates, figs, and homemade jam.",
+          "t": {
+            "ar": "يشارك أصدقاء المدينة محصول الحديقة بسعادة: تمر وتين ومربى منزلية."
+          }
+        },
+        {
+          "text": "All one human family, and in this land the door is never closed.",
+          "t": {
+            "ar": "كلنا عائلة إنسانية واحدة، وفي هذه الأرض لا يُغلق الباب أبداً."
+          }
+        }
+      ],
+      "title": "The door never closes",
+      "title_t": {
+        "ar": "الباب لا يُغلق أبداً"
+      }
+    }
+  ],
+  "phrase": {
+    "latin": "Ahlan wa sahlan",
+    "local": "أهلاً وسهلاً",
+    "meaning": "welcome, you are family here"
+  }
+}

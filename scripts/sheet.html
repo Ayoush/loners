@@ -1,0 +1,8 @@
+<body style="margin:0"><script type="module">
+import * as THREE from 'three'; import {makeScenery} from '/src/place/scenery/index.ts';
+const q=new URLSearchParams(location.search);const r=new THREE.WebGLRenderer({antialias:true});r.setSize(800,500);r.toneMapping=THREE.ACESFilmicToneMapping;r.shadowMap.enabled=true;r.shadowMap.type=THREE.PCFSoftShadowMap;document.body.append(r.domElement);
+const s=new THREE.Scene();const k=makeScenery(q.get('id'),s,r);const c=new THREE.PerspectiveCamera(55,1.6,.1,900);
+const V=[[0,3,18,0,2,-30],[0,2.2,0,40,3,0],[0,2.2,0,-40,3,0],[0,2.2,0,0,3,40],[30,22,42,0,0,0],[0,2.2,0,0,0,0]][+q.get('v')];
+c.position.set(V[0],V[1],V[2]);if(q.get('v')=='5'){const m=k.stories[0];c.position.set(m.x*.8,2.4,m.z*.8);c.lookAt(m.x,m.y,m.z)}else c.lookAt(V[3],V[4],V[5]);
+let p=0;r.setAnimationLoop(t=>{t/=1000;k.update(t,Math.min(.05,t-p),new THREE.Vector3(0,0,0));p=t;r.render(s,c);window.I=r.info.render.calls+' '+r.info.render.triangles;});
+</script>

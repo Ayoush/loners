@@ -1,0 +1,207 @@
+{
+  "guilin": [
+    {
+      "id": "guilin-welcome",
+      "kind": "welcome",
+      "title": "Forest of Sweet Osmanthus",
+      "text": "Welcome to Guilin, the forest of sweet osmanthus, where limestone towers rise like green candles from the river plain. In autumn the whole city smells of apricot and honey when the tiny gold blossoms open. Float with us down the clear Li River, and count the peaks as they drift past.",
+      "source": "https://en.wikipedia.org/wiki/Kuei-Lin"
+    },
+    {
+      "id": "guilin-history",
+      "kind": "history",
+      "title": "Birds That Fish",
+      "text": "For more than a thousand years, since the Song dynasty, our fishermen have worked the Li River with trained cormorant birds. At dusk the bamboo rafts slide out with swaying lanterns, and the birds dive like arrows while the old men sing them home. What was once our living is now a lantern lit memory we keep alive.",
+      "source": "https://sworld.co.uk/cormorant-fishing-is-a-traditional-fishing-method"
+    },
+    {
+      "id": "guilin-beauty",
+      "kind": "beauty",
+      "title": "Hills Like Poetry",
+      "text": "Our hills are towers of old limestone, the Guilin karst that UNESCO added to its World Heritage list in twenty fourteen. Morning mist pours between them like milk, and the river doubles every peak in green glass. Fishermen say Guilin's hills are a poem that never finishes.",
+      "source": "https://webarchive.unesco.org/web/20171121093222/http://whc.unesco.org/en/list/1248/multiple=1&unique_number=1965"
+    },
+    {
+      "id": "guilin-invention",
+      "kind": "invention",
+      "title": "The Canal Over the Mountains",
+      "text": "Two thousand two hundred years ago, engineers of the Qin dynasty cut the Lingqu Canal through the hills near our city, joining the Yangtze and Pearl river basins. It is called the oldest contour canal in the world. Our river has carried grain and poems ever since.",
+      "source": "https://structurae.net/en/structures/lingqu-canal"
+    },
+    {
+      "id": "guilin-today",
+      "kind": "today",
+      "title": "The River Runs Clear",
+      "text": "In April twenty twenty four our province published its green report on the Li River, and the water scored high for the third year running. Clean air graced the valley on almost every day of the year. We are proud that visitors now find the clearest water our grandparents ever knew.",
+      "source": "https://english.www.gov.cn/news/202404/26/content_WS662b5a09c6d0868f4e8e6754.html"
+    },
+    {
+      "id": "guilin-people",
+      "kind": "people",
+      "title": "River People",
+      "text": "We are river people, and the osmanthus season rules our year. When the blossoms open in autumn we gather them for tea, cakes, and sweet wine, and the lanes smell like honey. We pole our rafts gently, sing to the water, and welcome every guest like family returning home.",
+      "source": "https://www.guilinholiday.com/tip-v1024-guilin-introduction"
+    },
+    {
+      "id": "guilin-game",
+      "kind": "game",
+      "title": "One Two Three, Wooden Man",
+      "text": "One Two Three Wooden Man is the freeze game every child in China knows, played in lanes and schoolyards with only a loud voice, where one caller chants the counting rhyme with back turned while the rest creep closer. When the caller spins round shouting wooden man, everyone must freeze like a statue.",
+      "source": "https://www.hellotalk.com/topics/123mu-tou-ren/1.md"
+    }
+  ],
+  "beijing": [
+    {
+      "id": "beijing-welcome",
+      "kind": "welcome",
+      "title": "Our Hutong Yard",
+      "text": "Welcome to our hutong yard in old Beijing, a maze of grey brick lanes and red lacquered doors. These courtyard homes have sheltered families for more than seven hundred years, since the Yuan dynasty laid the city's grid. Park your bicycle, greet the neighbours on their stools, and come inside for tea.",
+      "source": "https://english.visitbeijing.com.cn/article/47OMwyhai8Z"
+    },
+    {
+      "id": "beijing-history",
+      "kind": "history",
+      "title": "Prayers for Harvest",
+      "text": "The Temple of Heaven rose in fourteen twenty under the Yongle emperor, where Ming and Qing emperors prayed for good harvests. Its blue tiled Hall of Prayer stands on three marble terraces, facing the open sky. Best of all, the round Echo Wall carries a whisper from one end to the other.",
+      "source": "https://english.beijing.gov.cn/specials/parktours/guidevisitors/templeofheaven/"
+    },
+    {
+      "id": "beijing-beauty",
+      "kind": "beauty",
+      "title": "Cypress Shade",
+      "text": "Our park keeps thousands of ancient cypress trees, some older than the temple walls themselves. We walk the long corridor at dawn, whisper at the Echo Wall, and count the swallows circling the blue roofs. When dusk falls, the whole city seems to breathe slowly.",
+      "source": "https://www.lonelyplanet.com/points-of-interest/temple-of-heaven-park/1106060"
+    },
+    {
+      "id": "beijing-invention",
+      "kind": "invention",
+      "title": "Painted Faces",
+      "text": "Peking opera was born right here in our capital, blending songs and stories from many regions into one dazzling stage. Painted faces, high sleeves, drums and clappers tell tales of heroes and clowns. In twenty ten UNESCO inscribed it as living heritage of all humanity, and we still fill its theatres.",
+      "source": "https://ich.unesco.org/en/lists?RL=00418"
+    },
+    {
+      "id": "beijing-today",
+      "kind": "today",
+      "title": "The Axis Is World Heritage",
+      "text": "In July twenty twenty four our Central Axis joined the World Heritage list, becoming China's fifty ninth such treasure. The seven point eight kilometre line runs from the Bell and Drum Towers through the Forbidden City to the old southern gate. Bells rang, lions danced, and the whole city walked the axis together.",
+      "source": "https://english.beijing.gov.cn/latest/news/202407/t20240727_3760807.html"
+    },
+    {
+      "id": "beijing-people",
+      "kind": "people",
+      "title": "Our Alley, Our Home",
+      "text": "We Beijingers belong to our alley as much as our home. We trade scallion pancakes with the neighbour, argue about football over tea, and know every cat by name. New towers rise around us, but our courtyard heart beats the same, loud, warm, and always ready with an extra stool.",
+      "source": "https://english.visitbeijing.com.cn/article/47OMwyhai8Z"
+    },
+    {
+      "id": "beijing-game",
+      "kind": "game",
+      "title": "The Eagle and the Chicks",
+      "text": "Laoying Zhuo Xiaoji, the eagle catches the chicks, is the chasing game of our childhood courtyards, where one eagle swoops around a mother hen who spreads wide to guard the line of chicks clinging behind her. When the eagle tags the last chick, everyone squeals, swaps roles, and begins again.",
+      "source": "https://online.mandarininn.cn/blog/?p=62"
+    }
+  ],
+  "dunhuang": [
+    {
+      "id": "dunhuang-welcome",
+      "kind": "welcome",
+      "title": "Caves in the Cliffs",
+      "text": "Welcome to Dunhuang, the oasis where the desert meets a thousand years of painted caves. Four hundred and ninety two grottoes honeycomb the cliffs, filled with murals and smiling clay Buddhas. Tie your scarf against the sand, and step into the cool dark with us.",
+      "source": "https://whc.unesco.org/pg.cfm?cid=31&id_site=440"
+    },
+    {
+      "id": "dunhuang-history",
+      "kind": "history",
+      "title": "A Thousand Years of Paint",
+      "text": "Monks began carving here in the fourth century, and for a thousand years each dynasty added its own colours, from northern Wei greens to Tang golds. Kings, merchants, and pilgrims paid for walls of paradise before crossing the desert. One sealed cave hid tens of thousands of scrolls until it was opened in nineteen hundred.",
+      "source": "https://idp.bl.uk/discover/learning/buddhism-on-the-silk-roads/articles/buddhism-on-the-ground/buddhist-texts-the-diamond-sutra/"
+    },
+    {
+      "id": "dunhuang-beauty",
+      "kind": "beauty",
+      "title": "The Lake That Stays",
+      "text": "Beyond the caves the singing dunes boom when dry sand slides, and at their foot lies Crescent Lake, a spring that has survived two thousand years in the sand. We slide down the hot slopes on wooden sleds, then wash our feet in the cool green pool while the sun sets the dunes on fire.",
+      "source": "https://www.uncoveredchina.com/blog/dunhuang-desert-oasis"
+    },
+    {
+      "id": "dunhuang-invention",
+      "kind": "invention",
+      "title": "The First Printed Book",
+      "text": "Our desert hid the world's oldest dated printed book, the Diamond Sutra, printed in eight six eight and found in the sealed library cave. A man named Wang Jie paid for it to honour his parents, colophon and all. Six hundred years before Gutenberg, our neighbours were already printing words by the thousand.",
+      "source": "https://idp.bl.uk/discover/learning/buddhism-on-the-silk-roads/articles/buddhism-on-the-ground/buddhist-texts-the-diamond-sutra/"
+    },
+    {
+      "id": "dunhuang-today",
+      "kind": "today",
+      "title": "The Caves Go Digital",
+      "text": "In January twenty twenty five our province promised to digitally bring home the relics once carried far away, imaging every brushstroke in two and three dimensions. Artists have already recorded hundreds of painted caves for the Digital Dunhuang library. Soon anyone on Earth can wander our cliffs from their own room.",
+      "source": "https://www.gogansu.com/2025-01/23/c_1066966.htm"
+    },
+    {
+      "id": "dunhuang-people",
+      "kind": "people",
+      "title": "Oasis People",
+      "text": "We are oasis people, living between tall dunes and a green spring. We greet strangers like returning travellers, share our noodles and tea, and point every guest toward the caves at sunset. The desert taught us patience, and the murals taught us that beauty is worth a thousand years of work.",
+      "source": "http://english.igsnrr.cas.cn/ecg/cnwh/202011/t202251161_251661.html"
+    },
+    {
+      "id": "dunhuang-game",
+      "kind": "game",
+      "title": "Arrows Into the Pot",
+      "text": "Touhu, the pitch pot game, began in ancient China when archers and soldiers tossed arrows at a tall pot to pass idle hours, and the Book of Rites later set it down as a polite contest between host and guest. Today children in Dunhuang still take turns throwing for the closest landing, crooked arrows and all.",
+      "source": "https://sacred-texts.com/book/the-li-ki-the-book-of-rites-part-ii/xxxvii-thau-hu-or-the-game-of-pitch-pot"
+    }
+  ],
+  "hangzhou": [
+    {
+      "id": "hangzhou-welcome",
+      "kind": "welcome",
+      "title": "City of West Lake",
+      "text": "Welcome to Hangzhou, the city of West Lake, where poets have picnicked for a thousand years. Two long causeways cross the shining water under willows and peach trees, with pagodas on the hills. Rent a bicycle at dusk, taste the new tea, and watch the lights come on across the lake.",
+      "source": "https://goeastbound.com/hangzhou-west-lake/"
+    },
+    {
+      "id": "hangzhou-history",
+      "kind": "history",
+      "title": "The Poets' Causeways",
+      "text": "Long ago the poet governors Bai Juyi and Su Dongpo dredged this shallow lake and raised the two causeways that still carry their names. They planted willows, marked the waters, and wrote poems that made the lake famous across China. UNESCO honoured the whole landscape, lake, hills, and tea gardens in twenty eleven.",
+      "source": "https://theoldworldatlas.com/unesco/en/sites/1334-west-lake-cultural-landscape-of-hangzhou/"
+    },
+    {
+      "id": "hangzhou-beauty",
+      "kind": "beauty",
+      "title": "Lotus Season",
+      "text": "In summer the lake blooms with lotus, pink flowers and broad leaves across the shallow bays. The Quyuan garden fills with their perfume in late July and August, and dragonflies stitch the air above the pads. We lean over the old stone bridges to count the buds, and the dragonflies count with us.",
+      "source": "https://www.pandatouring.com/blog/hangzhou-west-lake-guide"
+    },
+    {
+      "id": "hangzhou-invention",
+      "kind": "invention",
+      "title": "Woven Silk",
+      "text": "Hangzhou has woven silk for centuries, and its plain hangluo gauze dressed officials through the Song dynasty. Raising silkworms, reeling, dyeing, and weaving grew into a complete craft that UNESCO inscribed in two thousand and nine. You can still hear the old looms clicking in the museum by the lake.",
+      "source": "https://www.ehangzhou.gov.cn/2023-07/25/c_285920_2.htm"
+    },
+    {
+      "id": "hangzhou-today",
+      "kind": "today",
+      "title": "A Whale from Hangzhou",
+      "text": "In January twenty twenty five a small Hangzhou team called DeepSeek shared its reasoning model with the whole world, free and open for anyone to use. Within days its little blue whale topped the app charts, and the world's biggest chipmaker lost hundreds of billions in a day. Our quiet lakeside city had shaken the tech world.",
+      "source": "https://www.cmcarchive.org/events/deepseek-r1-release-2025"
+    },
+    {
+      "id": "hangzhou-people",
+      "kind": "people",
+      "title": "Our Year Is Tea",
+      "text": "We Hangzhou people plan our year around tea. In spring whole families climb the hills to pick the tender top leaves, two leaves and a bud, then drink the new brew with roasted chestnuts. We walk the causeways at dusk, argue about which garden blooms best, and welcome everyone to our lake.",
+      "source": "https://www.chinavigators.com/hangzhou-tea-longjing/"
+    },
+    {
+      "id": "hangzhou-game",
+      "kind": "game",
+      "title": "Little Aeroplanes",
+      "text": "Feixingqi, flying chess, grew in the twentieth century from the Indian race game Ludo, with little aeroplanes for pieces that fly around the board. Each player hurries two planes home, jumping ahead from friendly corners and bumping rivals back, and it is now counted among China's classic modern board games.",
+      "source": "https://en.wikipedia.org/wiki/Aeroplane_chess"
+    }
+  ],
+  "_games": {}
+}

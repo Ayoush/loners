@@ -1,0 +1,207 @@
+{
+  "rio": [
+    {
+      "id": "rio-welcome",
+      "kind": "welcome",
+      "title": "Hello from Rio",
+      "text": "Welcome to Rio, where the mountains meet the sea. Sugarloaf rises on one side, the great statue of Christ opens his arms on the other, and between them the long golden sands hum with football, music, and coconut sellers. We live outdoors here, and the beach is our backyard. Kick off your shoes, traveller, and come and play.",
+      "source": "https://whc.unesco.org/en/list/1100"
+    },
+    {
+      "id": "rio-history",
+      "kind": "history",
+      "title": "The arms over the city",
+      "text": "High above the city stands Christ the Redeemer, thirty metres tall on an eight metre pedestal, his arms twenty eight metres wide. Brazilian engineer Heitor da Silva Costa designed him, French sculptor Paul Landowski shaped his gentle face, and the people raised him through the nineteen twenties, opening him in nineteen thirty one. In two thousand seven the world named him one of the new seven wonders.",
+      "source": "https://www.playowl.com/discover/world/landmarks/christ-the-redeemer"
+    },
+    {
+      "id": "rio-beauty",
+      "kind": "beauty",
+      "title": "The forest in the city",
+      "text": "Behind the beaches climbs the largest replanted city forest in the world, Tijuca. When coffee plantations stripped these hills, the emperor ordered them replanted, and from eighteen sixty one gardeners set over a hundred thousand trees in thirteen years. Today toucans flash through the green, waterfalls cool the paths, and Christ himself stands in its shade. We climb it on Sundays to breathe.",
+      "source": "https://www.itawayecotours.com/en/blog/tijuca-national-park-guide"
+    },
+    {
+      "id": "rio-invention",
+      "kind": "invention",
+      "title": "The new wave",
+      "text": "Our softest music was born a few streets from this beach. In the late nineteen fifties young players in Copacabana and Ipanema slowed the samba down, whispering instead of shouting, and João Gilberto's guitar found the heartbeat we call bossa nova. His Chega de Saudade of nineteen fifty eight carried it round the world, and the Girl from Ipanema is still walking by. Listen, and sway.",
+      "source": "https://www.smithsonianmag.com/smart-news/remembering-bossa-nova-pioneer-joao-gilberto-180972578/"
+    },
+    {
+      "id": "rio-today",
+      "kind": "today",
+      "title": "Two million voices",
+      "text": "Our beach made history in May of twenty twenty five. Lady Gaga sang a free concert on Copacabana before more than two million people, the biggest crowd any woman has ever drawn. Families arrived with picnics at noon, the whole city sang till late, and the fireworks closed the night. We are still humming, and the sand is still sparkling.",
+      "source": "https://news.pollstar.com/2025/05/05/lady-gaga-sets-record-with-2-5-million-attendees-for-rio-concert/"
+    },
+    {
+      "id": "rio-people",
+      "kind": "people",
+      "title": "Feet, shoulders, no hands",
+      "text": "We are beach people first and everything else second. In nineteen sixty five a footballer named Octavio de Moraes brought a ball onto a Copacabana volleyball court, and our futevôlei was born, all feet and shoulders, no hands allowed. We play it, we argue about it, we teach our children before they can swim. If you can keep the ball up, you are one of us.",
+      "source": "https://en.wikipedia.org/wiki/Footvolley"
+    },
+    {
+      "id": "rio-game",
+      "kind": "game",
+      "title": "Batatinha frita",
+      "text": "In Brazil our statues game is batatinha frita, little fried potato. The caller faces the wall and sings batatinha frita, um, dois, três while we creep up behind them. When three is sung they spin around, and anyone still moving goes back to the start. The first to reach the wall and tap the caller wins, and gets to sing the song next.",
+      "source": "https://www.happyportuguese.com.br/kids/brazilian-games"
+    }
+  ],
+  "iguacu": [
+    {
+      "id": "iguacu-welcome",
+      "kind": "welcome",
+      "title": "Hello from the great waters",
+      "text": "Welcome to the great waters, a place that roars day and night. Before you the river throws itself over the cliffs in two hundred and seventy five separate falls, and the spray rises like slow white smoke. Coatis trot the paths with their tails high, toucans flash past like flying jewels, and the rainbows never quite leave. Hold my hand on the walkway, and lean into the thunder.",
+      "source": "https://www.britannica.com/place/Iguacu-Falls"
+    },
+    {
+      "id": "iguacu-history",
+      "kind": "history",
+      "title": "Two parks, one thunder",
+      "text": "These falls belong to two nations and two parks at once. Argentina guarded its side first, Brazil followed with the Iguaçu National Park, and the world followed too, listing the Argentine park in nineteen eighty four and ours in nineteen eighty six. Two hundred and seventy five drops thunder along nearly three kilometres of cliff. No fence was ever built between the rainbows.",
+      "source": "https://whc.unesco.org/en/list/355"
+    },
+    {
+      "id": "iguacu-beauty",
+      "kind": "beauty",
+      "title": "The Devil's Throat",
+      "text": "Walk with me to the Devil's Throat, the greatest of the falls. Here the whole river pours into a narrow horseshoe of rock eighty two metres deep, and the crash throws a mist you can see from thirty kilometres away. Butterflies drink from the wet rails, swifts dart through the curtain, and every throat of the gorge sings a different note. It is an ocean, falling.",
+      "source": "https://www.britannica.com/place/Iguacu-Falls"
+    },
+    {
+      "id": "iguacu-invention",
+      "kind": "invention",
+      "title": "The stone that sings",
+      "text": "Just down the river stands one of the wonders of engineering, the Itaipu dam. Brazil and Paraguay built it together between nineteen seventy five and nineteen eighty four, across almost eight kilometres of the Paraná river. When its twenty giants began to turn it was the largest power station on earth, and it still lights millions of homes. We call it the stone that sings.",
+      "source": "https://spectrum.ieee.org/itaipu-dam-hydropower-ieee-milestone"
+    },
+    {
+      "id": "iguacu-today",
+      "kind": "today",
+      "title": "The jaguars return",
+      "text": "Wonderful news from the forests around the falls. Rangers from Brazil and Argentina counted eighty four jaguars together in twenty twenty four, and the great cats have more than doubled since twenty ten. Our state answered with a five year plan to join the forests with green corridors. The roar behind the water is growing stronger, and we could not be prouder.",
+      "source": "https://www.wwf.org.br/en/?95801/Ecological-corridors-in-the-Atlantic-Forest-illustrate-Brazilian-proposal-at-the-COP17-on-Biodi"
+    },
+    {
+      "id": "iguacu-people",
+      "kind": "people",
+      "title": "The bird park people",
+      "text": "We bring every visitor to the Bird Park beside the falls. It opened in nineteen ninety four, and more than half its thirteen hundred birds were rescued from traffickers and harm. We walk through the great aviaries with toco toucans flying overhead, and our children learn young that a forest is not complete until every voice is in it.",
+      "source": "https://www.journeycities.com/destinations/foz-do-iguacu/parque-das-aves-atlantic-forest-toucans-and-macaws"
+    },
+    {
+      "id": "iguacu-game",
+      "kind": "game",
+      "title": "Queimada at sunset",
+      "text": "In Iguaçu our dodge game is queimada, the burnt one. Two teams face each other across a middle line, and one thrown ball can burn you out to the cemetery behind. Caught balls and brave rescues keep hope alive till the last runner falls. We play it shouting every call, and the winners drink coconut water after.",
+      "source": "https://www.onlinescoutmanager.co.uk/programme.php?action=view&id=25351"
+    }
+  ],
+  "salvador": [
+    {
+      "id": "salvador-welcome",
+      "kind": "welcome",
+      "title": "Hello from Salvador",
+      "text": "Welcome to Salvador, the city of joy on the Bay of All Saints. Pastel houses climb the hill in pink and blue and gold, drums answer each other across the squares, and the smell of coconut and dendê oil drifts from every corner. This was Brazil's first capital, and its oldest smile. Come up the hill with us, and bring your dancing feet.",
+      "source": "https://artsandculture.google.com/story/PAVhywVNu8BXLg"
+    },
+    {
+      "id": "salvador-history",
+      "kind": "history",
+      "title": "The first capital",
+      "text": "The Portuguese founded our city in fifteen forty nine, and for more than two centuries it ruled Brazil as its first capital. Sugar and gold flowed through its port, and churches rose on every hill. The old centre, the Pelourinho, keeps its coloured houses and baroque towers, and UNESCO listed it in nineteen eighty five. Climb its stones and you climb four hundred years.",
+      "source": "https://artsandculture.google.com/story/PAVhywVNu8BXLg"
+    },
+    {
+      "id": "salvador-beauty",
+      "kind": "beauty",
+      "title": "The bay of all saints",
+      "text": "Our bay is the largest in Brazil, more than twelve hundred square kilometres of calm green water scattered with fifty islands. Ferries cross to Itaparica's beaches, old forts guard the narrows, and at sunset the water turns the colour of mango. We swim before breakfast and sail home for supper.",
+      "source": "https://artsandculture.google.com/entity/m03lcm_"
+    },
+    {
+      "id": "salvador-invention",
+      "kind": "invention",
+      "title": "A fight inside a dance",
+      "text": "Our greatest invention hides a fight inside a dance. Enslaved Africans in Bahia disguised their training as play, with music, singing, and the berimbau's single string, and called it capoeira. Masters like Bimba and Pastinha gave it schools right here in Salvador, and in twenty fourteen UNESCO listed the circle as heritage of humanity. To watch it is to hold your breath.",
+      "source": "https://ich.unesco.org/en/RL/capoeira-circle-00892"
+    },
+    {
+      "id": "salvador-today",
+      "kind": "today",
+      "title": "Fifty years of beauty",
+      "text": "Joyful news from November of twenty twenty four. Our beloved Ilê Aiyê, the first Afro bloco of carnival, turned fifty years old. Born in the Liberdade neighbourhood in nineteen seventy four, dressed in black, yellow, red, and white, it taught Brazil that black is beautiful. The birthday brought films, exhibitions, and a giant show, and the whole city danced.",
+      "source": "https://latin-american.news/afro-block-ile-aiye-turns-50/"
+    },
+    {
+      "id": "salvador-people",
+      "kind": "people",
+      "title": "The baianas",
+      "text": "We measure our day by the baianas. These mothers and grandmothers in white lace and beads fry acarajé in hot dendê oil on their trays, as their mothers did before them. Their craft was listed as heritage of Brazil in two thousand and five, and their smiles run the street. When the shrimp and vatapá are piled high, you will hear us all say: put extra pepper, please.",
+      "source": "https://www.aarpinternational.org/the-journal/past-editions/serving-up-tradition"
+    },
+    {
+      "id": "salvador-game",
+      "kind": "game",
+      "title": "Amarelinha",
+      "text": "Our hopping game is amarelinha, the little yellow one. You toss a stone onto the chalk squares, from earth at the bottom to heaven at the top, hopping on one foot past the devil's house. Step on a line or lose your balance and the turn passes on. The child who travels to heaven and back first wins, and every playground draws its own sky.",
+      "source": "https://paperity.org/p/238602200/traditional-childrens-games"
+    }
+  ],
+  "manaus": [
+    {
+      "id": "manaus-welcome",
+      "kind": "welcome",
+      "title": "Hello from Manaus",
+      "text": "Welcome to Manaus, the city in the middle of the forest. Rivers are our roads here, the market smells of fresh fish and cupuaçu, and pink river dolphins roll in the brown water. Above it all rises our pink opera house with its painted dome. You arrived by boat or by sky, like everyone else. Stay, and the forest will adopt you.",
+      "source": "https://www.wncw.org/2024-12-03/the-amazons-historic-opera-house"
+    },
+    {
+      "id": "manaus-history",
+      "kind": "history",
+      "title": "Born of rubber",
+      "text": "Our opera house was born of rubber. When latex made Manaus rich, the barons built a Belle Époque theatre in the jungle between eighteen eighty four and eighteen ninety six, with treasures shipped from across the sea. It opened on the last night of eighteen ninety six with La Gioconda, and its green and gold dome still shines over the square. The forest paid, and the music stayed.",
+      "source": "https://whc.unesco.org/en/decisions/9188"
+    },
+    {
+      "id": "manaus-beauty",
+      "kind": "beauty",
+      "title": "The wedding of the waters",
+      "text": "Paddle out with us to the wedding of the waters. Here the black Rio Negro meets the pale Solimões, and the two rivers run side by side for six kilometres without mixing, dark tea beside milky coffee. They differ in warmth and speed, so the line holds for an hour of sailing. Dangle your hand in each side, and tell us which one is colder.",
+      "source": "https://artsandculture.google.com/entity/m04jkg1n"
+    },
+    {
+      "id": "manaus-invention",
+      "kind": "invention",
+      "title": "A factory city in the jungle",
+      "text": "We pioneered a factory city in the jungle. In nineteen sixty seven Brazil drew a free trade zone around Manaus, ten thousand square kilometres where builders pay almost no import tax. Motorbikes, televisions, and phones are made here now by the hundred thousand, deep in the rainforest. We grow microchips where our grandparents tapped rubber, and both need steady hands.",
+      "source": "https://en.wikipedia.org/wiki/Free_Economic_Zone_of_Manaus"
+    },
+    {
+      "id": "manaus-today",
+      "kind": "today",
+      "title": "The forest stands",
+      "text": "Hopeful news from November of twenty twenty four. Satellite watchers reported that forest loss in the Brazilian Amazon fell by thirty percent in one year, to six thousand square kilometres, the lowest in nine years. Rangers and firefighters pushed the loggers back, and the rain did the rest. Our forest still stands, and we stand with it.",
+      "source": "https://cmg-cmg-tv-10050-prod.cdn.arcpublishing.com/news/world/deforestation/YERUCE7NCNFGPPLNEAYY3ZPE/"
+    },
+    {
+      "id": "manaus-people",
+      "kind": "people",
+      "title": "Opera in the forest",
+      "text": "Every April and May our theatre fills with song. Since nineteen ninety seven Manaus has held its own opera festival, with our Amazonas Philharmonic and singers from every continent, in a hall of only seven hundred seats in the heart of the rainforest. We queue in the heat in our best clothes, and when the lights go down the jungle seems to listen too.",
+      "source": "https://www.operala.org/en/teatro-amazonas-home-of-the-festival-amazonas-de-opera/"
+    },
+    {
+      "id": "manaus-game",
+      "kind": "game",
+      "title": "Gude in the dust",
+      "text": "Our marble game is gude, played in the dust with glass shooters. We draw a ring, scatter the marbles inside, and flick our shooter with one thumb to knock them out. Each marble you knock clean out of the ring is yours to keep, and the player with the most marbles at the whistle wins. A steady thumb beats a strong thumb every time.",
+      "source": "https://en.wikipedia.org/wiki/Traditional_games_of_Brazil"
+    }
+  ],
+  "_games": {}
+}

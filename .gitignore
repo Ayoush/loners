@@ -1,0 +1,23 @@
+node_modules
+dist
+.wrangler
+.dev.vars
+.env*
+*.cpuprofile
+
+# internal working files (work orders, worker logs, screenshots, QA notes, scratch builds)
+briefs/
+.muse-runs/
+shots/
+docs/qa/
+.pt-*
+
+# scratch files workers leave in the root
+/dev-*.html
+/dev-*.mjs
+/*.tmp.mjs
+/*-tmp.mjs
+/cap*.mjs
+/shot-*.mjs
+/metric*.mjs
+/g9cap*

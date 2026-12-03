@@ -1,0 +1,791 @@
+{
+  "chapters": [
+    {
+      "id": "welcome",
+      "lines": [
+        {
+          "text": "Welcome to France, the world's favourite postcard, written in old stone and light.",
+          "t": {
+            "fr": "Bienvenue en France, la plus belle carte postale du monde, écrite dans la pierre et la lumière."
+          }
+        },
+        {
+          "text": "The Eiffel Tower laces the evening sky at three hundred and thirty metres, and Paris once planned to tear it down.",
+          "t": {
+            "fr": "La tour Eiffel dentelle le ciel du soir à trois cent trente mètres, et Paris a failli la démolir un jour."
+          }
+        },
+        {
+          "cue": "sunrise_sweep",
+          "text": "Warm morning baguettes steam in ten thousand bakeries before the shutters even rise.",
+          "t": {
+            "fr": "Le matin, les baguettes chaudes fument dans dix mille boulangeries avant même la levée des rideaux."
+          }
+        },
+        {
+          "text": "The Louvre keeps eight million visitors a year happily busy behind its glass pyramid.",
+          "t": {
+            "fr": "Le Louvre occupe chaque année huit millions de visiteurs derrière sa pyramide de verre."
+          }
+        },
+        {
+          "cue": "waves_crash",
+          "text": "A misty abbey floats above racing tides where monks once prayed for frightened sailors.",
+          "t": {
+            "fr": "Une abbaye dans la brume flotte au-dessus des marées, là où les moines priaient pour les marins."
+          }
+        },
+        {
+          "cue": "butterflies",
+          "text": "Purple lavender rows hum with bees while sunflowers turn their wide faces to July.",
+          "t": {
+            "fr": "Les rangs de lavande bourdonnent d'abeilles pendant que les tournesols tournent leurs visages vers juillet."
+          }
+        },
+        {
+          "text": "Mont Blanc wears bright snow all summer, watching Italy calmly from the terrace.",
+          "t": {
+            "fr": "Le mont Blanc garde sa neige en plein été et regarde l'Italie depuis sa terrasse."
+          }
+        },
+        {
+          "text": "Monet's pink water lilies bloom on the still Giverny ponds, exactly as he painted them.",
+          "t": {
+            "fr": "Les nymphéas roses de Monet fleurissent sur l'étang calme de Giverny, comme sur ses toiles."
+          }
+        },
+        {
+          "text": "White Loire chateaux string long pearls of pale stone along the slow green river.",
+          "t": {
+            "fr": "Les châteaux blancs de la Loire enfilent leurs perles de pierre le long du fleuve vert."
+          }
+        },
+        {
+          "text": "You came for a short visit, and France already saves you a sunny chair.",
+          "t": {
+            "fr": "Vous êtes venu pour une courte visite, et la France vous garde déjà une chaise au soleil."
+          }
+        }
+      ],
+      "title": "France in one breath",
+      "title_t": {
+        "fr": "La France en un souffle"
+      }
+    },
+    {
+      "id": "languages",
+      "lines": [
+        {
+          "text": "Three hundred and twenty one million voices now speak French across five continents.",
+          "t": {
+            "fr": "Trois cent vingt et un millions de voix parlent français sur cinq continents."
+          }
+        },
+        {
+          "text": "It flavours diplomacy, perfumes love letters, and referees the Olympic Games in white gloves.",
+          "t": {
+            "fr": "Il parfume la diplomatie, les lettres d'amour, et arbitre les Jeux olympiques en gants blancs."
+          }
+        },
+        {
+          "text": "Bonjour opens doors, merci opens hearts, and s'il vous plaît opens absolutely everything.",
+          "t": {
+            "fr": "Bonjour ouvre les portes, merci ouvre les cœurs, et s'il vous plaît ouvre tout."
+          }
+        },
+        {
+          "text": "Breton, Occitan, Alsatian, Basque, Corsican, and Creole still sing softly at home.",
+          "t": {
+            "fr": "Le breton, l'occitan, l'alsacien, le basque, le corse et le créole chantent encore à la maison."
+          }
+        },
+        {
+          "text": "French children learn the subjunctive the way they learn to ride bikes: falling, laughing, trying again.",
+          "t": {
+            "fr": "Les enfants apprennent le subjonctif comme le vélo : en tombant, en riant, en recommençant."
+          }
+        },
+        {
+          "text": "The accent tumbles from crisp Parisian clip to the warm honeyed song of the south.",
+          "t": {
+            "fr": "L'accent passe du parisien net et sec à la chanson chaude et mielleuse du Sud."
+          }
+        },
+        {
+          "cue": "greeting_bow",
+          "text": "Always greet the shopkeeper first when you enter, and your croissants will taste better.",
+          "t": {
+            "fr": "Saluez toujours la commerçante en entrant, et vos croissants auront meilleur goût."
+          }
+        },
+        {
+          "text": "Daring word players once wrote a whole funny novel without using the letter e at all.",
+          "t": {
+            "fr": "Des joueurs de mots ont écrit un roman entier sans utiliser une seule fois la lettre e."
+          }
+        },
+        {
+          "text": "The thick Marseille accent stretches long vowels like warm flowing caramel.",
+          "t": {
+            "fr": "Le fort accent de Marseille étire ses voyelles comme du caramel chaud qui coule."
+          }
+        },
+        {
+          "text": "Bright comic strips teach children to read, with brave Asterix leading the charge.",
+          "t": {
+            "fr": "Les bandes dessinées apprennent à lire aux enfants, avec le brave Astérix en tête."
+          }
+        }
+      ],
+      "title": "Three hundred million hellos",
+      "title_t": {
+        "fr": "Trois cents millions de bonjours"
+      }
+    },
+    {
+      "id": "diversity",
+      "lines": [
+        {
+          "text": "Fifty three world treasures crowd one small country: painted caves, cathedrals, and volcanoes.",
+          "t": {
+            "fr": "Cinquante-trois trésors mondiaux dans un petit pays : grottes peintes, cathédrales et volcans."
+          }
+        },
+        {
+          "text": "Thirty four thousand communes ring their bells, from big cities to the tiniest hamlets.",
+          "t": {
+            "fr": "Trente-quatre mille communes sonnent leurs cloches, des grandes villes aux plus petits hameaux."
+          }
+        },
+        {
+          "text": "Twelve time zones fly the same proud flag, from the Caribbean lagoons to Tahiti.",
+          "t": {
+            "fr": "Douze fuseaux horaires portent le même drapeau, des lagons des Caraïbes à Tahiti."
+          }
+        },
+        {
+          "cue": "folk_dance",
+          "text": "Breton circle dances loudly stamp the fest-noz floor until midnight and beyond.",
+          "t": {
+            "fr": "Les rondes bretonnes frappent le plancher du fest-noz jusqu'à minuit et au-delà."
+          }
+        },
+        {
+          "cue": "market_wakes",
+          "text": "Sunny Provençal markets pile melons, olives, and soap by bright colour, climbable like stairs.",
+          "t": {
+            "fr": "Les marchés de Provence empilent melons, olives et savons par couleurs, comme des escaliers."
+          }
+        },
+        {
+          "text": "Far overseas cousins bring zouk, maloya, and swaying Pacific choirs to the family table.",
+          "t": {
+            "fr": "Les cousins d'outre-mer apportent le zouk, le maloya et les chœurs du Pacifique à table."
+          }
+        },
+        {
+          "text": "Swift Basque pelota slams leather balls hard against old village walls at noon.",
+          "t": {
+            "fr": "La pelote basque claque ses balles de cuir contre les vieux murs à midi."
+          }
+        },
+        {
+          "text": "Old Corsican shepherds sing evening prayers in rich three-part harmony on the hills.",
+          "t": {
+            "fr": "Les vieux bergers corses chantent le soir en riche polyphonie sur les collines."
+          }
+        },
+        {
+          "text": "Nice carnival floats toss thousands of paper flowers to the dancing crowds below.",
+          "t": {
+            "fr": "Les chars du carnaval de Nice lancent des milliers de fleurs en papier aux danseurs."
+          }
+        },
+        {
+          "text": "One republic, a hundred flavours, and kind neighbours borrow sugar across them all.",
+          "t": {
+            "fr": "Une République, cent saveurs, et des voisins qui se prêtent du sucre."
+          }
+        }
+      ],
+      "title": "Fifty three world treasures",
+      "title_t": {
+        "fr": "Cinquante-trois trésors du monde"
+      }
+    },
+    {
+      "id": "traditions",
+      "lines": [
+        {
+          "cue": "drum_circle",
+          "text": "Sweet June twenty first turns streets to stages for the music festival, drums and violins everywhere.",
+          "t": {
+            "fr": "Le doux 21 juin transforme les rues en scènes pour la fête de la musique, tambours et violons partout."
+          }
+        },
+        {
+          "cue": "fireworks",
+          "text": "July fourteenth blooms fireworks over the Seine, and firemen host joyful balls in the stations.",
+          "t": {
+            "fr": "Le 14 juillet fleurit en feux d'artifice sur la Seine, et les pompiers ouvrent leurs bals joyeux."
+          }
+        },
+        {
+          "cue": "cyclists",
+          "text": "July also rolls the great Tour past your village, cowbells ringing in five languages.",
+          "t": {
+            "fr": "Juillet amène aussi le grand Tour devant votre village, au son des clarines en cinq langues."
+          }
+        },
+        {
+          "text": "Cannes rolls long red carpets by the sea while free beach screens glow for everyone.",
+          "t": {
+            "fr": "Cannes déroule ses tapis rouges au bord de la mer pendant que les écrans gratuits brillent pour tous."
+          }
+        },
+        {
+          "text": "On the second of February crepes flip in every kitchen, and everyone tosses their own.",
+          "t": {
+            "fr": "Le deux février les crêpes sautent dans chaque cuisine, et chacun lance la sienne."
+          }
+        },
+        {
+          "text": "Golden crepes flip high on Chandeleur, and cold January hides a lucky bean in the kings' cake.",
+          "t": {
+            "fr": "Les crêpes dorées sautent à la Chandeleur, et janvier cache une fève dans la galette des rois."
+          }
+        },
+        {
+          "text": "May Day gifts sweet white lilies of the valley for luck, sold on every corner.",
+          "t": {
+            "fr": "Le 1er mai offre le muguet blanc pour porter bonheur, vendu à tous les coins de rue."
+          }
+        },
+        {
+          "text": "Concentrating grandfathers aim heavy steel balls under the shady old plane trees, silent as judges.",
+          "t": {
+            "fr": "Des grands-pères concentrés visent leurs boules d'acier sous les vieux platanes, silencieux comme des juges."
+          }
+        },
+        {
+          "text": "Belled sheep cross whole sleepy towns on their way to summer pastures.",
+          "t": {
+            "fr": "Des moutons à clochettes traversent des villages endormis vers les pâturages d'été."
+          }
+        },
+        {
+          "text": "Merry village fetes crown a Miss Something with bright paper flowers, and everybody applauds.",
+          "t": {
+            "fr": "Les fêtes de village couronnent une Miss Quelque Chose de fleurs en papier, et tout le monde applaudit."
+          }
+        }
+      ],
+      "title": "Music, cinema, and the fourteenth of July",
+      "title_t": {
+        "fr": "Musique, cinéma et 14 Juillet"
+      }
+    },
+    {
+      "id": "food",
+      "lines": [
+        {
+          "cue": "bread_oven",
+          "text": "Humble baguette craft earned world honours in twenty twenty two: flour, water, salt, and hands.",
+          "t": {
+            "fr": "La modeste baguette a conquis le monde en deux mille vingt-deux : farine, eau, sel et mains."
+          }
+        },
+        {
+          "text": "Half the warm loaf never reaches home, because the crust is the walker's fair tax.",
+          "t": {
+            "fr": "La moitié du pain chaud n'arrive jamais à la maison, car la croûte est la taxe du marcheur."
+          }
+        },
+        {
+          "text": "The grand gastronomic meal joined the world list in twenty ten, its courses served in order.",
+          "t": {
+            "fr": "Le grand repas gastronomique est entré au patrimoine mondial en deux mille dix, ses plats servis dans l'ordre."
+          }
+        },
+        {
+          "text": "Butter croissants learned flakiness from Vienna in eighteen thirty nine, then went fully Parisian.",
+          "t": {
+            "fr": "Le croissant au beurre a appris le feuilletage à Vienne en mille huit cent trente-neuf, puis est devenu parisien."
+          }
+        },
+        {
+          "text": "Thin golden crepes taste of Brittany butter, and bouillabaisse tastes of hot Marseille sun.",
+          "t": {
+            "fr": "Les fines crêpes dorées ont goût de beurre breton, et la bouillabaisse de soleil marseillais."
+          }
+        },
+        {
+          "cue": "market_wakes",
+          "text": "Kind market sellers let you taste before buying: melon, cheese, and honey on the knife tip.",
+          "t": {
+            "fr": "Les gentils marchands vous font goûter avant d'acheter : melon, fromage et miel sur la pointe du couteau."
+          }
+        },
+        {
+          "text": "Fine champagne sleeps in cool chalk cellars, waiting patiently for your happiest day.",
+          "t": {
+            "fr": "Le bon champagne dort dans les caves de craie, attendant patiemment votre plus beau jour."
+          }
+        },
+        {
+          "text": "Steaming midnight onion soup warms theatre crowds and tired market porters alike.",
+          "t": {
+            "fr": "La soupe à l'oignon fumante de minuit réchauffe les spectateurs et les porteurs fatigués."
+          }
+        },
+        {
+          "text": "Lorraine's deep quiche puffs golden in every warm corner bakery.",
+          "t": {
+            "fr": "La quiche lorraine gonfle et dore dans chaque chaude boulangerie de quartier."
+          }
+        },
+        {
+          "text": "Warm chocolate profiteroles crown slow happy family Sunday lunches, three per person, no arguing.",
+          "t": {
+            "fr": "Les profiteroles au chocolat chaud couronnent les lents dimanches en famille, trois par personne, sans discuter."
+          }
+        }
+      ],
+      "title": "Bread, cheese, and celebration",
+      "title_t": {
+        "fr": "Pain, fromage et fête"
+      }
+    },
+    {
+      "id": "history",
+      "lines": [
+        {
+          "text": "Wild Lascaux bulls run across rock painted seventeen thousand years ago, found by chance in nineteen forty.",
+          "t": {
+            "fr": "Les taureaux de Lascaux courent sur la roche peinte il y a dix-sept mille ans, découverts par hasard en mille neuf cent quarante."
+          }
+        },
+        {
+          "text": "Beloved Notre-Dame laid its first stone in eleven sixty three over Paris, and the towers kept watching.",
+          "t": {
+            "fr": "Notre-Dame bien-aimée a posé sa première pierre en mille cent soixante-trois, et ses tours ont tout vu."
+          }
+        },
+        {
+          "text": "A stern fortress of eleven ninety grew slowly into the Louvre's palace of art.",
+          "t": {
+            "fr": "Une sévère forteresse de mille cent quatre-vingt-dix est devenue le palais-musée du Louvre."
+          }
+        },
+        {
+          "text": "Versailles mirrors caught three long glittering centuries of dancing fountains and whispered secrets.",
+          "t": {
+            "fr": "Les miroirs de Versailles ont capté trois siècles scintillants de fontaines et de secrets chuchotés."
+          }
+        },
+        {
+          "text": "The iron Tower stood tallest on all the earth for forty one proud years.",
+          "t": {
+            "fr": "La dame de fer est restée la plus haute du monde pendant quarante et une fières années."
+          }
+        },
+        {
+          "cue": "waterfall_mist",
+          "text": "The tall Pont du Gard still carries cool Roman water over the green Gardon river.",
+          "t": {
+            "fr": "Le haut pont du Gard porte encore l'eau fraîche des Romains au-dessus du Gardon vert."
+          }
+        },
+        {
+          "text": "Carcassonne's fairy-tale towers guard storybooks and noisy school trips in equal measure.",
+          "t": {
+            "fr": "Les tours de conte de fées de Carcassonne gardent les livres d'images et les sorties scolaires bruyantes."
+          }
+        },
+        {
+          "text": "Ancient Roman arenas still stage lively games and hot summer concerts under the stars.",
+          "t": {
+            "fr": "Les vieilles arènes romaines accueillent encore jeux animés et concerts d'été sous les étoiles."
+          }
+        },
+        {
+          "text": "The old Paris metro opened with flowery green cast-iron station mouths.",
+          "t": {
+            "fr": "Le vieux métro de Paris a ouvert avec ses bouches en fonte verte fleurie."
+          }
+        },
+        {
+          "cue": "swans",
+          "text": "Still chateau moats mirror white swans and sleepy summer clouds for painters and poets.",
+          "t": {
+            "fr": "Les douves calmes des châteaux reflètent les cygnes blancs et les nuages d'été pour peintres et poètes."
+          }
+        }
+      ],
+      "title": "Seventeen thousand years of images",
+      "title_t": {
+        "fr": "Dix-sept mille ans d'images"
+      }
+    },
+    {
+      "id": "genius",
+      "lines": [
+        {
+          "cue": "hot_air_balloons",
+          "text": "Brave Montgolfier balloons first carried people over Paris in seventeen eighty three, on paper and fire.",
+          "t": {
+            "fr": "Les courageuses montgolfières ont porté des humains au-dessus de Paris en mille sept cent quatre-vingt-trois, avec du papier et du feu."
+          }
+        },
+        {
+          "text": "Patient Daguerre taught light to remember faces in eighteen thirty nine, and nobody sat still.",
+          "t": {
+            "fr": "Le patient Daguerre a appris à la lumière à garder les visages en mille huit cent trente-neuf."
+          }
+        },
+        {
+          "text": "The Lumiere brothers screened flickering paid cinema in eighteen ninety five, and audiences gasped at shadows.",
+          "t": {
+            "fr": "Les frères Lumière ont projeté le cinéma payant en mille huit cent quatre-vingt-quinze, et le public a tremblé devant les ombres."
+          }
+        },
+        {
+          "text": "Pasteur's tiny rabies needle saved a small boy in eighteen eighty five, and millions after him.",
+          "t": {
+            "fr": "La petite aiguille de Pasteur a sauvé un garçonnet en mille huit cent quatre-vingt-cinq, puis des millions d'autres."
+          }
+        },
+        {
+          "text": "Stubborn Marie Curie won two Nobels, in physics and in chemistry, carrying test tubes like lanterns.",
+          "t": {
+            "fr": "L'obstinée Marie Curie a gagné deux Nobel, en physique et en chimie, portant ses éprouvettes comme des lanternes."
+          }
+        },
+        {
+          "text": "Blind Louis Braille's six dots opened libraries to fingertips in eighteen twenty nine, at fifteen years old.",
+          "t": {
+            "fr": "Les six points de Louis Braille, aveugle, ont ouvert les bibliothèques aux doigts en mille huit cent vingt-neuf, à quinze ans."
+          }
+        },
+        {
+          "cue": "train",
+          "text": "A silver TGV flashed past at five hundred and seventy four kilometres per hour, quiet as weather.",
+          "t": {
+            "fr": "Un TGV argenté a filé à cinq cent soixante-quatorze kilomètres par heure, silencieux comme le temps."
+          }
+        },
+        {
+          "text": "Cousteau's clever aqualung opened the vast silent blue world to divers everywhere.",
+          "t": {
+            "fr": "Le scaphandre malin de Cousteau a ouvert le vaste monde bleu aux plongeurs partout."
+          }
+        },
+        {
+          "text": "Young Champollion cracked Egypt's ancient hieroglyphs with the black Rosetta Stone.",
+          "t": {
+            "fr": "Le jeune Champollion a percé les hiéroglyphes avec la noire pierre de Rosette."
+          }
+        },
+        {
+          "text": "The universal metric metre was born right here in Paris, one measure for every nation.",
+          "t": {
+            "fr": "Le mètre universel est né ici même à Paris, une seule mesure pour toutes les nations."
+          }
+        }
+      ],
+      "title": "Dreamers who see far",
+      "title_t": {
+        "fr": "Des rêveurs qui voient loin"
+      }
+    },
+    {
+      "id": "today",
+      "lines": [
+        {
+          "text": "Cold December twenty twenty four: Notre-Dame reopened after five years of careful rebuilding.",
+          "t": {
+            "fr": "Froid décembre deux mille vingt-quatre : Notre-Dame a rouvert après cinq ans de chantier."
+          }
+        },
+        {
+          "text": "Two thousand skilled artisans carved, leaded, and gilded her back to life, stone by stone.",
+          "t": {
+            "fr": "Deux mille artisans ont sculpté, soudé et doré pour la rendre à la vie, pierre par pierre."
+          }
+        },
+        {
+          "text": "The queue stood in the cold for the first mass, and the great organ made everyone cry.",
+          "t": {
+            "fr": "La file attendait dans le froid pour la première messe, et le grand orgue a fait pleurer tout le monde."
+          }
+        },
+        {
+          "text": "Proud Paris twenty twenty four fielded the first fully equal Olympic teams in history.",
+          "t": {
+            "fr": "Les fiers Jeux de Paris deux mille vingt-quatre ont aligné les premières équipes olympiques paritaires."
+          }
+        },
+        {
+          "text": "Masked fencers crossed blades in the Grand Palais while surfers rode the waves of Tahiti.",
+          "t": {
+            "fr": "Les escrimeurs masqués ont croisé le fer au Grand Palais pendant que les surfeurs domptaient Tahiti."
+          }
+        },
+        {
+          "text": "Grey December twenty first plugged Flamanville's big new reactor into the grid for waiting millions.",
+          "t": {
+            "fr": "Le gris 21 décembre a branché le gros réacteur neuf de Flamanville pour des millions d'attente."
+          }
+        },
+        {
+          "text": "The mighty Louvre welcomed eight point seven million visitors, the most on earth that year.",
+          "t": {
+            "fr": "Le puissant Louvre a accueilli huit virgule sept millions de visiteurs, un record mondial."
+          }
+        },
+        {
+          "cue": "blossom_fall",
+          "text": "Blue solar farms now flower in old stone quarries and sunny fields across the south.",
+          "t": {
+            "fr": "Des fermes solaires bleues fleurissent dans les vieilles carrières et les champs du Sud."
+          }
+        },
+        {
+          "text": "Shiny new metro lines tunnel deep beneath Paris and its busy suburbs.",
+          "t": {
+            "fr": "De nouvelles lignes de métro creusent profond sous Paris et sa banlieue."
+          }
+        },
+        {
+          "cue": "fireworks",
+          "text": "Huge joyful Paralympic crowds cheered louder here than ever before, shaking the new stadiums.",
+          "t": {
+            "fr": "Les immenses foules paralympiques ont applaudi plus fort que jamais, faisant trembler les stades neufs."
+          }
+        }
+      ],
+      "title": "The lady rises again",
+      "title_t": {
+        "fr": "La dame se relève"
+      }
+    },
+    {
+      "id": "world",
+      "lines": [
+        {
+          "text": "Doctors Without Borders left Paris in nineteen seventy one for every place of suffering.",
+          "t": {
+            "fr": "Médecins Sans Frontières a quitté Paris en mille neuf cent soixante et onze pour tous les lieux de souffrance."
+          }
+        },
+        {
+          "text": "The Nobel found them in nineteen ninety nine, and suffering patients find them daily.",
+          "t": {
+            "fr": "Le Nobel les a trouvés en mille neuf cent quatre-vingt-dix-neuf, et les patients les trouvent chaque jour."
+          }
+        },
+        {
+          "text": "Paris promised the climate agreement in twenty fifteen, one hundred ninety six parties holding the pen together.",
+          "t": {
+            "fr": "Paris a promis l'accord sur le climat en deux mille quinze, cent quatre-vingt-seize pays tenant la plume ensemble."
+          }
+        },
+        {
+          "text": "The shining Louvre Abu Dhabi opened in twenty seventeen, art shared across civilisations.",
+          "t": {
+            "fr": "Le brillant Louvre Abou Dabi a ouvert en deux mille dix-sept, l'art partagé entre civilisations."
+          }
+        },
+        {
+          "cue": "sunrise_sweep",
+          "text": "Thirty five nations weld the hot sun's future together in Provence, hosting the table for all.",
+          "t": {
+            "fr": "Trente-cinq nations soudent l'avenir du soleil en Provence, autour d'une table ouverte à tous."
+          }
+        },
+        {
+          "text": "Grand Francophonie summits gather dozens of states proudly speaking French on four continents.",
+          "t": {
+            "fr": "Les grands sommets de la Francophonie rassemblent des dizaines d'États parlant fièrement français."
+          }
+        },
+        {
+          "text": "UNESCO keeps its grand Paris headquarters guarding world heritage on every continent.",
+          "t": {
+            "fr": "L'UNESCO garde depuis son siège parisien le patrimoine mondial sur tous les continents."
+          }
+        },
+        {
+          "text": "Far-flung Pasteur institutes vaccinate small children on four continents, named for the rabies needle man.",
+          "t": {
+            "fr": "Les instituts Pasteur lointains vaccinent les petits enfants sur quatre continents, au nom de l'homme du vaccin."
+          }
+        },
+        {
+          "text": "Great Airbus jets built across Europe take off together from Toulouse.",
+          "t": {
+            "fr": "Les grands Airbus construits dans toute l'Europe décollent ensemble depuis Toulouse."
+          }
+        },
+        {
+          "cue": "greeting_bow",
+          "text": "Small hexagon, wide warm embrace, and doors that always open outward to guests.",
+          "t": {
+            "fr": "Petit hexagone, grande étreinte chaude, et des portes qui s'ouvrent toujours vers les invités."
+          }
+        }
+      ],
+      "title": "Hands held out to the world",
+      "title_t": {
+        "fr": "Les mains tendues vers le monde"
+      }
+    },
+    {
+      "id": "beliefs",
+      "lines": [
+        {
+          "cue": "picnic",
+          "text": "Slow Sunday lunch stretches for hours: grandparents, cousins, neighbours, roast, cheese, and stories.",
+          "t": {
+            "fr": "Le lent déjeuner du dimanche dure des heures : grands-parents, cousins, voisins, rôti, fromage et histoires."
+          }
+        },
+        {
+          "cue": "picnic",
+          "text": "The Restos du Coeur serve millions of free meals every winter, cooked by seventy five thousand volunteers.",
+          "t": {
+            "fr": "Les Restos du Cœur servent des millions de repas gratuits chaque hiver, cuisinés par soixante-quinze mille bénévoles."
+          }
+        },
+        {
+          "text": "No one is ever turned away hungry here; hunger gets no lecture, only soup.",
+          "t": {
+            "fr": "Personne n'est jamais renvoyé affamé ; la faim n'a droit à aucun sermon, seulement à de la soupe."
+          }
+        },
+        {
+          "text": "Patient craftsmen earn silver medals for perfect pastry, lace, and cut stone.",
+          "t": {
+            "fr": "Des artisans patients gagnent des médailles pour une pâtisserie, une dentelle ou une pierre parfaites."
+          }
+        },
+        {
+          "text": "Happy Neighbours' Day fills thousands of streets with long tables and shared cakes.",
+          "t": {
+            "fr": "La joyeuse fête des Voisins remplit des milliers de rues de grandes tables et de gâteaux partagés."
+          }
+        },
+        {
+          "text": "Believe what you will; the wide table seats every faith and every doubt together.",
+          "t": {
+            "fr": "Croyez ce que vous voulez ; la grande table accueille chaque foi et chaque doute."
+          }
+        },
+        {
+          "text": "On pale November first, families cover the quiet graves with golden chrysanthemums.",
+          "t": {
+            "fr": "Le pâle 1er novembre, les familles couvrent les tombes silencieuses de chrysanthèmes dorés."
+          }
+        },
+        {
+          "text": "Patient, devoted grandparents pick up their tired schoolchildren every single school day.",
+          "t": {
+            "fr": "Des grands-parents patients et dévoués récupèrent leurs écoliers fatigués chaque jour d'école."
+          }
+        },
+        {
+          "text": "At Christmas, very proud godparents happily spoil their little godchildren completely rotten.",
+          "t": {
+            "fr": "À Noël, les fiers parrains gâtent leurs petits filleuls jusqu'au bout."
+          }
+        },
+        {
+          "text": "Here, simple daily kindness always counts more than framed diplomas on walls.",
+          "t": {
+            "fr": "Ici, la simple bonté quotidienne compte toujours plus que les diplômes encadrés."
+          }
+        }
+      ],
+      "title": "What really matters",
+      "title_t": {
+        "fr": "Ce qui compte vraiment"
+      }
+    },
+    {
+      "id": "hospitality",
+      "lines": [
+        {
+          "text": "Soft l'apero comes before dinner: drinks, olives, and long stories in gold light.",
+          "t": {
+            "fr": "Le doux apéro vient avant le dîner : boissons, olives et longues histoires dans la lumière dorée."
+          }
+        },
+        {
+          "text": "No one ever rushes it; the warm evening starts exactly when it starts.",
+          "t": {
+            "fr": "Personne ne le presse jamais ; la douce soirée commence quand elle commence."
+          }
+        },
+        {
+          "cue": "bread_oven",
+          "text": "Kind bakers save the last baguette for regulars, still warm from the oven.",
+          "t": {
+            "fr": "Les gentils boulangers gardent la dernière baguette pour les habitués, encore chaude du four."
+          }
+        },
+        {
+          "text": "Thoughtful guesthouse hosts leave flowers, jam, and walking advice for the road ahead.",
+          "t": {
+            "fr": "Les hôtes attentionnés laissent fleurs, confiture et conseils de promenade pour la route."
+          }
+        },
+        {
+          "text": "Helpful strangers help with suitcases and walk you personally to the right street.",
+          "t": {
+            "fr": "Des inconnus serviables portent vos valises et vous accompagnent jusqu'à la bonne rue."
+          }
+        },
+        {
+          "cue": "greeting_bow",
+          "text": "Warm bienvenue is said with both cheeks kissed and both hands warmly held.",
+          "t": {
+            "fr": "La chaleureuse bienvenue se dit en embrassant les deux joues et en tenant les deux mains."
+          }
+        },
+        {
+          "text": "The generous wooden cheese board passes twice around the table, and refuses no one.",
+          "t": {
+            "fr": "Le généreux plateau de fromages fait deux fois le tour de la table et ne refuse personne."
+          }
+        },
+        {
+          "text": "In bistros, all good restaurant dogs get fresh water bowls and friendly pats.",
+          "t": {
+            "fr": "Dans les bistrots, tous les bons chiens ont leur bol d'eau fraîche et leurs caresses."
+          }
+        },
+        {
+          "text": "Lost tourists get walked right to their hotel street personally, luggage and all.",
+          "t": {
+            "fr": "Les touristes perdus sont raccompagnés jusqu'à leur rue personnellement, bagages compris."
+          }
+        },
+        {
+          "text": "Different journeys, one warm human family, and sweet dessert always shared at the end.",
+          "t": {
+            "fr": "Des voyages différents, une seule famille humaine, et le dessert partagé à la fin."
+          }
+        }
+      ],
+      "title": "Apero first",
+      "title_t": {
+        "fr": "L'apéro d'abord"
+      }
+    }
+  ],
+  "phrase": {
+    "latin": "Bienvenue",
+    "local": "Bienvenue",
+    "meaning": "welcome, make yourself at home"
+  }
+}

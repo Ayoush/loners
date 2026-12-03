@@ -1,0 +1,208 @@
+{
+  "paris": [
+    {
+      "id": "paris-welcome",
+      "kind": "welcome",
+      "title": "Hello from Paris",
+      "text": "Hello, and welcome to Paris, the city of light. We are standing on the great lawn by the Iron Lady herself, the Eiffel Tower, with carousels turning, chestnut trees in leaf, and boats sliding along the river below. Some seven million visitors climb her every year, yet there is always room on the grass for one more traveller. Come, sit with us, and listen.",
+      "source": "https://www.britannica.com/topic/Eiffel-Tower-Paris-France"
+    },
+    {
+      "id": "paris-history",
+      "kind": "history",
+      "title": "The tower of the fair",
+      "text": "The tower above you was the gateway to the World's Fair of eighteen eighty nine, built to mark a hundred years of the French Revolution. Gustave Eiffel raised it in over two years, from eighteen eighty seven to the spring of eighteen eighty nine. At three hundred and thirty metres it was the tallest structure ever built. Since nineteen ninety one it belongs to the world, as part of the UNESCO shores of the Seine.",
+      "source": "https://whc.unesco.org/en/list/600"
+    },
+    {
+      "id": "paris-beauty",
+      "kind": "beauty",
+      "title": "The banks of the Seine",
+      "text": "Look along the river and you will see why UNESCO treasured these banks in nineteen ninety one. The stone quays run from the Louvre to the tower, past bridge after bridge, each from a different century. Behind them rise the cream coloured Haussmann buildings, floor above floor, with their grey roofs and chimneys. At sunset the whole row turns to honey, and the river carries the light away.",
+      "source": "https://whc.unesco.org/en/list/600"
+    },
+    {
+      "id": "paris-invention",
+      "kind": "invention",
+      "title": "The night movies were born",
+      "text": "Step into this spot in December of eighteen ninety five and you would have seen the first ever film show for a paying crowd. In a basement room of the Grand Café on the boulevard des Capucines, Auguste and Louis Lumière projected ten short films with their new Cinématographe. Only thirty five people paid one franc each that night, yet within days all of Paris wanted a seat. Paris had invented the movies.",
+      "source": "https://www.guinnessworldrecords.com/world-records/first-cinema-in-operation"
+    },
+    {
+      "id": "paris-today",
+      "kind": "today",
+      "title": "Swimming in the Seine",
+      "text": "And here is happy news from July of twenty twenty five. After a clean up costing more than a billion euros for the Olympic Games, Paris opened three free bathing spots in the Seine itself. You can swim near the tower at Grenelle, by the island at Bras Marie, or at Bercy in the east. For the first time in over a hundred years, since nineteen twenty three, the river belongs to swimmers again.",
+      "source": "https://themunicheye.com/the-seine-river-reopened-public-swimming-paris-24033"
+    },
+    {
+      "id": "paris-people",
+      "kind": "people",
+      "title": "Our daily bread",
+      "text": "We queue every morning at the same bakery, because the baguette is not just bread to us. UNESCO agreed in twenty twenty two, listing our craft and culture of the baguette as heritage of humanity. We tap the crust to check the crackle, we tear off the warm end on the way home, and we forgive you for doing the same. A day without our boulanger is a day with something missing.",
+      "source": "https://ich.unesco.org/en/RL/artisanal-know-how-and-culture-of-baguette-bread-01883"
+    },
+    {
+      "id": "paris-game",
+      "kind": "game",
+      "title": "One, two, three, sun",
+      "text": "In France our statues game is called one, two, three, sun. The caller stands at the wall and chants un, deux, trois, soleil while everyone creeps closer behind their back. The moment the word sun is sung, the caller spins around, and every mover freezes like a statue. Anyone caught mid step walks all the way back to the start, and the first to touch the wall becomes the caller.",
+      "source": "https://www.mamalisa.com/?t=es&p=5205"
+    }
+  ],
+  "provence": [
+    {
+      "id": "provence-welcome",
+      "kind": "welcome",
+      "title": "Hello from Provence",
+      "text": "Welcome to our lavender village in Provence, where the whole summer hums. Cicadas sing in the plane trees, swallows stitch the evening sky, and the boules court by the fountain is never empty for long. Rows of purple lavender climb the hillside behind the stone houses, and a Roman aqueduct stands guard over the valley. Breathe in, slow down, and stay a while.",
+      "source": "https://www.provence-alpes-cotedazur.com/en/provence/get-inspired/lifestyle/petanque/"
+    },
+    {
+      "id": "provence-history",
+      "kind": "history",
+      "title": "The bridge that carries water",
+      "text": "Near our village stands the tallest Roman aqueduct ever raised, the Pont du Gard. Two thousand years ago Roman engineers carried river water fifty kilometres to the city of Nîmes across three tiers of golden arches, nearly forty nine metres high, fitted together with astonishing precision. It served the city for five centuries, and UNESCO listed it in nineteen eighty five as a wonder of the ancient world.",
+      "source": "https://whc.unesco.org/en/list/344/"
+    },
+    {
+      "id": "provence-beauty",
+      "kind": "beauty",
+      "title": "A purple sea",
+      "text": "Come between mid June and mid July and the Valensole plateau turns to a purple sea. Row after row of lavender runs to the horizon, humming with bees, while the cut flowers fill the air with honey and clean linen. Farmers open their gates, distilleries breathe out perfume, and the village holds its lavender festival on the third Sunday of July. Bring a hat, and leave the picking to the farmers.",
+      "source": "https://www.aixenprovencetourism.com/en/aix-en-provence-en/lavender-fields-around-aix-en-provence/"
+    },
+    {
+      "id": "provence-invention",
+      "kind": "invention",
+      "title": "The honest soap",
+      "text": "Our city by the sea gave the world its most honest soap. By sixteen eighty eight the soap makers of Marseille were so famous that King Louis the Fourteenth set their recipe in law: only pure olive oil, never animal fat, cooked in great cauldrons. Every stamped cube carries that promise still. We wash our hands with it, our grandmothers swore by it, and one block lasts for months.",
+      "source": "https://www.marius-fabre.com/en/content/30-the-history-of-marseille-soap"
+    },
+    {
+      "id": "provence-today",
+      "kind": "today",
+      "title": "A star on earth",
+      "text": "Big science is rising here in Provence. In April of twenty twenty five, engineers lowered the first giant ring of the ITER fusion machine into its cradle at Saint Paul, three weeks ahead of plan, a performance the director called a record. Thirty five nations are building this star on earth together, hoping one day to light our homes with the power of the sun. We watch the cranes turn and dream.",
+      "source": "https://www.iter.org/iter-record-performance-machine-assembly"
+    },
+    {
+      "id": "provence-people",
+      "kind": "people",
+      "title": "The road of the flocks",
+      "text": "Every June we line the streets of Saint Rémy to cheer the flocks going up to the summer grass. More than three thousand sheep, with goats, donkeys, dogs, and shepherds in festival dress, parade through our town before climbing to the high pastures. We are keepers of this old road, listed by UNESCO in twenty twenty three. When the bells fade up the valley, summer has truly begun.",
+      "source": "https://www.festivalenfrance.com/en/festival/fete-de-la-transhumance"
+    },
+    {
+      "id": "provence-game",
+      "kind": "game",
+      "title": "Pétanque at the fountain",
+      "text": "In Provence our game is pétanque, born right here in nineteen hundred and seven. In the fishing town of La Ciotat, Jules Lenoir, stiff with rheumatism, stopped running up to throw and tossed his steel balls from a painted circle instead. Now children and grandparents share the dusty square, aiming their boules at the little wooden jack. Closest ball takes the point, and the whole square argues about it with a smile.",
+      "source": "https://www.petanqueaustralia.org.au/about/history-of-petanque/"
+    }
+  ],
+  "montsaintmichel": [
+    {
+      "id": "montsaintmichel-welcome",
+      "kind": "welcome",
+      "title": "Hello from the rock",
+      "text": "Welcome to the rock in the tides. Our granite island rises from miles of shining sand, and twice a day the sea comes racing back to hug it. Gulls cry over the ramparts, sheep graze the salty meadows, and the abbey glows gold at the very top. Come barefoot across the sands with a guide, climb the winding street, and look out to forever.",
+      "source": "https://www.britannica.com/place/Mont-Saint-Michel"
+    },
+    {
+      "id": "montsaintmichel-history",
+      "kind": "history",
+      "title": "A thousand years of pilgrims",
+      "text": "For a thousand years pilgrims have climbed this rock. An abbey grew here between the eleventh and the sixteenth centuries, church upon crypt upon chapel, until the golden archangel stood guard at ninety two metres over the bay. Kings, soldiers, and prisoners have all passed through its gates. UNESCO listed the mount and its bay in nineteen seventy nine, calling the abbey the wonder of the west.",
+      "source": "https://whc.unesco.org/en/list/80"
+    },
+    {
+      "id": "montsaintmichel-beauty",
+      "kind": "beauty",
+      "title": "The racing tide",
+      "text": "Our greatest show is the tide itself. The sea can rush in as fast as a galloping horse across the flats, covering the sands in minutes, and some tides rise fourteen metres up the rock. Seals rest on the sandbanks, curlews stitch the mud with their long bills, and since twenty fifteen a slender footbridge lets the water circle freely again. Come at dusk, when the whole bay turns to hammered silver.",
+      "source": "https://www.britannica.com/place/Mont-Saint-Michel"
+    },
+    {
+      "id": "montsaintmichel-invention",
+      "kind": "invention",
+      "title": "The omelette of the mount",
+      "text": "In eighteen eighty eight a cook named Annette Poulard opened her inn by the great gate and invented our famous omelette. Pilgrims arrived hungry off the sands, so she beat eggs in copper bowls to a cloud and cooked them over a wood fire, fast and golden. Chefs have copied her for more than a hundred years, but only here does it taste of the sea wind. Come hungry, like the very first pilgrims.",
+      "source": "https://www.aubergelamerepoulard.com/en/best-restaurant-mont-saint-michel/"
+    },
+    {
+      "id": "montsaintmichel-today",
+      "kind": "today",
+      "title": "A festival of light",
+      "text": "Lovely news from the summer of twenty twenty six. Our region threw open the sixth Normandy Impressionist festival, seventy five art projects in forty three towns, from great museums to village halls. It marked a hundred years since the death of Claude Monet, who painted his light on our cliffs and water. Some one and a half million visitors came to look, and to paint a little themselves.",
+      "source": "https://www.normandie-impressionniste.fr/en/thats-a-wrap-for-an-edition-that-thrilled-normandy/"
+    },
+    {
+      "id": "montsaintmichel-people",
+      "kind": "people",
+      "title": "Shepherds of the salty grass",
+      "text": "We are shepherds of the salty grass. Our sheep graze the herbus, the meadows the highest tides wash with salt, and the lamb they give carries our protected name, Prés Salés of the Mount. Twice a day we watch the water and move the flocks, reading the sky the way our grandparents did. Taste it once, tender and faintly of the sea, and you will understand our patience.",
+      "source": "https://www.auxportesdelabaie.com/en/salt-meadow-lamb-mont-saint-michel"
+    },
+    {
+      "id": "montsaintmichel-game",
+      "kind": "game",
+      "title": "La marelle",
+      "text": "Our hopping game is la marelle, chalked on every playground in France. You toss a flat stone onto the numbered squares, then hop on one foot to heaven and back without touching a line. Both feet may rest only on the wide earth and sky squares, and a wobble sends you back to the start. The child who clears every square first wins, to cheers and chalk dust.",
+      "source": "https://accrodufrancais.com/en/blog/zfaNyQS5p-igraem-po-frantsuzski:-klassiki-pryatki-i-drugie-lyu"
+    }
+  ],
+  "_games": {
+    "paris": {
+      "id": "soleil",
+      "engine": "statues",
+      "name": "Un, Deux, Trois, Soleil",
+      "localName": "1, 2, 3, Soleil",
+      "blurb": "Creep up while the caller counts. Freeze at sun.",
+      "how": [
+        "Walk toward the caller while the counting lasts.",
+        "Freeze when it stops at sun. Movers go back to the start line.",
+        "First to touch the caller wins. Nothing to tap, feet only."
+      ],
+      "opts": { "call": "Un, deux, trois, soleil", "local": "Un, deux, trois, soleil" },
+      "seats": [1, 16],
+      "fill": 6,
+      "secs": 100,
+      "source": "https://www.mamalisa.com/?t=es&p=5205"
+    },
+    "provence": {
+      "id": "petanque",
+      "engine": "toss",
+      "name": "Pétanque",
+      "localName": "pétanque",
+      "blurb": "Toss steel boules at the little wooden jack. Closest takes it.",
+      "how": [
+        "On your turn, toss a boule toward the little wooden jack.",
+        "Closest boule to the jack takes the point. Landing on rival boules is fair.",
+        "Three boules a turn. Most points when the round ends wins."
+      ],
+      "opts": { "mode": "pitch" },
+      "seats": [1, 8],
+      "fill": 4,
+      "secs": 180,
+      "source": "https://www.petanqueaustralia.org.au/about/history-of-petanque/"
+    },
+    "montsaintmichel": {
+      "id": "marelle",
+      "engine": "hop",
+      "name": "La Marelle",
+      "localName": "la marelle",
+      "blurb": "Hop your chalk squares all the way to heaven and back.",
+      "how": [
+        "Tap Toss stone, or press T, to throw at an open square.",
+        "Hop there and back with Left, Right, or Both feet on the wide squares.",
+        "A wrong square or wrong feet restarts your round. Clear every square first to win."
+      ],
+      "opts": { "cells": "marelle" },
+      "seats": [1, 8],
+      "fill": 4,
+      "secs": 120,
+      "source": "https://accrodufrancais.com/en/blog/zfaNyQS5p-igraem-po-frantsuzski:-klassiki-pryatki-i-drugie-lyu"
+    }
+  }
+}

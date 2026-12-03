@@ -1,0 +1,1008 @@
+{
+  "giza": {
+    "phrase": {
+      "local": "أهلاً",
+      "latin": "AH-lan",
+      "meaning": "Welcome, you are family now"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "Where the desert meets the sky",
+        "title_t": {
+          "ar": "حيث تلتقي الصحراء بالسماء"
+        },
+        "lines": [
+          {
+            "text": "Welcome to the Pyramid Plateau, where the desert meets the sky just west of Cairo.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "ar": "أهلاً بك في هضبة الأهرام، حيث تلتقي الصحراء بالسماء غرب القاهرة."
+            }
+          },
+          {
+            "text": "Three great pyramids rise from the sand, guarded by a lion bodied king with a human face.",
+            "t": {
+              "ar": "ثلاثة أهرام عظيمة تنهض من الرمل، يحرسها ملك بجسم أسد ووجه إنسان."
+            }
+          },
+          {
+            "text": "Stand at their feet at sunset and you will feel very small, in the best possible way.",
+            "t": {
+              "ar": "قف عند أقدامها وقت الغروب وستشعر كم أنت صغير، بأجمل معنى للكلمة."
+            }
+          },
+          {
+            "text": "To the south crouches the Great Sphinx, seventy three metres of watching stone.",
+            "cue": "falcon",
+            "t": {
+              "ar": "إلى الجنوب يجثم أبو الهول العظيم، ثلاثة وسبعون متراً من الحجر الساهر."
+            }
+          },
+          {
+            "text": "This is Egypt at its most famous, and it earns every bit of it.",
+            "t": {
+              "ar": "هذه مصر في أشهر صورها، وهي تستحق كل ذرة من شهرتها."
+            }
+          },
+          {
+            "text": "Stand still here, because the stones have waited four thousand years for you.",
+            "t": {
+              "ar": "قف ساكناً هنا، فالحجارة انتظرت أربعة آلاف عام من أجلك."
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "A mountain for a king",
+        "title_t": {
+          "ar": "جبلٌ بُني لملكٍ عظيم"
+        },
+        "lines": [
+          {
+            "text": "The Great Pyramid rose as the tomb of King Khufu in the twenty sixth century before Christ.",
+            "t": {
+              "ar": "ارتفع الهرم الأكبر قبراً للملك خوفو في القرن السادس والعشرين قبل الميلاد."
+            }
+          },
+          {
+            "text": "Its builders quarried some two point three million blocks, weighing six million tonnes in all.",
+            "t": {
+              "ar": "نحت بناؤه نحو مليونين وثلاثمئة ألف كتلة حجرية، تزن ستة ملايين طن في المجموع."
+            }
+          },
+          {
+            "text": "They stacked them into a mountain of stone, and the whole project took around twenty seven years.",
+            "t": {
+              "ar": "رصّوها جبلاً من الحجر، واستغرق المشروع كله نحو سبعة وعشرين عاماً."
+            }
+          },
+          {
+            "text": "Nothing like it had ever stood on earth before, and the desert still remembers.",
+            "cue": "desert_wind",
+            "t": {
+              "ar": "لم يقف على الأرض مثلها من قبل، وما تزال الصحراء تذكر."
+            }
+          },
+          {
+            "text": "Four and a half thousand years later, travellers still crane their necks to see the top.",
+            "t": {
+              "ar": "وبعد أربعة آلاف وخمسمئة عام، ما يزال المسافرون يرفعون أعناقهم لرؤية القمة."
+            }
+          },
+          {
+            "text": "The Sphinx stretches seventy three metres, among the largest sculptures on Earth.",
+            "cue": "falcon",
+            "t": {
+              "ar": "يمتد أبو الهول الساهر ثلاثة وسبعين متراً، من أكبر المنحوتات على الأرض."
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "The tallest thing on earth",
+        "title_t": {
+          "ar": "أطول شيء على الأرض"
+        },
+        "lines": [
+          {
+            "text": "The Great Pyramid held a world record longer than any building before or since.",
+            "t": {
+              "ar": "حمل الهرم الأكبر رقماً عالمياً أطول من أي مبنى قبله أو بعده."
+            }
+          },
+          {
+            "text": "At a hundred and forty six metres, it stood the tallest thing humans had ever built.",
+            "t": {
+              "ar": "بمئة وستة وأربعين متراً، كان أطول شيء بناه البشر على الإطلاق."
+            }
+          },
+          {
+            "text": "It kept its crown for more than three thousand eight hundred years.",
+            "t": {
+              "ar": "واحتفظ بتاجه أكثر من ثلاثة آلاف وثمانمئة عام."
+            }
+          },
+          {
+            "text": "Only around thirteen eleven did a cathedral spire finally overtake it.",
+            "t": {
+              "ar": "ولم تتجاوزه قمة كاتدرائية إلا قرابة عام ألف وثلاثمئة وأحد عشر."
+            }
+          },
+          {
+            "text": "That kind of building had to be invented here first, under this very sun.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "ar": "هذا البناء كان لا بد أن يُبتكر هنا أولاً، تحت هذه الشمس بالذات."
+            }
+          },
+          {
+            "text": "Every later tower bows to this one, the first to touch the clouds.",
+            "t": {
+              "ar": "كل برج لاحق ينحني لهذا البرج، أول من لامس الغيوم."
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "Neighbours of the pyramids",
+        "title_t": {
+          "ar": "نحن جيران الأهرام"
+        },
+        "lines": [
+          {
+            "text": "Children here grow up with the pyramids on the horizon, neighbours, not monuments.",
+            "t": {
+              "ar": "يكبر الأطفال هنا والأهرام في الأفق أمامهم كل يوم، جيراناً لا آثاراً."
+            }
+          },
+          {
+            "text": "A full table, sweet tea, and a long story with no hurry at the end.",
+            "cue": "tea_pour",
+            "t": {
+              "ar": "مائدة عامرة، وشاي حلو، وحكاية طويلة لا عجلة في آخرها أبداً."
+            }
+          },
+          {
+            "text": "Guests get walked to the bus stop here, not just pointed the way.",
+            "t": {
+              "ar": "يوصَل الضيوف هنا إلى محطة الحافلات، لا يُكتفى بالإشارة إلى الطريق."
+            }
+          },
+          {
+            "text": "Visit, and expect to be fed, teased, and invited back.",
+            "cue": "picnic",
+            "t": {
+              "ar": "زر المكان وتوقع أن تُطعَم وتُداعَب وتُدعى للعودة."
+            }
+          },
+          {
+            "text": "That is just how neighbours behave, and here the pyramids set the example.",
+            "t": {
+              "ar": "هكذا يتصرف الجيران، وهنا الأهرام هي من تضرب المثل."
+            }
+          },
+          {
+            "text": "Ahlan wa sahlan opens every door here, and family sits at the centre.",
+            "t": {
+              "ar": "أهلاً وسهلاً تفتح كل باب هنا، والعائلة في الوسط دائماً."
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "A new museum for old wonders",
+        "title_t": {
+          "ar": "متحف جديد لعجائب قديمة"
+        },
+        "lines": [
+          {
+            "text": "In November of twenty twenty five, Egypt opened a treasure house beside the plateau.",
+            "cue": "fireworks",
+            "t": {
+              "ar": "في نوفمبر عام ألفين وخمسة وعشرين، فتحت مصر بيت كنوز بجوار الهضبة."
+            }
+          },
+          {
+            "text": "The Grand Egyptian Museum took about twenty years of building, and it was worth the wait.",
+            "t": {
+              "ar": "استغرق المتحف المصري الكبير نحو عشرين عاماً من البناء، وكان يستحق الانتظار."
+            }
+          },
+          {
+            "text": "It holds the whole treasure of Tutankhamun together for the first time, more than five thousand pieces.",
+            "t": {
+              "ar": "يضم كنز توت عنخ آمون كاملاً معاً لأول مرة، أكثر من خمسة آلاف قطعة."
+            }
+          },
+          {
+            "text": "From the golden mask to his chariots, everything glitters under one vast roof.",
+            "cue": "diya_lamps",
+            "t": {
+              "ar": "من القناع الذهبي إلى مركباته، كل شيء يلمع تحت سقف واحد واسع."
+            }
+          },
+          {
+            "text": "It sits just two kilometres from the pyramids, so the old kings can visit their gold.",
+            "t": {
+              "ar": "يبعد كيلومترين فقط عن الأهرام، ليتمكن الملوك القدامى من زيارة ذهبهم."
+            }
+          },
+          {
+            "text": "All five thousand three hundred ninety eight pieces of his gold show together.",
+            "t": {
+              "ar": "كل القطع الخمسة آلاف وثلاثمئة وثمان وتسعين من ذهبه تُعرض معاً."
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Senet",
+        "title_t": {
+          "ar": "سينيت"
+        },
+        "lines": [
+          {
+            "text": "Senet is one of the oldest board games on earth, played here more than five thousand years ago.",
+            "cue": "chess_in_park",
+            "t": {
+              "ar": "سينيت من أقدم ألعاب الطاولة على الأرض، لُعبت هنا قبل أكثر من خمسة آلاف عام."
+            }
+          },
+          {
+            "text": "Complete boards were buried with Tutankhamun himself, waiting in the dark for players.",
+            "t": {
+              "ar": "دُفنت طاولات كاملة مع توت عنخ آمون نفسه، تنتظر اللاعبين في الظلام."
+            }
+          },
+          {
+            "text": "Its rules have been pieced back together, so you can still race down the thirty squares.",
+            "t": {
+              "ar": "أُعيد تركيب قواعدها، فما زلت تستطيع السباق على المربعات الثلاثين."
+            }
+          },
+          {
+            "text": "You cast the throwing sticks just like the ancients did, and pray they fall kindly.",
+            "t": {
+              "ar": "ترمي عصي الرمي كما فعل القدماء تماماً، وتصلي أن تسقط بلطف."
+            }
+          },
+          {
+            "text": "Win, and you may boast for at least one dynasty.",
+            "t": {
+              "ar": "وإن فزت، فيحق لك التفاخر لسلالة كاملة على الأقل."
+            }
+          },
+          {
+            "text": "Lose gracefully here, because every master loses the first ten games.",
+            "t": {
+              "ar": "اخسر بشرف هنا، فكل بطل يخسر أول عشر مباريات."
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "Family walks you home",
+        "title_t": {
+          "ar": "العائلة توصلك إلى البيت"
+        },
+        "lines": [
+          {
+            "text": "Here is how Egypt cares. A guest is never left to find the way alone.",
+            "cue": "tea_pour",
+            "t": {
+              "ar": "هكذا تعتني مصر. لا يُترك الضيف ليجد الطريق وحده أبداً."
+            }
+          },
+          {
+            "text": "Guests get walked to the bus stop, the driver gets flagged down, and waves last till the corner.",
+            "t": {
+              "ar": "يُوصَل الضيوف إلى محطة الحافلات، ويُوقَف السائق، ويستمر التلويح حتى الزاوية."
+            }
+          },
+          {
+            "text": "Sweet tea appears before you ask, and second helpings arrive before you finish.",
+            "cue": "picnic",
+            "t": {
+              "ar": "الشاي الحلو يصل قبل أن تطلب، والطبق الثاني يصل قبل أن تنتهي."
+            }
+          },
+          {
+            "text": "If your bag is heavy, three hands will reach for it before you can protest.",
+            "t": {
+              "ar": "إن كانت حقيبتك ثقيلة، ستمتد ثلاث أيادٍ لحملها قبل أن تعترض."
+            }
+          },
+          {
+            "text": "From Giza to every doorstep on earth, one family walks every guest home.",
+            "t": {
+              "ar": "من الجيزة إلى كل عتبة على الأرض، عائلة واحدة توصل كل ضيف إلى البيت."
+            }
+          },
+          {
+            "text": "Family sits at the centre of everything here, and guests join the family.",
+            "t": {
+              "ar": "العائلة في مركز كل شيء هنا، والضيوف ينضمون إلى العائلة."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "luxor": {
+    "phrase": {
+      "local": "شكراً",
+      "latin": "SHOOK-ran",
+      "meaning": "Thank you, with all my heart"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "A city of temples",
+        "title_t": {
+          "ar": "مدينة المعابد العريقة"
+        },
+        "lines": [
+          {
+            "text": "Welcome to Luxor, a city built over ancient Thebes on the east bank of the Nile.",
+            "cue": "felucca_sail",
+            "t": {
+              "ar": "أهلاً بك في الأقصر، مدينة مبنية فوق طيبة القديمة على الضفة الشرقية للنيل."
+            }
+          },
+          {
+            "text": "Temple gateways rise between the houses, feluccas drift past with white sails, and green fields stop where the desert begins.",
+            "t": {
+              "ar": "بوابات المعابد تنهض بين البيوت، والفلوكات تنساب بأشرعتها البيضاء، والحقول الخضراء تتوقف حيث تبدأ الصحراء."
+            }
+          },
+          {
+            "text": "It is a city where temples stand between the houses, and history walks to market.",
+            "cue": "market_wakes",
+            "t": {
+              "ar": "إنها مدينة تقف فيها المعابد بين البيوت، ويمشي فيها التاريخ إلى السوق."
+            }
+          },
+          {
+            "text": "Stay till dawn, when the balloons rise and the whole valley turns to gold.",
+            "cue": "hot_air_balloons",
+            "t": {
+              "ar": "ابق حتى الفجر، حين ترتفع البالونات ويتحول الوادي كله إلى ذهب."
+            }
+          },
+          {
+            "text": "Step off the boat, and the stones start talking in three thousand voices.",
+            "t": {
+              "ar": "انزل من القارب، وستبدأ الحجارة الكلام بثلاثة آلاف صوت."
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "Thebes rises again",
+        "title_t": {
+          "ar": "طيبة تنهض من جديد"
+        },
+        "lines": [
+          {
+            "text": "Three thousand years ago this was Thebes, the religious heart of Egypt.",
+            "t": {
+              "ar": "قبل ثلاثة آلاف عام كانت هذه طيبة، قلب مصر الديني."
+            }
+          },
+          {
+            "text": "Nearly every king of that age added something to Karnak, court upon gateway upon towering hall.",
+            "t": {
+              "ar": "أضاف كل ملوك ذلك العصر تقريباً شيئاً إلى الكرنك، فناءً فوق بوابة فوق قاعة شاهقة."
+            }
+          },
+          {
+            "text": "Its great hall holds a hundred and thirty four stone columns, a forest of carved giants.",
+            "t": {
+              "ar": "تضم قاعتها الكبرى مئة وأربعة وثلاثين عموداً حجرياً، غابة من العمالقة المنحوتين."
+            }
+          },
+          {
+            "text": "A road lined with ram headed sphinxes, nearly three kilometres long, still links Karnak to Luxor Temple.",
+            "cue": "falcon",
+            "t": {
+              "ar": "طريق تصطف عليه تماثيل أبو الهول برؤوس الكباش، بطول ثلاثة كيلومترات تقريباً، ما يزال يصل الكرنك بمعبد الأقصر."
+            }
+          },
+          {
+            "text": "Walk it at dusk, and you walk with three thousand years of footsteps.",
+            "cue": "starry_sky",
+            "t": {
+              "ar": "امشِ فيه وقت الغروب، وستمشي مع ثلاثة آلاف عام من الخطوات."
+            }
+          },
+          {
+            "text": "The avenue reopened in twenty twenty one, after centuries of sleep.",
+            "t": {
+              "ar": "أُعيد افتتاح الطريق عام ألفين وواحد وعشرين، بعد قرون من النوم."
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "Needles of stone",
+        "title_t": {
+          "ar": "إبر من حجر"
+        },
+        "lines": [
+          {
+            "text": "The tall stone needles called obelisks were an Egyptian idea, and Luxor still shows them off.",
+            "t": {
+              "ar": "الإبر الحجرية الطويلة المسماة مسلات فكرة مصرية، والأقصر ما تزال تستعرضها."
+            }
+          },
+          {
+            "text": "Ramesses the Second raised a matching pair before Luxor Temple around twelve fifty before Christ.",
+            "t": {
+              "ar": "أقام رمسيس الثاني زوجاً متماثلاً أمام معبد الأقصر قرابة عام ألف ومئتين وخمسين قبل الميلاد."
+            }
+          },
+          {
+            "text": "Each was a single tapered pillar of red granite, pointing straight at the sun.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "ar": "كل منهما عمود واحد مدبب من الغرانيت الأحمر، يشير إلى الشمس مباشرة."
+            }
+          },
+          {
+            "text": "One still stands in Luxor, and its twin has watched over a Paris square since eighteen thirty six.",
+            "cue": "falcon",
+            "t": {
+              "ar": "ما تزال واحدة واقفة في الأقصر، وتوأمها يطل على ساحة باريسية منذ عام ألف وثمانمئة وستة وثلاثين."
+            }
+          },
+          {
+            "text": "Two needles, two cities, one long thread of friendship across the sea.",
+            "t": {
+              "ar": "إبرتان ومدينتان وخيط صداقة طويل يمتد عبر البحر الأزرق."
+            }
+          },
+          {
+            "text": "Stand between them in your mind, and feel how small a giant makes you.",
+            "t": {
+              "ar": "قف بينهما في خيالك، وشاهد كم يجعلك العملاق صغيراً."
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "The river sets our clock",
+        "title_t": {
+          "ar": "النهر يضبط ساعتنا"
+        },
+        "lines": [
+          {
+            "text": "People here live beside the river, and the river sets their clock.",
+            "t": {
+              "ar": "يعيش الناس هنا بجوار النهر، والنهر يضبط ساعتهم."
+            }
+          },
+          {
+            "text": "At dawn the Nile turns pink behind the feluccas, and the green cane glows against the red cliffs.",
+            "cue": "felucca_sail",
+            "t": {
+              "ar": "عند الفجر يتحول النيل إلى الوردي خلف الفلوكات، ويتوهج القصب الأخضر أمام الجروف الحمراء."
+            }
+          },
+          {
+            "text": "Strangers get greeted like neighbours here, with distance measured in cups of tea.",
+            "cue": "tea_pour",
+            "t": {
+              "ar": "يُحيَّى الغرباء هنا كالجيران، وتُقاس المسافة بأكواب الشاي الكثيرة."
+            }
+          },
+          {
+            "text": "Bread and beans get shared without counting, because the Nile never counts its gifts.",
+            "t": {
+              "ar": "يتشارك الجميع الخبز والفول دون عدّ، لأن النيل لا يعدّ عطاياه أبداً."
+            }
+          },
+          {
+            "text": "Ask about Karnak, and someone will tell you which column to touch for luck.",
+            "t": {
+              "ar": "اسأل عن الكرنك وسيخبرك أحدهم أي عمود تلمسه بيدك ليجلب لك الحظ."
+            }
+          },
+          {
+            "text": "Then the walk there comes free, with an argument about the shortest path.",
+            "t": {
+              "ar": "ثم تأتي مرافقة الطريق مجاناً، مع جدال حول أقصر طريق."
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "A tomb found",
+        "title_t": {
+          "ar": "مقبرة تُكتشف"
+        },
+        "lines": [
+          {
+            "text": "In February of twenty twenty five, the desert gave up a secret near Luxor.",
+            "cue": "desert_wind",
+            "t": {
+              "ar": "في فبراير عام ألفين وخمسة وعشرين، كشفت الصحراء سراً قرب الأقصر."
+            }
+          },
+          {
+            "text": "Archaeologists announced a tomb as that of King Thutmose the Second, hidden for some three thousand five hundred years.",
+            "t": {
+              "ar": "أعلن علماء الآثار عن مقبرة قالوا إنها للملك تحتمس الثاني، مخبأة نحو ثلاثة آلاف وخمسمئة عام."
+            }
+          },
+          {
+            "text": "It is the first pharaoh's tomb found since Tutankhamun's in nineteen twenty two.",
+            "cue": "fireworks",
+            "t": {
+              "ar": "إنها أول مقبرة لفرعون تُكتشف منذ مقبرة توت عنخ آمون عام ألف وتسعمئة واثنين وعشرين."
+            }
+          },
+          {
+            "text": "It waited in a quiet western valley for some three thousand five hundred years.",
+            "t": {
+              "ar": "انتظرت في وادٍ غربي هادئ نحو ثلاثة آلاف وخمسمئة عام।"
+            }
+          },
+          {
+            "text": "New chapters of ancient Thebes are still being opened, and the sand still keeps more.",
+            "t": {
+              "ar": "ما تزال فصول جديدة من طيبة القديمة تُفتح، والرمل ما يزال يخفي المزيد."
+            }
+          },
+          {
+            "text": "News travels fast, and Luxor smiles for the cameras again.",
+            "t": {
+              "ar": "تنتشر الأخبار بسرعة، والأقصر تبتسم للكاميرات من جديد."
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Mankala",
+        "title_t": {
+          "ar": "المنقلة"
+        },
+        "lines": [
+          {
+            "text": "Mankala may be the oldest board game in the world, played in Egypt thousands of years ago.",
+            "cue": "chess_in_park",
+            "t": {
+              "ar": "قد تكون المنقلة أقدم لعبة طاولة في العالم، لُعبت في مصر قبل آلاف السنين."
+            }
+          },
+          {
+            "text": "Children here still play it the old way, with seeds and scooped hollows in wood or sand.",
+            "t": {
+              "ar": "ما يزال الأطفال هنا يلعبونها بالطريقة القديمة، بالبذور والحفر المحفورة في الخشب أو الرمل."
+            }
+          },
+          {
+            "text": "You sow the seeds one pit at a time, round and round the wooden board.",
+            "t": {
+              "ar": "تبذر البذور حفرة حفرة، تدور وتدور حول اللوحة الخشبية."
+            }
+          },
+          {
+            "text": "When your last seed lands right, you sweep up whole rows in one happy handful.",
+            "t": {
+              "ar": "وعندما تسقط بذرتك الأخيرة في مكانها الصحيح، تجمع صفوفاً كاملة في حفنة فرحة."
+            }
+          },
+          {
+            "text": "Count your seeds at the end, and the richest farmer wins the harvest.",
+            "cue": "market_wakes",
+            "t": {
+              "ar": "عُدّ بذورك في النهاية، وأغنى فلاح يفوز بالحصاد."
+            }
+          },
+          {
+            "text": "Travellers first write its rules down in the seventeen seventies.",
+            "t": {
+              "ar": "دوّن المسافرون قواعدها أول مرة في سبعينيات القرن الثامن عشر."
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "Nobody eats alone",
+        "title_t": {
+          "ar": "لا أحد يأكل وحده"
+        },
+        "lines": [
+          {
+            "text": "Here is how Luxor cares. Nobody counts at the table, and nobody eats alone.",
+            "cue": "tea_pour",
+            "t": {
+              "ar": "هكذا تعتني الأقصر. لا أحد يعدّ على المائدة، ولا أحد يأكل وحده."
+            }
+          },
+          {
+            "text": "Bread and beans get shared with whoever sits down, neighbour or stranger.",
+            "t": {
+              "ar": "يتشارك الجميع الخبز والفول مع كل من يجلس، جاراً كان أم غريباً."
+            }
+          },
+          {
+            "text": "A lost traveller is a guest in disguise, walked home with a smile.",
+            "t": {
+              "ar": "المسافر التائه ضيف متنكر، يُوصَل إلى بيته بابتسامة وترحاب."
+            }
+          },
+          {
+            "text": "Tea follows tea till the stars come out, and every story gets its ending.",
+            "cue": "starry_sky",
+            "t": {
+              "ar": "يتبع الشاي الشاي حتى تظهر النجوم، وكل حكاية تصل إلى نهايتها."
+            }
+          },
+          {
+            "text": "From the Nile to every river on earth, one family shares one bread.",
+            "t": {
+              "ar": "من النيل إلى كل نهر على الأرض، عائلة واحدة تتشارك رغيفاً واحداً."
+            }
+          },
+          {
+            "text": "The table grows longer when a stranger sits, never shorter.",
+            "t": {
+              "ar": "تطول المائدة حين يجلس غريب، ولا تقصر أبداً."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "abusimbel": {
+    "phrase": {
+      "local": "سلام",
+      "latin": "sa-LAAM",
+      "meaning": "Peace be with you"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "Temples on the lake",
+        "title_t": {
+          "ar": "معابد على البحيرة"
+        },
+        "lines": [
+          {
+            "text": "Welcome to Abu Simbel, on the blue shore of Lake Nasser in the far south.",
+            "t": {
+              "ar": "أهلاً بك في أبو سمبل، على الشاطئ الأزرق لبحيرة ناصر في أقصى الجنوب."
+            }
+          },
+          {
+            "text": "Two temples gaze out from the cliff, fronted by four seated kings each about twenty metres tall.",
+            "t": {
+              "ar": "يطل معبدان من الجرف، أمامهما أربعة ملوك جالسين يبلغ طول كل منهم نحو عشرين متراً."
+            }
+          },
+          {
+            "text": "The desert is vast, the lake is calm, and the temples glow gold every morning.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "ar": "الصحراء واسعة، والبحيرة هادئة، والمعابد تتوهج ذهباً كل صباح."
+            }
+          },
+          {
+            "text": "White sailed boats cross the wide water, slow as clouds, under a sky the lake doubles.",
+            "cue": "felucca_sail",
+            "t": {
+              "ar": "تعبر المراكب ذات الأشرعة البيضاء الماء الواسع، بطيئة كالغيوم، تحت سماء تضاعفها البحيرة."
+            }
+          },
+          {
+            "text": "You have arrived somewhere truly out of the ordinary. Take a breath, and look.",
+            "t": {
+              "ar": "لقد وصلت إلى مكان خارج عن المألوف حقاً. خذ نفساً، وانظر."
+            }
+          },
+          {
+            "text": "Nubian villages nearby paint their domes cobalt, saffron, and turquoise.",
+            "t": {
+              "ar": "تطلي القرى النوبية القريبة قبابها بالكوبلت والزعفران والفيروز."
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "The mountain that moved",
+        "title_t": {
+          "ar": "الجبل الذي تحرك"
+        },
+        "lines": [
+          {
+            "text": "Ramesses the Second ordered these temples cut into the cliff in the thirteenth century before Christ.",
+            "t": {
+              "ar": "أمر رمسيس الثاني بنحت هذه المعابد في الجرف في القرن الثالث عشر قبل الميلاد."
+            }
+          },
+          {
+            "text": "When the High Dam threatened to drown them, engineers from around the world sailed to the rescue.",
+            "cue": "dhow_sail",
+            "t": {
+              "ar": "وعندما هدد السد العالي بإغراقها، أبحر مهندسون من أنحاء العالم للإنقاذ."
+            }
+          },
+          {
+            "text": "They sawed both temples into more than a thousand numbered blocks, like a giant puzzle.",
+            "t": {
+              "ar": "نشروا المعبدين إلى أكثر من ألف كتلة مرقمة، كلغز عملاق."
+            }
+          },
+          {
+            "text": "Then they rebuilt them sixty five metres higher, stone by numbered stone, over four long years.",
+            "t": {
+              "ar": "ثم أعادوا بناءهما أعلى بخمسة وستين متراً، حجراً فوق حجر مرقم، على مدى أربعة أعوام طويلة."
+            }
+          },
+          {
+            "text": "The mountain moved, and the kings never woke up.",
+            "t": {
+              "ar": "تحرك الجبل كله من مكانه، ولم يستيقظ الملوك الجالسون أبداً."
+            }
+          },
+          {
+            "text": "Fifty one nations take part in the rescue, stone by numbered stone.",
+            "t": {
+              "ar": "شاركت إحدى وخمسون دولة في الإنقاذ، حجراً فوق حجر مرقم."
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "Saving world heritage",
+        "title_t": {
+          "ar": "إنقاذ التراث العالمي"
+        },
+        "lines": [
+          {
+            "text": "Abu Simbel pioneered the rescue of world heritage itself.",
+            "t": {
+              "ar": "كانت أبو سمبل رائدة في إنقاذ التراث العالمي نفسه."
+            }
+          },
+          {
+            "text": "The campaign to save these temples inspired countries to sign a great promise in nineteen seventy two.",
+            "cue": "fireworks",
+            "t": {
+              "ar": "ألهمت حملة إنقاذ هذه المعابد الدول لتوقيع وعد عظيم عام ألف وتسعمئة واثنين وسبعين."
+            }
+          },
+          {
+            "text": "Nations agreed to guard the treasures of all humanity, wherever they stand.",
+            "t": {
+              "ar": "اتفقت الأمم على حراسة كنوز البشرية جمعاء، أينما وقفت."
+            }
+          },
+          {
+            "text": "The temples joined the World Heritage List in nineteen seventy nine.",
+            "t": {
+              "ar": "وانضمت المعابد إلى قائمة التراث العالمي عام ألف وتسعمئة وتسعة وسبعين."
+            }
+          },
+          {
+            "text": "Even the sunrise was saved, for the engineers kept the twice yearly alignment that lights the statues deep inside.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "ar": "حتى الشروق أُنقذ، إذ حافظ المهندسون على التعامد الذي يضيء التماثيل في الداخل مرتين كل عام."
+            }
+          },
+          {
+            "text": "No other rescue has ever moved a mountain to save a sunrise.",
+            "t": {
+              "ar": "لم ينقل أي إنقاذ آخر جبلاً لإنقاذ شروق الشمس."
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "Children of the Nile",
+        "title_t": {
+          "ar": "نحن أبناء النيل"
+        },
+        "lines": [
+          {
+            "text": "The Nubians call this river home, and the Nile runs through everything.",
+            "t": {
+              "ar": "يسمي النوبيون هذا النهر وطناً، والنيل يجري في كل شيء."
+            }
+          },
+          {
+            "text": "Houses here wear the colours of the river and the sun, blue door, golden wall.",
+            "t": {
+              "ar": "تطلي البيوت هنا بألوان النهر والشمس الزاهية، باب أزرق وجدار ذهبي."
+            }
+          },
+          {
+            "text": "Songs rise late into warm nights here, and the music loves a drum.",
+            "cue": "drum_circle",
+            "t": {
+              "ar": "ترتفع الأغاني حتى وقت متأخر في الليالي الدافئة، والموسيقى تحب الطبل."
+            }
+          },
+          {
+            "text": "Guests get welcomed with sweet tea here, and the door stays always open.",
+            "cue": "tea_pour",
+            "t": {
+              "ar": "يُستقبل الضيوف هنا بالشاي الحلو، والباب يبقى مفتوحاً دائماً للجميع."
+            }
+          },
+          {
+            "text": "The language is old, the music is joyful, and the welcome is older still.",
+            "t": {
+              "ar": "اللغة عريقة وقديمة، والموسيقى مرحة، والترحاب أعرق منها جميعاً."
+            }
+          },
+          {
+            "text": "Red hibiscus tea cools every guest, sweet, tart, and ruby bright.",
+            "t": {
+              "ar": "شاي الكركديه الأحمر ينعش كل ضيف، حلو وحامض وياقوتي مشرق."
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "The sun festival",
+        "title_t": {
+          "ar": "احتفال عيد الشمس"
+        },
+        "lines": [
+          {
+            "text": "In February of twenty twenty five, travellers gathered before dawn outside the Great Temple.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "ar": "في فبراير عام ألفين وخمسة وعشرين، تجمع المسافرون قبل الفجر خارج المعبد الكبير."
+            }
+          },
+          {
+            "text": "They came for the sun festival, as crowds do every year on the twenty second.",
+            "t": {
+              "ar": "جاؤوا لعيد الشمس، كما تفعل الحشود كل عام في الثاني والعشرين."
+            }
+          },
+          {
+            "text": "Just after sunrise, light travelled sixty metres down the hall and lit three of the four statues.",
+            "t": {
+              "ar": "بعد الشروق مباشرة، سافر الضوء ستين متراً داخل القاعة وأضاء ثلاثة من التماثيل الأربعة."
+            }
+          },
+          {
+            "text": "Outside, Nubian musicians played while the crowd shared tea and watched the desert wake.",
+            "cue": "drum_circle",
+            "t": {
+              "ar": "في الخارج عزف موسيقيون نوبيون بينما تقاسم الحشد الشاي وشاهد الصحراء تستيقظ."
+            }
+          },
+          {
+            "text": "Twice a year the sun keeps its appointment, and it has never once been late.",
+            "t": {
+              "ar": "مرتين في العام تحفظ الشمس موعدها، ولم تتأخر مرة واحدة."
+            }
+          },
+          {
+            "text": "Music and dancing grow around the two days, and the crowds keep growing.",
+            "t": {
+              "ar": "تنمو الموسيقى والرقص حول اليومين، والحشود تكبر عاماً بعد عام."
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Esteghommaya",
+        "title_t": {
+          "ar": "الاستغماية"
+        },
+        "lines": [
+          {
+            "text": "Hide and seek has been played on Egyptian streets for generations, under the name esteghommaya.",
+            "t": {
+              "ar": "لُعبت الغميضة في الشوارع المصرية لأجيال طويلة، باسم الاستغماية المعروف."
+            }
+          },
+          {
+            "text": "One child covers their eyes and counts against a wall while the others scatter.",
+            "t": {
+              "ar": "يغطي طفل عينيه ويعدّ عند حائط بينما يتفرق الآخرون."
+            }
+          },
+          {
+            "text": "Alleys, doorways, and dunes all make fine hiding, but the dunes forgive best.",
+            "cue": "desert_wind",
+            "t": {
+              "ar": "الأزقة والمداخل والكثبان كلها مخابئ جيدة، لكن الكثبان تسامح أكثر."
+            }
+          },
+          {
+            "text": "Whoever is found first takes the counting next, and nobody minds, much.",
+            "t": {
+              "ar": "من يُكتشف أولاً يعدّ في الدور التالي، ولا أحد يمانع كثيراً."
+            }
+          },
+          {
+            "text": "The best hiders become playground legends, whispered about for weeks.",
+            "t": {
+              "ar": "أفضل المختبئين يصبحون أساطير الملاعب، يُتهامس عنهم لأسابيع."
+            }
+          },
+          {
+            "text": "Hopscotch and marbles share these streets, chalk lines beside the seekers.",
+            "t": {
+              "ar": "تتشارك الحجلة والدواحل هذه الشوارع، خطوط طباشير بجانب الباحثين."
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "One open door",
+        "title_t": {
+          "ar": "باب واحد مفتوح"
+        },
+        "lines": [
+          {
+            "text": "Here is how Nubia cares. The door stays always open, and the tea stays always sweet.",
+            "cue": "tea_pour",
+            "t": {
+              "ar": "هكذا تعتني النوبة. يبقى الباب مفتوحاً دائماً، ويبقى الشاي حلواً دائماً."
+            }
+          },
+          {
+            "text": "Doorsteps get painted bright, so travellers know they are welcome from far away.",
+            "t": {
+              "ar": "تُطلى عتبات الأبواب بألوان زاهية ليعرف المسافرون أنهم مرحب بهم من بعيد."
+            }
+          },
+          {
+            "text": "Guests eat first, children eat together, and nobody asks how long you are staying.",
+            "cue": "picnic",
+            "t": {
+              "ar": "الضيوف يأكلون أولاً، والأطفال يأكلون معاً، ولا أحد يسأل كم ستبقى."
+            }
+          },
+          {
+            "text": "When night falls, the songs come out, and every visitor gets a verse.",
+            "cue": "drum_circle",
+            "t": {
+              "ar": "وعندما يحل الليل تخرج الأغاني، وكل زائر ينال مقطعاً."
+            }
+          },
+          {
+            "text": "From Lake Nasser to every lake on earth, one family keeps one open door.",
+            "t": {
+              "ar": "من بحيرة ناصر إلى كل بحيرة على الأرض، عائلة واحدة تحافظ على باب واحد مفتوح."
+            }
+          },
+          {
+            "text": "Tea here is hibiscus red, and the welcome is even warmer.",
+            "t": {
+              "ar": "الشاي هنا أحمر بلون الكركديه، والترحاب أكثر دفئاً."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

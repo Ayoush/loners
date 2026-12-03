@@ -1,0 +1,368 @@
+{
+  "il": [
+    {
+      "id": "il-welcome-1",
+      "kind": "welcome",
+      "title": "Small country, four seas",
+      "text": "Israel is a small country you can cross by car in a single day, yet it touches four different waters: the Mediterranean, the Red Sea, the Dead Sea, and the sweet Sea of Galilee. Deserts, green hills, and snowy peaks all fit inside. Good things come in small packages, and this one overflows.",
+      "source": "https://www.britannica.com/place/Israel"
+    },
+    {
+      "id": "il-welcome-2",
+      "kind": "welcome",
+      "title": "Ten million neighbours",
+      "text": "About ten million people live here, gathered from more than a hundred countries over three generations. On one bus you may hear Hebrew, Russian, Arabic, French, and Amharic before the third stop. Everyone argues about the best hummus, and nobody is a stranger by the last stop.",
+      "source": "https://www.britannica.com/place/Israel"
+    },
+    {
+      "id": "il-welcome-3",
+      "kind": "welcome",
+      "title": "The land of milk and honey",
+      "text": "Ancient travellers called this the land of milk and honey, and the name still fits. Goat cheese and date honey sweeten every market, and the first rains turn the hills green overnight. Come and taste for yourself why the old description stuck for three thousand years.",
+      "source": "https://www.britannica.com/place/Israel"
+    },
+    {
+      "id": "il-welcome-4",
+      "kind": "welcome",
+      "title": "Old stones, young streets",
+      "text": "Jaffa's stone lanes have welcomed ships for some four thousand years, and Tel Aviv's boulevards are barely a century old. Walk from one to the other in an afternoon, from fishing nets to start-up offices. The past and the future here are neighbours who borrow sugar from each other.",
+      "source": "https://www.britannica.com/place/Jaffa"
+    },
+    {
+      "id": "il-languages-1",
+      "kind": "languages",
+      "title": "The language that woke up",
+      "text": "Hebrew slept as a spoken tongue for nearly two thousand years, kept alive in prayer and study. Then Eliezer Ben-Yehuda raised his son in Jerusalem speaking only Hebrew, coining words for ice cream and bicycle. Today some nine million people speak it, and the waking language never went back to sleep.",
+      "source": "https://www.britannica.com/place/Israel"
+    },
+    {
+      "id": "il-languages-2",
+      "kind": "languages",
+      "title": "Arabic on every sign",
+      "text": "Arabic holds a special place in the country's life, spoken by about a fifth of its citizens and taught in every school. Road signs greet you in Hebrew, Arabic, and English, all at once. Ask for directions and you may get the answer in two languages and a smile.",
+      "source": "https://en.wikipedia.org/wiki/Languages_of_Israel"
+    },
+    {
+      "id": "il-languages-3",
+      "kind": "languages",
+      "title": "A hundred mother tongues",
+      "text": "Russian echoes in seaside promenades, Amharic in mountain villages, French in sunny boulevards, and English almost everywhere. Grandparents sing lullabies from Kyiv, Casablanca, and Addis Ababa. Every family brought a language in its suitcase, and most of them still unpack it at dinner.",
+      "source": "https://en.wikipedia.org/wiki/Languages_of_Israel"
+    },
+    {
+      "id": "il-languages-4",
+      "kind": "languages",
+      "title": "Words for everything new",
+      "text": "The Academy of the Hebrew Language still invents words for the modern world, giving computers, tanks, and strawberries their Hebrew names. Newspapers hold contests and children vote for favourites. A language this old refuses to act its age, and that keeps it young.",
+      "source": "https://en.wikipedia.org/wiki/Academy_of_the_Hebrew_Language"
+    },
+    {
+      "id": "il-languages-5",
+      "kind": "languages",
+      "title": "Shalom means three things",
+      "text": "Shalom means hello, goodbye, and peace, all in one warm word. Israelis answer the phone with hallo and part with yalla bye, a cheerful mix of everything. Learn shalom and toda, thank you, and you already speak the two most important sentences.",
+      "source": "https://www.britannica.com/place/Israel"
+    },
+    {
+      "id": "il-diversity-1",
+      "kind": "diversity",
+      "title": "Gathered from everywhere",
+      "text": "Families here trace their roots to Poland and Yemen, Morocco and Russia, Iraq and Ethiopia, all within living memory. Each wave brought recipes, songs, and holiday sweets. At a school party the table holds twenty kinds of cookies, and every one of them is called traditional.",
+      "source": "https://www.britannica.com/place/Israel"
+    },
+    {
+      "id": "il-diversity-2",
+      "kind": "diversity",
+      "title": "The wings over the desert",
+      "text": "In May of nineteen ninety one, airplanes carried some fourteen thousand Ethiopian Jews home in just thirty six hours, an airlift called Operation Solomon. Families separated for generations hugged on the runway. Grandmothers who had walked deserts to reach the planes now dance at their grandchildren's weddings.",
+      "source": "https://www.jewishvirtuallibrary.org/operation-solomon-1991"
+    },
+    {
+      "id": "il-diversity-3",
+      "kind": "diversity",
+      "title": "The garden on the mountain",
+      "text": "In Haifa nineteen green terraces step down the mountain to a golden dome, the gardens of the Baháʼí faith. UNESCO listed them in two thousand and eight as places of pilgrimage for millions. Gardeners trim every hedge by hand, and the whole city glows a little from the care.",
+      "source": "https://whc.unesco.org/en/list/1220"
+    },
+    {
+      "id": "il-diversity-4",
+      "kind": "diversity",
+      "title": "Villages of the mountain people",
+      "text": "Druze villages crown the Galilee hills, with stone houses, olive presses, and the famous pita baked on a domed oven. Circassian families in Kfar Kama still speak their Caucasus tongue and dance in tall hats. Knock anywhere and the coffee is already on the fire.",
+      "source": "https://www.britannica.com/place/Israel"
+    },
+    {
+      "id": "il-diversity-5",
+      "kind": "diversity",
+      "title": "Tents and herds in the Negev",
+      "text": "Bedouin families in the Negev keep camels, weave bright rugs, and welcome travellers with bitter coffee poured from a long brass pot. Their tracking skills guide nature rangers through the desert. The desert taught them patience, and they teach it to everyone who visits.",
+      "source": "https://www.britannica.com/place/Israel"
+    },
+    {
+      "id": "il-traditions-1",
+      "kind": "traditions",
+      "title": "Friday night candles",
+      "text": "Every Friday at sunset candles are lit, sweet challah bread is blessed, and the whole country slows down to eat together. Even buses rest and the beaches fill with families. For one evening a week, the loudest sound in Israel is everyone chewing happily.",
+      "source": "https://www.britannica.com/place/Israel"
+    },
+    {
+      "id": "il-traditions-2",
+      "kind": "traditions",
+      "title": "A spring night of questions",
+      "text": "On Passover night families gather for the seder meal, eating bitter herbs and sweet paste, and the youngest child asks four famous questions. Each plate tells the story of freedom from long ago. Matzah crumbs in the couch are the official sign that spring has come.",
+      "source": "https://www.britannica.com/place/Israel"
+    },
+    {
+      "id": "il-traditions-3",
+      "kind": "traditions",
+      "title": "Dinner under the stars",
+      "text": "Each autumn leafy booths called sukkot pop up on balconies and sidewalks, roofed with palm branches so the stars peek through. Families eat, sing, and sometimes sleep inside for a week. The whole country becomes a village of little huts, and the children rule them all.",
+      "source": "https://www.britannica.com/place/Israel"
+    },
+    {
+      "id": "il-traditions-4",
+      "kind": "traditions",
+      "title": "Costumes and rattles",
+      "text": "On Purim the whole country dresses up, children as queens and firefighters, grown-ups as sillier things, and parades fill Holon with music. Everyone rattles noisemakers and shares three-cornered pastry parcels with neighbours. The rule is simple: make someone laugh and you have kept the holiday perfectly.",
+      "source": "https://www.britannica.com/place/Israel"
+    },
+    {
+      "id": "il-traditions-5",
+      "kind": "traditions",
+      "title": "Doughnuts in December",
+      "text": "When Hanukkah comes, bakeries stack jelly doughnuts called sufganiyot in mountains, and children spin dreidel tops for chocolate coins. Candles grow night by night in every window. The smell of hot oil and sugar follows you down every street, and nobody minds at all.",
+      "source": "https://www.britannica.com/place/Israel"
+    },
+    {
+      "id": "il-food-1",
+      "kind": "food",
+      "title": "The great hummus debate",
+      "text": "Warm hummus with fava beans and a river of olive oil is breakfast, lunch, and comfort here, scooped with fresh pita. Every town claims the creamiest bowl in the land, and every claim is worth testing. Bring no spoon, because the bread is the spoon.",
+      "source": "https://www.britannica.com/place/Israel"
+    },
+    {
+      "id": "il-food-2",
+      "kind": "food",
+      "title": "Eggs that simmer",
+      "text": "Shakshuka bubbles eggs in a pan of tomatoes and peppers, mopped up with bread straight from the fire. It arrived with North African families and conquered every café menu. Order it wherever the pan is still sizzling when it reaches your table.",
+      "source": "https://en.wikipedia.org/wiki/Shakshouka"
+    },
+    {
+      "id": "il-food-3",
+      "kind": "food",
+      "title": "Salad in a pita",
+      "text": "Sabich stuffs a soft pita with fried eggplant, hard egg, potato, and mango pickle, a gift of Iraqi Jews to the whole country. Falafel balls, green herbs, and pickles crowd the same counters. Lunch here is eaten standing up, dripping happily down your wrist.",
+      "source": "https://en.wikipedia.org/wiki/Sabich"
+    },
+    {
+      "id": "il-food-4",
+      "kind": "food",
+      "title": "The orange that sailed",
+      "text": "Jaffa's Shamouti oranges were prized from the eighteen hundreds, packed in wooden crates and shipped to breakfast tables across Europe. Orange groves perfumed the whole coast each spring. The fruit put a small port on the world map before airplanes existed.",
+      "source": "https://en.wikipedia.org/wiki/Jaffa_orange"
+    },
+    {
+      "id": "il-food-5",
+      "kind": "food",
+      "title": "Grains from hard times",
+      "text": "In the early years of the country, cooks invented ptitim, tiny toasted pasta pearls, to feed families when rice ran short. Children called it Ben-Gurion rice after the founding leader. Today chefs serve it proudly in restaurants, and grandmothers still make it best.",
+      "source": "https://en.wikipedia.org/wiki/Ptitim"
+    },
+    {
+      "id": "il-history-1",
+      "kind": "history",
+      "title": "The scrolls in the cave",
+      "text": "In nineteen forty seven a shepherd boy chasing a stray goat found ancient scrolls hidden in jars in a cave by the Dead Sea. They proved two thousand years old, the oldest books of their kind ever found. Today they rest under a white dome in Jerusalem's Israel Museum.",
+      "source": "https://www.imj.org.il/en/wings/shrine-book/dead-sea-scrolls/"
+    },
+    {
+      "id": "il-history-2",
+      "kind": "history",
+      "title": "Herod's desert fortress",
+      "text": "King Herod built his palace fortress on a rock four hundred metres over the Dead Sea more than two thousand years ago. Storerooms, baths, and palaces cling to the flat top, kept perfect by the dry air. UNESCO listed Masada in two thousand and one, and we climb it to watch the sun rise.",
+      "source": "https://www.britannica.com/place/Masada"
+    },
+    {
+      "id": "il-history-3",
+      "kind": "history",
+      "title": "Four thousand years of Jaffa",
+      "text": "Jaffa's port has loaded ships for some four thousand years, sending out oranges, pilgrims, and stories. Egyptian gates, old churches, and artists' studios crowd the same stone alleys. Stand on its hill at sunset and you are standing where countless travellers stood before you.",
+      "source": "https://www.britannica.com/place/Jaffa"
+    },
+    {
+      "id": "il-history-4",
+      "kind": "history",
+      "title": "A village of equals",
+      "text": "In nineteen ten twelve young pioneers settled the shore of the lake and called it Degania, sharing everything from meals to decisions. Hundreds of kibbutz villages followed their path. We still farm together here, argue together louder, and dance together longest.",
+      "source": "https://www.knowisrael.org/explainers/the-kibbutz-and-the-moshav"
+    },
+    {
+      "id": "il-history-5",
+      "kind": "history",
+      "title": "Schools older than the state",
+      "text": "The Technion opened its doors in nineteen twenty four and the Hebrew University in nineteen twenty five, teaching in a language that had just woken up. Their professors would win Nobel Prizes and grow desert farms. Students built the country's laboratories before the country had finished building itself.",
+      "source": "https://www.britannica.com/place/Israel"
+    },
+    {
+      "id": "il-genius-1",
+      "kind": "genius",
+      "title": "The pocket that holds everything",
+      "text": "In nineteen ninety nine Israeli engineer Dov Moran and his company M-Systems shrank the computer disk into a pocket stick, the USB flash drive. Their DiskOnKey carried whole offices on a keyring. Every file you have ever carried in your pocket owes something to that little stick.",
+      "source": "https://en.wikipedia.org/wiki/USB_flash_drive"
+    },
+    {
+      "id": "il-genius-2",
+      "kind": "genius",
+      "title": "The road that talks",
+      "text": "Two friends in two thousand and eight taught drivers to warn each other about traffic through their phones, and called it Waze. Millions shared jams and shortcuts in real time. A decade later the whole world drives with friends it has never met.",
+      "source": "https://en.wikipedia.org/wiki/Waze"
+    },
+    {
+      "id": "il-genius-3",
+      "kind": "genius",
+      "title": "A camera you swallow",
+      "text": "In two thousand and one the Israeli company Given Imaging unveiled the PillCam, a tiny camera in a capsule that photographs the journey inside you. Doctors watched what no lens had reached before. Swallowing a camera stopped sounding like science fiction and started saving lives.",
+      "source": "https://en.wikipedia.org/wiki/Capsule_endoscopy"
+    },
+    {
+      "id": "il-genius-4",
+      "kind": "genius",
+      "title": "The sweetest little tomato",
+      "text": "Hebrew University breeders spent years perfecting the cherry tomato, sweet, firm, and ripening on the vine. Their little fruits now fill salads on every continent. The next time one bursts sweetly in your mouth, thank a patient greenhouse in Jerusalem.",
+      "source": "https://en.wikipedia.org/wiki/Cherry_tomato"
+    },
+    {
+      "id": "il-genius-5",
+      "kind": "genius",
+      "title": "Eyes for the car",
+      "text": "In nineteen ninety nine a Jerusalem professor founded Mobileye to teach cars to see with a single camera. Its chips now watch the road in millions of vehicles. The dream is simple: a car that never blinks, so no family ever gets the terrible phone call.",
+      "source": "https://en.wikipedia.org/wiki/Mobileye"
+    },
+    {
+      "id": "il-genius-6",
+      "kind": "genius",
+      "title": "Prizes for curiosity",
+      "text": "Israelis have earned Nobel Prizes for explaining how cells recycle waste and for discovering impossible crystals. Ada Yonath mapped the ribosome, atom by atom, and Dan Shechtman found patterns textbooks said could not exist. Curiosity is the national crop, and the harvest keeps growing.",
+      "source": "https://www.nobelprize.org/prizes/lists/nobel-laureates-and-country/"
+    },
+    {
+      "id": "il-today-1",
+      "kind": "today",
+      "title": "The biggest tech deal",
+      "text": "In March of twenty twenty five, Google agreed to buy the Israeli-founded cloud security company Wiz for thirty two billion dollars, its largest purchase ever. Four friends who met in army service built it in five years. Start-up Nation headlines now come with very large numbers.",
+      "source": "https://www.googlecloudpresscorner.com/2025-03-18-Google-Announces-Agreement-to-Acquire-Wiz"
+    },
+    {
+      "id": "il-today-2",
+      "kind": "today",
+      "title": "Drinking the sea",
+      "text": "In twenty twenty five Israel's newest giant, Sorek Two, began supplying the nation with some two hundred million cubic metres of desalinated water a year, among the largest such plants on earth. Most of the country's tap water now starts as waves. The sea quenches the land.",
+      "source": "https://www.businesswire.com/news/home/20250318656352/en/IDE-Water-Technologies-Pioneers-Sustainable-Desalination-with-Sorek-2---Beer-Miriam"
+    },
+    {
+      "id": "il-today-3",
+      "kind": "today",
+      "title": "Forty five thousand runners",
+      "text": "In February of twenty twenty five more than forty five thousand runners poured through Tel Aviv for the year's biggest race, from Jaffa's old lanes to the sea promenade and back. Hundreds flew in from abroad to join. The city ran as one, and the sea clapped.",
+      "source": "https://telavivglobal.org/press/press/page/2/"
+    },
+    {
+      "id": "il-today-4",
+      "kind": "today",
+      "title": "New beds by the salt sea",
+      "text": "In March of twenty twenty five builders opened a grand new events hall at Ein Bokek and started a huge hotel quarter, the first new beds in about twenty years. A finished promenade already links the beaches for walkers and cyclists. The salt sea that healed travellers for centuries welcomes them in comfort now.",
+      "source": "https://en.globes.co.il/en/article.aspx?did=1001509950"
+    },
+    {
+      "id": "il-today-5",
+      "kind": "today",
+      "title": "The lake rises",
+      "text": "After weeks of winter storms in February of twenty twenty four, the Sea of Galilee rose by almost a metre in a single month, climbing to within an arm's length of full. Fishermen grinned and the gulls acted as if they owned the place. Rain is our favourite visitor.",
+      "source": "https://en.globes.co.il/en/article-wet-winter-sees-kinneret-nearing-maximum-level-1001472784"
+    },
+    {
+      "id": "il-world-1",
+      "kind": "world",
+      "title": "First teams in, last teams out",
+      "text": "IsraAID, founded in two thousand and one, has rushed volunteers to more than sixty countries after earthquakes, typhoons, and floods. They arrived in Haiti in twenty ten and the Philippines in twenty thirteen, and reached Ukrainian refugees within days. Small teams, quick feet, and they stay till the schools reopen.",
+      "source": "https://en.wikipedia.org/wiki/IsraAid"
+    },
+    {
+      "id": "il-world-2",
+      "kind": "world",
+      "title": "Teaching the world to farm",
+      "text": "Israel's aid agency MASHAV has trained close to two hundred and seventy thousand professionals from about one hundred and thirty two countries in farming, medicine, and schooling. African villages drip-irrigate with Israeli methods today. Knowledge, unlike water, only grows when it is shared.",
+      "source": "https://embassies.gov.il/san-francisco/AboutIsrael/HealthSocialServices/Pages/HEALTH-Sharing.aspx"
+    },
+    {
+      "id": "il-world-3",
+      "kind": "world",
+      "title": "Hospitals that travel",
+      "text": "After Haiti's earthquake in twenty ten, Israeli doctors built a field hospital that delivered babies in tents, and they did it again in the Philippines and for Ukrainian refugees. Healing strangers is a habit here, not a headline. The white tents go up wherever the ground shakes.",
+      "source": "https://www.hnaftali.com/projects/israeli-humanitarian-aid-worldwide"
+    },
+    {
+      "id": "il-world-4",
+      "kind": "world",
+      "title": "Watering the planet",
+      "text": "The drippers born in a desert kibbutz now water crops in more than a hundred countries, drop by precious drop. Desalination engineers from the coast advise cities on every continent. A country that once counted every bucket now helps the world count its own.",
+      "source": "https://irrigationleadermagazine.com/how-kibbutz-hatzerim-helped-pioneer-drip-irrigation/"
+    },
+    {
+      "id": "il-beliefs-1",
+      "kind": "beliefs",
+      "title": "Repairing the world",
+      "text": "Many here live by tikkun olam, repairing the world, the old idea that every good deed mends something broken. Children pack food parcels, teenagers volunteer with the elderly, and whole streets clean beaches together. You do not need to be religious to believe a small kindness counts.",
+      "source": "https://www.britannica.com/place/Israel"
+    },
+    {
+      "id": "il-beliefs-2",
+      "kind": "beliefs",
+      "title": "The charity box by the door",
+      "text": "Tzedakah, righteous giving, fills the little blue boxes found in kitchens and classrooms across the country. Coins for the poor are dropped in before candles are lit. Even children with almost nothing give something, because giving is what makes you rich here.",
+      "source": "https://www.jewishvirtuallibrary.org/tzedakah"
+    },
+    {
+      "id": "il-beliefs-3",
+      "kind": "beliefs",
+      "title": "One city, three prayers",
+      "text": "Jerusalem holds places sacred to Judaism, Christianity, and Islam within a short walk of each other. Pilgrims of every faith climb the same stones, sometimes helping each other up. Different prayers rise from these hills, and the hills have room for all of them.",
+      "source": "https://whc.unesco.org/en/list/148"
+    },
+    {
+      "id": "il-beliefs-4",
+      "kind": "beliefs",
+      "title": "Honouring father and mother",
+      "text": "Respect for parents and grandparents runs deep, and Friday dinner seats three generations at one table. Elders are consulted, celebrated, and obeyed at least in public. A child who phones grandmother every day is considered successful in the way that matters most.",
+      "source": "https://www.britannica.com/place/Israel"
+    },
+    {
+      "id": "il-hospitality-1",
+      "kind": "hospitality",
+      "title": "There is always one more chair",
+      "text": "On Friday nights families set one extra place at the table, because a guest may always appear. Strangers, soldiers, and new neighbours are pulled in from the stairwell. Nobody eats alone on Shabbat if this family can help it, and somehow there is always enough chicken.",
+      "source": "https://www.britannica.com/place/Israel"
+    },
+    {
+      "id": "il-hospitality-2",
+      "kind": "hospitality",
+      "title": "Taste, taste",
+      "text": "In the market the sellers will not let you pass without tasting: a slice of halva, a warm boureka, a sticky date. Taste, taste, they insist, pressing samples into your hand. You arrived to buy tomatoes and you leave adopted by three stalls.",
+      "source": "https://www.britannica.com/place/Israel"
+    },
+    {
+      "id": "il-hospitality-3",
+      "kind": "hospitality",
+      "title": "Join our rally",
+      "text": "On the beach the matkot players will lend you a spare paddle and teach you the rally, pop pop pop, till your arm aches. On the sand courts strangers join football games mid-play. Skill is optional, laughing is required, and staying for sunset is the rule.",
+      "source": "https://israelpedia.org/article/matkot"
+    },
+    {
+      "id": "il-hospitality-4",
+      "kind": "hospitality",
+      "title": "Feel at home",
+      "text": "Israelis tell guests targish בבית, feel at home, and they mean the fridge too. You will be fed, argued with lovingly, and sent off with leftovers. We are all one human family, and in this small country the family eats together every Friday.",
+      "source": "https://www.britannica.com/place/Israel"
+    }
+  ]
+}

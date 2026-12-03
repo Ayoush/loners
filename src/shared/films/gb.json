@@ -1,0 +1,562 @@
+{
+  "london": {
+    "phrase": {
+      "local": "Cheers",
+      "latin": "Cheers",
+      "meaning": "thank you, friend"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "The river bridge",
+        "lines": [
+          {
+            "text": "Mind the pigeons and welcome to the river bridge over the Thames."
+          },
+          {
+            "text": "Red buses rumble overhead while black cabs slide along below.",
+            "cue": "red_bus"
+          },
+          {
+            "text": "The two white towers rise above you, holding their high walkways."
+          },
+          {
+            "text": "When a tall ship passes, the road splits in two and lifts."
+          },
+          {
+            "text": "Find a bench on the embankment and watch the whole city float by.",
+            "cue": "fishing_boats_return"
+          },
+          {
+            "text": "Gulls argue over chips while the towers keep their watch."
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "The bridge that opens",
+        "lines": [
+          {
+            "text": "This bridge opened on the thirtieth of June, eighteen ninety four."
+          },
+          {
+            "text": "It took eight full years of building, rivet by patient rivet."
+          },
+          {
+            "text": "Two towers, two high walkways, and a road that opens like a seesaw."
+          },
+          {
+            "text": "The Prince of Wales cut the ribbon for his mother the Queen.",
+            "cue": "fireworks"
+          },
+          {
+            "text": "London has loved it ever since, and still stops to watch it lift."
+          },
+          {
+            "text": "Bascule means seesaw in French, and the road plays it daily."
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "The first tube",
+        "lines": [
+          {
+            "text": "In eighteen sixty three London dug the world's first underground railway.",
+            "cue": "train"
+          },
+          {
+            "text": "Steam trains puffed through a brick tunnel from Paddington to Farringdon.",
+            "cue": "train"
+          },
+          {
+            "text": "Thirty thousand people rode on the very first day alone."
+          },
+          {
+            "text": "A solicitor named Charles Pearson dreamed it up and never let go."
+          },
+          {
+            "text": "Now every metro on earth copies the idea London started."
+          },
+          {
+            "text": "Mud, steam, and patience: the recipe under every great street."
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "How we see it",
+        "lines": [
+          {
+            "text": "Londoners hold the whole world in one postcode."
+          },
+          {
+            "text": "Queues form without thinking, and the best curry gets argued over."
+          },
+          {
+            "text": "A hand appears with your suitcase on the stairs, rain or shine."
+          },
+          {
+            "text": "The rain never stops anyone here; umbrellas just carry on underneath it."
+          },
+          {
+            "text": "Every market street smells of dinner, and everybody has a favorite stall.",
+            "cue": "tea_pour"
+          },
+          {
+            "text": "Rain writes the timetable here, and everyone reads it fluently.",
+            "cue": "passing_shower"
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "The super sewer wakes",
+        "lines": [
+          {
+            "text": "In February twenty twenty five engineers joined the last link of the super sewer."
+          },
+          {
+            "text": "After ten years of digging, a fifteen mile tunnel now guards the Thames."
+          },
+          {
+            "text": "It catches the storm sewage that used to spill into the river."
+          },
+          {
+            "text": "Ten years of digging done, and the engineers finally smile."
+          },
+          {
+            "text": "The river grows cleaner every month, and the swans can tell.",
+            "cue": "swans"
+          },
+          {
+            "text": "Twenty one connections click shut after ten years of digging."
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "What's the Time, Mr Wolf?",
+        "lines": [
+          {
+            "text": "What is the Time Mister Wolf is the creeping game of these playgrounds."
+          },
+          {
+            "text": "Chant the question together and step forward by the hours he calls."
+          },
+          {
+            "text": "All you need is your feet, no ball and no bat at all."
+          },
+          {
+            "text": "Run for home the moment he shouts dinner time behind you."
+          },
+          {
+            "text": "Anyone caught before the line becomes the new wolf instead."
+          },
+          {
+            "text": "Backs turn, the hours get called, and dinner time means run."
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "A hand on the stairs",
+        "lines": [
+          {
+            "text": "Here kindness is a hand on your suitcase halfway up the stairs."
+          },
+          {
+            "text": "Strangers make room in the queue and share their umbrella at the stop.",
+            "cue": "greeting_bow"
+          },
+          {
+            "text": "Nobody stays lost for long, because somebody always stops to point the way."
+          },
+          {
+            "text": "Rain gets grumbled about together, and somehow that counts as sunshine."
+          },
+          {
+            "text": "Many accents, one river, one human family keeping dry together."
+          },
+          {
+            "text": "Umbrellas tilt over strangers here, and the rain applauds.",
+            "cue": "passing_shower"
+          }
+        ]
+      }
+    ]
+  },
+  "stonehenge": {
+    "phrase": {
+      "local": "Lovely day",
+      "latin": "Lovely day",
+      "meaning": "we say it, rain or shine"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "The wide chalk downs",
+        "lines": [
+          {
+            "text": "Welcome to the wide chalk downs, where sheep dot the rolling green.",
+            "cue": "sheep_flock"
+          },
+          {
+            "text": "Skylarks sing straight up into the blue, higher than your eyes can follow."
+          },
+          {
+            "text": "The great stones wait on the horizon, older than every church and castle.",
+            "cue": "sunrise_sweep"
+          },
+          {
+            "text": "Burial mounds sleep softly in the grass all around the path."
+          },
+          {
+            "text": "Bring a coat, because this wind has walked the hills for five thousand years."
+          },
+          {
+            "text": "Chalk grass crunches underfoot, and the wind never stops talking."
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "Stones from far away",
+        "lines": [
+          {
+            "text": "People raised these stones in stages across fifteen hundred years."
+          },
+          {
+            "text": "It began about five thousand years ago, with a great circular ditch."
+          },
+          {
+            "text": "The small bluestones came all the way from the far Welsh hills."
+          },
+          {
+            "text": "Dragging and floating them a hundred and forty miles still sparks arguments.",
+            "cue": "fishing_boats_return"
+          },
+          {
+            "text": "How they moved them remains the best debate in archaeology."
+          },
+          {
+            "text": "Four hundred eleven metres of embankment, and not one straight line."
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "The vacuum with no bag",
+        "lines": [
+          {
+            "text": "In a Wiltshire coach house a man fought daily with a clogged vacuum."
+          },
+          {
+            "text": "James Dyson built a cleaner with no bag at all, only spinning air."
+          },
+          {
+            "text": "After five thousand one hundred and twenty seven prototypes, his cyclone worked.",
+            "cue": "fireworks"
+          },
+          {
+            "text": "His Malmesbury factory opened in nineteen ninety three to build them properly."
+          },
+          {
+            "text": "Never giving up was the real invention all along."
+          },
+          {
+            "text": "The Dual Cyclone spins dirt out, and the bag goes extinct."
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "How we see it",
+        "lines": [
+          {
+            "text": "Downland folk read the weather in the clouds."
+          },
+          {
+            "text": "Cheese comes from the farm gate, and every footpath stile is known."
+          },
+          {
+            "text": "Cars still stop for lambs wandering onto the road.",
+            "cue": "sheep_flock"
+          },
+          {
+            "text": "The stones count as neighbours, looked after with pride."
+          },
+          {
+            "text": "Walk slow, listen for the cuckoo, and wave at every passing dog."
+          },
+          {
+            "text": "The cuckoo clocks in on time here, and the lambs set their watches."
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "Four chicks on the spire",
+        "lines": [
+          {
+            "text": "In May twenty twenty four four falcon chicks hatched high on the cathedral.",
+            "cue": "falcon"
+          },
+          {
+            "text": "Their tower is the tallest church spire in all of Britain."
+          },
+          {
+            "text": "Volunteers watched them on a webcam as they learned the summer sky."
+          },
+          {
+            "text": "All four learned to fly by August, over the green water meadows.",
+            "cue": "sunrise_sweep"
+          },
+          {
+            "text": "The fastest birds on earth, raised above the slowest of rivers."
+          },
+          {
+            "text": "Four eggs, four chicks, four fledglings: a perfect summer scorecard."
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "British Bulldog",
+        "lines": [
+          {
+            "text": "British Bulldog is the great chasing game of these schoolyards."
+          },
+          {
+            "text": "One bulldog waits in the middle while everyone else lines up.",
+            "cue": "football_kids"
+          },
+          {
+            "text": "Run across when the call comes, and dodge the reaching hands."
+          },
+          {
+            "text": "Anyone caught joins the middle, and the pack of bulldogs grows."
+          },
+          {
+            "text": "The last runner free wins the whole playground crown."
+          },
+          {
+            "text": "Eighteenth century schoolyards invent it, and the roar never stops."
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "Stopping for lambs",
+        "lines": [
+          {
+            "text": "Here kindness is stopping the car for lambs and waiting without complaint.",
+            "cue": "sheep_flock"
+          },
+          {
+            "text": "Walkers share their maps at the stiles and point out the skylarks.",
+            "cue": "greeting_bow"
+          },
+          {
+            "text": "Gates are left as found, and litter is carried kindly home."
+          },
+          {
+            "text": "The old stones get looked after, and so does everyone else."
+          },
+          {
+            "text": "Old stones, kind neighbors, one human family under big skies."
+          },
+          {
+            "text": "The stile gets held open here, and the dog gets greeted first."
+          }
+        ]
+      }
+    ]
+  },
+  "lakedistrict": {
+    "phrase": {
+      "local": "Aye up",
+      "latin": "Aye up",
+      "meaning": "hello, good to see you"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "The fells and the lake",
+        "lines": [
+          {
+            "text": "Welcome to the fells, where the lakes lie still as glass."
+          },
+          {
+            "text": "Herdwick sheep with their grey wool dot the dry stone walls.",
+            "cue": "sheep_flock"
+          },
+          {
+            "text": "Rowing boats wait at the jetty, rocking gently for a passenger.",
+            "cue": "rowing_regatta"
+          },
+          {
+            "text": "The waterfall is only an hour's walk, if your boots are ready."
+          },
+          {
+            "text": "In spring the daffodils crowd the shore in dancing yellow waves."
+          },
+          {
+            "text": "Wordsworth wanders here in April, and the daffodils follow him home."
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "A thousand years of shepherds",
+        "lines": [
+          {
+            "text": "In twenty seventeen these valleys joined the World Heritage List.",
+            "cue": "sheep_flock"
+          },
+          {
+            "text": "Not for a building, but for a whole way of life."
+          },
+          {
+            "text": "For a thousand years shepherds have grazed these fells in common."
+          },
+          {
+            "text": "They built the walls stone by patient stone, generation after generation."
+          },
+          {
+            "text": "The grey faced Herdwick sheep shaped it all, hoof by hoof."
+          },
+          {
+            "text": "Nine July twenty seventeen: the valleys join the world list."
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "The sweet that climbed Everest",
+        "lines": [
+          {
+            "text": "Kendal Mint Cake is the sweet of this little town."
+          },
+          {
+            "text": "Peppermint and sugar, first boiled by Joseph Wiper in eighteen sixty nine."
+          },
+          {
+            "text": "Edmund Hillary carried slabs of it toward the top of Everest."
+          },
+          {
+            "text": "He nibbled a bar on the summit on the twenty ninth of May.",
+            "cue": "snowfall"
+          },
+          {
+            "text": "Minty fuel for the highest feet on earth, made in Cumbria."
+          },
+          {
+            "text": "Romney's mint cake rides along in nineteen fifty three."
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "How we see it",
+        "lines": [
+          {
+            "text": "Fell folk walk uphill even in fearsome weather."
+          },
+          {
+            "text": "Socks dry by the fire, and the map gets lent out."
+          },
+          {
+            "text": "Every waterfall is known by its winter voice alone."
+          },
+          {
+            "text": "It rains, all shrug, and the fells pay back in rainbows.",
+            "cue": "rainbow"
+          },
+          {
+            "text": "Ten thousand daffodils dance in April, and the wind does the rest."
+          },
+          {
+            "text": "April crowds walk the Ullswater shore, counting gold against the green."
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "Ospreys over the moss",
+        "lines": [
+          {
+            "text": "In July twenty twenty four two osprey chicks took their first flights."
+          },
+          {
+            "text": "Their home is Foulshaw Moss, and this was the tenth summer of chicks."
+          },
+          {
+            "text": "Ospreys dive feet first for fish, and the volunteers cheered every splash.",
+            "cue": "fish_jump"
+          },
+          {
+            "text": "In autumn they fly all the way to Africa for the winter.",
+            "cue": "sunrise_sweep"
+          },
+          {
+            "text": "And still they find their way home, year after faithful year."
+          },
+          {
+            "text": "Chicks 0C5 and 0C6 fledge mid July, rings gleaming."
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Stuck in the Mud",
+        "lines": [
+          {
+            "text": "Stuck in the Mud is Britain's favorite game of freeze tag."
+          },
+          {
+            "text": "One player is it, and everyone else must keep running.",
+            "cue": "football_kids"
+          },
+          {
+            "text": "The tagged freeze stiff with their legs stretched wide apart."
+          },
+          {
+            "text": "A free friend crawls underneath to melt them back into the game."
+          },
+          {
+            "text": "Freeze everyone to win, but good luck catching the fast ones."
+          },
+          {
+            "text": "Tagged means stuck, freed by touch: the moorland rulebook."
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "Dry socks by the fire",
+        "lines": [
+          {
+            "text": "Here kindness is dry socks by the fire and a lent map."
+          },
+          {
+            "text": "Nobody passes a soaked walker on the fell without stopping to help.",
+            "cue": "greeting_bow"
+          },
+          {
+            "text": "Flask, path, and pocketful of mint cake get shared."
+          },
+          {
+            "text": "Every lost rambler gets walked to the right gate with a smile."
+          },
+          {
+            "text": "Many fells, one warm fire, one human family drying out together."
+          },
+          {
+            "text": "Mint cake breaks in two here, and the bigger half goes to guests."
+          }
+        ]
+      }
+    ]
+  }
+}

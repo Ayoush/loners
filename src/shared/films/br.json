@@ -1,0 +1,1345 @@
+{
+  "rio": {
+    "phrase": {
+      "local": "Bem-vindo",
+      "latin": "Beng-VEEN-doo",
+      "meaning": "Welcome, join the game"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "Where mountains meet the sea",
+        "title_t": {
+          "pt": "Onde a montanha encontra o mar"
+        },
+        "lines": [
+          {
+            "text": "Welcome to Rio, where the mountains meet the sea in one long golden hug.",
+            "cue": "waves_crash",
+            "t": {
+              "pt": "Bem-vindo ao Rio, onde as montanhas encontram o mar num abraço longo e dourado."
+            }
+          },
+          {
+            "text": "Sugarloaf rises on one side, Christ opens his arms on the other, and the sands hum with football and coconut sellers.",
+            "cue": "football_kids",
+            "t": {
+              "pt": "O Pão de Açúcar se ergue de um lado, o Cristo abre os braços do outro, e as areias vibram com futebol e vendedores de coco."
+            }
+          },
+          {
+            "text": "People live outdoors here, and the beach is backyard, kitchen, and stadium.",
+            "t": {
+              "pt": "Aqui se vive ao ar livre, e a praia é quintal, cozinha e estádio."
+            }
+          },
+          {
+            "text": "Behind the sands climbs the largest replanted city forest in the world, green and loud with toucans.",
+            "cue": "toucan",
+            "t": {
+              "pt": "Atrás das areias sobe a maior floresta urbana replantada do mundo, verde e barulhenta de tucanos."
+            }
+          },
+          {
+            "text": "Kick off your shoes, traveller, and come and play. The sand is warm already.",
+            "cue": "picnic",
+            "t": {
+              "pt": "Tire os chinelos, viajante, e venha brincar. A areia já está quentinha."
+            }
+          },
+          {
+            "text": "UNESCO frames the whole embrace as world heritage in twenty twelve.",
+            "t": {
+              "pt": "A UNESCO declarou o abraço todo patrimônio mundial em dois mil e doze."
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "The arms over the city",
+        "title_t": {
+          "pt": "Os braços sobre a cidade"
+        },
+        "lines": [
+          {
+            "text": "High above the city stands Christ the Redeemer, thirty metres tall on an eight metre pedestal.",
+            "t": {
+              "pt": "Lá no alto da cidade está o Cristo Redentor, com trinta metros sobre um pedestal de oito metros."
+            }
+          },
+          {
+            "text": "His arms stretch twenty eight metres wide, open over the whole buzzing city.",
+            "t": {
+              "pt": "Os braços dele se abrem por vinte e oito metros, abertos sobre a cidade inteira em festa."
+            }
+          },
+          {
+            "text": "A Brazilian engineer dreamed him, a French sculptor shaped his gentle face, and the people raised him through the nineteen twenties.",
+            "t": {
+              "pt": "Um engenheiro brasileiro sonhou com ele, um escultor francês moldou seu rosto gentil, e o povo o ergueu ao longo dos anos vinte."
+            }
+          },
+          {
+            "text": "He opened in nineteen thirty one, and in two thousand seven the world named him one of the new seven wonders.",
+            "t": {
+              "pt": "Ele foi inaugurado em mil novecentos e trinta e um, e em dois mil e sete o mundo o chamou de uma das sete novas maravilhas."
+            }
+          },
+          {
+            "text": "Climb up at dawn, and you will find him holding the sunrise for you.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "pt": "Suba de madrugada, e você vai encontrá-lo segurando o nascer do sol para você."
+            }
+          },
+          {
+            "text": "Seven wonders, one embrace. He has been hugging Rio for nearly a hundred years.",
+            "cue": "fireworks",
+            "t": {
+              "pt": "Sete maravilhas, um abraço só. Há quase cem anos ele abraça o Rio."
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "The new wave",
+        "title_t": {
+          "pt": "A onda nova"
+        },
+        "lines": [
+          {
+            "text": "The softest music is born a few streets from this beach, in the late nineteen fifties.",
+            "t": {
+              "pt": "A música mais suave nasceu a poucas ruas desta praia, no fim dos anos cinquenta."
+            }
+          },
+          {
+            "text": "Young players in Copacabana and Ipanema slowed the samba down, whispering instead of shouting.",
+            "cue": "samba_parade",
+            "t": {
+              "pt": "Jovens músicos em Copacabana e Ipanema desaceleraram o samba, sussurrando em vez de gritar."
+            }
+          },
+          {
+            "text": "João Gilberto's guitar found the heartbeat called bossa nova, the new wave.",
+            "t": {
+              "pt": "O violão de João Gilberto achou a batida chamada bossa nova, a onda nova."
+            }
+          },
+          {
+            "text": "His Chega de Saudade of nineteen fifty eight carried it round the world.",
+            "t": {
+              "pt": "O Chega de Saudade dele, de mil novecentos e cinquenta e oito, levou a onda para o mundo todo."
+            }
+          },
+          {
+            "text": "The Girl from Ipanema is still walking by. Listen, and sway.",
+            "cue": "starry_sky",
+            "t": {
+              "pt": "A Garota de Ipanema ainda passa por aí. Escute, e balance."
+            }
+          },
+          {
+            "text": "Jobim's piano answers the guitar, and the wave rolls on.",
+            "t": {
+              "pt": "O piano de Jobim responde ao violão, e a onda segue."
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "Feet, shoulders, no hands",
+        "title_t": {
+          "pt": "Pés, ombros, sem mãos"
+        },
+        "lines": [
+          {
+            "text": "They are beach people first and everything else second.",
+            "cue": "waves_crash",
+            "t": {
+              "pt": "É povo de praia primeiro, e todo o resto depois."
+            }
+          },
+          {
+            "text": "In nineteen sixty five, a footballer brought a ball onto a Copacabana volleyball court, and futevôlei was born.",
+            "cue": "football_kids",
+            "t": {
+              "pt": "Em mil novecentos e sessenta e cinco, um jogador levou uma bola para uma quadra de vôlei em Copacabana, e nasceu o futevôlei."
+            }
+          },
+          {
+            "text": "All feet and shoulders, no hands allowed, played barefoot on the hot sand.",
+            "t": {
+              "pt": "Só pés e ombros, sem mãos, jogado descalço na areia quente."
+            }
+          },
+          {
+            "text": "They play it, argue about it, and teach the children before they can swim.",
+            "t": {
+              "pt": "Joga-se, discute-se, e ensinam-se as crianças antes mesmo de elas saberem nadar."
+            }
+          },
+          {
+            "text": "If you can keep the ball up, you are one of the team. No passport required.",
+            "t": {
+              "pt": "Se você sustenta a bola no alto, você é do time. Sem passaporte."
+            }
+          },
+          {
+            "text": "Banned from kickabouts, Octavio de Moraes invents with what is left.",
+            "t": {
+              "pt": "Proibido de bater bola, Octavio de Moraes inventa com o que resta."
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "Two million voices",
+        "title_t": {
+          "pt": "Dois milhões de vozes"
+        },
+        "lines": [
+          {
+            "text": "The beach made history in May of twenty twenty five, and the sand is still sparkling.",
+            "cue": "fireworks",
+            "t": {
+              "pt": "A praia fez história em maio de dois mil e vinte e cinco, e a areia ainda brilha."
+            }
+          },
+          {
+            "text": "A beloved singer gave a free concert on Copacabana before more than two million people.",
+            "t": {
+              "pt": "Uma cantora querida fez um show gratuito em Copacabana para mais de dois milhões de pessoas."
+            }
+          },
+          {
+            "text": "The biggest crowd any woman has ever drawn, singing as one city till late.",
+            "t": {
+              "pt": "A maior plateia que uma mulher já reuniu, cantando como uma cidade só até tarde."
+            }
+          },
+          {
+            "text": "Families arrived with picnics at noon, and the fireworks closed the night.",
+            "cue": "picnic",
+            "t": {
+              "pt": "Famílias chegaram com piquenique ao meio-dia, e os fogos fecharam a noite."
+            }
+          },
+          {
+            "text": "The humming goes on. Ask anyone, and they will sing you the chorus.",
+            "t": {
+              "pt": "A cantoria continua. Pergunte a qualquer um, e vão cantar o refrão para você."
+            }
+          },
+          {
+            "text": "The third of May sets the record no woman has touched before.",
+            "t": {
+              "pt": "Três de maio bate o recorde que nenhuma mulher tocou antes."
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Batatinha frita",
+        "title_t": {
+          "pt": "Batatinha frita"
+        },
+        "lines": [
+          {
+            "text": "The statues game here is batatinha frita, which means little fried potato.",
+            "t": {
+              "pt": "A brincadeira de estátua daqui é batatinha frita, que quer dizer pequena batata frita."
+            }
+          },
+          {
+            "text": "The caller faces the wall and sings while the rest creep up behind.",
+            "t": {
+              "pt": "Quem conta fica de frente para o muro e canta enquanto os outros se aproximam por trás."
+            }
+          },
+          {
+            "text": "When three is sung, they spin around, and anyone still moving goes back to the start.",
+            "t": {
+              "pt": "Quando o três é cantado, quem conta se vira, e quem ainda estiver se mexendo volta ao começo."
+            }
+          },
+          {
+            "text": "You must freeze mid giggle, which is harder than it sounds.",
+            "t": {
+              "pt": "É preciso congelar no meio da risada, o que é mais difícil do que parece."
+            }
+          },
+          {
+            "text": "The first to reach the wall and tap the caller wins, and gets to sing the song next.",
+            "t": {
+              "pt": "O primeiro a alcançar o muro e encostar em quem conta vence, e canta a música na próxima."
+            }
+          },
+          {
+            "text": "One, two, three, sun: the count every Brazilian child knows by heart.",
+            "t": {
+              "pt": "Um, dois, três, sol: a conta que toda criança brasileira sabe de cor."
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "Nobody is a stranger for long",
+        "title_t": {
+          "pt": "Ninguém é estranho por muito tempo"
+        },
+        "lines": [
+          {
+            "text": "Here is how Rio cares. On this beach, nobody is a stranger for long.",
+            "t": {
+              "pt": "É assim que o Rio cuida. Nesta praia, ninguém é estranho por muito tempo."
+            }
+          },
+          {
+            "text": "If you can keep the ball up, you are one of the team, shoes or no shoes.",
+            "t": {
+              "pt": "Se você sustenta a bola no alto, você é do time, de tênis ou descalço."
+            }
+          },
+          {
+            "text": "The street drums practise all year, and when carnival comes, everyone dances behind the bloco.",
+            "cue": "samba_parade",
+            "t": {
+              "pt": "Os blocos ensaiam o ano todo, e quando chega o carnaval, todo mundo dança atrás do bloco."
+            }
+          },
+          {
+            "text": "The coconut man remembers your ice, the lifeguard knows your name, and the sand saves you a seat.",
+            "t": {
+              "pt": "O vendedor de coco lembra do seu gelo, o salva-vidas sabe seu nome, e a areia guarda seu lugar."
+            }
+          },
+          {
+            "text": "From Copacabana to every shore on earth, one family plays on one long beach.",
+            "cue": "picnic",
+            "t": {
+              "pt": "De Copacabana a cada praia da Terra, uma família só brinca numa praia comprida."
+            }
+          },
+          {
+            "text": "Shoe leather stays home here, because the sand does the welcoming.",
+            "t": {
+              "pt": "O sapato fica em casa aqui, porque a areia faz as boas-vindas."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "iguacu": {
+    "phrase": {
+      "local": "Obrigado",
+      "latin": "Ob-ree-GAH-doo",
+      "meaning": "Thank you, friend"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "A place that roars",
+        "title_t": {
+          "pt": "Um lugar que ruge"
+        },
+        "lines": [
+          {
+            "text": "Welcome to the great waters, a place that roars day and night.",
+            "cue": "waterfall_mist",
+            "t": {
+              "pt": "Bem-vindo às grandes águas, um lugar que ruge dia e noite."
+            }
+          },
+          {
+            "text": "Before you the river throws itself over the cliffs in two hundred and seventy five separate falls.",
+            "t": {
+              "pt": "Diante de você o rio se joga dos penhascos em duzentas e setenta e cinco quedas separadas."
+            }
+          },
+          {
+            "text": "Walk to the Devil's Throat, where the whole river pours into rock eighty two metres deep.",
+            "cue": "rainbow",
+            "t": {
+              "pt": "Caminhe até a Garganta do Diabo, onde o rio inteiro despenca numa fenda de oitenta e dois metros."
+            }
+          },
+          {
+            "text": "Coatis trot the paths with tails high, and toucans flash past like flying jewels.",
+            "cue": "toucan",
+            "t": {
+              "pt": "Quatis cruzam as trilhas de rabo empinado, e tucanos passam como joias voadoras."
+            }
+          },
+          {
+            "text": "Hold the rail on the walkway, and lean into the thunder.",
+            "t": {
+              "pt": "Segure o corrimão na passarela, e se incline para o trovão."
+            }
+          },
+          {
+            "text": "Sixty to eighty two metres of falling water, and not a quiet corner.",
+            "t": {
+              "pt": "Sessenta a oitenta e dois metros de água caindo, e nenhum canto quieto."
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "Two parks, one thunder",
+        "title_t": {
+          "pt": "Dois parques, um trovão"
+        },
+        "lines": [
+          {
+            "text": "These falls belong to two nations and two parks at once, with no fence between the rainbows.",
+            "cue": "rainbow",
+            "t": {
+              "pt": "Estas quedas pertencem a dois países e dois parques ao mesmo tempo, sem cerca entre os arco-íris."
+            }
+          },
+          {
+            "text": "Argentina guarded its side first, then Brazil followed with its own national park.",
+            "t": {
+              "pt": "A Argentina guardou seu lado primeiro, depois o Brasil veio com seu próprio parque nacional."
+            }
+          },
+          {
+            "text": "The world followed too, listing one park in nineteen eighty four and the other in nineteen eighty six.",
+            "t": {
+              "pt": "O mundo veio junto, reconhecendo um parque em mil novecentos e oitenta e quatro e o outro em mil novecentos e oitenta e seis."
+            }
+          },
+          {
+            "text": "Two hundred and seventy five drops thunder along nearly three kilometres of cliff.",
+            "t": {
+              "pt": "Duzentas e setenta e cinco quedas trovejam ao longo de quase três quilômetros de penhasco."
+            }
+          },
+          {
+            "text": "Two countries, one thunder. The water never once asked which side it was on.",
+            "cue": "waterfall_mist",
+            "t": {
+              "pt": "Dois países, um trovão só. A água nunca perguntou de que lado estava."
+            }
+          },
+          {
+            "text": "No fence stands between the rainbows, and none ever will.",
+            "t": {
+              "pt": "Nenhuma cerca se ergue entre os arco-íris, e nunca se erguerá."
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "The stone that sings",
+        "title_t": {
+          "pt": "A pedra que canta"
+        },
+        "lines": [
+          {
+            "text": "Just down the river stands one of the wonders of engineering, the Itaipu dam.",
+            "t": {
+              "pt": "Logo rio abaixo está uma das maravilhas da engenharia, a usina de Itaipu."
+            }
+          },
+          {
+            "text": "Brazil and Paraguay built it together between nineteen seventy five and nineteen eighty four.",
+            "t": {
+              "pt": "Brasil e Paraguai a construíram juntos entre mil novecentos e setenta e cinco e mil novecentos e oitenta e quatro."
+            }
+          },
+          {
+            "text": "It stretches across almost eight kilometres of the great Paraná river.",
+            "t": {
+              "pt": "Ela atravessa quase oito quilômetros do grande rio Paraná."
+            }
+          },
+          {
+            "text": "When its twenty giants began to turn, it was the largest power station on earth.",
+            "t": {
+              "pt": "Quando seus vinte gigantes começaram a girar, era a maior usina do planeta."
+            }
+          },
+          {
+            "text": "It still lights millions of homes. They call it the stone that sings.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "pt": "Ainda acende milhões de lares. Chamam-na de pedra que canta."
+            }
+          },
+          {
+            "text": "Fourteen gigawatts at full song, shared by two nations equally.",
+            "t": {
+              "pt": "Quatorze gigawatts a plena canção, divididos igual entre dois países."
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "The bird park people",
+        "title_t": {
+          "pt": "O povo do parque das aves"
+        },
+        "lines": [
+          {
+            "text": "Every visitor gets taken to the Bird Park beside the falls, and here is why.",
+            "cue": "toucan",
+            "t": {
+              "pt": "Todo visitante é levado ao Parque das Aves ao lado das quedas, e já digo por quê."
+            }
+          },
+          {
+            "text": "It opened in nineteen ninety four, and more than half its thirteen hundred birds were rescued from harm.",
+            "t": {
+              "pt": "Ele abriu em mil novecentos e noventa e quatro, e mais da metade de suas mil e trezentas aves foi resgatada do perigo."
+            }
+          },
+          {
+            "text": "Walks wind through the great aviaries with toco toucans flying overhead.",
+            "cue": "macaws",
+            "t": {
+              "pt": "Passeios passam pelos grandes viveiros com tucanos-toco voando por cima."
+            }
+          },
+          {
+            "text": "Children here learn young that a forest is not complete until every voice is in it.",
+            "t": {
+              "pt": "As crianças daqui aprendem cedo que a mata só está completa com cada voz nela."
+            }
+          },
+          {
+            "text": "Listen. That flashing red voice arguing overhead is a resident, not a guest.",
+            "t": {
+              "pt": "Escute. Aquela voz vermelha que discute lá em cima é moradora, não visita."
+            }
+          },
+          {
+            "text": "The seventh of October, ninety four: the gates open to rescued wings.",
+            "t": {
+              "pt": "Sete de outubro de noventa e quatro: os portões se abrem para asas resgatadas."
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "The jaguars return",
+        "title_t": {
+          "pt": "As onças voltam"
+        },
+        "lines": [
+          {
+            "text": "Wonderful news from the forests around the falls. The jaguars are returning.",
+            "t": {
+              "pt": "Notícia maravilhosa das matas das quedas. As onças estão voltando."
+            }
+          },
+          {
+            "text": "Rangers from Brazil and Argentina counted eighty four jaguars together in twenty twenty four.",
+            "t": {
+              "pt": "Guardas do Brasil e da Argentina contaram juntos oitenta e quatro onças em dois mil e vinte e quatro."
+            }
+          },
+          {
+            "text": "The great cats have more than doubled since twenty ten, padding softly back.",
+            "t": {
+              "pt": "Os grandes gatos mais que dobraram desde dois mil e dez, voltando em passos macios."
+            }
+          },
+          {
+            "text": "A five year plan now joins the forests with green corridors.",
+            "t": {
+              "pt": "Um plano de cinco anos agora liga as matas com corredores verdes."
+            }
+          },
+          {
+            "text": "The roar behind the water is growing stronger, and pride grows with it.",
+            "t": {
+              "pt": "O rugido atrás da água cresce mais forte, e o orgulho cresce junto."
+            }
+          },
+          {
+            "text": "A hundred five kilometre corridor stitches the forest whole again.",
+            "t": {
+              "pt": "Um corredor de cento e cinco quilômetros costura a mata inteira de novo."
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Queimada at sunset",
+        "title_t": {
+          "pt": "Queimada ao pôr do sol"
+        },
+        "lines": [
+          {
+            "text": "The dodge game here is queimada, which means the burnt one.",
+            "t": {
+              "pt": "A queimada daqui se chama queimada mesmo, que quer dizer o queimado."
+            }
+          },
+          {
+            "text": "Two teams face each other across a middle line, and one thrown ball can burn you out.",
+            "t": {
+              "pt": "Dois times se encaram de cada lado da linha, e uma bola lançada pode te queimar."
+            }
+          },
+          {
+            "text": "Burned players wait in the cemetery behind, cheering for a brave rescue.",
+            "t": {
+              "pt": "Os queimados esperam no cemitério atrás, torcendo por um salvamento corajoso."
+            }
+          },
+          {
+            "text": "Caught balls and brave rescues keep hope alive till the last runner falls.",
+            "t": {
+              "pt": "Bolas agarradas e salvamentos corajosos mantêm a esperança viva até o último corredor cair."
+            }
+          },
+          {
+            "text": "They play it shouting every call, and the winners drink coconut water after.",
+            "t": {
+              "pt": "Joga-se gritando cada chamada, e os vencedores tomam água de coco depois."
+            }
+          },
+          {
+            "text": "Eight players can start it, and the whole street can join.",
+            "t": {
+              "pt": "Oito jogadores já começam, e a rua inteira pode entrar."
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "Every voice in the song",
+        "title_t": {
+          "pt": "Cada voz na canção"
+        },
+        "lines": [
+          {
+            "text": "Here is how Iguacu cares. Wings get rescued, and it is done together.",
+            "cue": "toucan",
+            "t": {
+              "pt": "É assim que Iguaçu cuida. Asas são resgatadas, e isso se faz junto."
+            }
+          },
+          {
+            "text": "More than half the Bird Park's thirteen hundred birds were saved from traffickers and harm.",
+            "cue": "macaws",
+            "t": {
+              "pt": "Mais da metade das mil e trezentas aves do Parque das Aves foi salva de traficantes e do perigo."
+            }
+          },
+          {
+            "text": "Two nations count jaguars as one team, and plant green corridors for their soft feet.",
+            "t": {
+              "pt": "Dois países contam onças como um time só, e plantam corredores verdes para seus passos macios."
+            }
+          },
+          {
+            "text": "The falls teach a lesson. The water shares everything with everyone, and so do they.",
+            "t": {
+              "pt": "As quedas ensinam uma lição. A água divide tudo com todos, e assim fazem eles também."
+            }
+          },
+          {
+            "text": "From the roaring cliffs to every forest on earth, one family keeps every voice in the song.",
+            "t": {
+              "pt": "Dos penhascos que rugem a cada mata da Terra, uma família só guarda cada voz na canção."
+            }
+          },
+          {
+            "text": "The rescued sing now, and the song belongs to everyone.",
+            "t": {
+              "pt": "Os resgatados cantam agora, e a canção pertence a todos."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "salvador": {
+    "phrase": {
+      "local": "Axé",
+      "latin": "Ah-SHEH",
+      "meaning": "Good energy to you"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "The city of joy",
+        "title_t": {
+          "pt": "A cidade da alegria"
+        },
+        "lines": [
+          {
+            "text": "Welcome to Salvador, the city of joy on the Bay of All Saints.",
+            "t": {
+              "pt": "Bem-vindo a Salvador, a cidade da alegria na Baía de Todos-os-Santos."
+            }
+          },
+          {
+            "text": "The bay is the largest in Brazil, twelve hundred square kilometres of calm green water.",
+            "cue": "fishing_boats_return",
+            "t": {
+              "pt": "A baía é a maior do Brasil, mil e duzentos quilômetros quadrados de água verde e calma."
+            }
+          },
+          {
+            "text": "Pastel houses climb the hill in pink and blue and gold, while drums answer each other across the squares.",
+            "cue": "drum_circle",
+            "t": {
+              "pt": "Casinhas coloridas sobem o morro em rosa, azul e dourado, enquanto tambores respondem uns aos outros pelas praças."
+            }
+          },
+          {
+            "text": "The smell of coconut and dendê oil drifts from every corner, warm and impossible to resist.",
+            "cue": "market_wakes",
+            "t": {
+              "pt": "O cheiro de coco e azeite-de-dendê flutua de cada esquina, quente e impossível de resistir."
+            }
+          },
+          {
+            "text": "Come up the hill, and bring your dancing feet.",
+            "t": {
+              "pt": "Suba o morro, e traga os pés para dançar."
+            }
+          },
+          {
+            "text": "Dozens of islands dot the calm, and every one has a story.",
+            "t": {
+              "pt": "Dezenas de ilhas pontilham a calma, e cada uma tem uma história."
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "The first capital",
+        "title_t": {
+          "pt": "A primeira capital"
+        },
+        "lines": [
+          {
+            "text": "The city rose in fifteen forty nine, and led Brazil for more than two centuries.",
+            "t": {
+              "pt": "A cidade nasceu em mil quinhentos e quarenta e nove, e liderou o Brasil por mais de dois séculos."
+            }
+          },
+          {
+            "text": "Sailors, drummers, and cooks filled the port streets, and the mix became pure Bahia.",
+            "t": {
+              "pt": "Marinheiros, tocadores e cozinheiros encheram as ruas do porto, e a mistura virou a pura Bahia."
+            }
+          },
+          {
+            "text": "The old centre keeps its coloured houses and baroque towers, climbing the stones of four hundred years.",
+            "t": {
+              "pt": "O centro velho guarda suas casas coloridas e torres barrocas, subindo as pedras de quatrocentos anos."
+            }
+          },
+          {
+            "text": "UNESCO listed the Pelourinho in nineteen eighty five, colours and all.",
+            "t": {
+              "pt": "A UNESCO reconheceu o Pelourinho em mil novecentos e oitenta e cinco, com cores e tudo."
+            }
+          },
+          {
+            "text": "Climb its hill slowly. Every step has a story, and every story has a drumbeat.",
+            "cue": "market_wakes",
+            "t": {
+              "pt": "Suba o morro devagar. Cada degrau tem uma história, e cada história tem um tambor."
+            }
+          },
+          {
+            "text": "First capital till seventeen sixty three, two centuries of stories.",
+            "t": {
+              "pt": "Primeira capital até mil setecentos e sessenta e três, dois séculos de histórias."
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "A fight inside a dance",
+        "title_t": {
+          "pt": "Uma luta dentro de uma dança"
+        },
+        "lines": [
+          {
+            "text": "The greatest invention hides a fight inside a dance.",
+            "cue": "capoeira_circle",
+            "t": {
+              "pt": "A maior invenção esconde uma luta dentro de uma dança."
+            }
+          },
+          {
+            "text": "Capoeira players spin their training as play, with music, singing, and the berimbau's single string.",
+            "t": {
+              "pt": "Capoeiristas giram seu treino como brincadeira, com música, canto e a corda única do berimbau."
+            }
+          },
+          {
+            "text": "Masters like Bimba and Pastinha gave it schools right here in Salvador.",
+            "t": {
+              "pt": "Mestres como Bimba e Pastinha deram escolas a ela bem aqui em Salvador."
+            }
+          },
+          {
+            "text": "In twenty fourteen UNESCO listed the circle as heritage of humanity.",
+            "t": {
+              "pt": "Em dois mil e catorze a UNESCO reconheceu a roda como patrimônio da humanidade."
+            }
+          },
+          {
+            "text": "To watch it is to hold your breath. To play it is to fly low.",
+            "cue": "drum_circle",
+            "t": {
+              "pt": "Ver é prender a respiração. Jogar é voar baixinho."
+            }
+          },
+          {
+            "text": "The berimbau's single string leads hundreds of feet at once.",
+            "t": {
+              "pt": "A corda única do berimbau comanda centenas de pés de uma vez."
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "The baianas",
+        "title_t": {
+          "pt": "As baianas"
+        },
+        "lines": [
+          {
+            "text": "The day gets measured by the baianas, mothers and grandmothers in white lace and beads.",
+            "cue": "market_wakes",
+            "t": {
+              "pt": "O dia é medido pelas baianas, mães e avós de renda branca e contas."
+            }
+          },
+          {
+            "text": "They fry acarajé in hot dendê oil on their trays, as their mothers did before them.",
+            "t": {
+              "pt": "Elas fritam acarajé no dendê quente em seus tabuleiros, como suas mães faziam antes delas."
+            }
+          },
+          {
+            "text": "Their craft was listed as heritage of Brazil in two thousand and five, and their smiles run the street.",
+            "t": {
+              "pt": "A arte delas foi reconhecida patrimônio do Brasil em dois mil e cinco, e os sorrisos delas mandam na rua."
+            }
+          },
+          {
+            "text": "When the shrimp and vatapá are piled high, everyone says the same thing.",
+            "t": {
+              "pt": "Quando o camarão e o vatapá se empilham alto, todo mundo diz a mesma coisa."
+            }
+          },
+          {
+            "text": "Put extra pepper, please. Then find a shady step and eat slowly.",
+            "cue": "picnic",
+            "t": {
+              "pt": "Bote pimenta extra, por favor. Depois ache um degrau de sombra e coma devagar."
+            }
+          },
+          {
+            "text": "The Book of Knowledge writes their names down, so nobody forgets.",
+            "t": {
+              "pt": "O Livro dos Saberes anota os nomes delas, para ninguém esquecer."
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "Fifty years of beauty",
+        "title_t": {
+          "pt": "Cinquenta anos de beleza"
+        },
+        "lines": [
+          {
+            "text": "Joyful news from November of twenty twenty four. The beloved Ilê Aiyê turned fifty.",
+            "cue": "samba_parade",
+            "t": {
+              "pt": "Notícia alegre de novembro de dois mil e vinte e quatro. O querido Ilê Aiyê fez cinquenta anos."
+            }
+          },
+          {
+            "text": "Born in the Liberdade neighbourhood in nineteen seventy four, it was the first Afro bloco of carnival.",
+            "t": {
+              "pt": "Nascido no bairro da Liberdade em mil novecentos e setenta e quatro, foi o primeiro bloco afro do carnaval."
+            }
+          },
+          {
+            "text": "Dressed in black, yellow, red, and white, it taught Brazil that black is beautiful.",
+            "t": {
+              "pt": "Vestido de preto, amarelo, vermelho e branco, ensinou ao Brasil que o preto é lindo."
+            }
+          },
+          {
+            "text": "The birthday brought films, exhibitions, and one giant show, and the whole city danced.",
+            "cue": "drum_circle",
+            "t": {
+              "pt": "O aniversário trouxe filmes, exposições e um show gigante, e a cidade inteira dançou."
+            }
+          },
+          {
+            "text": "Fifty years of beauty, and the drums are only warming up.",
+            "cue": "fireworks",
+            "t": {
+              "pt": "Cinquenta anos de beleza, e os tambores estão só aquecendo."
+            }
+          },
+          {
+            "text": "Liberdade gives it birth in seventy four, and the drums never stop.",
+            "t": {
+              "pt": "A Liberdade o viu nascer em setenta e quatro, e os tambores nunca param."
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Amarelinha",
+        "title_t": {
+          "pt": "Amarelinha"
+        },
+        "lines": [
+          {
+            "text": "The hopping game here is amarelinha, which means the little yellow one.",
+            "t": {
+              "pt": "A amarelinha daqui se chama amarelinha mesmo, que quer dizer a amarelinha."
+            }
+          },
+          {
+            "text": "You toss a stone onto the chalk squares, from earth at the bottom to heaven at the top.",
+            "cue": "starry_sky",
+            "t": {
+              "pt": "Você joga a pedrinha nas casas de giz, da terra embaixo até o céu lá em cima."
+            }
+          },
+          {
+            "text": "You hop on one foot past the devil's house, careful as a cat.",
+            "t": {
+              "pt": "Você pula num pé só passando pela casa do capeta, cuidadoso como um gato."
+            }
+          },
+          {
+            "text": "Step on a line or lose your balance, and the turn passes on.",
+            "t": {
+              "pt": "Pisou na linha ou perdeu o equilíbrio, e a vez passa adiante."
+            }
+          },
+          {
+            "text": "The child who travels to heaven and back first wins, and every playground draws its own sky.",
+            "cue": "rainbow",
+            "t": {
+              "pt": "A criança que for ao céu e voltar primeiro vence, e cada parquinho desenha seu próprio céu."
+            }
+          },
+          {
+            "text": "Hell waits at the start, and the moon watches halfway up.",
+            "t": {
+              "pt": "O inferno espera no começo, e a lua vigia no meio do caminho."
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "Dancing to the same drum",
+        "title_t": {
+          "pt": "Dançando ao mesmo tambor"
+        },
+        "lines": [
+          {
+            "text": "Here is how Salvador cares. The baianas feed the street like one big family.",
+            "cue": "market_wakes",
+            "t": {
+              "pt": "É assim que Salvador cuida. As baianas alimentam a rua como uma família grande."
+            }
+          },
+          {
+            "text": "Their trays have fed schoolchildren, taxi drivers, and tired travellers for generations.",
+            "t": {
+              "pt": "Os tabuleiros delas alimentam estudantes, taxistas e viajantes cansados há gerações."
+            }
+          },
+          {
+            "text": "Nobody is rushed, nobody is refused, and the pepper is always extra if you ask.",
+            "t": {
+              "pt": "Ninguém tem pressa, ninguém é recusado, e a pimenta é sempre extra se você pedir."
+            }
+          },
+          {
+            "text": "In carnival, the old blocos open their arms, teaching every child that they are beautiful.",
+            "cue": "samba_parade",
+            "t": {
+              "pt": "No carnaval, os blocos velhos abrem os braços, ensinando cada criança que ela é linda."
+            }
+          },
+          {
+            "text": "From the coloured hill to every street on earth, one family dances to the same drum.",
+            "cue": "drum_circle",
+            "t": {
+              "pt": "Do morro colorido a cada rua da Terra, uma família só dança ao mesmo tambor."
+            }
+          },
+          {
+            "text": "The dendê pot never cools here while a stranger stands hungry.",
+            "t": {
+              "pt": "A panela de dendê nunca esfria aqui enquanto um estranho tem fome."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "manaus": {
+    "phrase": {
+      "local": "Tudo bem",
+      "latin": "TOO-doo beng",
+      "meaning": "All is well with us"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "The city in the forest",
+        "title_t": {
+          "pt": "A cidade na floresta"
+        },
+        "lines": [
+          {
+            "text": "Welcome to Manaus, the city in the middle of the forest.",
+            "t": {
+              "pt": "Bem-vindo a Manaus, a cidade no meio da floresta."
+            }
+          },
+          {
+            "text": "Rivers are the roads here, the market smells of fresh fish and cupuaçu, and pink dolphins roll in the brown water.",
+            "cue": "dolphins",
+            "t": {
+              "pt": "Rios são as estradas aqui, o mercado cheira a peixe fresco e cupuaçu, e botos cor-de-rosa rolam na água escura."
+            }
+          },
+          {
+            "text": "Above it all rises the pink opera house with its painted dome, music in the middle of green.",
+            "t": {
+              "pt": "Acima de tudo se ergue o teatro rosa de cúpula pintada, música no meio do verde."
+            }
+          },
+          {
+            "text": "Paddle out to the wedding of the waters, where the black river runs beside the pale one for six kilometres.",
+            "cue": "fishing_boats_return",
+            "t": {
+              "pt": "Reme até o encontro das águas, onde o rio negro corre ao lado do claro por seis quilômetros."
+            }
+          },
+          {
+            "text": "You arrived by boat or by sky, like everyone else. Stay, and the forest will adopt you.",
+            "t": {
+              "pt": "Você chegou de barco ou pelo céu, como todo mundo. Fique, e a floresta vai te adotar."
+            }
+          },
+          {
+            "text": "The dark water runs hotter and faster, refusing to mix.",
+            "t": {
+              "pt": "A água escura corre mais quente e rápida, recusando a mistura."
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "Born of rubber",
+        "title_t": {
+          "pt": "Nascida da borracha"
+        },
+        "lines": [
+          {
+            "text": "The opera house was born of rubber, when tall ships crowded the harbour below.",
+            "t": {
+              "pt": "O teatro nasceu da borracha, quando navios altos lotavam o porto."
+            }
+          },
+          {
+            "text": "The barons built a Belle Epoque theatre in the jungle between eighteen eighty four and eighteen ninety six.",
+            "t": {
+              "pt": "Os barões construíram um teatro da Belle Époque na selva entre mil oitocentos e oitenta e quatro e mil oitocentos e noventa e seis."
+            }
+          },
+          {
+            "text": "Treasures were shipped from across the sea, and it opened on the last night of eighteen ninety six.",
+            "t": {
+              "pt": "Tesouros vieram de além-mar, e ele abriu na última noite de mil oitocentos e noventa e seis."
+            }
+          },
+          {
+            "text": "Its green and gold dome still shines over the square, louder than the parrots.",
+            "cue": "parrots",
+            "t": {
+              "pt": "Sua cúpula verde e dourada ainda brilha sobre a praça, mais alto que as araras."
+            }
+          },
+          {
+            "text": "The music stayed, and the forest sings along with it.",
+            "t": {
+              "pt": "A música ficou, e a floresta canta junto."
+            }
+          },
+          {
+            "text": "La Gioconda opens the house on the last night of eighteen ninety six.",
+            "t": {
+              "pt": "A Gioconda abre a casa na última noite de mil oitocentos e noventa e seis."
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "A factory city in the jungle",
+        "title_t": {
+          "pt": "Uma cidade de fábricas na selva"
+        },
+        "lines": [
+          {
+            "text": "A factory city rose in the jungle, and it works.",
+            "cue": "market_wakes",
+            "t": {
+              "pt": "Uma cidade de fábricas nasceu na selva, e funciona."
+            }
+          },
+          {
+            "text": "In nineteen sixty seven, a new workshop zone grew around Manaus, ten thousand square kilometres wide.",
+            "t": {
+              "pt": "Em mil novecentos e sessenta e sete, uma nova zona de oficinas cresceu em torno de Manaus, com dez mil quilômetros quadrados."
+            }
+          },
+          {
+            "text": "Workshops here hum day and night, so motorbikes, televisions, and phones roll out by the hundred thousand.",
+            "t": {
+              "pt": "As oficinas daqui zumem dia e noite, e motos, televisões e telefones saem aos centos de milhares."
+            }
+          },
+          {
+            "text": "Microchips grow where grandparents tapped rubber, and both need steady hands.",
+            "t": {
+              "pt": "Microchips nascem onde os avós sangravam seringueiras, e os dois pedem mãos firmes."
+            }
+          },
+          {
+            "text": "The forest hums with solder and song in equal measure.",
+            "t": {
+              "pt": "A floresta zumbe com solda e canção em igual medida."
+            }
+          },
+          {
+            "text": "Parrots nest near the rooftops while the workshops hum below.",
+            "t": {
+              "pt": "Papagaios fazem ninhos perto dos telhados enquanto as oficinas zumem embaixo."
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "Opera in the forest",
+        "title_t": {
+          "pt": "Ópera na floresta"
+        },
+        "lines": [
+          {
+            "text": "Every April and May the theatre fills with song, and the whole city dresses up.",
+            "t": {
+              "pt": "Todo abril e maio o teatro se enche de canto, e a cidade inteira se arruma."
+            }
+          },
+          {
+            "text": "Since nineteen ninety seven, Manaus has held its own opera festival with singers from every continent.",
+            "t": {
+              "pt": "Desde mil novecentos e noventa e sete, Manaus tem seu próprio festival de ópera com cantores de todo continente."
+            }
+          },
+          {
+            "text": "The Amazonas Philharmonic plays in a hall of only seven hundred one seats, in the heart of the rainforest.",
+            "t": {
+              "pt": "A Filarmônica do Amazonas toca num salão de só setecentos e um lugares, no coração da floresta."
+            }
+          },
+          {
+            "text": "People queue in the heat in their best clothes, fanning themselves with the programme.",
+            "t": {
+              "pt": "O povo enfrenta o calor na fila com a melhor roupa, se abanando com o programa."
+            }
+          },
+          {
+            "text": "When the lights go down, the jungle seems to listen too.",
+            "cue": "fireflies",
+            "t": {
+              "pt": "Quando as luzes apagam, parece que a selva escuta também."
+            }
+          },
+          {
+            "text": "The Philharmonic tunes up while the river tunes its own orchestra.",
+            "t": {
+              "pt": "A Filarmônica afina enquanto o rio afina sua própria orquestra."
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "The forest stands",
+        "title_t": {
+          "pt": "A floresta continua de pé"
+        },
+        "lines": [
+          {
+            "text": "Hopeful news from November of twenty twenty four. The forest still stands, and so does everyone.",
+            "t": {
+              "pt": "Notícia de esperança de novembro de dois mil e vinte e quatro. A floresta continua de pé, e o povo também."
+            }
+          },
+          {
+            "text": "Satellite watchers reported that forest loss fell by thirty percent in one year.",
+            "t": {
+              "pt": "Observadores de satélite contaram que a perda da mata caiu trinta por cento em um ano."
+            }
+          },
+          {
+            "text": "Down to six thousand square kilometres, the lowest in nine years.",
+            "t": {
+              "pt": "Para seis mil quilômetros quadrados, o menor em nove anos."
+            }
+          },
+          {
+            "text": "Rangers and firefighters guard the green sea, and the rain does the rest.",
+            "t": {
+              "pt": "Guardas e bombeiros protegem o mar verde, e a chuva faz o resto."
+            }
+          },
+          {
+            "text": "The green sea breathes easier, and every parrot sings a little louder.",
+            "cue": "rainbow",
+            "t": {
+              "pt": "O mar verde respira mais aliviado, e cada arara canta um pouco mais alto."
+            }
+          },
+          {
+            "text": "Six thousand two hundred eighty eight kilometres, the lowest in nine years.",
+            "t": {
+              "pt": "Seis mil duzentos e oitenta e oito quilômetros, o menor em nove anos."
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Gude in the dust",
+        "title_t": {
+          "pt": "Gude na poeira"
+        },
+        "lines": [
+          {
+            "text": "The marble game here is gude, played in the dust with glass shooters.",
+            "t": {
+              "pt": "A brincadeira de gude daqui se chama gude, jogada na poeira com bolas de vidro."
+            }
+          },
+          {
+            "text": "A ring gets drawn, marbles scatter inside, and shooters flick out with one thumb.",
+            "t": {
+              "pt": "Um círculo é riscado, as bolinhas se espalham dentro, e a nossa sai com um peteleco."
+            }
+          },
+          {
+            "text": "Each marble you knock clean out of the ring is yours to keep.",
+            "t": {
+              "pt": "Cada bolinha que você tira limpa do círculo é sua para guardar."
+            }
+          },
+          {
+            "text": "The player with the most marbles at the whistle wins the day.",
+            "t": {
+              "pt": "Quem tiver mais bolinhas ao apito vence o dia."
+            }
+          },
+          {
+            "text": "A steady thumb beats a strong thumb every time. Slow wins.",
+            "t": {
+              "pt": "Dedo firme ganha de dedo forte sempre. Devagar vence."
+            }
+          },
+          {
+            "text": "Flick marbles at marbles to capture, most marbles wins.",
+            "t": {
+              "pt": "Bata bolinha em bolinha para capturar, quem tem mais vence."
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "Drinking from one blue cup",
+        "title_t": {
+          "pt": "Bebendo de um copo azul só"
+        },
+        "lines": [
+          {
+            "text": "Here is how Manaus cares. The forest taught everyone to share, and all obey.",
+            "t": {
+              "pt": "É assim que Manaus cuida. A floresta ensinou todos a dividir, e todos obedecem."
+            }
+          },
+          {
+            "text": "Rangers and firefighters stand guard over the green sea, for jaguars, parrots, and grandchildren alike.",
+            "t": {
+              "pt": "Guardas e bombeiros vigiam o mar verde, para onças, araras e netos igualmente."
+            }
+          },
+          {
+            "text": "At festival time, neighbours save seats for elders and share programmes with strangers.",
+            "t": {
+              "pt": "Em tempo de festa, vizinhos guardam lugares para os mais velhos e dividem programas com desconhecidos."
+            }
+          },
+          {
+            "text": "A visitor is adopted quickly. The forest decided, and all obey.",
+            "t": {
+              "pt": "Um visitante é adotado rapidinho. A floresta decidiu, e todos obedecem."
+            }
+          },
+          {
+            "text": "From these rivers to every stream on earth, one family drinks from one blue cup.",
+            "cue": "picnic",
+            "t": {
+              "pt": "Destes rios a cada riacho da Terra, uma família só bebe de um copo azul só."
+            }
+          },
+          {
+            "text": "The blue cup never empties here, because the forest keeps refilling it.",
+            "t": {
+              "pt": "O copo azul nunca esvazia aqui, porque a floresta vive enchendo."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

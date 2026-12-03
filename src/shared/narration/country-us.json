@@ -1,0 +1,360 @@
+{
+  "welcome": [
+    {
+      "id": "us-welcome-1",
+      "kind": "welcome",
+      "title": "Sea to shining sea",
+      "text": "Our fifty states stretch from the Atlantic to the Pacific, with Alaska's glaciers and Hawaii's volcanoes beyond. One road trip can cross deserts, plains, forests and two oceans.",
+      "source": "https://www.britannica.com/place/United-States"
+    },
+    {
+      "id": "us-welcome-2",
+      "kind": "welcome",
+      "title": "The working river",
+      "text": "The Mississippi runs about 2,320 miles down the middle of the country, barges and blues riding together. Mark Twain learned its bends, and we still learn them from him.",
+      "source": "https://www.britannica.com/place/Mississippi-River"
+    },
+    {
+      "id": "us-welcome-3",
+      "kind": "welcome",
+      "title": "A fifth of the world's fresh water",
+      "text": "The five Great Lakes hold a fifth of the planet's fresh surface water, inland seas with waves and shipwrecks. Standing on their shore feels exactly like the ocean.",
+      "source": "https://www.britannica.com/place/Great-Lakes"
+    },
+    {
+      "id": "us-welcome-4",
+      "kind": "welcome",
+      "title": "Islands still being born",
+      "text": "Hawaii's islands were built by volcanoes and are still growing today. At night the lava glows, and by morning new black sand is already cooling.",
+      "source": "https://www.nps.gov/havo/index.htm"
+    }
+  ],
+  "languages": [
+    {
+      "id": "us-languages-1",
+      "kind": "languages",
+      "title": "Three hundred and fifty voices",
+      "text": "At least 350 languages are spoken in American homes, from Spanish to Tagalog to Yiddish. Our census found whole neighbourhoods where a dozen tongues share one block.",
+      "source": "https://www.census.gov/newsroom/archives/2015-pr/cb15-185.html"
+    },
+    {
+      "id": "us-languages-2",
+      "kind": "languages",
+      "title": "Hola, neighbour",
+      "text": "Spanish is our second language, spoken by tens of millions from Texas to New York. Tacos, salsa music and bilingual story hours belong to every city now.",
+      "source": "https://share.america.gov/united-states-is-rich-in-languages/"
+    },
+    {
+      "id": "us-languages-3",
+      "kind": "languages",
+      "title": "The code talkers",
+      "text": "Navajo, our most-spoken Native language, once carried an unbreakable wartime code. Today children learn it again in immersion schools, and elders smile to hear it.",
+      "source": "https://www.britannica.com/topic/Navajo-language"
+    },
+    {
+      "id": "us-languages-4",
+      "kind": "languages",
+      "title": "Aloha means both",
+      "text": "Hawaiian is official in Hawaii and taught again in schools where it was once forbidden. Aloha means hello, goodbye and love, which covers most of life.",
+      "source": "https://www.britannica.com/topic/Hawaiian-language"
+    }
+  ],
+  "diversity": [
+    {
+      "id": "us-diversity-1",
+      "kind": "diversity",
+      "title": "The world's first park idea",
+      "text": "Yellowstone became the world's first national park in 1872, and the idea spread to every continent. Today we keep 63 national parks and 400 sites across 85 million acres.",
+      "source": "https://home.nps.gov/articles/arch-quick-facts.htm"
+    },
+    {
+      "id": "us-diversity-2",
+      "kind": "diversity",
+      "title": "A mile deep in colour",
+      "text": "The Grand Canyon winds 277 miles through Arizona, a mile deep in red and gold, and UNESCO-listed since 1979. Mules still carry the mail down to the river.",
+      "source": "https://www.britannica.com/place/Grand-Canyon-National-Park"
+    },
+    {
+      "id": "us-diversity-3",
+      "kind": "diversity",
+      "title": "The lady in the harbour",
+      "text": "The Statue of Liberty, a gift from France dedicated on 28 October 1886, greeted millions of newcomers by sea. Her poem still promises the world a welcome.",
+      "source": "https://www.nps.gov/stli/index.htm"
+    },
+    {
+      "id": "us-diversity-4",
+      "kind": "diversity",
+      "title": "Five hundred and seventy four nations within",
+      "text": "574 federally recognised Native nations keep their own governments, languages and powwows. Their drums open rodeos, fairs and feast days across the country.",
+      "source": "https://www.bia.gov/"
+    },
+    {
+      "id": "us-diversity-5",
+      "kind": "diversity",
+      "title": "The herds return",
+      "text": "Yellowstone guards wild bison herds, shaggy survivors of the millions that once shook the plains. Rangers count them every summer, and the herds keep growing.",
+      "source": "https://www.nps.gov/yell/learn/nature/bison.htm"
+    },
+    {
+      "id": "us-diversity-6",
+      "kind": "diversity",
+      "title": "White heads over the river",
+      "text": "The bald eagle, our national bird since seventeen eighty two, patrols rivers from Alaska to Maine. White heads shine over the water wherever the fish run.",
+      "source": "https://www.britannica.com/animal/bald-eagle"
+    }
+  ],
+  "traditions": [
+    {
+      "id": "us-traditions-1",
+      "kind": "traditions",
+      "title": "The thankful table",
+      "text": "At Thanksgiving we gather for turkey and pumpkin pie, a harvest feast from 1621 made a holiday by Lincoln in 1863. Every table saves one chair for a surprise guest.",
+      "source": "https://www.britannica.com/topic/Thanksgiving-Day"
+    },
+    {
+      "id": "us-traditions-2",
+      "kind": "traditions",
+      "title": "Fireworks for 1776",
+      "text": "Every Fourth of July we light the sky for independence declared in 1776. Small towns parade fire trucks, and the biggest fireworks bloom over the rivers.",
+      "source": "https://www.britannica.com/topic/Fourth-of-July"
+    },
+    {
+      "id": "us-traditions-3",
+      "kind": "traditions",
+      "title": "The sound of New Orleans",
+      "text": "Jazz was born in New Orleans and became America's gift to world music. Brass bands still parade funerals into dancing, because joy belongs even there.",
+      "source": "https://www.britannica.com/art/jazz-music"
+    },
+    {
+      "id": "us-traditions-4",
+      "kind": "traditions",
+      "title": "Stories for the world",
+      "text": "Hollywood films and Broadway songs travel to every corner of the planet. Our stories are loud, hopeful and full of second chances, like the country that makes them.",
+      "source": "https://www.britannica.com/art/Hollywood-film-industry"
+    }
+  ],
+  "food": [
+    {
+      "id": "us-food-1",
+      "kind": "food",
+      "title": "The harvest plate",
+      "text": "Thanksgiving dinner stacks turkey, corn, cranberries and pumpkin pie on one groaning table. Every family argues lovingly about whose recipe is the true one.",
+      "source": "https://www.britannica.com/topic/Thanksgiving-Day"
+    },
+    {
+      "id": "us-food-2",
+      "kind": "food",
+      "title": "Low and slow",
+      "text": "Barbecue means wood smoke and patience, from Texas brisket to Carolina pork. Pitmasters wake before dawn, and whole towns follow their noses by noon.",
+      "source": "https://www.britannica.com/topic/barbecue"
+    },
+    {
+      "id": "us-food-3",
+      "kind": "food",
+      "title": "As American as pie",
+      "text": "Apple pie cools on windowsills from Vermont to Washington, and orchards open their gates each fall. We say as American as apple pie because it is true.",
+      "source": "https://www.britannica.com/plant/apple"
+    },
+    {
+      "id": "us-food-4",
+      "kind": "food",
+      "title": "Bring a dish",
+      "text": "At potluck suppers every neighbour brings one dish and leaves with ten recipes. Church halls, fire stations and county fairs all run on shared food.",
+      "source": "https://www.loc.gov/folklife/"
+    }
+  ],
+  "history": [
+    {
+      "id": "us-history-1",
+      "kind": "history",
+      "title": "A promise on paper",
+      "text": "The Declaration of 1776 and the Constitution of 1787 still stand as our law and promise. Schoolchildren read them aloud, and courts still argue over every comma.",
+      "source": "https://www.archives.gov/founding-docs/constitution-history"
+    },
+    {
+      "id": "us-history-2",
+      "kind": "history",
+      "title": "The golden spike",
+      "text": "In 1869 two railroads met in Utah and a golden spike joined the continent. Six days of travel replaced six months, and the whistle changed every town it touched.",
+      "source": "https://www.britannica.com/topic/Transcontinental-Railroad"
+    },
+    {
+      "id": "us-history-3",
+      "kind": "history",
+      "title": "Liberty enlightening the world",
+      "text": "France gave us the Statue of Liberty for our first hundred years, dedicated in 1886. She holds a torch above the harbour, and new citizens swear oaths in her shadow.",
+      "source": "https://www.nps.gov/stli/index.htm"
+    },
+    {
+      "id": "us-history-4",
+      "kind": "history",
+      "title": "One small step",
+      "text": "In July 1969 two Americans walked on the Moon while the world held its breath. A plaque they left reads that they came in peace for all mankind.",
+      "source": "https://www.britannica.com/topic/Apollo-11"
+    }
+  ],
+  "genius": [
+    {
+      "id": "us-genius-1",
+      "kind": "genius",
+      "title": "Twelve seconds at Kitty Hawk",
+      "text": "On 17 December 1903 the Wright brothers flew 120 feet in 12 seconds at Kitty Hawk. That hop became every runway, and the bicycle mechanics beat the professors.",
+      "source": "https://www.nasa.gov/image-article/wright-brothers/"
+    },
+    {
+      "id": "us-genius-2",
+      "kind": "genius",
+      "title": "The wizard of Menlo Park",
+      "text": "Edison's lamp lit Menlo Park, and he filed over a thousand patents in his lifetime. He tested ten thousand filaments before one glowed, and kept the notebooks.",
+      "source": "https://www.britannica.com/biography/Thomas-Edison"
+    },
+    {
+      "id": "us-genius-3",
+      "kind": "genius",
+      "title": "A vaccine for every child",
+      "text": "Jonas Salk announced his polio vaccine in 1955 and gave it freely to the world. Church halls became clinics, and children lined up with sugar cubes.",
+      "source": "https://www.britannica.com/biography/Jonas-Salk"
+    },
+    {
+      "id": "us-genius-4",
+      "kind": "genius",
+      "title": "The first message",
+      "text": "In 1969 ARPANET sent the first message between two computers, the seed of the internet. The system crashed after two letters, which is how every great thing starts.",
+      "source": "https://www.britannica.com/topic/ARPANET"
+    }
+  ],
+  "today": [
+    {
+      "id": "us-today-1",
+      "kind": "today",
+      "title": "Day turned to night",
+      "text": "On 8 April 2024 a total eclipse crossed 15 states, with 31.6 million people in its path. Strangers shared glasses on highway shoulders and cheered the corona together.",
+      "source": "https://www.smithsonianmag.com/smart-news/how-to-watch-the-spectacular-total-solar-eclipse-in-april-2024-180983732/"
+    },
+    {
+      "id": "us-today-2",
+      "kind": "today",
+      "title": "Back to the Moon",
+      "text": "On 22 February 2024 the Odysseus lander touched the Moon, the first commercial landing ever and America's first since 1972. A phone-booth-sized craft carried NASA science to the south pole.",
+      "source": "https://science.nasa.gov/image-article/apod-2024-february-24-odysseus-to-the-moon/"
+    },
+    {
+      "id": "us-today-3",
+      "kind": "today",
+      "title": "To an ocean moon",
+      "text": "In October 2024 Europa Clipper launched toward Jupiter's icy moon, where a hidden ocean may hold twice Earth's water. It will arrive in 2030, patient as a letter.",
+      "source": "https://www.nasa.gov/mission/europa-clipper/"
+    },
+    {
+      "id": "us-today-4",
+      "kind": "today",
+      "title": "Top of the table in Paris",
+      "text": "In August 2024 the United States topped the Paris medal table with 126 medals, 40 of them gold. Swimmers, gymnasts and sprinters shared one long happy podium.",
+      "source": "https://www.usopc.org/news/2024/august/11/team-usa-closes-remarkable-olympic-games-paris-2024-with-record-setting-performances"
+    },
+    {
+      "id": "us-today-5",
+      "kind": "today",
+      "title": "The world comes to play",
+      "text": "From June to July 2026 eleven American cities host World Cup matches, with the final on 19 July near New York. Stadiums will sing in forty languages at once.",
+      "source": "https://www.sportsworldnews.com/articles/79897/20260522/2026-fifa-world-cup-everything-you-need-to-know-schedule-groups-favorites-and-how-to-watch.html"
+    },
+    {
+      "id": "us-today-6",
+      "kind": "today",
+      "title": "Two hundred and fifty candles",
+      "text": "In July 2026 America turns 250, with tall ships in New York harbour and fairs on the National Mall. Every state bakes its own birthday cake, and all are invited.",
+      "source": "https://www.michaelrcronin.com/post/america-250-celebration-2026-official-usa-250th-anniversary-events-history"
+    }
+  ],
+  "world": [
+    {
+      "id": "us-world-1",
+      "kind": "world",
+      "title": "Rules for the Moon",
+      "text": "The Artemis Accords, led by NASA, united 55 nations by May 2025 for peaceful Moon exploration. Rivals on Earth agree there: no flags may claim the craters.",
+      "source": "https://www.nasa.gov/artemis-accords/"
+    },
+    {
+      "id": "us-world-2",
+      "kind": "world",
+      "title": "Two hundred and forty thousand neighbours",
+      "text": "Since 1961 over 240,000 Peace Corps volunteers have taught and farmed in 144 countries. More than 3,300 were still serving across 61 countries in 2024.",
+      "source": "https://www.congress.gov/crs_external_products/IF/PDF/IF12873/IF12873.2.pdf"
+    },
+    {
+      "id": "us-world-3",
+      "kind": "world",
+      "title": "The giving country",
+      "text": "In 2024 Americans gave a record 592.5 billion dollars to charity, the most generous year ever counted. Food banks, scholarships and rescue dogs all eat from that table.",
+      "source": "https://umf.org/charitable-giving/trends-identified-in-the-2025-giving-usa-study"
+    },
+    {
+      "id": "us-world-4",
+      "kind": "world",
+      "title": "Clara's red cross",
+      "text": "Clara Barton founded the American Red Cross in 1881, and its teams still rush to earthquakes and floods worldwide. The blanket, the soup and the blood drive travel together.",
+      "source": "https://www.redcross.org/about-us/who-we-are/history/clara-barton.html"
+    }
+  ],
+  "beliefs": [
+    {
+      "id": "us-beliefs-1",
+      "kind": "beliefs",
+      "title": "Created equal",
+      "text": "We hold that all men are created equal, words written in 1776 that we are still growing into. Every generation gets to widen their meaning a little further.",
+      "source": "https://www.archives.gov/founding-docs/declaration-transcript"
+    },
+    {
+      "id": "us-beliefs-2",
+      "kind": "beliefs",
+      "title": "Out of many, one",
+      "text": "E pluribus unum, out of many one, has sealed our documents since 1782. Thirteen letters for thirteen colonies, and room for fifty states and more.",
+      "source": "https://www.state.gov/"
+    },
+    {
+      "id": "us-beliefs-3",
+      "kind": "beliefs",
+      "title": "Saying thanks out loud",
+      "text": "Thanksgiving asks us to name our blessings before the meal, grief and all. Gratitude is our national prayer, said in churches, mosques, temples and kitchens.",
+      "source": "https://www.britannica.com/topic/Thanksgiving-Day"
+    },
+    {
+      "id": "us-beliefs-4",
+      "kind": "beliefs",
+      "title": "One street, many steeples",
+      "text": "Churches, synagogues, mosques and temples share the same streets and the same food drives. We believe the neighbour is sacred, whatever name they call the holy.",
+      "source": "https://www.britannica.com/place/United-States"
+    }
+  ],
+  "hospitality": [
+    {
+      "id": "us-hospitality-1",
+      "kind": "hospitality",
+      "title": "The front porch",
+      "text": "Our front porches face the street with swings and lemonade, because neighbours are for waving at. Sit down and you will know the whole block by sunset.",
+      "source": "https://www.loc.gov/folklife/"
+    },
+    {
+      "id": "us-hospitality-2",
+      "kind": "hospitality",
+      "title": "One more plate",
+      "text": "At Thanksgiving there is always one more plate, in case someone lonely knocks. Casseroles travel both directions on our street, and nobody keeps score.",
+      "source": "https://www.britannica.com/topic/Thanksgiving-Day"
+    },
+    {
+      "id": "us-hospitality-3",
+      "kind": "hospitality",
+      "title": "Rangers say howdy",
+      "text": "In our national parks the rangers greet every trail like it is their own garden. They will lend you a map, a warning and a story, in that order.",
+      "source": "https://home.nps.gov/articles/arch-quick-facts.htm"
+    },
+    {
+      "id": "us-hospitality-4",
+      "kind": "hospitality",
+      "title": "Stranded means helped",
+      "text": "Break down on an American road and three cars will stop before the tow truck. Food banks in every county make sure no neighbour faces an empty shelf alone.",
+      "source": "https://umf.org/charitable-giving/trends-identified-in-the-2025-giving-usa-study"
+    }
+  ]
+}

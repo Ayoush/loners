@@ -1,0 +1,210 @@
+{
+  "giza": [
+    {
+      "id": "giza-welcome",
+      "kind": "welcome",
+      "title": "Where the Desert Meets the Sky",
+      "text": "Welcome to the Pyramid Plateau, where the desert meets the sky just west of Cairo. Three great pyramids rise from the sand here, guarded by a lion bodied king with a human face. Stand at their feet at sunset and you will feel very small, in the best possible way. This is Egypt at its most famous, and it earns every bit of it.",
+      "source": "http://www.britannica.com/topic/pyramids-of-giza"
+    },
+    {
+      "id": "giza-history",
+      "kind": "history",
+      "title": "A Mountain for a King",
+      "text": "The Great Pyramid was raised as the tomb of King Khufu in the twenty sixth century BC. Its builders quarried some two point three million blocks, weighing six million tonnes in all, and stacked them into a mountain of stone. The whole project took around twenty seven years. Nothing like it had ever stood on earth before.",
+      "source": "https://artsandculture.google.com/entity/胡夫金字塔/m036mk"
+    },
+    {
+      "id": "giza-beauty",
+      "kind": "beauty",
+      "title": "Golden Hour",
+      "text": "Come back at golden hour, when the low sun turns the pyramids honey coloured and their shadows stretch across the sand. To the south crouches the Great Sphinx, some seventy three metres long and twenty metres high, among the largest sculptures in the world. Watching day end here feels less like sightseeing and more like time travel.",
+      "source": "http://britannica.com/place/Great-Sphinx"
+    },
+    {
+      "id": "giza-invention",
+      "kind": "invention",
+      "title": "The Tallest Thing on Earth",
+      "text": "The Great Pyramid held a world record for longer than any building before or since. At a hundred and forty six metres, it stood as the tallest thing humans had ever built for more than three thousand eight hundred years, until a cathedral spire overtook it around thirteen eleven. That kind of building had to be invented here first.",
+      "source": "https://pyramidsofgiza.org/Facts"
+    },
+    {
+      "id": "giza-today",
+      "kind": "today",
+      "title": "A New Museum for Old Wonders",
+      "text": "In November twenty twenty five, Egypt opened the Grand Egyptian Museum beside the plateau after about twenty years of building. It holds the whole treasure of Tutankhamun together for the first time, more than five thousand pieces from the golden mask to his chariots. The museum sits just two kilometres from the pyramids themselves.",
+      "source": "https://the-past.com/ancient-egypt/156/feature/the-grand-egyptian-museum/"
+    },
+    {
+      "id": "giza-people",
+      "kind": "people",
+      "title": "Neighbours of the Pyramids",
+      "text": "We grow up with the pyramids on the horizon, so they feel less like monuments and more like neighbours. We love a full table, sweet tea, and a long story, and we would rather walk you to your bus stop than point the way. If you visit, expect to be fed, teased, and invited back.",
+      "source": "https://mail.egyptfortravel.com/egypt-travel-blog/explore-egypt-culture-and-people"
+    },
+    {
+      "id": "giza-game",
+      "kind": "game",
+      "title": "Senet",
+      "text": "Senet is one of the oldest board games on earth, played in Egypt more than five thousand years ago, and complete boards were buried with Tutankhamun. Its rules have been pieced back together, so you can still race pieces down the thirty squares, casting the throwing sticks just like the ancients did.",
+      "source": "https://www.smithsonianmag.com/science-nature/best-board-games-ancient-world-180974094/"
+    }
+  ],
+  "luxor": [
+    {
+      "id": "luxor-welcome",
+      "kind": "welcome",
+      "title": "A City of Temples",
+      "text": "Welcome to Luxor, a city built over ancient Thebes on the east bank of the Nile. Temple gateways rise between the houses, feluccas drift past with white sails, and green fields stop suddenly where the desert begins. It is a city where temples stand between the houses, and history walks to market.",
+      "source": "https://egymonuments.gov.eg/en/archaeological-sites/karnak"
+    },
+    {
+      "id": "luxor-history",
+      "kind": "history",
+      "title": "Thebes Rises Again",
+      "text": "Three thousand years ago this was Thebes, the religious heart of Egypt through most of the New Kingdom. Nearly every king of that age added something to Karnak: courts, gateways, and a great hall of a hundred and thirty four stone columns. A road lined with ram headed sphinxes, nearly three kilometres long, still links Karnak to Luxor Temple.",
+      "source": "https://egymonuments.gov.eg/en/archaeological-sites/karnak"
+    },
+    {
+      "id": "luxor-beauty",
+      "kind": "beauty",
+      "title": "Light the Colour of Honey",
+      "text": "At dawn the Nile turns pink behind the feluccas, and the green of the sugar cane glows against the red desert cliffs. Palms lean over mud brick lanes, and children wave from the passing boats. Even the stones of Karnak seem to hold the day's warmth after sunset. The light here is the colour of honey.",
+      "source": "https://egymonuments.gov.eg/en/archaeological-sites/karnak"
+    },
+    {
+      "id": "luxor-invention",
+      "kind": "invention",
+      "title": "Needles of Stone",
+      "text": "The tall stone needles called obelisks were an Egyptian idea, and Luxor still shows them off. Ramesses the Second raised a matching pair before Luxor Temple around twelve fifty BC, each a single tapered pillar of red granite. One still stands in Luxor, and its twin has watched over a Paris square since eighteen thirty six.",
+      "source": "https://www.britannica.com/place/Luxor-Obelisk"
+    },
+    {
+      "id": "luxor-today",
+      "kind": "today",
+      "title": "A Tomb Found",
+      "text": "In February twenty twenty five, archaeologists announced a tomb near Luxor as that of King Thutmose the Second. It is the first pharaoh's tomb found since Tutankhamun's in nineteen twenty two, and it had waited in a quiet western valley for some three thousand five hundred years. New chapters of ancient Thebes are still being opened.",
+      "source": "https://phys.org/news/2025-02-tomb-egyptian-pharaoh-luxor-tutankhamun.pdf"
+    },
+    {
+      "id": "luxor-people",
+      "kind": "people",
+      "title": "The River Sets Our Clock",
+      "text": "We live beside the river, and the river sets our clock. We greet strangers like neighbours, share our bread and beans without counting, and measure distance in cups of tea. Ask us about Karnak and we will tell you which column to touch for luck, then walk you there ourselves.",
+      "source": "https://mail.egyptfortravel.com/egypt-travel-blog/explore-egypt-culture-and-people"
+    },
+    {
+      "id": "luxor-game",
+      "kind": "game",
+      "title": "Mankala",
+      "text": "Mankala may be the oldest board game in the world, and it was played in Egypt thousands of years ago with seeds and scooped hollows. Children here still play it the old way, sowing seeds one pit at a time and sweeping up whole rows when the last seed lands right.",
+      "source": "https://ludii.games/details.php?keyword=Mankala"
+    }
+  ],
+  "abusimbel": [
+    {
+      "id": "abusimbel-welcome",
+      "kind": "welcome",
+      "title": "Temples on the Lake",
+      "text": "Welcome to Abu Simbel, on the blue shore of Lake Nasser in the far south of Egypt. Two temples gaze out from the cliff here, fronted by four seated kings each about twenty metres tall. The desert is vast, the lake is calm, and the temples glow gold every morning. You have arrived somewhere truly out of the ordinary.",
+      "source": "https://www.geographyworlds.com/blog/abu-simbel-egypt-site/"
+    },
+    {
+      "id": "abusimbel-history",
+      "kind": "history",
+      "title": "The Mountain That Moved",
+      "text": "Ramesses the Second ordered these temples cut into the cliff in the thirteenth century BC, between about twelve sixty four and twelve forty four. When the High Dam threatened to drown them, engineers from around the world sawed both temples into over a thousand numbered blocks and rebuilt them sixty five metres higher. The rescue took four years, from nineteen sixty four to nineteen sixty eight.",
+      "source": "https://www.geographyworlds.com/blog/abu-simbel-egypt-site/"
+    },
+    {
+      "id": "abusimbel-beauty",
+      "kind": "beauty",
+      "title": "A Second Sky",
+      "text": "Lake Nasser spreads beside the temples like a second sky, blue against the yellow sand. White sailed boats cross the wide water, and in the Nubian villages nearby, houses shine in painted blues, pinks, and yellows. At sunrise the whole shoreline seems to hold its breath.",
+      "source": "https://tourism-villages.unwto.org/en/villages/gharb-suhayl-egypt/"
+    },
+    {
+      "id": "abusimbel-invention",
+      "kind": "invention",
+      "title": "Saving World Heritage",
+      "text": "Abu Simbel pioneered the rescue of world heritage itself. The campaign to save these temples inspired countries to sign the World Heritage Convention in nineteen seventy two, and the temples joined the World Heritage List in nineteen seventy nine. Even the sunrise was saved, because engineers kept the twice yearly alignment that lights the statues deep inside.",
+      "source": "https://whc.unesco.org/pg.cfm?cid=82&l=en&id=497&&"
+    },
+    {
+      "id": "abusimbel-today",
+      "kind": "today",
+      "title": "The Sun Festival",
+      "text": "In February twenty twenty five, travellers gathered before dawn outside the Great Temple for the sun festival, as they do every year on the twenty second. Just after sunrise, light travelled sixty metres down the hall and lit the faces of three of the four statues. Outside, Nubian musicians played while the crowd shared tea and watched the desert wake up.",
+      "source": "https://www.encounterstravel.com/nz/blog/everything-you-need-to-know-about-the-abu-simbel-sun-festival"
+    },
+    {
+      "id": "abusimbel-people",
+      "kind": "people",
+      "title": "Children of the Nile",
+      "text": "We are Nubian, and the Nile runs through everything we are. We paint our houses the colours of the river and the sun, sing late into warm nights, and welcome guests with sweet tea. Our language is old, our music is joyful, and our door is always open.",
+      "source": "https://tourism-villages.unwto.org/en/villages/gharb-suhayl-egypt/"
+    },
+    {
+      "id": "abusimbel-game",
+      "kind": "game",
+      "title": "Esteghommaya",
+      "text": "Hide and seek has been played on Egyptian streets for generations, under the name esteghommaya. One child covers their eyes and counts against a wall while the others scatter to alleys, doorways, and dunes. Whoever is found first takes the counting next, and the best hiders become playground legends.",
+      "source": "https://www.masress.com/en/ahramweekly/21102"
+    }
+  ],
+  "_games": {
+    "giza": {
+      "id": "senet",
+      "engine": "race",
+      "name": "Senet",
+      "localName": "سينيت",
+      "blurb": "Race your pieces down thirty squares, like the pharaohs did.",
+      "how": [
+        "Tap Roll, the die, or press R to cast the throwing sticks.",
+        "Tap a glowing piece to move it. Rivals can block you, and you can block them.",
+        "Race all your pieces off the board first to win."
+      ],
+      "opts": { "track": "senet", "tokens": 5 },
+      "seats": [2, 2],
+      "fill": 2,
+      "secs": 600,
+      "board": true,
+      "source": "https://www.smithsonianmag.com/science-nature/best-board-games-ancient-world-180974094/"
+    },
+    "luxor": {
+      "id": "mankala",
+      "engine": "mancala",
+      "name": "Mankala",
+      "localName": "منقلة",
+      "blurb": "Sow the seeds pit by pit and sweep up whole rows.",
+      "how": [
+        "Tap a glowing pit to sow it seed by seed round the board.",
+        "A last seed making twos and threes on the far side captures them walking back.",
+        "You must feed a starved side. Sweeping it wholly clean captures nothing. Most seeds win."
+      ],
+      "opts": { "rule": "ayo", "rows": 2, "pits": 6, "seeds": 6, "stores": true },
+      "seats": [2, 2],
+      "fill": 2,
+      "secs": 600,
+      "board": true,
+      "source": "https://ludii.games/details.php?keyword=Mankala"
+    },
+    "abusimbel": {
+      "id": "esteghommaya",
+      "engine": "jail",
+      "name": "Esteghommaya",
+      "localName": "استغماية",
+      "blurb": "Hide, run, and reach the base before the seeker tags you.",
+      "how": [
+        "Hiders run while the seeker counts, then hide.",
+        "Caught hiders wait at the base. A free hider touching the base frees them all.",
+        "Hiders win if anyone is still free at the whistle. Nothing to tap."
+      ],
+      "opts": {},
+      "seats": [2, 16],
+      "fill": 8,
+      "secs": 120,
+      "source": "https://www.masress.com/en/ahramweekly/21102"
+    }
+  }
+}

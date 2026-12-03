@@ -1,0 +1,20 @@
+Loners content licence
+======================
+
+Everything in this repository that is not program code is licensed under the
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence
+(CC BY-NC-SA 4.0): https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+This covers, among other things:
+- narration scripts and translations (src/shared/films, src/shared/narration)
+- narration audio and sound effects (public/audio, public/sfx)
+- the look of characters, landmarks, scenes and journeys as creative works
+- documentation and research notes (docs/)
+
+You may share and adapt this content with credit to "Loners contributors",
+for non-commercial purposes, under the same licence.
+
+Program code is licensed separately under the GNU AGPL v3.0 (see LICENSE).
+Third-party data keeps its own terms: Natural Earth (public domain), NASA
+imagery (public domain), Open-Meteo weather data (CC BY 4.0).
+The name "Loners" and its logo are not licensed.

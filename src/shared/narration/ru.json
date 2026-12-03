@@ -1,0 +1,199 @@
+{
+  "karelia": [
+    {
+      "id": "karelia-welcome",
+      "kind": "welcome",
+      "title": "Welcome to the Birch Lake",
+      "text": "Welcome to Karelia, our northwestern land of forests and lakes. Lake Onega spreads beside us, the second largest lake in all of Europe, ringed by ancient pine woods. On Kizhi island a village of wooden churches rises from the shore, and the white summer nights never quite turn dark. Come walk the shore paths with us.",
+      "source": "https://www.britannica.com/place/Lake-Onega"
+    },
+    {
+      "id": "karelia-history",
+      "kind": "history",
+      "title": "The Twenty Two Domes",
+      "text": "Three centuries ago our carpenters raised the Church of the Transfiguration on Kizhi island, finished in seventeen fourteen. Its twenty two aspen domes climb thirty seven metres into the sky, joined, the old story says, without a single nail. In nineteen ninety the whole pogost joined the world heritage list, and after long restoration its doors opened to visitors again.",
+      "source": "https://www.wmf.org/projects/kizhi-pogost"
+    },
+    {
+      "id": "karelia-beauty",
+      "kind": "beauty",
+      "title": "Water and Wood",
+      "text": "Our beauty is water and wood. Lake Onega glitters between pine covered shores, and the forests around it are among the oldest conifer woods in the region. In summer the sun barely sets and the lake glows silver at midnight. Cranes call over the bays, and mist hangs soft above the meadows before the morning boats go out.",
+      "source": "https://www.ebsco.com/research-starters/environmental-sciences/lake-onega/"
+    },
+    {
+      "id": "karelia-invention",
+      "kind": "invention",
+      "title": "Russia's First Spa",
+      "text": "Russia learned to take the waters here in Karelia. In seventeen nineteen Peter the Great decreed our first resort at Martial Waters, where iron rich springs bubble from the ground. Sick soldiers drank from the healing spring and walked the pine paths, and our wooden church from his time still stands there. The whole country has taken spa holidays ever since.",
+      "source": "https://ticrk.ru/en/regions/region/sights/sight/?PID=7522&ID=16963"
+    },
+    {
+      "id": "karelia-today",
+      "kind": "today",
+      "title": "The Hermitage Comes North",
+      "text": "In September twenty twenty five Petrozavodsk hosted its first Hermitage Days. The great museum brought the exhibition Made by Peter to our Museum of Fine Arts, with icons and fabrics restored before our eyes, and launched a Hermitage School of Communications for our students. The halls were full every day, and we are proud our city was chosen first.",
+      "source": "https://www.hermitagemuseum.org/news/news_297_25?lng=en"
+    },
+    {
+      "id": "karelia-people",
+      "kind": "people",
+      "title": "We Sing the Old Runes",
+      "text": "We grow up with the songs of the Kalevala, the great epic our grandmothers learned from the old rune singers of these forests. Its heroes sail and sing and shape the world with words, and we still love to hear those verses by the fire. We are people of pine and water, and we keep the old songs alive by singing them.",
+      "source": "https://www.loc.gov/resource/gdcwdl.wdl_19332_001/?st=gallery"
+    },
+    {
+      "id": "karelia-game",
+      "kind": "game",
+      "title": "Gorodki, the Town Knocking Game",
+      "text": "Gorodki is our old town knocking game, played for centuries in yards across Russia. Kids draw a square town on the ground, stand little wooden pins inside it in clever figures, and throw a long bat to knock every pin out of the square with as few throws as they can.",
+      "source": "https://ar.culture.ru/en/subject/gorodoshnaya-bita"
+    }
+  ],
+  "moscow": [
+    {
+      "id": "moscow-welcome",
+      "kind": "welcome",
+      "title": "Welcome to Moscow",
+      "text": "Welcome to Moscow, our riverside capital of golden domes and wide boulevards. Red Square spreads before the Kremlin walls, and Saint Basil's swirls of colour rise at its edge. The Moskva river bends in a silver loop around the old hills, and every embankment invites an evening walk. Come see the city we love.",
+      "source": "https://theoldworldatlas.com/unesco/en/sites/545-kremlin-and-red-square-moscow/"
+    },
+    {
+      "id": "moscow-history",
+      "kind": "history",
+      "title": "Nine Centuries by the River",
+      "text": "Our city first appears in the chronicles in eleven forty seven, when Prince Yuri Dolgoruky feasted an ally here at Moscow. Four centuries later Ivan the Terrible raised Saint Basil's cathedral on Red Square, built from fifteen fifty five to fifteen sixty one. In nineteen ninety the Kremlin and the square joined the world heritage list together.",
+      "source": "https://www.britannica.com/place/Moscow/History"
+    },
+    {
+      "id": "moscow-beauty",
+      "kind": "beauty",
+      "title": "The Floating Bridge",
+      "text": "Our favourite new walk is Zaryadye park beside Red Square, opened in twenty seventeen on the old hotel grounds. Four Russian landscapes grow there side by side, from tundra grasses to steppe flowers. Best of all is the floating bridge, a glass loop reaching seventy metres over the river, with the Kremlin shining right before you.",
+      "source": "https://geometki.com/en/places/5c6320cf2c298-park-zaryade"
+    },
+    {
+      "id": "moscow-invention",
+      "kind": "invention",
+      "title": "The Tower of Crossed Steel",
+      "text": "Moscow taught the world to build tall with almost nothing. In nineteen twenty two engineer Vladimir Shukhov finished his steel lattice tower on Shabolovka street, one hundred sixty metres of crisscrossed beams rising like a spun thread. It was the first hyperboloid tower ever built, and its light strong shape still guides every tall mast raised since.",
+      "source": "https://en.wikipedia.org/wiki/Shukhov_Tower"
+    },
+    {
+      "id": "moscow-today",
+      "kind": "today",
+      "title": "A New Metro Line",
+      "text": "In September twenty twenty four we opened the first stretch of the Troitskaya metro line, eight kilometres with four new stations reaching into the southwestern districts. That year the city built seventeen kilometres of metro and eight stations altogether. New trains glide quietly now, and the commute many of us make each morning grows shorter.",
+      "source": "https://www.mos.ru/en/mayor/themes/11706050/"
+    },
+    {
+      "id": "moscow-people",
+      "kind": "people",
+      "title": "Weekends at the Dacha",
+      "text": "We live in the towers all winter, but at the weekend we escape to our dachas. Almost every family keeps a small wooden house outside the city with a garden of cucumbers and currants, and we pick mushrooms and berries in the nearby woods. Summer evenings smell of pine smoke and grilled supper, and Monday finds us back at our desks, rested.",
+      "source": "https://www.wamc.org/2021-08-06/the-dacha-is-russias-summer-cure-for-urban-life?_amp=true"
+    },
+    {
+      "id": "moscow-game",
+      "kind": "game",
+      "title": "Klassiki, Our Hopscotch",
+      "text": "Klassiki is the chalk hopping game every Moscow courtyard knows. Kids draw ten numbered squares on the asphalt, toss a flat stone into the first square, and hop there and back on one foot, pushing the stone along without touching a line, until all ten classes are cleared.",
+      "source": "https://ru.wikipedia.org/wiki/Классики_(игра)"
+    }
+  ],
+  "baikal": [
+    {
+      "id": "baikal-welcome",
+      "kind": "welcome",
+      "title": "Welcome to the Sacred Sea",
+      "text": "Welcome to Baikal, the Sacred Sea of Siberia. Our lake is the oldest and deepest on earth, twenty five million years old, cradled between snowy ridges. On Olkhon island the holy cliffs rise straight from the waves. Stand on the shore with us and feel how small and lucky you are.",
+      "source": "https://whc.unesco.org/en/list/754"
+    },
+    {
+      "id": "baikal-history",
+      "kind": "history",
+      "title": "Ivanov Reaches the Sea",
+      "text": "Long before maps, our Buryat ancestors called this water the Sacred Sea and left offerings on its shores. The first Russian to reach it was Kurbat Ivanov, who sailed up the Lena with seventy four men in sixteen forty three and gazed across to Olkhon island. He drew the first chart of these coasts, and the lake entered the story of the whole country.",
+      "source": "https://en.wikipedia.org/wiki/Kurbat_Ivanov"
+    },
+    {
+      "id": "baikal-beauty",
+      "kind": "beauty",
+      "title": "A Fifth of the World's Fresh Water",
+      "text": "Our lake holds one fifth of all the unfrozen fresh water on earth, and its water is among the clearest anywhere. Seals called nerpa swim here and nowhere else, though most of the lake's creatures live nowhere else either. In winter the ice turns turquoise under your boots, and the ridges stand white all around.",
+      "source": "https://whc.unesco.org/en/list/754"
+    },
+    {
+      "id": "baikal-invention",
+      "kind": "invention",
+      "title": "The Railway on the Cliffs",
+      "text": "The Circum Baikal railway is our wonder of iron and stone. Builders cut it along the cliffs between nineteen two and nineteen five, boring dozens of tunnels and raising stone viaducts above the surf. They joined it to the great Siberian line around the southern shore, and its little trains still hug the cliffs above the waves.",
+      "source": "https://en.wikipedia.org/wiki/Circum–Baikal_railway"
+    },
+    {
+      "id": "baikal-today",
+      "kind": "today",
+      "title": "Catching Ghost Particles",
+      "text": "In April twenty twenty four our deep water telescope grew again. Scientists from the joint institute lowered a new cluster of light sensing strings into the lake, and the Baikal telescope became the largest neutrino catcher in the northern half of the world. It watches for ghostly particles from distant stars, right here beneath our waves.",
+      "source": "https://www.jinr.ru/posts/another-baikal-gvd-telescope-construction-expedition-on-lake-baikal-finishes/"
+    },
+    {
+      "id": "baikal-people",
+      "kind": "people",
+      "title": "We Call It Dalai Nor",
+      "text": "We call it Dalai Nor, the Sacred Sea, and we mean the name. Our shamans still tie bright ribbons on the poles at the holy capes, asking the spirits for safe passage, and no Buryat will speak a rude word on these shores. Guests are sacred to us too, so come hungry: the tea will be hot and the welcome warmer.",
+      "source": "https://www.heritage.world/sites/lake-baikal/"
+    },
+    {
+      "id": "baikal-game",
+      "kind": "game",
+      "title": "Cossacks and Robbers",
+      "text": "Kazaki Razboyniki is the great hide and chase game of our childhood summers. The robbers invent a secret password and scatter to hide, leaving chalk arrows behind them, while the cossacks hunt them down and lock the caught ones in prison until a free robber dashes in to set everyone loose.",
+      "source": "https://ru.wikipedia.org/wiki/Казаки-разбойники"
+    }
+  ],
+  "_games": {
+    "gorodki": {
+      "id": "gorodki",
+      "name": "Gorodki",
+      "localName": "Городки",
+      "blurb": "Hurl the bat at your wooden town from your lane.",
+      "how": [
+        "On your turn, pull back and let go to throw. The bat flies on release.",
+        "Arrow keys nudge your aim, Space throws as aimed.",
+        "Inner hits take five, near ones three, close one. Three throws a turn, three rounds."
+      ],
+      "engine": "toss",
+      "opts": { "mode": "pins" },
+      "source": "https://ar.culture.ru/en/subject/gorodoshnaya-bita"
+    },
+    "klassiki": {
+      "id": "klassiki",
+      "name": "Klassiki",
+      "localName": "Классики",
+      "blurb": "Hop your own ten chalk classes on one foot.",
+      "how": [
+        "Tap Toss stone, or press T, to throw at an open square.",
+        "Hop there and back with Left, Right, or Both feet on wide squares.",
+        "A wrong square or wrong feet restarts your round. Clear all ten first to win."
+      ],
+      "engine": "hop",
+      "opts": { "cells": "klassiki" },
+      "source": "https://ru.wikipedia.org/wiki/Классики_(игра)"
+    },
+    "kazaki": {
+      "id": "kazaki",
+      "name": "Kazaki-Razboyniki",
+      "localName": "Казаки-разбойники",
+      "blurb": "Cossacks hunt the robbers, who share a secret word.",
+      "how": [
+        "Robbers hide while the cossacks count, then run.",
+        "Caught robbers wait in the camp. A free robber touching the camp frees them all.",
+        "Robbers win if anyone is still free at the whistle. Nothing to tap."
+      ],
+      "engine": "jail",
+      "opts": {},
+      "source": "https://ru.wikipedia.org/wiki/Казаки-разбойники"
+    }
+  }
+}

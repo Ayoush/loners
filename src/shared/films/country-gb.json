@@ -1,0 +1,428 @@
+{
+  "chapters": [
+    {
+      "id": "welcome",
+      "lines": [
+        {
+          "text": "Welcome to Britain, a green island wearing four nations like favourite jumpers, rain and all."
+        },
+        {
+          "text": "Red buses rattle over old bridges while black cabs hurry through the famous London rain."
+        },
+        {
+          "text": "Tower Bridge lifts its white arms for tall ships, and the pavements stop to stare."
+        },
+        {
+          "cue": "sheep_flock",
+          "text": "Sheep dot the green hills, swans patrol the slow rivers, and foxes own the night gardens."
+        },
+        {
+          "text": "Thatched cottages lean down lanes where bluebells carpet the spring woods every May."
+        },
+        {
+          "cue": "waterfall_mist",
+          "text": "Up north the fells rise high, stone walls stitch the fields, and waterfalls gossip."
+        },
+        {
+          "cue": "waves_crash",
+          "text": "Seaside piers stretch over grey-green waves, with ice cream served whatever the weather."
+        },
+        {
+          "text": "Eight Royal Parks keep five thousand acres green in the very middle of London."
+        },
+        {
+          "text": "Up in the Lake District fells and lakes fill England's largest park, two thousand square kilometres wide."
+        },
+        {
+          "text": "You arrived a visitor, and the island already calls you love, so stay a while."
+        }
+      ],
+      "title": "An island in one breath"
+    },
+    {
+      "id": "languages",
+      "lines": [
+        {
+          "text": "English began here, in meadows and markets, and now it circles the entire planet."
+        },
+        {
+          "text": "It carries Shakespeare's insults, sailors' slang, and your own grandmother's proverbs along with it."
+        },
+        {
+          "text": "Welsh sings on every sign in Wales, an old language naming hills older still."
+        },
+        {
+          "cue": "folk_dance",
+          "text": "Children chant Welsh rugby songs on the bus, and the driver happily joins the chorus."
+        },
+        {
+          "text": "Gaelic still names the glens and islands, and ceilidh callers shout it across the dance."
+        },
+        {
+          "text": "London alone speaks more than three hundred languages, with school playgrounds translating daily."
+        },
+        {
+          "cue": "greeting_bow",
+          "text": "Say cheers, love, or mate, and the neighbours already know your name and tea order."
+        },
+        {
+          "text": "In Wales more than half a million people speak Welsh, about eighteen in every hundred."
+        },
+        {
+          "text": "Shopkeepers switch tongues like radio stations, smiling warmly all the while."
+        },
+        {
+          "text": "One small island, and somehow everybody's words fit comfortably inside it together."
+        }
+      ],
+      "title": "Three hundred tongues, one hello"
+    },
+    {
+      "id": "diversity",
+      "lines": [
+        {
+          "text": "England, Scotland, Wales, and Northern Ireland share one small rainy island and one long party."
+        },
+        {
+          "text": "Kilts, dragons, shamrocks, and roses march together in the very same parade."
+        },
+        {
+          "cue": "drum_circle",
+          "text": "Notting Hill Carnival turns August streets Caribbean for two dancing days, born in nineteen sixty four."
+        },
+        {
+          "text": "Two million dancers follow the steel drums until the streetlights blink sleepily on."
+        },
+        {
+          "text": "Highland Games toss tree trunks all summer while pipe bands stamp the fields."
+        },
+        {
+          "text": "Edinburgh Fringe fills August with three thousand shows, and the Eisteddfod sings all in Welsh."
+        },
+        {
+          "cue": "market_wakes",
+          "text": "Markets sell plantain, pierogi, and pork pies from neighbouring stalls on one high street."
+        },
+        {
+          "text": "Four in ten Londoners were born abroad, and every one of them queues politely together."
+        },
+        {
+          "text": "School playgrounds mix forty mother tongues into a single happy game of tag."
+        },
+        {
+          "text": "Different songs, one choir, and the rain falls equally on everyone, as always."
+        }
+      ],
+      "title": "Four nations, one long party"
+    },
+    {
+      "id": "traditions",
+      "lines": [
+        {
+          "cue": "fireworks",
+          "text": "November fifth paints the sky with bonfires and spinning Catherine wheels in parks and gardens."
+        },
+        {
+          "text": "Bonfire toffee sticks to teeth while fathers argue about the matches, as tradition demands."
+        },
+        {
+          "cue": "folk_dance",
+          "text": "Summer brings morris dancers, bells on shins and hankies twirling high above the green."
+        },
+        {
+          "cue": "tea_pour",
+          "text": "Afternoon tea arrives at four: tiny sandwiches, warm scones, and strong opinions about jam first."
+        },
+        {
+          "text": "Jam first or cream first starts arguments that last for generations without a winner."
+        },
+        {
+          "text": "December means pantomime, where audiences boo the villain and cheer the dame in the tallest wig."
+        },
+        {
+          "cue": "lanterns_rise",
+          "text": "Carol singers brave December doorsteps with lanterns and slightly wrong notes, and all sing anyway."
+        },
+        {
+          "text": "May Day crowns a blossom queen while the hobby horse dances round the town."
+        },
+        {
+          "text": "Oh yes it does, shouts every child, and the villain pretends to hear."
+        },
+        {
+          "text": "Traditions here are lovely excuses for neighbours to gather, laugh, and eat together."
+        }
+      ],
+      "title": "Bonfires, bells, and morris bells"
+    },
+    {
+      "id": "food",
+      "lines": [
+        {
+          "cue": "market_wakes",
+          "text": "Friday smells of fish and chips, salt and vinegar steaming through the paper."
+        },
+        {
+          "text": "The Cornish pasty packs lunch in pastry: beef, potato, swede, and onion, crimped at the side."
+        },
+        {
+          "text": "Britain crafts more than seven hundred cheeses, from sharp Cheddar to blue Stilton."
+        },
+        {
+          "cue": "bread_oven",
+          "text": "Scones rise golden for cream tea, and the old jam-first argument restarts nightly."
+        },
+        {
+          "text": "Sunday roasts gather families round beef, potatoes, and Yorkshire pudding, with gravy for peace."
+        },
+        {
+          "text": "Sticky toffee pudding waits at the end of every Lake District walk, steaming and well earned."
+        },
+        {
+          "text": "Seconds are expected, thirds are admired, and nobody ever leaves hungry or unteased."
+        },
+        {
+          "text": "The full English guards Saturday mornings: eggs, beans, bacon, and toast together."
+        },
+        {
+          "text": "Christmas pudding steams with warm custard while everyone pulls crackers at once."
+        },
+        {
+          "cue": "picnic",
+          "text": "No one ever leaves a British table hungry, cross, or without a story to carry home."
+        }
+      ],
+      "title": "Pies, puddings, and proper tea"
+    },
+    {
+      "id": "history",
+      "lines": [
+        {
+          "text": "Romans warmed themselves in Bath's hot springs around seventy AD, and the steam still rises."
+        },
+        {
+          "text": "Kings signed Magna Carta in twelve fifteen, promising that law stands above crowns."
+        },
+        {
+          "text": "Oxford has taught scholars since ten ninety six, gowns fluttering through the centuries."
+        },
+        {
+          "text": "Ironbridge spanned the gorge in seventeen seventy nine, the first bridge of iron in the world."
+        },
+        {
+          "text": "Shakespeare's friends printed his plays in sixteen twenty three, saving eighteen of them forever."
+        },
+        {
+          "cue": "sunrise_sweep",
+          "text": "Stonehenge watched twenty five centuries of sunrises before any of this, and still counts them."
+        },
+        {
+          "text": "Every old stone here remembers, and every schoolchild learns the remembering by heart."
+        },
+        {
+          "text": "Hadrian's Wall marched coast to coast, and walkers still trace its old stones."
+        },
+        {
+          "text": "Greenwich sets the world's clocks from a small brass line in the courtyard."
+        },
+        {
+          "text": "History lives outdoors here; bring boots, a map, and a curious nose."
+        }
+      ],
+      "title": "Two thousand years in stone"
+    },
+    {
+      "id": "genius",
+      "lines": [
+        {
+          "text": "Newton wrote gravity down in sixteen eighty seven, and apples never fell the same way."
+        },
+        {
+          "text": "Jenner milked a milkmaid's clue into the first vaccine in seventeen ninety six in Gloucestershire."
+        },
+        {
+          "cue": "train",
+          "text": "Stephenson's Rocket steamed to victory in eighteen twenty nine and taught the world to build railways."
+        },
+        {
+          "text": "Turing imagined the thinking machine in nineteen thirty six, and your phone quietly obeyed."
+        },
+        {
+          "text": "Berners-Lee wove the web in nineteen eighty nine, then generously gave it away free."
+        },
+        {
+          "text": "Fleming's mould killed bacteria in nineteen twenty eight in London, and medicine changed forever."
+        },
+        {
+          "text": "Dreamers with damp notebooks changed your morning more than kings ever did."
+        },
+        {
+          "text": "Faraday bottled lightning in a London basement, and your street lamps still glow."
+        },
+        {
+          "text": "Shakespeare coined a thousand words you already used before breakfast today."
+        },
+        {
+          "text": "Small island, giant ideas, and schoolchildren still recite them proudly in assembly."
+        }
+      ],
+      "title": "Dreamers who changed everything"
+    },
+    {
+      "id": "today",
+      "lines": [
+        {
+          "text": "On September thirtieth, twenty twenty four, Britain switched off its last coal power plant."
+        },
+        {
+          "text": "After one hundred forty two years, the coal smoke finally cleared for good over Ratcliffe."
+        },
+        {
+          "cue": "starry_sky",
+          "text": "October twenty twenty five brought star news from Oxfordshire's fusion laboratory and its steady plasma."
+        },
+        {
+          "text": "Engineers steadied star-hot plasma with magnets, a world first for small compact reactors."
+        },
+        {
+          "text": "February twenty twenty five joined the Thames super sewer's final tunnel, twenty five kilometres long."
+        },
+        {
+          "cue": "swans",
+          "text": "Storm sewage stays out now, and the swans patrol cleaner water past Westminster."
+        },
+        {
+          "text": "Beaver kits splashed in London in twenty twenty four, the first in four hundred years."
+        },
+        {
+          "text": "Red kites circle gardens where none flew fifty years ago, thousands of pairs strong."
+        },
+        {
+          "text": "Thames seals swim past Westminster, counted yearly by patient zoologists in boats."
+        },
+        {
+          "text": "The island keeps mending itself, one river and one raptor at a time."
+        }
+      ],
+      "title": "Good news, fresh off the press"
+    },
+    {
+      "id": "world",
+      "lines": [
+        {
+          "text": "The World Service speaks forty languages, steady news for stormy times on every continent."
+        },
+        {
+          "text": "British Council teachers open classrooms in more than one hundred countries around the world."
+        },
+        {
+          "text": "WaterAid carries clean taps from London to villages across three continents since nineteen eighty one."
+        },
+        {
+          "cue": "fishing_boats_return",
+          "text": "Lifeboat volunteers launch into storms to tow strangers safely home, as since eighteen twenty four."
+        },
+        {
+          "text": "Two hundred years of rescues, and the little collection box still faithfully rattles."
+        },
+        {
+          "text": "Charity runs, cake sales, and sponsored silences fund wells and schools every weekend."
+        },
+        {
+          "text": "Helping is a habit here, practised weekly like scales on a piano."
+        },
+        {
+          "text": "Comic Relief's red noses raise millions every spring for hungry children worldwide."
+        },
+        {
+          "text": "Nurses and teachers carry British training into the hardest places on earth."
+        },
+        {
+          "text": "Small island, long arms, and hands held wide open to the world."
+        }
+      ],
+      "title": "Helping hands across the water"
+    },
+    {
+      "id": "beliefs",
+      "lines": [
+        {
+          "cue": "picnic",
+          "text": "Saturday parkruns welcome prams, dogs, and walkers, free forever in hundreds of parks."
+        },
+        {
+          "text": "The slowest finisher earns the loudest cheer; around here that is simply the rule."
+        },
+        {
+          "text": "Charity shops fund hospices and hedgehogs, one donated coat at a time."
+        },
+        {
+          "cue": "diya_lamps",
+          "text": "Every festival shines here: Diwali, Eid, Vaisakhi, Hanukkah, and Christmas lights together."
+        },
+        {
+          "text": "Nobody ranks the celebrations; everybody tastes all of the food."
+        },
+        {
+          "text": "Village fetes mend church roofs with jam sales and tombola tickets every summer."
+        },
+        {
+          "text": "Kindness is quiet here, but it never sits down and never takes a day off."
+        },
+        {
+          "text": "Food banks share parcels with no questions asked, and always with extra tea."
+        },
+        {
+          "text": "The night bus driver waits while you run, every single time, no exceptions."
+        },
+        {
+          "text": "One island, many prayers, and room for every doubter too."
+        }
+      ],
+      "title": "What the island holds dear"
+    },
+    {
+      "id": "hospitality",
+      "lines": [
+        {
+          "cue": "tea_pour",
+          "text": "Guests get tea before questions: milk, sugar, and a proper biscuit on the side."
+        },
+        {
+          "text": "Pop the kettle on means welcome, sit down, and tell us everything."
+        },
+        {
+          "text": "Sunday roasts stretch for cousins, neighbours, and the lonely new student down the road."
+        },
+        {
+          "text": "Bed and breakfast hosts leave biscuits, maps, and hot water bottles for walkers."
+        },
+        {
+          "text": "Walkers arrive soaked and leave stuffed, with the dog's name memorised forever."
+        },
+        {
+          "text": "Leftovers get packed for your journey, plus an extra cake for the driver."
+        },
+        {
+          "cue": "greeting_bow",
+          "text": "Strangers hold doors, share umbrellas, and point the way with whole arms."
+        },
+        {
+          "text": "Cafés save your usual table and always kindly ask after your mother."
+        },
+        {
+          "text": "Farm shops leave honesty boxes and change for thirsty passing walkers."
+        },
+        {
+          "text": "Different roads, one human family, and always room for one more at the table."
+        }
+      ],
+      "title": "The kettle is always on"
+    }
+  ],
+  "phrase": {
+    "latin": "Cheers",
+    "local": "Cheers",
+    "meaning": "thanks, hello, good health to you"
+  }
+}

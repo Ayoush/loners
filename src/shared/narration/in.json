@@ -1,0 +1,258 @@
+{
+  "thar": [
+    {
+      "id": "thar-welcome",
+      "kind": "welcome",
+      "title": "Water in the Desert",
+      "text": "Welcome to our village on the edge of the great Thar Desert, where life gathers around water. For a thousand years our people have carved staircases deep into the earth to reach it, and the stepwell is still the coolest meeting place in June. Come down the steps with us, hear the songs, and feel how sweet shade can be.",
+      "source": "https://projectbharatam.org/place/chand-baori-abhaneri/"
+    },
+    {
+      "id": "thar-history",
+      "kind": "history",
+      "title": "The Trees People Hugged",
+      "text": "In seventeen thirty, in the village of Khejarli near Jodhpur, three hundred and sixty three Bishnoi villagers led by Amrita Devi gave their lives hugging khejri trees to stop the king's men from cutting them. The trees were sacred to their faith, and they chose the trees over themselves. That sacrifice is remembered as one of the earliest movements anywhere to protect living trees.",
+      "source": "https://www.sahapedia.org/when-amrita-devi-and-362-bishnois-sacrificed-their-lives-for-the-khejri-tree"
+    },
+    {
+      "id": "thar-beauty",
+      "kind": "beauty",
+      "title": "Nine Hundred Windows of Wind",
+      "text": "In Jaipur stands the Hawa Mahal, the palace of winds, finished in seventeen ninety nine with nine hundred and fifty three tiny windows in pink sandstone. At sunrise the whole honeycomb glows rose gold, and the breeze slips through every lattice. We climb to the top floor just to watch the old city wake below us.",
+      "source": "https://www.britannica.com/place/Hawa-Mahal"
+    },
+    {
+      "id": "thar-invention",
+      "kind": "invention",
+      "title": "A Foot from Jaipur",
+      "text": "In nineteen sixty eight, in Jaipur, surgeon Pramod Sethi and craftsman Ram Chandra Sharma built a new foot for neighbours who had lost a leg. Made of rubber and wood, it cost only tens of dollars, needed no shoe, and let farmers squat, walk barefoot, and ride a bicycle. Millions of people across the world have walked on this humble desert invention.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6362729/"
+    },
+    {
+      "id": "thar-today",
+      "kind": "today",
+      "title": "Sunlight Into Power",
+      "text": "In October twenty twenty four, India crossed ninety gigawatts of installed solar power, and our Rajasthan led every state with more than twenty four gigawatts. The same desert sun that once only scorched our fields now lights millions of homes. When we see the blue panels spread to the horizon, we feel our desert is powering the future.",
+      "source": "https://www.pv-magazine.com/2024/10/22/india-surpasses-90-gw-of-installed-solar-capacity/"
+    },
+    {
+      "id": "thar-people",
+      "kind": "people",
+      "title": "Guests Are Family",
+      "text": "We are desert people, and we have learned to share everything, water, shade, and food. A guest in our home is treated like family, and no one leaves hungry. We plant khejri trees for our grandchildren, the way our grandparents planted for us, because in the desert a tree is a promise.",
+      "source": "https://www.sahapedia.org/when-amrita-devi-and-362-bishnois-sacrificed-their-lives-for-the-khejri-tree"
+    },
+    {
+      "id": "thar-game",
+      "kind": "game",
+      "title": "The Catching Game",
+      "text": "Pakdam Pakdai is India's own game of tag, played for generations in lanes and fields with nothing but fast feet: one player counts aloud, then chases while the rest scatter and tease the catcher closer. A gentle touch passes the chase on, so every child takes a turn running and being caught.",
+      "source": "https://greengroundsports.com/what-is-pakdam-pakdai-rat-a-tat-game-and-how-to-play/"
+    }
+  ],
+  "punjab": [
+    {
+      "id": "punjab-welcome",
+      "kind": "welcome",
+      "title": "Five Rivers",
+      "text": "Welcome to Punjab, the land of five rivers, where golden wheat and yellow mustard stretch to the sky. At its heart stands Amritsar and the Golden Temple, glowing over its holy pool, with a kitchen that feeds everyone who comes. Roll up your trousers, walk the green lanes, and stay for dinner.",
+      "source": "https://www.keptour.com/en/blog/amritsar-city-guide"
+    },
+    {
+      "id": "punjab-history",
+      "kind": "history",
+      "title": "A Kitchen for Everyone",
+      "text": "Every day the Golden Temple kitchen serves between seventy five thousand and one hundred thousand free meals, and no one is ever turned away. Sikh gurus began this langar centuries ago so that all people sit equal on the floor and eat together. Volunteers still roll the rotis, wash the dishes, and serve with folded hands.",
+      "source": "https://www.scientificamerican.com/blog/food-matters/the-logistics-of-one-of-the-largest-langars/"
+    },
+    {
+      "id": "punjab-beauty",
+      "kind": "beauty",
+      "title": "A Sea of Yellow",
+      "text": "In winter our mustard fields burst into yellow bloom, a sea of sarson flowers nodding under pale blue skies. Farmers sow in October and cut the gold in February, pressing the seed for sharp, peppery oil. Standing at the field edge in January, with bees humming row on row, feels like standing inside sunshine.",
+      "source": "https://www.jagranjosh.com/general-knowledge/top-veg-food-of-punjab-1820008629-1"
+    },
+    {
+      "id": "punjab-invention",
+      "kind": "invention",
+      "title": "Wheat That Fed a Country",
+      "text": "In the nineteen sixties our Punjab led India's Green Revolution, growing new dwarf wheat on the fields around Ludhiana. Scientists at the farm university bred seeds that yielded far more grain on the same land. Within a few seasons the harvests doubled, and the country that once feared hunger began to feed itself.",
+      "source": "https://wna24.com/pseb-solutions-for-class-10-agriculture-chapter-2-punjab-agricultural-university-a-lighthouse-of-scientific-knowledge-of-farming/"
+    },
+    {
+      "id": "punjab-today",
+      "kind": "today",
+      "title": "Bronze in Paris",
+      "text": "In August twenty twenty four our hockey team won Olympic bronze in Paris, beating Spain two goals to one, with ten players from Punjab in the squad. Back home the streets filled with drums, and the state promised one crore rupees to each of its heroes. Every child with a stick now dreams a little bigger.",
+      "source": "https://www.devdiscourse.com/Article/sports-games/3046326-indian-hockey-teams-historic-bronze-win-sparks-celebrations?amp"
+    },
+    {
+      "id": "punjab-people",
+      "kind": "people",
+      "title": "Nobody Eats Alone",
+      "text": "We Punjabis love to feed people, sing loudly, and work hard in the fields before sunrise. Our doors stay open, our drums stay tuned, and nobody eats alone if we can help it. We laugh big, forgive fast, and treat every guest like a cousin who was only ever lost, never strange.",
+      "source": "https://www.scientificamerican.com/blog/food-matters/the-logistics-of-one-of-the-largest-langars/"
+    },
+    {
+      "id": "punjab-game",
+      "kind": "game",
+      "title": "Seven Stones",
+      "text": "Pittu, also called Lagori or Seven Stones, is among the oldest games of our soil, played here for thousands of years with a ball and a stack of seven flat stones. One team smashes the stack, then scrambles to rebuild it while the other side hurls the ball at them, and children in Punjab still play it in every lane.",
+      "source": "https://en.wikipedia.org/wiki/Seven_stones"
+    }
+  ],
+  "meghalaya": [
+    {
+      "id": "meghalaya-welcome",
+      "kind": "welcome",
+      "title": "Where Clouds Rest",
+      "text": "Welcome to the Khasi Hills, where clouds rest on green ridges and rain sings on every leaf. Here our grandparents grew bridges out of living tree roots, and waterfalls drop like silver threads into blue pools. Wear something warm, walk softly on the wet stones, and listen to the forest breathing.",
+      "source": "https://northeast.travel/places/double-decker-living-root-bridge/"
+    },
+    {
+      "id": "meghalaya-history",
+      "kind": "history",
+      "title": "Bridges That Grow",
+      "text": "Our living root bridges, the Jingkieng Jri, are grown from rubber fig roots guided across streams on bamboo frames. Each bridge takes decades of patient training to grow strong enough to hold a village. Travellers wrote about them near Sohra two hundred years ago, and our families still repair and replant them together.",
+      "source": "https://www.connollycove.com/living-root-bridges-the-indian-ecosystems/"
+    },
+    {
+      "id": "meghalaya-beauty",
+      "kind": "beauty",
+      "title": "The Rainiest Place",
+      "text": "Mawsynram, in our hills, is the wettest place on Earth, drinking nearly twelve metres of rain in an average year. When the monsoon clouds pile against the cliffs, waterfalls burst out of nowhere and the whole valley turns emerald. We walk to school in the rain, and nobody owns an umbrella big enough.",
+      "source": "https://photojournal.jpl.nasa.gov/catalog/PIA20437"
+    },
+    {
+      "id": "meghalaya-invention",
+      "kind": "invention",
+      "title": "Grown, Not Built",
+      "text": "Long before engineers spoke of green design, our Khasi and Jaintia ancestors pioneered bridges that grow. They trained the breathing roots of rubber fig trees across rivers, and the living wood only grows stronger with age. No cement, no steel, just patience, and a bridge your great grandchildren will cross.",
+      "source": "https://urbanacres.in/meghalaya-living-root-bridges-enter-unesco-heritage-race/"
+    },
+    {
+      "id": "meghalaya-today",
+      "kind": "today",
+      "title": "Blossoms and Guitars",
+      "text": "In November twenty twenty four our Shillong Cherry Blossom Festival drew more than fifty thousand music lovers on each of its two days, a new record. Stars from far away shared the stage with our own Khasi bands, and pink blossoms drifted over the guitars. The whole hill state sang together.",
+      "source": "https://www.meghalayatourism.in/experiences/festivals-&-events/cherry-blossom-festival-2024/"
+    },
+    {
+      "id": "meghalaya-people",
+      "kind": "people",
+      "title": "Our Mother's Name",
+      "text": "We Khasi people follow our mothers' names, and our youngest daughter keeps the family home for everyone. She cares for our parents, keeps the fire lit, and welcomes every cousin back. Our house is never truly ours alone, it belongs to the whole clan, past, present, and yet to come.",
+      "source": "https://daily.jstor.org/what-does-it-mean-to-be-a-matriarchy/"
+    },
+    {
+      "id": "meghalaya-game",
+      "kind": "game",
+      "title": "Poison and Nectar",
+      "text": "Vish Amrit, poison and nectar, is the freeze tag children love across our hills and all of India, where one chaser spreads poison with a touch and a shout, freezing runners where they stand. Any free friend can melt them back into the game with a touch and a shout of nectar.",
+      "source": "https://www.dsource.in/resource/indian-games/outdoor-games/vish-amrit"
+    }
+  ],
+  "fatehpur": [
+    {
+      "id": "fatehpur-welcome",
+      "kind": "welcome",
+      "title": "The Red City",
+      "text": "Welcome to Fatehpur Sikri, the red sandstone city Emperor Akbar raised as his capital in fifteen seventy one. Palaces, courts, and carved screens glow rust red at sunset, and one courtyard is itself a giant game board. Walk softly here, because every stone has a story older than your great grandparents.",
+      "source": "https://agra.nic.in/tourist-place/fatehpur-sikri/"
+    },
+    {
+      "id": "fatehpur-history",
+      "kind": "history",
+      "title": "The Lofty Gate",
+      "text": "The Buland Darwaza, the gate of magnificence, rises fifty four metres above the road, one of the loftiest gateways in the world. Akbar's builders raised it in a blend of Persian, Hindu, and Jain patterns. Climbing its long stairway on a school trip, every child counts the steps aloud.",
+      "source": "https://agra.nic.in/tourist-place/fatehpur-sikri/"
+    },
+    {
+      "id": "fatehpur-beauty",
+      "kind": "beauty",
+      "title": "Fire at Dusk",
+      "text": "At dusk the whole red city seems to catch fire, walls turning from rust to rose to gold. Peacocks call from the palace roofs, and pigeons wheel over the Pachisi court in dark ribbons. We love to sit on the cool sandstone steps and watch the sky change colour with the stones.",
+      "source": "https://agra.nic.in/tourist-place/fatehpur-sikri/"
+    },
+    {
+      "id": "fatehpur-invention",
+      "kind": "invention",
+      "title": "The Game Kings Played",
+      "text": "More than four hundred years ago, Akbar's court played Pachisi on a giant courtyard board with living pieces, the ancestor of the Ludo you play today. The cross shaped board, the cowrie shells, the race home, all of it was refined right here in Fatehpur Sikri. Your little plastic counters are royal grandchildren.",
+      "source": "https://www.jaqueslondon.co.uk/blogs/posts/who-invented-ludo-history-of-the-original-ludo-board-game"
+    },
+    {
+      "id": "fatehpur-today",
+      "kind": "today",
+      "title": "A New Runway",
+      "text": "In December twenty twenty four the new Noida airport at Jewar welcomed its first trial flight, landing to a water cannon salute on its long new runway. The airport will serve our whole region, bringing visitors to Agra, Mathura, and our red city. We watched the videos and cheered for the pilots.",
+      "source": "https://smetimes.tradeindia.com/smetimes/news/politics_and_nation/2024/Dec/09/jewar-noida-international-airport.html"
+    },
+    {
+      "id": "fatehpur-people",
+      "kind": "people",
+      "title": "Children of the Red City",
+      "text": "We are children of the red city, and history is our playground. We know which courtyard echoes best, where the pigeons land at noon, and whose grandmother makes the sweetest jaggery. Guests are shown the long way round, with stories at every gate, because our city deserves a slow walk.",
+      "source": "https://agra.nic.in/tourist-place/fatehpur-sikri/"
+    },
+    {
+      "id": "fatehpur-game",
+      "kind": "game",
+      "title": "From Courtyard to Board",
+      "text": "Ludo began here as Pachisi, the royal race game of Akbar's court, played on this very courtyard with people as pieces. Runners race around the cross, safe on some squares and bumped back on others, and today children everywhere roll a die and hurry two counters home.",
+      "source": "https://projectbharatam.org/tradition/pachisi-ludo/"
+    }
+  ],
+  "thanjavur": [
+    {
+      "id": "thanjavur-welcome",
+      "kind": "welcome",
+      "title": "The Temple Town",
+      "text": "Welcome to Thanjavur, the temple town of the green Kaveri delta, home of the great Brihadisvara tower. For a thousand years pilgrims have walked these streets past bronze workshops and jasmine sellers. Come in the cool morning, hear the temple bell, and look up, up, up at the stone sky.",
+      "source": "https://projectbharatam.org/place/thanjavur-brihadishvara/"
+    },
+    {
+      "id": "thanjavur-history",
+      "kind": "history",
+      "title": "A Mountain of Granite",
+      "text": "Emperor Rajaraja the First raised this granite mountain in ten ten, and priests still sing inside it every day. Its tower climbs sixty six metres through thirteen shrinking storeys, crowned by a single eighty tonne capstone. UNESCO honours it among the Great Living Chola Temples of the world.",
+      "source": "https://www.brihadeeswara.com/"
+    },
+    {
+      "id": "thanjavur-beauty",
+      "kind": "beauty",
+      "title": "Honey Gold at Dawn",
+      "text": "At dawn the tower catches the first light and glows honey gold above the waking town. Palms and paddy fields ring the temple in every shade of green, and egrets step delicately along the bunds. Every sunset paints the granite rose, and every moonrise silver.",
+      "source": "https://www.brihadeeswara.com/"
+    },
+    {
+      "id": "thanjavur-invention",
+      "kind": "invention",
+      "title": "Gods of Bronze",
+      "text": "A thousand years ago Chola sculptors perfected the lost wax casting of bronze gods, and our town still practises it. In Swamimalai village, hereditary sthapathi families model beeswax over clay, melt it out, and pour in molten bronze. Their dancing Shiva bronzes carry a protected geographical tag today.",
+      "source": "https://www.outlooktraveller.com/amp/story/explore/culture/the-gi-tagged-swamimalai-bronze-statues-of-tamil-nadu"
+    },
+    {
+      "id": "thanjavur-today",
+      "kind": "today",
+      "title": "Rockets from the South",
+      "text": "In February twenty twenty four our Tamil Nadu broke ground for India's second spaceport at Kulasekarapattinam on the southern coast. Small rockets will soon lift off over the sea, carrying satellites built by private startups. We count the fishing boats now, and soon we will count the launches.",
+      "source": "https://www.isro.gov.in/ISRO_EN/Second_Spaceport_FoundationStone_Laid_Hon_PrimeMinister.html"
+    },
+    {
+      "id": "thanjavur-people",
+      "kind": "people",
+      "title": "Our Tower Is Our Compass",
+      "text": "We are temple town people, and the tower is our compass. We measure the day by its bells, the year by its festivals, and our children learn to count by its thirteen storeys. Bronze dust is in our streets, jasmine in our hair, and we would not trade our noisy, music filled lanes for anywhere.",
+      "source": "https://www.brihadeeswara.com/"
+    },
+    {
+      "id": "thanjavur-game",
+      "kind": "game",
+      "title": "Ladders Up, Snakes Down",
+      "text": "Snakes and Ladders began in India as Moksha Patam, a cloth of virtues and vices that taught life's ups and downs, where ladders lifted the good and snakes swallowed the greedy. Traders and visitors carried the little cloth boards across the seas, and now children climb and slide all over the world.",
+      "source": "https://www.jaqueslondon.co.uk/blogs/posts/the-origin-of-snakes-and-ladders-history-original-rules"
+    }
+  ],
+  "_games": {}
+}

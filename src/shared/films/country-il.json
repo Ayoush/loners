@@ -1,0 +1,725 @@
+{
+  "chapters": [
+    {
+      "id": "welcome",
+      "lines": [
+        {
+          "cue": "sunrise_sweep",
+          "text": "Welcome to Israel, a small country you can cross in a day, touching four different seas along the way.",
+          "t": {
+            "he": "ברוכים הבאים לישראל, מדינה קטנה שאפשר לחצות ביום אחד, לגעת בארבעה ימים שונים בדרך."
+          }
+        },
+        {
+          "text": "Deserts, green hills, and one snowy peak all fit inside, like a whole continent folded into a pocket.",
+          "t": {
+            "he": "מדבריות, גבעות ירוקות ופסגה מושלגת אחת נכנסים כולם פנימה, כמו יבשת שלמה מקופלת בכיס."
+          }
+        },
+        {
+          "text": "Ten million neighbours live here, gathered from more than a hundred countries in three generations.",
+          "t": {
+            "he": "עשרה מיליון שכנים גרים כאן, שהתקבצו ממאה מדינות בשלושה דורות."
+          }
+        },
+        {
+          "text": "On one bus you may hear Hebrew, Russian, Arabic, French, and Amharic before the third stop.",
+          "t": {
+            "he": "באוטובוס אחד אפשר לשמוע עברית, רוסית, ערבית, צרפתית ואמהרית עוד לפני התחנה השלישית."
+          }
+        },
+        {
+          "cue": "market_wakes",
+          "text": "Ancient travellers called this the land of milk and honey, and the Friday markets prove them right daily.",
+          "t": {
+            "he": "נוסעים קדומים קראו לזה ארץ זבת חלב ודבש, ושווקי יום שישי מוכיחים זאת כל יום מחדש."
+          }
+        },
+        {
+          "text": "Jaffa's stones welcomed ships for four thousand years, while Tel Aviv's boulevards are barely a century old.",
+          "t": {
+            "he": "אבני יפו קיבלו ספינות כבר ארבעת אלפים שנה, ושדרות תל אביב בקושי בנות מאה."
+          }
+        },
+        {
+          "cue": "ibex",
+          "text": "Ibex pick along desert cliffs while storks rest in green fields on their long journey south.",
+          "t": {
+            "he": "יעלים מטפסים על מצוקי המדבר בזמן שחסידות נחות בשדות ירוקים בדרכן הארוכה דרומה."
+          }
+        },
+        {
+          "text": "Desert blooms explode red and purple after winter rains, carpeting the Negev for a few short weeks.",
+          "t": {
+            "he": "פריחת המדבר מתפוצצת באדום ובסגול אחרי גשמי החורף, ושוטחת שטיח על הנגב לכמה שבועות."
+          }
+        },
+        {
+          "text": "You arrived a visitor, traveller, and you will leave arguing lovingly about hummus like everybody else.",
+          "t": {
+            "he": "הגעתם כמבקרים, מטיילים, ותעזבו מתווכחים באהבה על חומוס כמו כולם."
+          }
+        }
+      ],
+      "title": "A pocket-sized continent",
+      "title_t": {
+        "he": "יבשת בגודל כיס"
+      }
+    },
+    {
+      "id": "languages",
+      "lines": [
+        {
+          "cue": "sunrise_sweep",
+          "text": "Hebrew slept as a spoken tongue for two thousand years, then woke up and never went back to sleep.",
+          "t": {
+            "he": "העברית ישנה כשפה מדוברת אלפיים שנה שלמות, ואז התעוררה לחיים ולא חזרה לישון לעולם."
+          }
+        },
+        {
+          "text": "A Jerusalem father raised his son in only Hebrew, inventing fresh words for ice cream and bicycle.",
+          "t": {
+            "he": "אב ירושלמי גידל את בנו בעברית בלבד, והמציא מילים חדשות לגלידה ולאופניים."
+          }
+        },
+        {
+          "text": "Today nine million people speak it, from playgrounds to parliaments to pop songs.",
+          "t": {
+            "he": "היום תשעה מיליון אנשים מדברים בה, ממגרשי משחקים ועד פרלמנטים ושירי פופ."
+          }
+        },
+        {
+          "text": "Arabic holds a special place here, on every road sign and in a fifth of homes.",
+          "t": {
+            "he": "לערבית מקום מיוחד כאן, על כל שלט דרכים ובחמישית מהבתים."
+          }
+        },
+        {
+          "text": "Grandparents sing lullabies from Kyiv, Casablanca, and Addis Ababa, all in one apartment block.",
+          "t": {
+            "he": "סבים וסבתות שרים שירי ערש מקייב, מקזבלנקה ומאדיס אבבה, כולם באותו בניין."
+          }
+        },
+        {
+          "text": "The language academy still invents Hebrew words for computers, and children vote for their favourites.",
+          "t": {
+            "he": "האקדמיה ללשון עדיין ממציאה מילים עבריות למחשבים, והילדים מצביעים למועדפות עליהם."
+          }
+        },
+        {
+          "cue": "greeting_bow",
+          "text": "Shalom means hello, goodbye, and peace, three gifts wrapped in a single warm word.",
+          "t": {
+            "he": "שלום פירושו שלום, להתראות ושלום-בלב, שלוש מתנות עטופות במילה חמה אחת."
+          }
+        },
+        {
+          "text": "Learn shalom and toda, and you already speak the two most important sentences in the land.",
+          "t": {
+            "he": "למדו שלום ותודה, וכבר אתם מדברים את שני המשפטים החשובים בארץ."
+          }
+        },
+        {
+          "text": "Street signs guide in three scripts, and lost tourists are adopted within minutes.",
+          "t": {
+            "he": "השלטים מנחים בשלושה כתבים, ותיירים אבודים מאומצים תוך דקות."
+          }
+        }
+      ],
+      "title": "The language that woke up",
+      "title_t": {
+        "he": "השפה שהתעוררה"
+      }
+    },
+    {
+      "id": "diversity",
+      "lines": [
+        {
+          "text": "Families here remember Poland and Yemen, Morocco and Russia, Iraq and Ethiopia, all within living memory.",
+          "t": {
+            "he": "משפחות כאן זוכרות את פולין ותימן, מרוקו ורוסיה, עיראק ואתיופיה, הכל בזיכרון חי."
+          }
+        },
+        {
+          "text": "In nineteen ninety one airplanes carried fourteen thousand Ethiopian Jews home in thirty six hours.",
+          "t": {
+            "he": "באלף תשע מאות תשעים ואחת מטוסים הביאו הביתה ארבעה עשר אלף יהודי אתיופיה בשלושים ושש שעות."
+          }
+        },
+        {
+          "text": "Grandmothers who walked deserts to reach the planes now dance at grandchildren's weddings every summer.",
+          "t": {
+            "he": "סבתות שהלכו במדבריות כדי להגיע למטוסים רוקדות היום בחתונות הנכדים כל קיץ."
+          }
+        },
+        {
+          "cue": "sunrise_sweep",
+          "text": "In Haifa nineteen green terraces step down to a golden dome, gardens tended for pilgrims worldwide.",
+          "t": {
+            "he": "בחיפה תשע עשרה טרסות ירוקות יורדות לכיפה מוזהבת, גנים מטופחים לעולי רגל מכל העולם."
+          }
+        },
+        {
+          "text": "The Baháʼí terraces earned UNESCO honours in two thousand and eight, and gardeners trim every hedge by hand.",
+          "t": {
+            "he": "הטרסות הבהאיות זכו בכבוד מאונסקו באלפיים ושמונה, והגננים גוזמים כל שיח ביד."
+          }
+        },
+        {
+          "cue": "bread_oven",
+          "text": "Druze villages crown green hills with olive presses and dome-oven pita, and coffee waits on every fire.",
+          "t": {
+            "he": "כפרים דרוזים מעטרים גבעות ירוקות עם בתי בד ופיתות תנור, וקפה מחכה על כל אש."
+          }
+        },
+        {
+          "text": "Circassian dancers spin in tall hats while Bedouin hosts pour coffee from long brass pots in desert tents.",
+          "t": {
+            "he": "רקדנים צ'רקסים מסתובבים בכובעים גבוהים בזמן שמארחים בדואים מוזגים קפה מפינג'אנים באוהלי המדבר."
+          }
+        },
+        {
+          "text": "Russian grandmothers pickle cucumbers while Moroccan grandmothers roll couscous by hand in the same building.",
+          "t": {
+            "he": "סבתות רוסיות מחמיצות מלפפונים בזמן שסבתות מרוקאיות מגלגלות קוסקוס ביד, באותו בניין."
+          }
+        },
+        {
+          "cue": "picnic",
+          "text": "Different journeys, one bus, and everybody argues about hummus by the final stop.",
+          "t": {
+            "he": "מסעות שונים, אוטובוס אחד, וכולם מתווכחים על חומוס עד התחנה האחרונה."
+          }
+        }
+      ],
+      "title": "Gathered from everywhere",
+      "title_t": {
+        "he": "התקבצו מכל מקום"
+      }
+    },
+    {
+      "id": "traditions",
+      "lines": [
+        {
+          "cue": "diya_lamps",
+          "text": "Every Friday at sunset tables fill with family, warm bread, and light, and the whole country slows to eat together.",
+          "t": {
+            "he": "כל יום שישי בשקיעה מתמלאות השולחנות במשפחה, לחם חם ואור, והמדינה כולה מאטה לאכול יחד."
+          }
+        },
+        {
+          "text": "Even the buses rest while beaches fill with families, and the loudest sound is happy chewing.",
+          "t": {
+            "he": "אפילו האוטובוסים נחים בזמן שהחופים מתמלאים משפחות, והרעש החזק ביותר הוא לעיסה שמחה."
+          }
+        },
+        {
+          "text": "On Passover night the youngest child asks four questions over bitter herbs and sweet apple paste.",
+          "t": {
+            "he": "בליל הסדר הילד הצעיר שואל ארבע קושיות על מרור וחרוסת מתוקה."
+          }
+        },
+        {
+          "text": "Each autumn leafy booths bloom on balconies, roofed with palm branches so the stars peek through.",
+          "t": {
+            "he": "כל סתיו סוכות עלים פורחות במרפסות, מקורות בענפי דקל כדי שהכוכבים יציצו פנימה."
+          }
+        },
+        {
+          "text": "Families eat and sing inside for a week, and the children rule every little hut.",
+          "t": {
+            "he": "משפחות אוכלות ושרות בפנים שבוע שלם, והילדים שולטים בכל סוכה קטנה."
+          }
+        },
+        {
+          "cue": "folk_dance",
+          "text": "On Purim the whole country dresses up, rattles noisemakers, and shares sweet parcels with neighbours.",
+          "t": {
+            "he": "בפורים המדינה כולה מתחפשת, מרעישה ברעשנים, ומחלקת משלוחי מתוקים לשכנים."
+          }
+        },
+        {
+          "text": "Parades flood Holon with music, and the rule is simple: make someone laugh and you kept the holiday.",
+          "t": {
+            "he": "תהלוכות מציפות את חולון במוזיקה, והכלל פשוט: הצחק מישהו וקיימת את החג."
+          }
+        },
+        {
+          "text": "In December doughnut mountains rise in bakeries, candles grow nightly, and sugar follows you home.",
+          "t": {
+            "he": "בדצמבר הרי סופגניות עולים במאפיות, הנרות גדלים מדי ערב, והסוכר הולך אתכם הביתה."
+          }
+        },
+        {
+          "text": "Every festival ends with full hearts, sticky fingers, and cousins you only just met.",
+          "t": {
+            "he": "כל חג נגמר עם לב מלא, אצבעות דביקות, ובני דודים שהכרתם זה עתה."
+          }
+        }
+      ],
+      "title": "Candles, booths, and costumes",
+      "title_t": {
+        "he": "נרות, סוכות ותחפושות"
+      }
+    },
+    {
+      "id": "food",
+      "lines": [
+        {
+          "text": "Warm hummus with fava beans and olive oil rivers is breakfast, lunch, and comfort all at once.",
+          "t": {
+            "he": "חומוס חם עם פול ונהרות שמן זית הוא ארוחת בוקר, צהריים ונחמה בבת אחת."
+          }
+        },
+        {
+          "text": "Every town claims the creamiest bowl in the land, and every claim deserves a careful taste.",
+          "t": {
+            "he": "כל עיר טוענת לקערה הקרמית בארץ, וכל טענה ראויה לטעימה קפדנית."
+          }
+        },
+        {
+          "cue": "bread_oven",
+          "text": "Shakshuka bubbles eggs in tomato and pepper pans, mopped up with bread straight from the fire.",
+          "t": {
+            "he": "שקשוקה מבעבעת ביצים במחבת עגבניות ופלפלים, ומנגבים עם לחם ישר מהאש."
+          }
+        },
+        {
+          "text": "Sabich stuffs eggplant, egg, and mango pickle into soft pita, dripping happily down your wrist.",
+          "t": {
+            "he": "סביח דוחס חציל, ביצה וחמוצי מנגו לפיתה רכה, ומטפטף בשמחה על פרק היד."
+          }
+        },
+        {
+          "text": "Tiny ptitim pearls, invented when rice ran short, still taste best from grandmother's pot.",
+          "t": {
+            "he": "פתיתים קטנים, שהומצאו כשהאורז אזל, עדיין הכי טעימים מהסיר של סבתא."
+          }
+        },
+        {
+          "cue": "spice_market",
+          "text": "Market sellers press halva, bourekas, and sticky dates into your hands, insisting you taste everything twice.",
+          "t": {
+            "he": "מוכרי השוק דוחפים לידיכם חלבה, בורקס ותמרים דביקים, ומתעקשים שתטעמו הכל פעמיים."
+          }
+        },
+        {
+          "text": "Jaffa's oranges once sailed in wooden crates to breakfast tables across the sea in Europe.",
+          "t": {
+            "he": "תפוזי יפו הפליגו פעם בארגזי עץ לשולחנות בוקר מעבר לים באירופה."
+          }
+        },
+        {
+          "text": "Bourekas flake with potato, cheese, or mushrooms, eaten hot from paper bags on the way.",
+          "t": {
+            "he": "בורקס מתפורר עם תפוח אדמה, גבינה או פטריות, נאכל חם משקית נייר בדרך."
+          }
+        },
+        {
+          "text": "Bring no spoon to this table, traveller, because here the warm bread is the spoon.",
+          "t": {
+            "he": "אל תביאו כף לשולחן הזה, מטיילים, כי כאן הלחם החם הוא הכף."
+          }
+        }
+      ],
+      "title": "Bread is the spoon",
+      "title_t": {
+        "he": "הלחם הוא הכף"
+      }
+    },
+    {
+      "id": "history",
+      "lines": [
+        {
+          "text": "A shepherd boy chasing a goat found ancient scrolls in jars in a Dead Sea cave in nineteen forty seven.",
+          "t": {
+            "he": "נער רועים שרדף אחרי עז מצא מגילות עתיקות בכדים במערה ליד ים המלח באלף תשע מאות ארבעים ושבע."
+          }
+        },
+        {
+          "text": "Two thousand years old, the oldest books of their kind, they now rest under a white dome in Jerusalem.",
+          "t": {
+            "he": "בנות אלפיים שנה, הספרים העתיקים מסוגם, הן נחות היום תחת כיפה לבנה בירושלים."
+          }
+        },
+        {
+          "text": "Herod's fortress clings to a rock four hundred metres over the salt sea, palaces kept perfect by dry air.",
+          "t": {
+            "he": "מצודת הורדוס דבוקה לסלע ארבע מאות מטר מעל ים המלח, ארמונות שנשמרו באוויר היבש."
+          }
+        },
+        {
+          "cue": "sunrise_sweep",
+          "text": "UNESCO listed Masada in two thousand and one, and climbers still greet the sunrise there.",
+          "t": {
+            "he": "אונסקו הכירה במצדה באלפיים ואחת, ומטפסים עדיין מקבלים שם את הזריחה."
+          }
+        },
+        {
+          "text": "Jaffa loaded ships for four thousand years, and its artists still paint above the same blue waves.",
+          "t": {
+            "he": "יפו טענה ספינות ארבעת אלפים שנה, ואמניה עדיין מציירים מעל אותם גלים כחולים."
+          }
+        },
+        {
+          "text": "Twelve pioneers shared everything on the lakeshore in nineteen ten, and hundreds of villages followed their path.",
+          "t": {
+            "he": "שנים עשר חלוצים חלקו הכל על שפת הכינרת באלף תשע מאות ועשר, ומאות כפרים הלכו בדרכם."
+          }
+        },
+        {
+          "text": "Two universities opened in the nineteen twenties, teaching in a language that had only just woken up.",
+          "t": {
+            "he": "שתי אוניברסיטאות נפתחו בשנות העשרים, ומלמדות בשפה שרק התעוררה משנתה הארוכה."
+          }
+        },
+        {
+          "text": "Crusader walls guard Acre's harbour where merchants haggled for eight centuries, and the stones remember.",
+          "t": {
+            "he": "חומות צלבניות שומרות על נמל עכו שבו סוחרים התמקחו שמונה מאות, והאבנים זוכרות."
+          }
+        },
+        {
+          "cue": "waterfall_mist",
+          "text": "Roman arches still carry water to old cities, working faithfully after two thousand years.",
+          "t": {
+            "he": "קשתות רומיות עדיין מובילות מים לערים עתיקות, עובדות בנאמנות אחרי אלפיים שנה."
+          }
+        }
+      ],
+      "title": "Stones that remember",
+      "title_t": {
+        "he": "אבנים שזוכרות"
+      }
+    },
+    {
+      "id": "genius",
+      "lines": [
+        {
+          "text": "An Israeli engineer shrank the computer disk into a pocket stick in nineteen ninety nine, and called it DiskOnKey.",
+          "t": {
+            "he": "מהנדס ישראלי כיווץ את דיסק המחשב למקל כיס באלף תשע מאות תשעים ותשע, וקרא לו דיסק-און-קי."
+          }
+        },
+        {
+          "text": "Every file you have carried in your pocket since owes something to that little keyring miracle.",
+          "t": {
+            "he": "כל קובץ שנשאתם בכיס מאז חייב משהו לנס מחזיק המפתחות הקטן ההוא."
+          }
+        },
+        {
+          "text": "Two friends taught drivers to warn each other about traffic by phone, and the world now drives with strangers.",
+          "t": {
+            "he": "שני חברים לימדו נהגים להזהיר זה את זה על פקקים בטלפון, והעולם נוהג היום עם זרים."
+          }
+        },
+        {
+          "text": "A swallowable camera began photographing voyages inside the human body, turning science fiction into morning checkups.",
+          "t": {
+            "he": "מצלמה לבליעה החלה לצלם מסעות בתוך הגוף, והפכה מדע בדיוני לבדיקת בוקר."
+          }
+        },
+        {
+          "text": "Patient breeders in Jerusalem greenhouses perfected the sweet cherry tomato now bursting in salads worldwide.",
+          "t": {
+            "he": "מטפחים סבלניים בחממות ירושלים שכללו את עגבניות השרי המתוקות המתפוצצות היום בסלטים בעולם."
+          }
+        },
+        {
+          "text": "A professor taught cars to see with one camera, dreaming of vehicles that never blink or doze.",
+          "t": {
+            "he": "פרופסור לימד מכוניות לראות במצלמה אחת, וחלם על כלי רכב שלעולם לא ממצמצים."
+          }
+        },
+        {
+          "cue": "desert_wind",
+          "text": "Tiny drippers from a desert kibbutz now water crops in more than a hundred countries worldwide.",
+          "t": {
+            "he": "טפטפות זעירות מקיבוץ במדבר משקות היום גידולים ביותר ממאה מדינות בעולם."
+          }
+        },
+        {
+          "text": "Nobel Prizes followed for ribosomes mapped atom by atom and crystals the textbooks called impossible.",
+          "t": {
+            "he": "פרסי נובל באו על ריבוזומים שמופו אטום-אטום ועל גבישים שספרי הלימוד כינו בלתי אפשריים."
+          }
+        },
+        {
+          "text": "Curiosity is the national crop here, and the harvest grows richer every single year.",
+          "t": {
+            "he": "הסקרנות היא היבול הלאומי כאן, והקציר מתעשר כל שנה מחדש."
+          }
+        }
+      ],
+      "title": "Small country, big ideas",
+      "title_t": {
+        "he": "מדינה קטנה, רעיונות גדולים"
+      }
+    },
+    {
+      "id": "today",
+      "lines": [
+        {
+          "text": "In twenty twenty five builders raised new guest rooms by the salt sea, facing the sunrise.",
+          "t": {
+            "he": "באלפיים עשרים וחמש בנו חדרי אירוח חדשים ליד ים המלח, מול הזריחה."
+          }
+        },
+        {
+          "text": "A glass expo dome opened by the salt sea in twenty twenty five, welcoming its first travellers.",
+          "t": {
+            "he": "כיפת תערוכה מזכוכית נפתחה ליד ים המלח באלפיים עשרים וחמש, וקיבלה את המטיילים הראשונים."
+          }
+        },
+        {
+          "text": "In twenty twenty five the giant Sorek Two began turning waves into tap water for the whole nation.",
+          "t": {
+            "he": "באלפיים עשרים וחמש שורק שתיים הענקית החלה להפוך גלים למי ברז לכל האומה."
+          }
+        },
+        {
+          "text": "Most tap water here now starts as sea, and the sea gladly quenches the thirsty land.",
+          "t": {
+            "he": "רוב מי הברז כאן מתחילים כים, והים מרווה בשמחה את הארץ הצמאה."
+          }
+        },
+        {
+          "cue": "sunrise_sweep",
+          "text": "In February twenty twenty five forty five thousand runners flooded Tel Aviv from old Jaffa to the shining sea.",
+          "t": {
+            "he": "בפברואר אלפיים עשרים וחמש ארבעים וחמישה אלף רצים הציפו את תל אביב מיפו העתיקה עד הים הזוהר."
+          }
+        },
+        {
+          "text": "In February twenty twenty four the lake rose a metre in a month, grinning fishermen and all.",
+          "t": {
+            "he": "בפברואר אלפיים עשרים וארבע הכינרת עלתה במטר בחודש, והדייגים חייכו כולם."
+          }
+        },
+        {
+          "text": "Rain remains the favourite visitor here, and that winter it stayed for a joyful dinner.",
+          "t": {
+            "he": "הגשם נשאר האורח האהוב כאן, ובאותו חורף הוא נשאר לארוחה שמחה."
+          }
+        },
+        {
+          "text": "New light rail lines glide through Tel Aviv, and commuters read happily above the fast tracks.",
+          "t": {
+            "he": "קווי רכבת קלה חדשים מחליקים בתל אביב, והנוסעים קוראים בשמחה מעל הפסים."
+          }
+        },
+        {
+          "cue": "fireworks",
+          "text": "Marathon crowds cheer every runner home, from champions to grandmothers walking the last mile.",
+          "t": {
+            "he": "קהל המרתון מריע לכל רץ עד הבית, מאלופים ועד סבתות הצועדות את הקילומטר האחרון."
+          }
+        }
+      ],
+      "title": "Good news, fresh from today",
+      "title_t": {
+        "he": "חדשות טובות מהיום"
+      }
+    },
+    {
+      "id": "world",
+      "lines": [
+        {
+          "text": "Volunteers of IsraAID have rushed to more than sixty countries with rescue teams, doctors, and school kits.",
+          "t": {
+            "he": "מתנדבי ישראייד מיהרו ליותר משישים מדינות עם צוותי חילוץ, רופאים וערכות לבתי ספר."
+          }
+        },
+        {
+          "text": "They reached Haiti in twenty ten and the Philippines in twenty thirteen, with field clinics open within days.",
+          "t": {
+            "he": "הם הגיעו להאיטי באלפיים ועשר ולפיליפינים באלפיים ושלוש עשרה, עם מרפאות שדה פתוחות בתוך ימים."
+          }
+        },
+        {
+          "text": "Small teams with quick feet stay until the schools reopen and the wells run clean again.",
+          "t": {
+            "he": "צוותים קטנים עם רגליים זריזות נשארים עד שבתי הספר נפתחים והבארות זורמות נקיות."
+          }
+        },
+        {
+          "text": "The aid agency MASHAV trained two hundred seventy thousand professionals from one hundred thirty two countries.",
+          "t": {
+            "he": "סוכנות הסיוע משב טיפחה מאתיים ושבעים אלף אנשי מקצוע ממאה שלושים ושתיים מדינות."
+          }
+        },
+        {
+          "cue": "waterfall_mist",
+          "text": "Farmers on three continents drip-irrigate with Israeli methods today, drop by precious drop.",
+          "t": {
+            "he": "חקלאים בשלוש יבשות משקים בטפטוף ישראלי היום, טיפה יקרה אחר טיפה."
+          }
+        },
+        {
+          "text": "Field hospitals rose where earthquakes struck, delivering babies in tents between aftershocks.",
+          "t": {
+            "he": "בתי חולים שדה קמו היכן שהכו רעידות אדמה, ויילדו תינוקות באוהלים בין רעידות משנה."
+          }
+        },
+        {
+          "text": "Knowledge, unlike water, only grows when it is shared, and this country shares it freely.",
+          "t": {
+            "he": "ידע, בניגוד למים, גדל רק כשחולקים אותו, והמדינה הזו חולקת בנדיבות."
+          }
+        },
+        {
+          "cue": "greeting_bow",
+          "text": "From rescue boats to textbooks, Israel sends its best lesson: that every stranger is a neighbour.",
+          "t": {
+            "he": "מסירות חילוץ ועד ספרי לימוד, ישראל שולחת את השיעור הכי טוב: כל זר הוא שכן."
+          }
+        },
+        {
+          "text": "Desert experts teach drip farming in Africa, Asia, and South America every single year.",
+          "t": {
+            "he": "מומחי מדבר מלמדים חקלאות טפטוף באפריקה, באסיה ובדרום אמריקה כל שנה."
+          }
+        }
+      ],
+      "title": "Small teams, quick feet",
+      "title_t": {
+        "he": "צוותים קטנים, רגליים זריזות"
+      }
+    },
+    {
+      "id": "beliefs",
+      "lines": [
+        {
+          "text": "Many here live by repairing the world, the old idea that each good deed mends something broken.",
+          "t": {
+            "he": "רבים כאן חיים על תיקון עולם, הרעיון העתיק שכל מעשה טוב מתקן משהו שבור."
+          }
+        },
+        {
+          "text": "Children pack food parcels, teenagers visit the lonely elderly, and whole streets clean beaches together.",
+          "t": {
+            "he": "ילדים אורזים חבילות מזון, בני נוער מבקרים קשישים בודדים, ורחובות שלמים מנקים חופים יחד."
+          }
+        },
+        {
+          "text": "You need no religion to believe a small kindness counts, only open eyes and willing hands.",
+          "t": {
+            "he": "לא צריך דת כדי להאמין שחסד קטן נחשב, רק עיניים פתוחות וידיים מוכנות."
+          }
+        },
+        {
+          "cue": "diya_lamps",
+          "text": "Blue charity boxes wait in kitchens and classrooms, filling coin by coin before the candles are lit.",
+          "t": {
+            "he": "קופות צדקה כחולות מחכות במטבחים ובכיתות, ומתמלאות מטבע אחר מטבע לפני הדלקת נרות."
+          }
+        },
+        {
+          "text": "Even children with almost nothing give something, because giving is what truly makes you rich.",
+          "t": {
+            "he": "אפילו ילדים שאין להם כמעט כלום נותנים משהו, כי הנתינה היא שעושה עשיר באמת."
+          }
+        },
+        {
+          "text": "Jerusalem holds sites sacred to three faiths within one short walk, and pilgrims help each other climb.",
+          "t": {
+            "he": "ירושלים מחזיקה מקומות קדושים לשלוש דתות בהליכה קצרה אחת, ועולי הרגל עוזרים זה לזה לטפס."
+          }
+        },
+        {
+          "text": "Different prayers rise from these hills, and the hills have room for every one of them.",
+          "t": {
+            "he": "תפילות שונות עולות מהגבעות האלה, ולגבעות העתיקות יש מקום חם לכולן."
+          }
+        },
+        {
+          "cue": "picnic",
+          "text": "Friday dinner seats three generations, honouring parents and grandparents in the way that matters most.",
+          "t": {
+            "he": "ארוחת שישי מושיבה שלושה דורות, מכבדת הורים וסבים בדרך שהכי חשובה."
+          }
+        },
+        {
+          "text": "A child who phones grandmother daily is considered successful here, whatever the report card says.",
+          "t": {
+            "he": "ילד שמתקשר לסבתא כל יום נחשב מוצלח כאן, לא משנה מה אומרת התעודה."
+          }
+        }
+      ],
+      "title": "Kindness counts",
+      "title_t": {
+        "he": "החסד נחשב"
+      }
+    },
+    {
+      "id": "hospitality",
+      "lines": [
+        {
+          "text": "Families set one extra plate on Fridays, because a guest may always appear at the door.",
+          "t": {
+            "he": "משפחות מניחות צלחת נוספת בימי שישי, כי אורח תמיד עלול להופיע בדלת."
+          }
+        },
+        {
+          "text": "Strangers and new neighbours are pulled in from the stairwell, and somehow the chicken stretches.",
+          "t": {
+            "he": "זרים ושכנים חדשים נמשכים פנימה מחדר המדרגות, ובאיזשהו אופן העוף מספיק."
+          }
+        },
+        {
+          "text": "Nobody eats alone on Friday night if this family can help it, and they always can.",
+          "t": {
+            "he": "אף אחד לא אוכל לבד בליל שישי אם המשפחה הזו יכולה לעזור, והיא תמיד יכולה."
+          }
+        },
+        {
+          "cue": "market_wakes",
+          "text": "In the market sellers press halva and dates into your hands, refusing to let you merely browse.",
+          "t": {
+            "he": "בשוק המוכרים דוחפים לידיכם חלבה ותמרים, ומסרבים לתת לכם רק להסתכל."
+          }
+        },
+        {
+          "text": "You arrived to buy tomatoes and you leave adopted by three stalls and their grandmothers.",
+          "t": {
+            "he": "באתם לקנות עגבניות ואתם עוזבים מאומצים על ידי שלושה דוכנים והסבתות שלהם."
+          }
+        },
+        {
+          "text": "On the beach players lend you a spare paddle, pop pop pop, until your arm aches with joy.",
+          "t": {
+            "he": "בחוף השחקנים משאילים לכם מטקה נוספת, פק פק פק, עד שהיד כואבת משמחה."
+          }
+        },
+        {
+          "text": "Guests are told to feel at home, and they mean the fridge too, so help yourself.",
+          "t": {
+            "he": "לאורחים אומרים להרגיש בבית, ומתכוונים גם למקרר, אז תרגישו חופשי."
+          }
+        },
+        {
+          "text": "Hosts pile salads till the table bends, then apologize that there is so little.",
+          "t": {
+            "he": "המארחים עורמים סלטים עד שהשולחן מתכופף, ואז מתנצלים שיש כל כך מעט."
+          }
+        },
+        {
+          "cue": "picnic",
+          "text": "All one human family, and in this small country the family eats together every Friday.",
+          "t": {
+            "he": "כולנו משפחה אנושית אחת, ובמדינה הקטנה הזו המשפחה אוכלת יחד כל יום שישי."
+          }
+        }
+      ],
+      "title": "Feel at home",
+      "title_t": {
+        "he": "תרגישו בבית"
+      }
+    }
+  ],
+  "phrase": {
+    "latin": "Shalom",
+    "local": "שלום",
+    "meaning": "hello, goodbye, and peace"
+  }
+}

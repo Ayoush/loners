@@ -1,0 +1,996 @@
+/* Place HUD + shared place overlays. Palette: ink #17212b, paper #fbf4e4,
+   marigold #f2a33a, indigo #23395d, leaf #3d7a57, kumkum #c8443a. */
+.pl-hud {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  /* Above the shell chrome (z-index 20) so the place UI replaces the brand
+     while in a place; toasts and the veil still paint above. */
+  z-index: 30;
+  font-family: Mukta, system-ui, sans-serif;
+  color: #17212b;
+}
+.pl-hud, .pl-hud * { box-sizing: border-box; }
+.pl-hud button, .pl-hud input, .pl-hud summary, .pl-hud dialog {
+  pointer-events: auto;
+}
+/* The `hidden` attribute must always win over layout display values. */
+.pl-hud [hidden], .pl-storybtn[hidden], .pl-offline[hidden],
+.rm-menu[hidden], .gv-aim[hidden], .pl-stick[hidden],
+.rm-bubble[hidden] {
+  display: none !important;
+}
+.pl-hud button {
+  font-family: inherit;
+  min-height: 44px;
+}
+.pl-hud button:focus-visible, .pl-hud input:focus-visible, .pl-hud summary:focus-visible {
+  outline: 3px solid #1673c9;
+  outline-offset: 2px;
+}
+.pl-hud svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+
+/* Place card: one row with a back arrow, name and counts. */
+.pl-top {
+  position: absolute;
+  top: calc(10px + env(safe-area-inset-top));
+  left: calc(10px + env(safe-area-inset-left));
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  background: #fbf4e4;
+  border: 1px solid #17212b1f;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px #0003;
+  padding: 8px 12px 8px 8px;
+  max-width: min(280px, calc(100vw - 20px));
+}
+.pl-place {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+  min-width: 0;
+}
+.pl-place strong {
+  font-family: "Baloo 2", Mukta, system-ui, sans-serif;
+  font-size: 17px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.pl-counts {
+  font-size: 14px;
+  font-weight: 600;
+  color: #43536a;
+}
+.pl-back {
+  border: 1px solid #17212b1f;
+  background: #23395d;
+  color: #fbf4e4;
+  border-radius: 999px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex: none;
+}
+.pl-back svg { width: 20px; height: 20px; }
+
+/* Single connection pill, below the place card. Hidden while online. */
+.pl-offline {
+  position: absolute;
+  left: calc(10px + env(safe-area-inset-left));
+  top: calc(84px + env(safe-area-inset-top));
+  background: #c8443a;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  box-shadow: 0 2px 8px #0003;
+  z-index: 11;
+  max-width: calc(100vw - 20px);
+}
+
+/* Game card: a compact bar in idle, fuller while a round runs. */
+.pl-game {
+  position: absolute;
+  top: calc(10px + env(safe-area-inset-top));
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(320px, calc(100% - 20px));
+  background: #fbf4e4;
+  border: 1px solid #17212b1f;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px #0003;
+  padding: 10px 14px;
+  text-align: center;
+  max-height: 46vh;
+  overflow-y: auto;
+}
+/* In-round: two rows on one card. Row 1 is the controls, row 2 the hint. */
+.pl-game.pl-live {
+  width: min(560px, calc(100vw - 20px));
+  left: auto;
+  right: calc(10px + env(safe-area-inset-right));
+  transform: none;
+  max-height: none;
+  padding: 6px 8px 8px 14px;
+  overflow: hidden;
+  text-align: left;
+}
+.pl-liverow {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 2px;
+}
+.pl-row1 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+}
+.pl-row2 {
+  display: block;
+  min-height: 20px;
+}
+.pl-livename {
+  font-family: "Baloo 2", Mukta, system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 18ch;
+  flex: none;
+}
+.pl-livetimer {
+  font-weight: 700;
+  font-size: 14px;
+  white-space: nowrap;
+  flex: none;
+}
+.pl-livehint {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 14px;
+  line-height: 1.35;
+  font-weight: 600;
+  unicode-bidi: plaintext;
+}
+.pl-livescore {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 14px;
+  color: #43536a;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: right;
+}
+.pl-throws {
+  font-size: 22px;
+  line-height: 1;
+  letter-spacing: 2px;
+  opacity: 1;
+}
+.pl-playmini {
+  border: none;
+  background: #f2a33a;
+  color: #17212b;
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  flex: none;
+}
+.pl-leaveicon {
+  border: 1px solid #17212b1f;
+  background: #fffdf6;
+  color: #17212b;
+  border-radius: 999px;
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex: none;
+}
+.pl-live .pl-info {
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+}
+/* Turn games: marigold border pulse while it is your turn. */
+.pl-game.pl-myturn {
+  border: 2px solid #f2a33a;
+  padding: 5px 7px 5px 13px;
+  animation: pl-mypulse 1.6s ease-in-out infinite;
+}
+@keyframes pl-mypulse {
+  0%, 100% { box-shadow: 0 2px 8px #0003; }
+  50% { box-shadow: 0 0 0 5px #f2a33a66, 0 2px 8px #0003; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pl-game.pl-myturn { animation: none; }
+}
+/* The card drops below the place card once both no longer fit side by side
+   (place card ~300px + card 560px + margins). 112px clears the three-line
+   place card; short landscape keeps the top-right slot instead. */
+@media (max-width: 900px) and (min-width: 561px) and (min-height: 501px) {
+  .pl-game {
+    top: calc(112px + env(safe-area-inset-top));
+    left: calc(10px + env(safe-area-inset-left));
+    transform: none;
+    width: min(560px, calc(100% - 20px));
+  }
+  .pl-game.pl-live {
+    top: calc(112px + env(safe-area-inset-top));
+    width: min(560px, calc(100% - 20px));
+  }
+  /* In-round subtitles sit below the docked live card. */
+  .pl-sub.pl-sub-round {
+    top: calc(208px + env(safe-area-inset-top));
+  }
+}
+.pl-game h2 {
+  font-family: "Baloo 2", Mukta, system-ui, sans-serif;
+  font-size: 19px;
+  margin: 0;
+  line-height: 1.2;
+}
+.pl-gbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.pl-gname {
+  flex: 1;
+  min-width: 0;
+  font-family: "Baloo 2", Mukta, system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.2;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.pl-info {
+  border: 1px solid #17212b1f;
+  background: #fffdf6;
+  color: #17212b;
+  border-radius: 999px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex: none;
+}
+.pl-info svg { width: 20px; height: 20px; }
+.pl-blurb, .pl-role, .pl-score, .pl-winners, .pl-timer, .pl-solo {
+  margin: 4px 0;
+  font-size: 15px;
+  line-height: 1.35;
+}
+.pl-timer { font-weight: 700; }
+.pl-role { font-weight: 600; }
+.pl-score { color: #43536a; }
+.pl-solo { color: #43536a; font-size: 14px; text-align: left; }
+.pl-row {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 6px;
+}
+.pl-play {
+  border: none;
+  background: #f2a33a;
+  color: #17212b;
+  border-radius: 999px;
+  padding: 8px 22px;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  flex: none;
+}
+.pl-play:disabled { opacity: 0.55; cursor: default; }
+.pl-leave {
+  border: 1px solid #17212b1f;
+  background: #fffdf6;
+  color: #17212b;
+  border-radius: 999px;
+  padding: 8px 20px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* How-to: centred modal elsewhere, bottom sheet on phones. margin:auto keeps
+   native dialog centring (margin:0 would pin it top-left). */
+.pl-howdlg {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  border: 1px solid #17212b1f;
+  border-radius: 14px;
+  background: #fbf4e4;
+  color: #17212b;
+  font-family: Mukta, system-ui, sans-serif;
+  padding: 16px 18px;
+  width: min(320px, calc(100vw - 32px));
+  box-shadow: 0 6px 24px rgba(23, 33, 43, 0.3);
+}
+.pl-howdlg::backdrop { background: rgba(16, 26, 42, 0.45); }
+.pl-howdlg h2 {
+  font-family: "Baloo 2", Mukta, system-ui, sans-serif;
+  font-size: 19px;
+  margin: 0 0 4px;
+  line-height: 1.2;
+}
+.pl-howdlg .pl-blurb { font-size: 14px; opacity: 0.8; }
+.pl-howdlg ol { margin: 8px 0 12px; padding-left: 22px; font-size: 15px; }
+.pl-howdlg li { margin: 4px 0; }
+
+/* Tutorial: three cards side by side, stacked on phones. */
+.pl-tut { width: min(560px, calc(100vw - 32px)); }
+.pl-tut-cards {
+  display: flex;
+  gap: 8px;
+  margin: 10px 0 4px;
+}
+.pl-tut-card {
+  flex: 1 1 0;
+  min-width: 0;
+  background: #fffdf6;
+  border: 1px solid #17212b1f;
+  border-radius: 12px;
+  padding: 10px 10px 12px;
+  text-align: center;
+}
+.pl-tut-card h3 {
+  font-family: "Baloo 2", Mukta, system-ui, sans-serif;
+  font-size: 15px;
+  margin: 6px 0 2px;
+  line-height: 1.2;
+}
+.pl-tut-card p { font-size: 14px; line-height: 1.4; margin: 0; }
+.pl-tut-pic svg {
+  width: 96px;
+  height: 64px;
+  color: #23395d;
+}
+.pl-tut-dash {
+  stroke-dasharray: 6 5;
+  animation: pl-tut-march 1s linear infinite;
+}
+.pl-tut-bob {
+  animation: pl-tut-bob 1.6s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center bottom;
+}
+.pl-tut-tap {
+  fill: #f2a33a;
+  stroke: none;
+  animation: pl-tut-tap 1.4s ease-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+@keyframes pl-tut-march { to { stroke-dashoffset: -22; } }
+@keyframes pl-tut-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+@keyframes pl-tut-tap { 0% { opacity: 0.2; transform: scale(0.5); } 40% { opacity: 1; transform: scale(1.15); } 100% { opacity: 0.2; transform: scale(0.5); } }
+@media (max-width: 560px) {
+  .pl-tut-cards { flex-direction: column; }
+  .pl-tut-card { text-align: left; }
+  .pl-tut-pic { float: right; margin-left: 8px; }
+  .pl-tut-pic svg { width: 72px; height: 48px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pl-tut-dash, .pl-tut-bob, .pl-tut-tap { animation: none; }
+}
+
+.pl-confetti {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.pl-confetti span {
+  position: absolute;
+  top: -12px;
+  width: 9px;
+  height: 14px;
+  border-radius: 2px;
+  animation: pl-fall 2.6s ease-in forwards;
+}
+@keyframes pl-fall {
+  to { transform: translateY(110vh) rotate(540deg); }
+}
+
+.pl-chat {
+  position: absolute;
+  bottom: calc(10px + env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(480px, calc(100% - 20px));
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+}
+.pl-chatform {
+  display: flex;
+  gap: 6px;
+  width: 100%;
+  background: #fbf4e4;
+  border: 1px solid #17212b1f;
+  border-radius: 999px;
+  box-shadow: 0 2px 8px #0003;
+  padding: 5px 5px 5px 16px;
+}
+.pl-chatinput {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 16px;
+  outline: none;
+}
+.pl-send {
+  border: none;
+  background: #f2a33a;
+  color: #17212b;
+  border-radius: 999px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex: none;
+}
+
+.pl-emotes {
+  position: absolute;
+  bottom: calc(10px + env(safe-area-inset-bottom));
+  left: calc(10px + env(safe-area-inset-left));
+  display: flex;
+  gap: 6px;
+}
+.pl-emote {
+  position: relative;
+  border: 1px solid #17212b1f;
+  background: #fbf4e4;
+  color: #17212b;
+  border-radius: 999px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #0003;
+}
+.pl-emote svg {
+  width: 26px;
+  height: 26px;
+}
+/* Pressed feedback: a quick scale pop plus a marigold ring that drains
+   over the emote's length (--emote-dur is set per press). */
+.pl-emote.pl-hit {
+  animation: pl-ping 0.3s ease-out;
+}
+.pl-emote.pl-hit::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 999px;
+  border: 3px solid #f2a33a;
+  animation: pl-ring var(--emote-dur, 1.2s) linear forwards;
+  pointer-events: none;
+}
+@keyframes pl-ping {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.25); }
+  100% { transform: scale(1); }
+}
+@keyframes pl-ring {
+  from { opacity: 1; transform: scale(0.85); }
+  to { opacity: 0; transform: scale(1.2); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pl-emote.pl-hit { animation: none; }
+  .pl-emote.pl-hit::after { animation: none; opacity: 0; }
+}
+/* Phones show one smile button that opens the five; roomier screens show
+   all five at once. */
+.pl-smile { display: none; }
+
+.pl-side {
+  position: absolute;
+  bottom: calc(10px + env(safe-area-inset-bottom));
+  right: calc(10px + env(safe-area-inset-right));
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.pl-iconbtn {
+  border: 1px solid #17212b1f;
+  background: #fbf4e4;
+  color: #17212b;
+  border-radius: 999px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #0003;
+}
+.pl-iconbtn[aria-pressed="true"] {
+  background: #23395d;
+  color: #fbf4e4;
+}
+
+/* Story button (created by index.ts). */
+.pl-storybtn {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: calc(108px + env(safe-area-inset-bottom));
+  border: none;
+  background: #23395d;
+  color: #fbf4e4;
+  border-radius: 999px;
+  padding: 10px 22px;
+  font-family: Mukta, system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 4px 14px #0005;
+  z-index: 11;
+  max-width: calc(100% - 32px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Touch joystick (created by player.ts). */
+.pl-stick {
+  position: absolute;
+  width: 112px;
+  height: 112px;
+  margin: -56px 0 0 -56px;
+  border: 2px solid #fbf4e488;
+  background: #17212b33;
+  border-radius: 999px;
+  z-index: 9;
+  pointer-events: none;
+}
+.pl-stick-knob {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 48px;
+  height: 48px;
+  background: #fbf4e4ee;
+  border-radius: 999px;
+  box-shadow: 0 2px 8px #0005;
+}
+
+/* Game floating words + throw UI (created by gameview.ts). */
+.gv-word {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  font-family: "Baloo 2", Mukta, system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 26px;
+  color: #c8443a;
+  text-shadow: 0 2px 0 #fbf4e4, 0 0 12px #fbf4e4;
+  pointer-events: none;
+  animation: gv-rise 1.4s ease-out forwards;
+  z-index: 12;
+}
+@keyframes gv-rise {
+  0% { opacity: 0; margin-top: 10px; }
+  15% { opacity: 1; }
+  100% { opacity: 0; margin-top: -46px; }
+}
+.gv-aim {
+  position: absolute;
+  right: calc(10px + env(safe-area-inset-right));
+  bottom: calc(190px + env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  z-index: 11;
+}
+.gv-power {
+  width: 14px;
+  height: 120px;
+  border: 1px solid #17212b1f;
+  background: #fbf4e4;
+  border-radius: 999px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px #0003;
+}
+.gv-power-fill {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, #3d7a57, #f2a33a 60%, #c8443a);
+  transform: scaleY(0);
+  transform-origin: bottom;
+}
+.gv-throw {
+  border: none;
+  background: #c8443a;
+  color: #fff;
+  font-family: Mukta, system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  border-radius: 999px;
+  padding: 10px 18px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #0003;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Narrow phones: place card and game bar stack top-left, never wider than
+   the screen, so the character stays uncovered. */
+@media (max-width: 560px) {
+  .pl-top {
+    max-width: calc(100vw - 20px);
+    padding: 6px 10px 6px 6px;
+  }
+  .pl-place strong { font-size: 15px; }
+  .pl-game {
+    top: calc(86px + env(safe-area-inset-top));
+    left: calc(10px + env(safe-area-inset-left));
+    transform: none;
+    width: min(340px, calc(100vw - 20px));
+    padding: 8px 10px;
+    max-height: 46vh;
+  }
+  .pl-game.pl-live {
+    width: calc(100vw - 20px);
+    max-height: none;
+    padding: 4px 6px 6px 10px;
+  }
+  .pl-game.pl-myturn { padding: 3px 5px 5px 9px; }
+  .pl-row1 { gap: 6px; min-height: 44px; }
+  .pl-livename { font-size: 14px; max-width: 12ch; }
+  .pl-livetimer { font-size: 14px; }
+  .pl-livehint { font-size: 14px; }
+  .pl-livescore { font-size: 14px; }
+  .pl-throws { font-size: 22px; }
+  .pl-game h2 { font-size: 17px; }
+  .pl-gname { font-size: 15px; }
+  .pl-offline {
+    top: auto;
+    bottom: calc(70px + env(safe-area-inset-bottom));
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    white-space: nowrap;
+  }
+  .pl-howdlg {
+    inset: auto 0 0 0;
+    width: 100%;
+    max-width: 100%;
+    border-radius: 16px 16px 0 0;
+    border-left: none;
+    border-right: none;
+    border-bottom: none;
+    max-height: 70vh;
+    overflow-y: auto;
+  }
+  .pl-chat { bottom: calc(8px + env(safe-area-inset-bottom)); }
+  .pl-emotes {
+    bottom: calc(70px + env(safe-area-inset-bottom));
+    left: calc(8px + env(safe-area-inset-left));
+  }
+  /* One smile button; the five appear only when it opens them. */
+  .pl-emotes .pl-emote:not(.pl-smile) { display: none; }
+  .pl-emotes.open .pl-emote:not(.pl-smile) { display: flex; }
+  .pl-emotes.open {
+    flex-wrap: wrap;
+    max-width: calc(100vw - 16px);
+    right: calc(8px + env(safe-area-inset-right));
+    bottom: calc(128px + env(safe-area-inset-bottom));
+  }
+  .pl-smile { display: flex; }
+  .pl-storybtn { bottom: calc(120px + env(safe-area-inset-bottom)); }
+  .gv-aim { bottom: calc(228px + env(safe-area-inset-bottom)); }
+}
+
+/* Short landscape phones: slim everything, game card scrolls. */
+@media (max-height: 500px) {
+  .pl-top { max-width: calc(100vw - 20px); padding: 6px 10px 6px 6px; }
+  .pl-place strong { font-size: 14px; }
+  .pl-counts { font-size: 12px; }
+  .pl-game {
+    top: calc(10px + env(safe-area-inset-top));
+    left: auto;
+    right: calc(8px + env(safe-area-inset-right));
+    transform: none;
+    width: min(300px, calc(100% - 220px));
+    max-height: calc(100vh - 190px);
+    padding: 6px 10px;
+  }
+  .pl-game h2 { font-size: 15px; }
+  .pl-blurb, .pl-role, .pl-score, .pl-timer { font-size: 13px; }
+  .pl-chat { width: min(360px, calc(100% - 200px)); left: 8px; transform: none; }
+  .pl-emotes { display: flex; left: calc(376px + env(safe-area-inset-left)); bottom: calc(8px + env(safe-area-inset-bottom)); }
+  .pl-storybtn { left: 200px; transform: none; max-width: calc(100% - 420px); }
+  .pl-storybtn { bottom: calc(70px + env(safe-area-inset-bottom)); }
+}
+
+/* Very small landscape: chat keeps room, one smile opens the five, keys 1-5 work too. */
+@media (max-height: 500px) and (max-width: 700px) {
+  .pl-emotes .pl-emote:not(.pl-smile) { display: none; }
+  .pl-emotes.open .pl-emote:not(.pl-smile) { display: flex; }
+  .pl-smile { display: flex; }
+  .pl-chat { width: calc(100% - 120px); }
+}
+
+/* Up to laptop widths the centred chat would run under the left emotes, so
+   emotes and side tools sit in a row above it instead. */
+@media (max-width: 1100px) {
+  .pl-emotes, .pl-side { bottom: calc(76px + env(safe-area-inset-bottom)); }
+  .pl-side { flex-direction: row; }
+  .pl-emote, .pl-iconbtn { width: 44px; }
+  .pl-emotes { gap: 2px; }
+  .pl-chatform { margin-top: 0; }
+}
+
+/* One game card: name plus local script on one line, blurb, big Play. */
+.pl-ghead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+}
+.pl-gblurb {
+  font-size: 14px;
+  color: #43536a;
+  line-height: 1.3;
+  margin: 4px 0;
+  text-align: center;
+}
+.pl-playbig {
+  padding: 12px 38px;
+  font-size: 18px;
+}
+/* Turn games: a gentle pulse, never covering the character. */
+.pl-turn {
+  margin: 4px 0;
+  font-weight: 700;
+  font-size: 16px;
+  color: #a93226;
+  animation: pl-turnpulse 1.6s ease-in-out infinite;
+}
+@keyframes pl-turnpulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pl-turn { animation: none; }
+}
+
+/* Narrated film: speaker + menu top-left, subtitle above the chat, phrase card. */
+.pl-film {
+  position: absolute;
+  top: calc(148px + env(safe-area-inset-top));
+  left: calc(10px + env(safe-area-inset-left));
+  right: auto;
+  display: flex;
+  gap: 6px;
+  z-index: 11;
+}
+.pl-film button { pointer-events: auto; }
+.pl-film-spk {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+}
+.pl-film-menu {
+  position: absolute;
+  top: 50px;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: #fbf4e4;
+  border: 1px solid #17212b1f;
+  border-radius: 14px;
+  box-shadow: 0 4px 16px #0005;
+  padding: 8px;
+  min-width: 220px;
+  max-width: calc(100vw - 32px);
+}
+.pl-film-menu[hidden] { display: none !important; }
+.pl-film-head {
+  font-family: "Baloo 2", Mukta, system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 2px 8px 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.pl-film-menu button {
+  border: 1px solid #17212b1f;
+  background: #fffdf6;
+  color: #17212b;
+  font-family: Mukta, system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  border-radius: 10px;
+  padding: 9px 12px;
+  cursor: pointer;
+  min-height: 44px;
+  text-align: left;
+}
+.pl-film-menu button:hover { background: #f2a33a33; }
+/* While a round runs the game owns the centre: subtitles move to the top
+   strip (below the cards, above the arena) instead of the lower middle. */
+.pl-sub.pl-sub-round {
+  bottom: auto;
+  top: calc(126px + env(safe-area-inset-top));
+}
+.pl-sub {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  unicode-bidi: plaintext;
+  bottom: calc(158px + env(safe-area-inset-bottom));
+  max-width: min(560px, calc(100% - 32px));
+  background: #17212bd9;
+  color: #fbf4e4;
+  border-radius: 12px;
+  padding: 8px 16px;
+  font-family: Mukta, system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.35;
+  text-align: center;
+  z-index: 11;
+  pointer-events: none;
+  transition: opacity 0.18s ease;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.pl-phrase {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%) rotate(-1.2deg);
+  bottom: calc(220px + env(safe-area-inset-bottom));
+  background: #fbf4e4;
+  border: 1px solid #17212b1f;
+  border-radius: 14px;
+  box-shadow: 0 6px 24px rgba(23, 33, 43, 0.3);
+  padding: 14px 20px 14px;
+  text-align: center;
+  z-index: 11;
+  max-width: min(340px, calc(100vw - 48px));
+  pointer-events: auto;
+}
+.pl-phrase[hidden] { display: none !important; }
+.pl-phrase-k {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #43536a;
+  padding-right: 40px;
+}
+.pl-phrase-big {
+  font-family: "Baloo 2", Mukta, system-ui, sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.pl-phrase-small { font-size: 14px; font-weight: 600; opacity: 0.8; }
+.pl-phrase-x {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  cursor: pointer;
+  width: 44px;
+  height: 44px;
+  color: #17212b;
+}
+@media (max-width: 560px) {
+  /* Top-right corner stays clear of the full-width game card below. */
+  .pl-film {
+    top: calc(10px + env(safe-area-inset-top));
+    left: auto;
+    right: calc(10px + env(safe-area-inset-right));
+  }
+  .pl-film-menu { left: auto; right: 0; }
+  .pl-sub { bottom: calc(182px + env(safe-area-inset-bottom)); font-size: 14px; }
+  /* In-round subtitles sit below the full-width game card, above the arena. */
+  .pl-sub.pl-sub-round {
+    bottom: auto;
+    top: calc(200px + env(safe-area-inset-top));
+    font-size: 14px;
+  }
+  .pl-phrase { bottom: calc(248px + env(safe-area-inset-bottom)); }
+  .pl-fence-toast { bottom: calc(170px + env(safe-area-inset-bottom)); }
+}
+
+/* Fence knock: short toast above the chat while a round runs. */
+.pl-fence-toast {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: calc(76px + env(safe-area-inset-bottom));
+  background: #23395d;
+  color: #fbf4e4;
+  border-radius: 999px;
+  padding: 10px 22px;
+  font-family: Mukta, system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  box-shadow: 0 4px 14px #0005;
+  z-index: 11;
+  max-width: calc(100% - 32px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
+
+/* Phones: the list hides behind a single Games pill bottom sheet. */
+@media (max-width: 560px) {
+  .pl-gamespill {
+    display: block;
+    border: none;
+    background: #f2a33a;
+    border-radius: 999px;
+    padding: 6px 18px;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+    min-height: 40px;
+  }
+  .pl-game .pl-glist, .pl-game .pl-solo { display: none; }
+  .pl-game.open .pl-glist, .pl-game.open .pl-solo { display: flex; }
+  .pl-game.open .pl-glist { flex-direction: column; }
+}

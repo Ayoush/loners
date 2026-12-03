@@ -1,0 +1,1700 @@
+{
+ "thar": {
+  "phrase": {
+   "local": "पधारो सा",
+   "latin": "Padharo Sa",
+   "meaning": "Welcome"
+  },
+  "chapters": [
+   {
+    "id": "arrive",
+    "title": "The Pink Palace of Winds",
+    "title_t": {
+     "hi": "हवाओं का गुलाबी महल"
+    },
+    "lines": [
+     {
+      "text": "You fly over gold dunes, and a pink palace rises with nine hundred and fifty three tiny windows.",
+      "cue": "desert_wind",
+      "t": {
+       "hi": "आप सुनहरे टीलों के ऊपर उड़ते हैं, और नौ सौ तिरपन छोटी खिड़कियों वाला एक गुलाबी महल उठता है।"
+      }
+     },
+     {
+      "text": "Morning light pours through every lattice, and the whole honeycomb glows rose gold.",
+      "cue": "sunrise_sweep",
+      "t": {
+       "hi": "सुबह की रोशनी हर जाली से छनती है, और पूरा शहद-छत्ता गुलाबी सोने जैसा चमकता है।"
+      }
+     },
+     {
+      "text": "Below the hot sand, cool water waits at the bottom of three thousand five hundred steps.",
+      "t": {
+       "hi": "गर्म रेत के नीचे, तीन हज़ार पाँच सौ सीढ़ियों की तली में ठंडा पानी इंतज़ार करता है।"
+      }
+     },
+     {
+      "text": "You climb down into cool blue shadow while the desert heat stays waiting far above.",
+      "t": {
+       "hi": "आप ठंडी नीली छाँव में उतरते जाते हैं, जबकि रेगिस्तान की गर्मी ऊपर ही ठहरी रहती है।"
+      }
+     },
+     {
+      "text": "Children laugh on the steps, and their voices ring softly against the old stone.",
+      "t": {
+       "hi": "बच्चे सीढ़ियों पर हँसते हैं, और उनकी आवाज़ें पुराने पत्थर से टकराकर धीरे से गूँजती हैं।"
+      }
+     },
+     {
+      "text": "Five storeys of pink stone rise above the bazaar, built in seventeen ninety nine.",
+      "cue": "market_wakes",
+      "t": {
+       "hi": "गुलाबी पत्थर की पाँच मंज़िलें बाज़ार के ऊपर उठती हैं, सत्रह सौ निन्यानवे में बनीं।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "history",
+    "title": "The Trees People Hugged",
+    "title_t": {
+     "hi": "जिन पेड़ों से लोग लिपट गए"
+    },
+    "lines": [
+     {
+      "text": "In seventeen thirty, this desert witnesses a sacrifice the whole world still remembers.",
+      "cue": "desert_wind",
+      "t": {
+       "hi": "सत्रह सौ तीस में, इस रेगिस्तान ने एक ऐसा बलिदान देखा, जिसे सारी दुनिया आज भी याद करती है।"
+      }
+     },
+     {
+      "text": "Amrita Devi hugs a khejri tree, and three hundred and sixty three villagers stand with her.",
+      "t": {
+       "hi": "अमृता देवी एक खेजड़ी से लिपट जाती हैं, और तीन सौ तिरसठ गाँववाले उनके साथ खड़े हो जाते हैं।"
+      }
+     },
+     {
+      "text": "They give their lives for the trees, because a tree here means shade, fodder and food.",
+      "t": {
+       "hi": "वे पेड़ों के लिए अपनी जान दे देते हैं, क्योंकि यहाँ पेड़ का मतलब है छाँव, चारा और खाना।"
+      }
+     },
+     {
+      "text": "The king's men leave, and the green khejri trees keep standing in the sand.",
+      "cue": "butterflies",
+      "t": {
+       "hi": "राजा के लोग लौट जाते हैं, और हरी खेजड़ियाँ रेत में खड़ी रह जाती हैं।"
+      }
+     },
+     {
+      "text": "Today every child here knows her name, and every sapling gets watered like family.",
+      "t": {
+       "hi": "आज यहाँ हर बच्चा उनका नाम जानता है, और हर पौधे को परिवार जैसा पानी मिलता है।"
+      }
+     },
+     {
+      "text": "Three centuries later, her courage still shades every sapling planted here.",
+      "t": {
+       "hi": "तीन सदियों बाद भी, उनकी हिम्मत यहाँ लगाए हर पौधे को छाँव देती है।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "invention",
+    "title": "A Foot from Jaipur",
+    "title_t": {
+     "hi": "जयपुर का एक पैर"
+    },
+    "lines": [
+     {
+      "text": "In nineteen sixty eight, a surgeon and a craftsman build a foot in nearby Jaipur.",
+      "t": {
+       "hi": "उन्नीस सौ अड़सठ में, एक डॉक्टर और एक कारीगर पास के जयपुर में एक पैर बनाते हैं।"
+      }
+     },
+     {
+      "text": "Rubber and wood shape a limb that costs only tens of dollars to make.",
+      "t": {
+       "hi": "रबड़ और लकड़ी से बना यह पैर इतना सस्ता पड़ता है कि हर कोई इसे ले सके।"
+      }
+     },
+     {
+      "text": "Farmers squat in the fields, walk barefoot, and ride bicycles with it.",
+      "cue": "cyclists",
+      "t": {
+       "hi": "किसान इससे खेतों में उकड़ूँ बैठते हैं, नंगे पैर चलते हैं, और साइकिल भी चलाते हैं।"
+      }
+     },
+     {
+      "text": "No shoe fits over it, and no shoe needs to, because it works bare.",
+      "t": {
+       "hi": "इस पर कोई जूता नहीं चढ़ता, और चढ़ने की ज़रूरत भी नहीं, क्योंकि यह नंगे पैर ही काम करता है।"
+      }
+     },
+     {
+      "text": "Millions of people across the world walk to work on this humble desert gift.",
+      "cue": "desert_wind",
+      "t": {
+       "hi": "दुनिया भर में लाखों लोग इस सीधे-सादे रेगिस्तानी तोहफ़े पर काम पर जाते हैं।"
+      }
+     },
+     {
+      "text": "One simple design keeps giving steps back, year after year.",
+      "t": {
+       "hi": "एक सीधा-सादा डिज़ाइन साल दर साल क़दम लौटाता रहता है।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "life",
+    "title": "Shade, Water and Stories",
+    "title_t": {
+     "hi": "छाँव, पानी और कहानियाँ"
+    },
+    "lines": [
+     {
+      "text": "June heat settles like a heavy blanket, and the stepwell turns cool as evening.",
+      "cue": "desert_wind",
+      "t": {
+       "hi": "जून की गर्मी भारी कंबल जैसी जम जाती है, और बावड़ी शाम जैसी ठंडी हो जाती है।"
+      }
+     },
+     {
+      "text": "Neighbours gather on the steps to share water, shade, and the day's news.",
+      "cue": "picnic",
+      "t": {
+       "hi": "पड़ोसी सीढ़ियों पर जुटते हैं, पानी, छाँव और दिन भर की खबरें बाँटने।"
+      }
+     },
+     {
+      "text": "A guest never leaves hungry here, because desert people share everything they have.",
+      "t": {
+       "hi": "यहाँ कोई मेहमान भूखा नहीं लौटता, क्योंकि रेगिस्तान के लोग अपना सब कुछ बाँटते हैं।"
+      }
+     },
+     {
+      "text": "Grandparents plant khejri saplings for grandchildren they may never meet.",
+      "t": {
+       "hi": "दादा-दादी उन नाती-पोतों के लिए खेजड़ी के पौधे लगाते हैं, जिनसे वे शायद कभी मिलें भी नहीं।"
+      }
+     },
+     {
+      "text": "Every drop gets thanked, and every young tree gets guarded like a child.",
+      "t": {
+       "hi": "हर बूँद का शुक्रिया अदा होता है, और हर छोटे पेड़ की बच्चे जैसी रखवाली होती है।"
+      }
+     },
+     {
+      "text": "Khejri pods feed the goats in summer, and khejri shade shelters everyone.",
+      "t": {
+       "hi": "खेजड़ी की फलियाँ गर्मियों में बकरियों का पेट भरती हैं, और खेजड़ी की छाँव सभी को सहारा देती है।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "today",
+    "title": "Sunlight Into Power",
+    "title_t": {
+     "hi": "धूप से बिजली"
+    },
+    "lines": [
+     {
+      "text": "In October twenty twenty four, India crosses ninety gigawatts of solar power.",
+      "t": {
+       "hi": "अक्तूबर दो हज़ार चौबीस में, भारत नब्बे गीगावाट सौर बिजली को पार कर जाता है।"
+      }
+     },
+     {
+      "text": "Rajasthan leads every state, with more than twenty four gigawatts of blue panels.",
+      "t": {
+       "hi": "राजस्थान हर राज्य से आगे है, चौबीस गीगावाट से ज़्यादा नीले पैनलों के साथ।"
+      }
+     },
+     {
+      "text": "The same sun that scorched these fields now lights millions of homes.",
+      "cue": "sunrise_sweep",
+      "t": {
+       "hi": "वही सूरज जो इन खेतों को झुलसाता था, अब लाखों घरों में उजाला करता है।"
+      }
+     },
+     {
+      "text": "Children count the shimmering rows on the way to school and dream big.",
+      "t": {
+       "hi": "बच्चे स्कूल जाते हुए चमचमाती कतारें गिनते हैं, और बड़े सपने देखते हैं।"
+      }
+     },
+     {
+      "text": "The desert that tested travellers for centuries now powers the future for the whole country.",
+      "cue": "desert_wind",
+      "t": {
+       "hi": "जिस रेगिस्तान ने सदियों तक मुसाफ़िरों को आज़माया, वही अब पूरे देश का कल रोशन करता है।"
+      }
+     },
+     {
+      "text": "In twenty twenty four alone, Rajasthan adds seven gigawatts of new panels.",
+      "t": {
+       "hi": "सिर्फ़ दो हज़ार चौबीस में, राजस्थान सात गीगावाट नए पैनल जोड़ता है।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "game",
+    "title": "Pakdam Pakdai",
+    "title_t": {
+     "hi": "पकड़म पकड़ाई"
+    },
+    "lines": [
+     {
+      "text": "At sunset the lanes fill with shouting, because pakdam pakdai time begins.",
+      "cue": "fireflies",
+      "t": {
+       "hi": "सूरज ढलते ही गलियाँ शोर से भर जाती हैं, क्योंकि पकड़म पकड़ाई का वक़्त शुरू होता है।"
+      }
+     },
+     {
+      "text": "One player counts aloud with eyes shut while the rest scatter giggling.",
+      "t": {
+       "hi": "एक खिलाड़ी आँखें मींचकर ज़ोर से गिनता है, जबकि बाकी हँसते हुए इधर-उधर छिपते हैं।"
+      }
+     },
+     {
+      "text": "The catcher sprints and teases, and a gentle touch passes the chase along.",
+      "t": {
+       "hi": "पकड़ने वाला दौड़ता है, चिढ़ाता है, और हल्का सा छूते ही पकड़ आगे बढ़ जाती है।"
+      }
+     },
+     {
+      "text": "Fast feet matter more than anything, and no toys or tools are needed.",
+      "t": {
+       "hi": "यहाँ तेज़ पैर ही सब कुछ हैं, और कोई खिलौना या सामान नहीं चाहिए।"
+      }
+     },
+     {
+      "text": "Every child takes a turn running, and every child takes a turn caught.",
+      "t": {
+       "hi": "हर बच्चा दौड़ने की बारी लेता है, और हर बच्चा पकड़े जाने की भी।"
+      }
+     },
+     {
+      "text": "The rules fit in one breath, so even the youngest child can lead.",
+      "t": {
+       "hi": "नियम एक साँस में समा जाते हैं, इसलिए सबसे छोटा बच्चा भी अगुआ बन सकता है।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "kindness",
+    "title": "The Guest Counts as God",
+    "title_t": {
+     "hi": "मेहमान भगवान के बराबर"
+    },
+    "lines": [
+     {
+      "text": "Here a guest ranks as family, and the best cushion always finds the visitor.",
+      "cue": "greeting_bow",
+      "t": {
+       "hi": "यहाँ मेहमान परिवार जैसा है, और सबसे अच्छी गद्दी हमेशा मेहमान को ही मिलती है।"
+      }
+     },
+     {
+      "text": "Mothers press extra food onto your plate and wave away every polite refusal.",
+      "cue": "bread_oven",
+      "t": {
+       "hi": "माएँ आपकी थाली में और खाना रख देती हैं, और हर शरमाई ना को हँसकर टाल देती हैं।"
+      }
+     },
+     {
+      "text": "Water gets offered before questions, because thirst comes first in the desert.",
+      "cue": "tea_pour",
+      "t": {
+       "hi": "सवालों से पहले पानी पेश होता है, क्योंकि रेगिस्तान में प्यास सबसे पहले आती है।"
+      }
+     },
+     {
+      "text": "Elders call this atithi devo bhava, which means the guest counts as god.",
+      "t": {
+       "hi": "बुज़ुर्ग इसे अतिथि देवो भव कहते हैं, यानी मेहमान भगवान के बराबर होता है।"
+      }
+     },
+     {
+      "text": "From this sandy doorstep comes one truth: all people eat at one table.",
+      "t": {
+       "hi": "इस रेतीली दहलीज़ से एक सच मिलता है, सभी लोग एक ही मेज़ पर खाते हैं।"
+      }
+     },
+     {
+      "text": "Leave some room in your bag, because gifts follow guests to the door.",
+      "t": {
+       "hi": "थैले में थोड़ी जगह रखिए, क्योंकि तोहफ़े मेहमानों को दरवाज़े तक छोड़ने आते हैं।"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "punjab": {
+  "phrase": {
+   "local": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ",
+   "latin": "Sat Sri Akaal",
+   "meaning": "A warm Punjabi hello"
+  },
+  "chapters": [
+   {
+    "id": "arrive",
+    "title": "Five Rivers of Gold",
+    "title_t": {
+     "hi": "सोने जैसी पाँच नदियाँ"
+    },
+    "lines": [
+     {
+      "text": "Five rivers feed this land, and golden wheat rolls to the sky.",
+      "cue": "sunrise_sweep",
+      "t": {
+       "hi": "पाँच नदियाँ इस धरती को सींचती हैं, और सुनहरा गेहूँ आसमान तक लहराता है।"
+      }
+     },
+     {
+      "text": "In winter the mustard fields burst yellow, row after buzzing row.",
+      "t": {
+       "hi": "सर्दियों में सरसों के खेत पीले फूट पड़ते हैं, भिनभिनाती कतार दर कतार।"
+      }
+     },
+     {
+      "text": "The Golden Temple glows over its holy pool like a lamp on water.",
+      "cue": "diya_lamps",
+      "t": {
+       "hi": "स्वर्ण मंदिर अपने पवित्र सरोवर पर पानी में दीये जैसा जगमगाता है।"
+      }
+     },
+     {
+      "text": "You follow the smell of fresh rotis toward a kitchen that never closes.",
+      "t": {
+       "hi": "आप ताज़ा रोटियों की खुशबू के पीछे चलते हैं, एक ऐसे लंगर की ओर जो कभी बंद नहीं होता।"
+      }
+     },
+     {
+      "text": "Drums beat far off, and your feet start tapping by themselves.",
+      "cue": "drum_circle",
+      "t": {
+       "hi": "दूर ढोल बजता है, और आपके पैर अपने आप थिरकने लगते हैं।"
+      }
+     },
+     {
+      "text": "You arrive hungry without knowing it, and the fields promise to fix that.",
+      "t": {
+       "hi": "आपको पता भी नहीं चलता कि आप भूखे आए हैं, और खेत वादा करते हैं कि वे इसे ठीक करेंगे।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "history",
+    "title": "A Kitchen for Everyone",
+    "title_t": {
+     "hi": "सबके लिए एक लंगर"
+    },
+    "lines": [
+     {
+      "text": "Every day this kitchen serves between seventy five thousand and one hundred thousand free meals.",
+      "cue": "bread_oven",
+      "t": {
+       "hi": "यह लंगर हर रोज़ पचहत्तर हज़ार से एक लाख तक मुफ़्त खाने खिलाता है।"
+      }
+     },
+     {
+      "text": "Sikh gurus begin this langar centuries ago so all people eat as equals.",
+      "t": {
+       "hi": "सिख गुरुओं ने सदियों पहले यह लंगर शुरू किया, ताकि सब बराबर बैठकर खाएँ।"
+      }
+     },
+     {
+      "text": "Young and old sit in one long line on the floor, shoulder to shoulder.",
+      "cue": "picnic",
+      "t": {
+       "hi": "छोटे और बड़े फ़र्श पर एक लंबी पंगत में कंधे से कंधा मिलाकर बैठते हैं।"
+      }
+     },
+     {
+      "text": "Volunteers roll the rotis, wash endless dishes, and serve with folded hands.",
+      "t": {
+       "hi": "सेवादार रोटियाँ बेलते हैं, ढेरों बर्तन माँजते हैं, और हाथ जोड़कर परोसते हैं।"
+      }
+     },
+     {
+      "text": "Nobody asks who you are here, and nobody ever gets turned away.",
+      "t": {
+       "hi": "यहाँ कोई नहीं पूछता आप कौन हैं, और कोई कभी खाली नहीं लौटता।"
+      }
+     },
+     {
+      "text": "The pots never cool here, because hunger never keeps office hours.",
+      "t": {
+       "hi": "यहाँ बटलोई कभी ठंडी नहीं होती, क्योंकि भूख कभी दफ़्तर के घंटे नहीं देखती।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "invention",
+    "title": "Wheat That Fed a Country",
+    "title_t": {
+     "hi": "वह गेहूँ जिसने देश को खिलाया"
+    },
+    "lines": [
+     {
+      "text": "In the nineteen sixties, Punjab leads a farming breakthrough from Ludhiana.",
+      "t": {
+       "hi": "उन्नीस सौ साठ के दशक में, पंजाब लुधियाने से खेती की नई राह का अगुआ बनता है।"
+      }
+     },
+     {
+      "text": "Scientists at the farm university breed short wheat that yields far more grain.",
+      "t": {
+       "hi": "खेती विश्वविद्यालय के वैज्ञानिक बौना गेहूँ तैयार करते हैं, जो कहीं ज़्यादा दाना देता है।"
+      }
+     },
+     {
+      "text": "The new seeds drink the same water and return double the harvest.",
+      "cue": "cows_stroll",
+      "t": {
+       "hi": "नए बीज उतना ही पानी पीते हैं, और दोगुनी फ़सल लौटाते हैं।"
+      }
+     },
+     {
+      "text": "Silos fill to bursting, and a country that feared hunger starts feeding itself.",
+      "t": {
+       "hi": "गोदाम भरकर फूटने लगते हैं, और भूख से डरता देश खुद अपना पेट भरने लगता है।"
+      }
+     },
+     {
+      "text": "Today every loaf here carries a whisper of those clever seeds.",
+      "t": {
+       "hi": "आज यहाँ की हर रोटी में उन समझदार बीजों की सरगोशी बसी है।"
+      }
+     },
+     {
+      "text": "Dwarf wheat ripens on small farms across the plain, short stems heavy with grain.",
+      "cue": "butterflies",
+      "t": {
+       "hi": "बौना गेहूँ मैदान के छोटे खेतों में पकता है, छोटे तनों पर भारी बालियों के साथ।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "life",
+    "title": "Open Doors and Tuned Drums",
+    "title_t": {
+     "hi": "खुले दरवाज़े और सधे ढोल"
+    },
+    "lines": [
+     {
+      "text": "Doors stay open here, and drums stay tuned for any small excuse.",
+      "cue": "drum_circle",
+      "t": {
+       "hi": "यहाँ दरवाज़े खुले रहते हैं, और छोटी सी खुशी पर ढोल सधा तैयार रहता है।"
+      }
+     },
+     {
+      "text": "Work starts in the fields before sunrise, with fog on the mustard flowers.",
+      "cue": "sunrise_sweep",
+      "t": {
+       "hi": "खेतों में काम सूरज से पहले शुरू होता है, सरसों के फूलों पर धुंध लिए।"
+      }
+     },
+     {
+      "text": "Lunch tastes of mustard greens and sharp peppery oil pressed nearby.",
+      "t": {
+       "hi": "दोपहर के खाने में सरसों का साग और पास ही पिरा तीखा तेल होता है।"
+      }
+     },
+     {
+      "text": "Nobody eats alone if neighbours can help it, and laughter arrives uninvited.",
+      "t": {
+       "hi": "पड़ोसी होते हुए कोई अकेला नहीं खाता, और हँसी बिना बुलाए आ जाती है।"
+      }
+     },
+     {
+      "text": "Guests turn into cousins here, only ever lost, and never strange.",
+      "t": {
+       "hi": "यहाँ मेहमान भाई-बहन बन जाते हैं, जो बस रास्ता भूल गए हों, अजनबी कभी नहीं।"
+      }
+     },
+     {
+      "text": "Come hungry and leave happy, because the table stretches for everyone.",
+      "cue": "picnic",
+      "t": {
+       "hi": "भूखे आइए और खुश जाइए, क्योंकि मेज़ सभी के लिए लंबी है।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "today",
+    "title": "Bronze in Paris",
+    "title_t": {
+     "hi": "पेरिस में काँस्य"
+    },
+    "lines": [
+     {
+      "text": "In August twenty twenty four, the Indian hockey team wins Olympic bronze in Paris.",
+      "cue": "fireworks",
+      "t": {
+       "hi": "अगस्त दो हज़ार चौबीस में, भारतीय हॉकी टीम पेरिस में ओलंपिक काँस्य जीतती है।"
+      }
+     },
+     {
+      "text": "They beat Spain two goals to one, with ten Punjab players in the squad.",
+      "t": {
+       "hi": "वे स्पेन को दो के मुक़ाबले एक गोल से हराते हैं, और टीम में पंजाब के दस खिलाड़ी होते हैं।"
+      }
+     },
+     {
+      "text": "Back home the streets fill with drums, and every lane starts dancing.",
+      "cue": "drum_circle",
+      "t": {
+       "hi": "घर पर गलियाँ ढोल से भर जाती हैं, और हर गली नाचने लगती है।"
+      }
+     },
+     {
+      "text": "The state promises one crore rupees to each of its heroes.",
+      "t": {
+       "hi": "राज्य अपने हर नायक को एक करोड़ रुपये देने का वादा करता है।"
+      }
+     },
+     {
+      "text": "Every child with a stick now dreams a little bigger than before.",
+      "t": {
+       "hi": "हॉकी लिए हर बच्चा अब पहले से थोड़े बड़े सपने देखता है।"
+      }
+     },
+     {
+      "text": "Ten players from Punjab villages carry the hopes of a whole state.",
+      "t": {
+       "hi": "पंजाब के गाँवों के दस खिलाड़ी पूरे राज्य की उम्मीदें उठाते हैं।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "game",
+    "title": "Seven Stones",
+    "title_t": {
+     "hi": "सात पत्थर"
+    },
+    "lines": [
+     {
+      "text": "Seven flat stones stack into a tower, and one rubber ball decides everything.",
+      "cue": "cricket_kids",
+      "t": {
+       "hi": "सात चपटे पत्थर मीनार बनते हैं, और एक रबड़ की गेंद सब कुछ तय करती है।"
+      }
+     },
+     {
+      "text": "One team smashes the tower apart, then scrambles to build it back.",
+      "t": {
+       "hi": "एक टीम मीनार तोड़ देती है, फिर हड़बड़ाकर उसे वापस जोड़ती है।"
+      }
+     },
+     {
+      "text": "The other side hurls the ball hard, and every dive kicks up dust.",
+      "cue": "football_kids",
+      "t": {
+       "hi": "दूसरी टीम गेंद ज़ोर से फेंकती है, और हर गोता धूल उड़ा देता है।"
+      }
+     },
+     {
+      "text": "Children still play it in every lane with stones and a ball.",
+      "t": {
+       "hi": "बच्चे आज भी हर गली में इसे पत्थरों और एक गेंद से खेलते हैं।"
+      }
+     },
+     {
+      "text": "Rebuild the stack before the ball finds you, and your team takes the glory.",
+      "t": {
+       "hi": "गेंद के लगने से पहले मीनार जोड़ लें, और जीत आपकी टीम की।"
+      }
+     },
+     {
+      "text": "Knock the tower flat, then run, because the ball is already coming back.",
+      "t": {
+       "hi": "मीनार गिराइए, फिर भागिए, क्योंकि गेंद पहले ही लौट रही है।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "kindness",
+    "title": "Nobody Eats Alone",
+    "title_t": {
+     "hi": "कोई अकेला नहीं खाता"
+    },
+    "lines": [
+     {
+      "text": "The Golden Temple kitchen feeds everyone who comes, every single day.",
+      "cue": "bread_oven",
+      "t": {
+       "hi": "स्वर्ण मंदिर का लंगर हर आने वाले को खिलाता है, हर एक दिन।"
+      }
+     },
+     {
+      "text": "Between seventy five thousand and one hundred thousand plates leave its doors daily.",
+      "t": {
+       "hi": "रोज़ पचहत्तर हज़ार से एक लाख थालियाँ इसके दरवाज़ों से निकलती हैं।"
+      }
+     },
+     {
+      "text": "Volunteers chop, stir, and wash for strangers they will never meet again.",
+      "t": {
+       "hi": "सेवादार उन अजनबियों के लिए काटते, पकाते और माँजते हैं, जिनसे वे फिर कभी मिलेंगे भी नहीं।"
+      }
+     },
+     {
+      "text": "Everyone sits equal on the floor, because hunger never checks your name.",
+      "cue": "picnic",
+      "t": {
+       "hi": "सब फ़र्श पर बराबर बैठते हैं, क्योंकि भूख कभी नाम नहीं पूछती।"
+      }
+     },
+     {
+      "text": "From this long shared row comes one hope: no one on Earth eats alone.",
+      "t": {
+       "hi": "इस लंबी साझी पंगत से एक उम्मीद मिलती है, धरती पर कोई अकेला न खाए।"
+      }
+     },
+     {
+      "text": "Seconds are served with a smile here, and thirds if you stay a little longer.",
+      "t": {
+       "hi": "यहाँ दूसरी परोस मुस्कान के साथ मिलती है, और थोड़ा रुकें तो तीसरी भी।"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "meghalaya": {
+  "phrase": {
+   "local": "Khublei",
+   "latin": "Khublei",
+   "meaning": "Thank you"
+  },
+  "chapters": [
+   {
+    "id": "arrive",
+    "title": "Where Clouds Rest",
+    "title_t": {
+     "hi": "जहाँ बादल आराम करते हैं"
+    },
+    "lines": [
+     {
+      "text": "Clouds rest on green ridges here, and rain sings softly on every leaf.",
+      "cue": "monsoon_clouds",
+      "t": {
+       "hi": "यहाँ बादल हरी पहाड़ियों पर आराम करते हैं, और बारिश हर पत्ते पर धीरे गाती है।"
+      }
+     },
+     {
+      "text": "Waterfalls drop like silver threads into pools of startling blue.",
+      "cue": "waterfall_mist",
+      "t": {
+       "hi": "झरने चाँदी के धागों जैसे गिरते हैं, चौंका देने वाले नीले कुंडों में।"
+      }
+     },
+     {
+      "text": "Grandparents grow bridges from living roots, and each one strengthens with age.",
+      "t": {
+       "hi": "बुज़ुर्ग ज़िंदा जड़ों से पुल उगाते हैं, और हर पुल उम्र के साथ मज़बूत होता है।"
+      }
+     },
+     {
+      "text": "You cross on springy wood and root, with the stream gossiping far below.",
+      "t": {
+       "hi": "आप लचकती लकड़ी और जड़ों पर चलते हैं, नीचे दूर बतियाती धारा के साथ।"
+      }
+     },
+     {
+      "text": "Wear something warm, walk softly on wet stone, and listen to the forest.",
+      "t": {
+       "hi": "कुछ गरम पहन लो, गीले पत्थर पर धीरे चलो, और जंगल को सुनो।"
+      }
+     },
+     {
+      "text": "Mawsynram nearby drinks almost twelve metres of rain in a single year.",
+      "cue": "passing_shower",
+      "t": {
+       "hi": "पास का मासिनराम एक ही साल में लगभग बारह मीटर बारिश पीता है।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "history",
+    "title": "Bridges That Grow",
+    "title_t": {
+     "hi": "उगने वाले पुल"
+    },
+    "lines": [
+     {
+      "text": "Two hundred years ago, travellers already write home about bridges that grow.",
+      "t": {
+       "hi": "दो सौ साल पहले भी मुसाफ़िर घर चिट्ठियों में उगने वाले पुलों का ज़िक्र करते थे।"
+      }
+     },
+     {
+      "text": "Families train rubber fig roots across streams on frames of bamboo.",
+      "cue": "waterfall_mist",
+      "t": {
+       "hi": "परिवार रबड़ अंजीर की जड़ों को बाँस के ढाँचों पर धाराओं के पार साधते हैं।"
+      }
+     },
+     {
+      "text": "Each bridge takes decades of patient work to hold a whole village.",
+      "t": {
+       "hi": "हर पुल को पूरा गाँव सँभालने लायक बनने में दशकों का सब्र लगता है।"
+      }
+     },
+     {
+      "text": "No cement joins them and no steel, only patience and living wood.",
+      "cue": "butterflies",
+      "t": {
+       "hi": "न सीमेंट जुड़ता है, न लोहा, सिर्फ़ सब्र और ज़िंदा लकड़ी।"
+      }
+     },
+     {
+      "text": "Families still repair and replant them together, season after rainy season.",
+      "t": {
+       "hi": "परिवार आज भी इन्हें मिलकर सँवारते और रोपते हैं, हर बरसात के बाद फिर।"
+      }
+     },
+     {
+      "text": "Early travellers near Cherrapunji write home about roots that cross the water.",
+      "t": {
+       "hi": "चेरापूंजी के पास शुरुआती मुसाफ़िर पानी पार करने वाली जड़ों के बारे में घर लिखते हैं।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "invention",
+    "title": "Grown, Not Built",
+    "title_t": {
+     "hi": "उगाया, बनाया नहीं"
+    },
+    "lines": [
+     {
+      "text": "Long before engineers speak of green design, these hills invent it first.",
+      "cue": "butterflies",
+      "t": {
+       "hi": "इंजीनियर हरे डिज़ाइन की बात करें, उससे बहुत पहले ये पहाड़ियाँ इसे ईजाद कर चुकी हैं।"
+      }
+     },
+     {
+      "text": "Breathing roots stretch over rivers and grip the far bank like fingers.",
+      "cue": "waterfall_mist",
+      "t": {
+       "hi": "साँस लेती जड़ें नदियों पर फैलती हैं, और उँगलियों जैसी पकड़ से उस पार थाम लेती हैं।"
+      }
+     },
+     {
+      "text": "The living wood grows stronger with every year instead of wearing out.",
+      "t": {
+       "hi": "ज़िंदा लकड़ी घिसने के बजाय हर साल और मज़बूत होती जाती है।"
+      }
+     },
+     {
+      "text": "No factory makes these spans, and no truck ever delivers one.",
+      "t": {
+       "hi": "न कोई कारख़ाना ये पुल बनाता है, न कोई ट्रक इन्हें कभी लाता है।"
+      }
+     },
+     {
+      "text": "Your great grandchildren will cross the bridge your grandmother starts today.",
+      "t": {
+       "hi": "आपकी दादी आज जो पुल शुरू करेंगी, उस पर आपके परपोते चलेंगे।"
+      }
+     },
+     {
+      "text": "In twenty twenty two, India places these bridges on the UNESCO waiting list.",
+      "t": {
+       "hi": "दो हज़ार बाईस में, भारत इन पुलों को यूनेस्को की प्रतीक्षा सूची में रखता है।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "life",
+    "title": "Our Mother's Name",
+    "title_t": {
+     "hi": "हमारी माँ का नाम"
+    },
+    "lines": [
+     {
+      "text": "Rain falls here nearly every day, and nobody owns an umbrella big enough.",
+      "cue": "monsoon_clouds",
+      "t": {
+       "hi": "यहाँ लगभग हर रोज़ बारिश होती है, और किसी के पास इतना बड़ा छाता नहीं।"
+      }
+     },
+     {
+      "text": "Children walk to school in the wet, laughing, with books held high.",
+      "cue": "passing_shower",
+      "t": {
+       "hi": "बच्चे भीगते हुए हँसते-हँसते स्कूल जाते हैं, किताबें ऊपर उठाए।"
+      }
+     },
+     {
+      "text": "Families follow their mothers' names, and every name tells you where home sits.",
+      "t": {
+       "hi": "परिवार माँओं के नाम अपनाते हैं, और हर नाम बताता है घर कहाँ है।"
+      }
+     },
+     {
+      "text": "The youngest daughter keeps the family home and welcomes every cousin back.",
+      "cue": "greeting_bow",
+      "t": {
+       "hi": "सबसे छोटी बेटी परिवार का घर सँभालती है, और हर चचेरे भाई का स्वागत करती है।"
+      }
+     },
+     {
+      "text": "Her fire stays lit for parents, cousins, and travellers passing through.",
+      "t": {
+       "hi": "उसका चूल्हा माँ-बाप, भाई-बहनों और राहगीरों के लिए जलता रहता है।"
+      }
+     },
+     {
+      "text": "Children take their mother's surname, and the house follows the daughter.",
+      "t": {
+       "hi": "बच्चे माँ का उपनाम लेते हैं, और घर बेटी के साथ चलता है।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "today",
+    "title": "Blossoms and Guitars",
+    "title_t": {
+     "hi": "फूल और गिटार"
+    },
+    "lines": [
+     {
+      "text": "In November twenty twenty four, pink blossoms drift over roaring guitars.",
+      "cue": "folk_dance",
+      "t": {
+       "hi": "नवंबर दो हज़ार चौबीस में, गुलाबी फूल गरजते गिटारों पर तैरते हैं।"
+      }
+     },
+     {
+      "text": "Fifty eight thousand music lovers fill Shillong across two sparkling days.",
+      "t": {
+       "hi": "अट्ठावन हज़ार संगीत प्रेमी दो चमचमाते दिनों में शिलाँग भर देते हैं।"
+      }
+     },
+     {
+      "text": "Stars from far away share the stage with local Khasi bands.",
+      "t": {
+       "hi": "दूर के सितारे स्थानीय खासी बैंडों के साथ मंच बाँटते हैं।"
+      }
+     },
+     {
+      "text": "Petals fall on drums and shoulders while the whole hillside sings along.",
+      "cue": "blossom_fall",
+      "t": {
+       "hi": "पंखुड़ियाँ ढोल और कंधों पर गिरती हैं, जबकि पूरी पहाड़ी साथ गाती है।"
+      }
+     },
+     {
+      "text": "A new record blooms here, and the guitars still ring in your ears.",
+      "t": {
+       "hi": "यहाँ एक नया रिकॉर्ड खिलता है, और गिटार अब भी आपके कानों में बजते हैं।"
+      }
+     },
+     {
+      "text": "Two November days bring fifty eight thousand footsteps to Shillong streets.",
+      "t": {
+       "hi": "नवंबर के दो दिन शिलाँग की गलियों में अट्ठावन हज़ार क़दम लाते हैं।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "game",
+    "title": "Poison and Nectar",
+    "title_t": {
+     "hi": "विष और अमृत"
+    },
+    "lines": [
+     {
+      "text": "One chaser spreads poison with a touch and a shout of vish.",
+      "t": {
+       "hi": "एक पकड़ने वाला छूकर और विष चिल्लाकर ज़हर फैलाता है।"
+      }
+     },
+     {
+      "text": "Frozen runners stand like statues with their giggles barely held inside.",
+      "t": {
+       "hi": "जमे धावक मूर्तियों जैसे खड़े रहते हैं, हँसी मुश्किल से दबाए।"
+      }
+     },
+     {
+      "text": "Any free friend melts them back with a touch and a shout of nectar.",
+      "t": {
+       "hi": "कोई आज़ाद दोस्त छूकर और अमृत चिल्लाकर उन्हें पिघला देता है।"
+      }
+     },
+     {
+      "text": "The denner chases fast feet across the wet grass till arms grow tired.",
+      "cue": "passing_shower",
+      "t": {
+       "hi": "पकड़ने वाला गीली घास पर तेज़ पैरों के पीछे दौड़ता है, जब तक बाँहें थक नहीं जातीं।"
+      }
+     },
+     {
+      "text": "Poison and nectar trade places all evening, and nobody keeps the score.",
+      "cue": "fireflies",
+      "t": {
+       "hi": "विष और अमृत शाम भर जगह बदलते हैं, और कोई हिसाब नहीं रखता।"
+      }
+     },
+     {
+      "text": "Even three year olds play, because the rules fit in a single shout.",
+      "t": {
+       "hi": "तीन साल के बच्चे भी खेलते हैं, क्योंकि नियम एक ही आवाज़ में समा जाते हैं।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "kindness",
+    "title": "A Roof for the Whole Clan",
+    "title_t": {
+     "hi": "पूरे कुनबे के लिए एक छत"
+    },
+    "lines": [
+     {
+      "text": "The youngest daughter keeps the big house for the entire clan.",
+      "cue": "tea_pour",
+      "t": {
+       "hi": "सबसे छोटी बेटी पूरे कुनबे के लिए बड़ा घर सँभालती है।"
+      }
+     },
+     {
+      "text": "Cousins arrive unannounced, and the fire already burns warm for them.",
+      "t": {
+       "hi": "भाई-बहन बिना बताए आ जाते हैं, और चूल्हा पहले से उनके लिए गरम जलता है।"
+      }
+     },
+     {
+      "text": "Villages plant root bridges together for walkers they will never meet.",
+      "cue": "folk_dance",
+      "t": {
+       "hi": "गाँव मिलकर जड़ों के पुल लगाते हैं, उन राहगीरों के लिए जिनसे वे कभी मिलेंगे नहीं।"
+      }
+     },
+     {
+      "text": "Care here stretches across generations, like roots reaching over water.",
+      "t": {
+       "hi": "यहाँ परवाह पीढ़ियों तक फैली है, जैसे पानी पर फैलती जड़ें।"
+      }
+     },
+     {
+      "text": "From these wet green hills comes a whisper: humanity shares a single roof.",
+      "t": {
+       "hi": "इन भीगी हरी पहाड़ियों से एक फुसफुसाहट आती है, इंसानियत की एक ही छत है।"
+      }
+     },
+     {
+      "text": "Nobody stays a stranger past the first shared meal.",
+      "t": {
+       "hi": "पहले साझे खाने के बाद कोई अजनबी नहीं रहता।"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "fatehpur": {
+  "phrase": {
+   "local": "स्वागत है",
+   "latin": "Swagat hai",
+   "meaning": "Welcome"
+  },
+  "chapters": [
+   {
+    "id": "arrive",
+    "title": "The Red City",
+    "title_t": {
+     "hi": "लाल शहर"
+    },
+    "lines": [
+     {
+      "text": "Red sandstone walls rise around you, glowing rust red in the late sun.",
+      "cue": "sunrise_sweep",
+      "t": {
+       "hi": "लाल बलुआ पत्थर की दीवारें आपको घेरकर उठती हैं, ढलते सूरज में जंग जैसा लाल चमकतीं।"
+      }
+     },
+     {
+      "text": "Peacocks call from palace roofs while pigeons wheel in dark ribbons.",
+      "cue": "peacock",
+      "t": {
+       "hi": "महल की छतों से मोर बोलते हैं, जबकि कबूतर काली फीतों जैसे घूमते हैं।"
+      }
+     },
+     {
+      "text": "At dusk the whole city catches fire, shifting rose, then gold.",
+      "t": {
+       "hi": "साँझ को पूरा शहर आग पकड़ लेता है, पहले गुलाबी, फिर सुनहरा।"
+      }
+     },
+     {
+      "text": "One courtyard below you hides a giant secret: it serves as a game board.",
+      "t": {
+       "hi": "नीचे एक सहन में एक बड़ा राज़ छिपा है, वह खेल का मैदान है।"
+      }
+     },
+     {
+      "text": "Walk softly here, because every stone keeps a story older than grandparents.",
+      "t": {
+       "hi": "यहाँ धीरे चलो, क्योंकि हर पत्थर में दादा-दादी से भी पुरानी कहानी बसी है।"
+      }
+     },
+     {
+      "text": "UNESCO lists this red city among the treasures of the world in nineteen eighty six.",
+      "t": {
+       "hi": "उन्नीस सौ छियासी में यूनेस्को इस लाल शहर को दुनिया के खज़ानों में गिनता है।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "history",
+    "title": "The Lofty Gate",
+    "title_t": {
+     "hi": "बुलंद दरवाज़ा"
+    },
+    "lines": [
+     {
+      "text": "Emperor Akbar raises this red capital in fifteen seventy one.",
+      "cue": "fireworks",
+      "t": {
+       "hi": "बादशाह अकबर पंद्रह सौ इकहत्तर में यह लाल राजधानी उठाता है।"
+      }
+     },
+     {
+      "text": "Courts, palaces, and carved screens bloom in Persian, Hindu, and Jain patterns.",
+      "cue": "rangoli_colours",
+      "t": {
+       "hi": "दीवान, महल और नक़्काश जालियाँ फ़ारसी, हिंदू और जैन नमूनों में खिलती हैं।"
+      }
+     },
+     {
+      "text": "The lofty gate climbs fifty four metres, among the tallest gateways on Earth.",
+      "t": {
+       "hi": "बुलंद दरवाज़ा चौवन मीटर ऊँचा है, धरती के सबसे ऊँचे दरवाज़ों में एक।"
+      }
+     },
+     {
+      "text": "Schoolchildren still climb its long stairway, counting every step aloud together.",
+      "t": {
+       "hi": "स्कूली बच्चे आज भी इसकी लंबी सीढ़ियाँ चढ़ते हैं, हर सीढ़ी साथ मिलकर गिनते हुए।"
+      }
+     },
+     {
+      "text": "The capital lasts barely fourteen years, yet its stones still teach visitors daily.",
+      "t": {
+       "hi": "राजधानी बस चौदह साल चलती है, फिर भी इसके पत्थर आज भी मेहमानों को रोज़ सिखाते हैं।"
+      }
+     },
+     {
+      "text": "UNESCO honours the whole city as a world treasure in nineteen eighty six.",
+      "t": {
+       "hi": "उन्नीस सौ छियासी में यूनेस्को पूरे शहर को विश्व धरोहर मानता है।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "invention",
+    "title": "The Game Kings Played",
+    "title_t": {
+     "hi": "वह खेल जो बादशाह खेलते थे"
+    },
+    "lines": [
+     {
+      "text": "Four hundred years ago, kings played this board game in giant red courtyards.",
+      "cue": "chess_in_park",
+      "t": {
+       "hi": "चार सौ साल पहले, बादशाह विशाल लाल सहनों में यह चौपड़ खेलते थे।"
+      }
+     },
+     {
+      "text": "The cross shaped board fills this courtyard, with cowrie shells for dice.",
+      "t": {
+       "hi": "सलीब जैसी बिसात यह सहन भर देती है, और कौड़ियाँ पासों का काम करती हैं।"
+      }
+     },
+     {
+      "text": "Runners race toward home, safe on some squares and bumped back on others.",
+      "t": {
+       "hi": "धावक घर की ओर दौड़ते हैं, कुछ खानों में महफ़ूज़, कुछ पर टकराकर वापस।"
+      }
+     },
+     {
+      "text": "That royal pastime grows into the Ludo you toss on rainy afternoons.",
+      "cue": "passing_shower",
+      "t": {
+       "hi": "वही शाही शौक़ बरसाती दोपहरों के लूडो में बदल जाता है।"
+      }
+     },
+     {
+      "text": "Your little plastic counters count as royal grandchildren, so handle them kindly.",
+      "t": {
+       "hi": "आपके छोटे प्लास्टिक के मोहरे शाही पोतों जैसे हैं, तो इन्हें प्यार से रखिए।"
+      }
+     },
+     {
+      "text": "London's V and A Museum records this very courtyard as a pachisi court.",
+      "t": {
+       "hi": "लंदन का वी एंड ए संग्रहालय इसी सहन को पचीसी का मैदान बताता है।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "life",
+    "title": "Children of the Red City",
+    "title_t": {
+     "hi": "लाल शहर के बच्चे"
+    },
+    "lines": [
+     {
+      "text": "History serves as a playground here, and every courtyard echoes with games.",
+      "cue": "football_kids",
+      "t": {
+       "hi": "यहाँ इतिहास खेल का मैदान है, और हर सहन खेलों से गूँजता है।"
+      }
+     },
+     {
+      "text": "Every child knows which corner echoes best and where pigeons land at noon.",
+      "cue": "parrots",
+      "t": {
+       "hi": "हर बच्चा जानता है कौन सा कोना सबसे अच्छा गूँजता है, और कबूतर दोपहर को कहाँ उतरते हैं।"
+      }
+     },
+     {
+      "text": "Grandmothers melt jaggery into sweets that stick to happy teeth.",
+      "t": {
+       "hi": "दादियाँ गुड़ पिघलाकर मिठाइयाँ बनाती हैं, जो खुश दाँतों से चिपक जाती हैं।"
+      }
+     },
+     {
+      "text": "Guests get shown the long way round, with a story at every gate.",
+      "t": {
+       "hi": "मेहमानों को लंबा रास्ता दिखाया जाता है, हर दरवाज़े पर एक कहानी के साथ।"
+      }
+     },
+     {
+      "text": "Nobody hurries here, because the red city deserves a slow walk.",
+      "t": {
+       "hi": "यहाँ कोई जल्दी नहीं करता, क्योंकि लाल शहर को धीमी सैर चाहिए।"
+      }
+     },
+     {
+      "text": "Every lane here ends somewhere worth reaching, slowly.",
+      "t": {
+       "hi": "यहाँ हर गली कहीं अच्छी जगह पहुँचती है, धीरे-धीरे।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "today",
+    "title": "A New Runway",
+    "title_t": {
+     "hi": "एक नई हवाई पट्टी"
+    },
+    "lines": [
+     {
+      "text": "In December twenty twenty four, a new runway greets its first aeroplane.",
+      "cue": "fireworks",
+      "t": {
+       "hi": "दिसंबर दो हज़ार चौबीस में, एक नई हवाई पट्टी अपने पहले जहाज़ का स्वागत करती है।"
+      }
+     },
+     {
+      "text": "The trial flight lands at Jewar to cheering crowds below.",
+      "t": {
+       "hi": "परीक्षण उड़ान जेवर में उतरती है, नीचे खड़ी भीड़ की तालियों के बीच।"
+      }
+     },
+     {
+      "text": "The airport will serve the whole region, from Agra to the red gates.",
+      "t": {
+       "hi": "यह हवाई अड्डा आगरा से लाल दरवाज़ों तक पूरे इलाक़े की सेवा करेगा।"
+      }
+     },
+     {
+      "text": "Families watch the landing videos together and cheer loudly for the pilots.",
+      "cue": "drum_circle",
+      "t": {
+       "hi": "परिवार साथ बैठकर उतरने के वीडियो देखते हैं, और पायलटों के लिए ज़ोर से तालियाँ बजाते हैं।"
+      }
+     },
+     {
+      "text": "Soon visitors will fly straight to these stories, and smiling neighbours will meet them.",
+      "t": {
+       "hi": "जल्द मेहमान सीधे इन कहानियों तक उड़कर आएँगे, और मुस्कुराते पड़ोसी उनसे मिलेंगे।"
+      }
+     },
+     {
+      "text": "The trial jet touches down on the ninth of December, right on schedule.",
+      "t": {
+       "hi": "परीक्षण विमान नौ दिसंबर को ठीक समय पर उतरता है।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "game",
+    "title": "From Courtyard to Board",
+    "title_t": {
+     "hi": "सहन से बिसात तक"
+    },
+    "lines": [
+     {
+      "text": "Ludo begins right here as Pachisi, the royal race game of kings.",
+      "cue": "chess_in_park",
+      "t": {
+       "hi": "लूडो यहीं पचीसी के रूप में शुरू होता है, बादशाहों का शाही दौड़ खेल।"
+      }
+     },
+     {
+      "text": "Runners hurry around the cross while cowrie shells decide their luck.",
+      "t": {
+       "hi": "धावक सलीब के चक्कर लगाते हैं, जबकि कौड़ियाँ उनकी क़िस्मत तय करती हैं।"
+      }
+     },
+     {
+      "text": "Safe squares shelter you, but friends bump you back to the start.",
+      "t": {
+       "hi": "महफ़ूज़ खाने आपको बचाते हैं, पर दोस्त आपको शुरुआत पर धकेल देते हैं।"
+      }
+     },
+     {
+      "text": "Today children roll one die and rush two counters toward home.",
+      "t": {
+       "hi": "आज बच्चे एक पासा फेंकते हैं, और दो मोहरे घर की ओर दौड़ाते हैं।"
+      }
+     },
+     {
+      "text": "Shout with joy when you land, and groan kindly when you get bumped.",
+      "cue": "fireworks",
+      "t": {
+       "hi": "उतरते ही खुशी से चिल्लाओ, और धकेले जाने पर प्यार से कराहो।"
+      }
+     },
+     {
+      "text": "Pachis means twenty five, the luckiest throw of the cowrie shells.",
+      "t": {
+       "hi": "पचीस यानी पच्चीस, कौड़ियों की सबसे भाग्यशाली चाल।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "kindness",
+    "title": "The Long Way Round",
+    "title_t": {
+     "hi": "मेहमानों वाला लंबा रास्ता"
+    },
+    "lines": [
+     {
+      "text": "Guests here get shown the long way round, never the short cut.",
+      "cue": "greeting_bow",
+      "t": {
+       "hi": "यहाँ मेहमानों को लंबा रास्ता दिखाया जाता है, छोटा कभी नहीं।"
+      }
+     },
+     {
+      "text": "Every gate earns its story, and every story earns its slow telling.",
+      "t": {
+       "hi": "हर दरवाज़ा अपनी कहानी कमाता है, और हर कहानी अपनी धीमी सुनवाई।"
+      }
+     },
+     {
+      "text": "Strangers arrive as visitors and leave as neighbours everyone waves to.",
+      "t": {
+       "hi": "अजनबी मेहमान बनकर आते हैं, और पड़ोसी बनकर जाते हैं, जिन्हें सभी हाथ हिलाते हैं।"
+      }
+     },
+     {
+      "text": "Jaggery sweets appear before you finish asking, still warm from the pan.",
+      "cue": "bread_oven",
+      "t": {
+       "hi": "माँग पूरी होने से पहले गुड़ की मिठाइयाँ हाज़िर, कड़ाही से अभी-अभी उतरी गरम।"
+      }
+     },
+     {
+      "text": "From these red courtyards comes one wish: may every road lead you home to friends.",
+      "cue": "diya_lamps",
+      "t": {
+       "hi": "इन लाल सहनों से एक दुआ आती है, हर रास्ता आपको दोस्तों के घर ले जाए।"
+      }
+     },
+     {
+      "text": "The guards smile when you return, because every guest becomes a regular.",
+      "t": {
+       "hi": "आप लौटते हैं तो पहरेदार मुस्कुराते हैं, क्योंकि हर मेहमान यहीं का हो जाता है।"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "thanjavur": {
+  "phrase": {
+   "local": "வணக்கம்",
+   "latin": "Vanakkam",
+   "meaning": "I bow to you in greeting"
+  },
+  "chapters": [
+   {
+    "id": "arrive",
+    "title": "The Temple Town",
+    "title_t": {
+     "hi": "मंदिरों का शहर"
+    },
+    "lines": [
+     {
+      "text": "Green paddy fields ring the town, earning it the name rice bowl.",
+      "cue": "sunrise_sweep",
+      "t": {
+       "hi": "हरे धान के खेत शहर को घेरे हैं, तभी इसे चावल का कटोरा कहते हैं।"
+      }
+     },
+     {
+      "text": "A granite tower climbs sixty six metres through thirteen shrinking storeys.",
+      "t": {
+       "hi": "ग्रेनाइट का शिखर तेरह घटती मंज़िलों से छियासठ मीटर चढ़ता है।"
+      }
+     },
+     {
+      "text": "The temple bell rings out, and jasmine sellers call along the street.",
+      "cue": "market_wakes",
+      "t": {
+       "hi": "मंदिर की घंटी बजती है, और गली में चमेली बेचने वालों की आवाज़ें आती हैं।"
+      }
+     },
+     {
+      "text": "Egrets step delicately along the bunds like they own the path.",
+      "t": {
+       "hi": "बगुले मेड़ों पर नज़ाकत से चलते हैं, जैसे रास्ता उन्हीं का हो।"
+      }
+     },
+     {
+      "text": "Look up, up, up, because the stone sky asks for craned necks.",
+      "t": {
+       "hi": "ऊपर, और ऊपर देखो, क्योंकि पत्थर का आसमान गर्दन उठाने को कहता है।"
+      }
+     },
+     {
+      "text": "The tower wears thirteen shrinking storeys like a stone wedding cake.",
+      "t": {
+       "hi": "शिखर तेरह घटती मंज़िलों को पत्थर के शादी के केक जैसा पहनता है।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "history",
+    "title": "A Mountain of Granite",
+    "title_t": {
+     "hi": "ग्रेनाइट का पहाड़"
+    },
+    "lines": [
+     {
+      "text": "Emperor Rajaraja the First raises this granite mountain in ten ten.",
+      "t": {
+       "hi": "सम्राट राजराजा प्रथम सन् एक हज़ार दस में यह ग्रेनाइट पहाड़ उठाते हैं।"
+      }
+     },
+     {
+      "text": "Priests still sing inside it every day, one thousand years later.",
+      "cue": "drum_circle",
+      "t": {
+       "hi": "एक हज़ार साल बाद भी पुजारी इसके अंदर रोज़ गाते हैं।"
+      }
+     },
+     {
+      "text": "A single eighty tonne capstone crowns the tower like a stone moon.",
+      "t": {
+       "hi": "अस्सी टन का एक ही शिखर-पत्थर शिखर पर पत्थर के चाँद जैसा बैठा है।"
+      }
+     },
+     {
+      "text": "UNESCO honours it among the Great Living Chola Temples of the world.",
+      "t": {
+       "hi": "यूनेस्को इसे दुनिया के महान जीवंत चोल मंदिरों में गिनता है।"
+      }
+     },
+     {
+      "text": "Pilgrims climb these steps through a thousand monsoons and counting.",
+      "t": {
+       "hi": "तीर्थयात्री एक हज़ार बरसातों से ये सीढ़ियाँ चढ़ रहे हैं, और गिनती जारी है।"
+      }
+     },
+     {
+      "text": "Ten centuries of sunrise find the same granite face, smiling.",
+      "cue": "sunrise_sweep",
+      "t": {
+       "hi": "दस सदियों की सुबहें वही ग्रेनाइट चेहरा पाती हैं, मुस्कुराता हुआ।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "invention",
+    "title": "Gods of Bronze",
+    "title_t": {
+     "hi": "काँसे के भगवान"
+    },
+    "lines": [
+     {
+      "text": "A thousand years ago, Chola sculptors perfect bronze gods from wax.",
+      "t": {
+       "hi": "एक हज़ार साल पहले, चोल शिल्पी मोम से काँसे के भगवान सिद्ध करते हैं।"
+      }
+     },
+     {
+      "text": "Families model beeswax over clay, melt it out, and pour molten bronze.",
+      "t": {
+       "hi": "परिवार मिट्टी पर मोम चढ़ाते हैं, उसे पिघलाते हैं, और पिघला काँसा डालते हैं।"
+      }
+     },
+     {
+      "text": "Their dancing Shiva bronzes carry a protected geographical tag today.",
+      "cue": "folk_dance",
+      "t": {
+       "hi": "उनके नटराज काँस्यों को आज जीआई टैग मिला है।"
+      }
+     },
+     {
+      "text": "Bronze dust still hangs in the streets where apprentices learn the pour.",
+      "t": {
+       "hi": "काँसे की धूल आज भी उन गलियों में तैरती है, जहाँ नौसिखिए ढलाई सीखते हैं।"
+      }
+     },
+     {
+      "text": "Each statue takes weeks of fire, patience, and very steady hands.",
+      "cue": "diya_lamps",
+      "t": {
+       "hi": "हर मूर्ति में हफ़्तों की आग, सब्र और बहुत स्थिर हाथ लगते हैं।"
+      }
+     },
+     {
+      "text": "Wax models melt away, leaving only hollow clay shells behind.",
+      "t": {
+       "hi": "मोम के नमूने पिघल जाते हैं, पीछे खोखली मिट्टी के खोल छोड़कर।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "life",
+    "title": "Our Tower Is Our Compass",
+    "title_t": {
+     "hi": "हमारा शिखर हमारा कुतुबनुमा"
+    },
+    "lines": [
+     {
+      "text": "The tower serves as a compass here, and its bells count the hours.",
+      "t": {
+       "hi": "यहाँ शिखर कुतुबनुमा है, और इसकी घंटियाँ घंटे गिनती हैं।"
+      }
+     },
+     {
+      "text": "Children learn to count by its thirteen storeys on the way to school.",
+      "t": {
+       "hi": "बच्चे स्कूल जाते हुए इसकी तेरह मंज़िलों से गिनती सीखते हैं।"
+      }
+     },
+     {
+      "text": "Bronze dust coats the streets, and jasmine scents every doorway.",
+      "cue": "market_wakes",
+      "t": {
+       "hi": "काँसे की धूल गलियों पर जमी है, और चमेली हर चौखट महकाती है।"
+      }
+     },
+     {
+      "text": "Festivals fill the lanes with music, and every year turns by temple feasts.",
+      "t": {
+       "hi": "त्योहार गलियों को संगीत से भर देते हैं, और हर साल मंदिर के भोजों से घूमता है।"
+      }
+     },
+     {
+      "text": "No one here would trade these noisy music filled lanes for anywhere else.",
+      "cue": "folk_dance",
+      "t": {
+       "hi": "यहाँ कोई अपनी शोर-भरी संगीत-भरी गलियाँ कहीं और से न बदले।"
+      }
+     },
+     {
+      "text": "The old city moves slowly, and the tower watches everything kindly.",
+      "t": {
+       "hi": "पुराना शहर धीरे चलता है, और शिखर सब कुछ प्यार से देखता है।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "today",
+    "title": "Rockets from the South",
+    "title_t": {
+     "hi": "दक्षिण से रॉकेट"
+    },
+    "lines": [
+     {
+      "text": "In February twenty twenty four, the state breaks ground for a spaceport.",
+      "cue": "shooting_star",
+      "t": {
+       "hi": "फ़रवरी दो हज़ार चौबीस में, राज्य अंतरिक्ष बंदरगाह की नींव रखता है।"
+      }
+     },
+     {
+      "text": "Small rockets will soon lift off over the sea near Kulasekarapattinam.",
+      "t": {
+       "hi": "छोटे रॉकेट जल्द कुलशेखरपट्टिनम के पास समंदर के ऊपर उठेंगे।"
+      }
+     },
+     {
+      "text": "Private startups build the satellites, and fishing boats watch the skies.",
+      "t": {
+       "hi": "निजी कंपनियाँ उपग्रह बनाती हैं, और मछली पकड़ने वाली नावें आसमान देखती हैं।"
+      }
+     },
+     {
+      "text": "Count the fishing boats now, and soon you will count launches.",
+      "t": {
+       "hi": "अभी मछली वाली नावें गिनिए, जल्द आप प्रक्षेपण गिनेंगे।"
+      }
+     },
+     {
+      "text": "The temple town that aimed at heaven now truly reaches for it.",
+      "cue": "starry_sky",
+      "t": {
+       "hi": "जो मंदिर-शहर आसमान ताकता था, वह अब सच में उसे छूने बढ़ता है।"
+      }
+     },
+     {
+      "text": "It will be India's second spaceport, built beside the southern sea.",
+      "t": {
+       "hi": "यह भारत का दूसरा अंतरिक्ष बंदरगाह होगा, दक्षिणी समंदर के पास बना।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "game",
+    "title": "Ladders Up, Snakes Down",
+    "title_t": {
+     "hi": "सीढ़ियाँ ऊपर, साँप नीचे"
+    },
+    "lines": [
+     {
+      "text": "Snakes and Ladders begins here as Moksha Patam, a cloth of morals.",
+      "cue": "chess_in_park",
+      "t": {
+       "hi": "साँप-सीढ़ी यहीं मोक्ष पटम के रूप में शुरू होता है, नेकी का एक कपड़ा।"
+      }
+     },
+     {
+      "text": "Ladders lift the good, while snakes swallow the greedy whole.",
+      "t": {
+       "hi": "सीढ़ियाँ अच्छों को उठाती हैं, जबकि साँप लालचियों को पूरा निगल जाते हैं।"
+      }
+     },
+     {
+      "text": "Every roll teaches life's ups and downs without a single scolding.",
+      "t": {
+       "hi": "हर चाल बिना एक डाँट के ज़िंदगी के उतार-चढ़ाव सिखाती है।"
+      }
+     },
+     {
+      "text": "Traders and travellers carry the little cloth boards across the seas.",
+      "cue": "dhow_sail",
+      "t": {
+       "hi": "सौदागर और मुसाफ़िर छोटी कपड़े वाली बिसातें समंदर पार ले जाते हैं।"
+      }
+     },
+     {
+      "text": "Now children climb and slide on boards all over the world.",
+      "t": {
+       "hi": "अब दुनिया भर के बच्चे बिसातों पर चढ़ते और फिसलते हैं।"
+      }
+     },
+     {
+      "text": "London museums keep painted cloth boards from three hundred years ago.",
+      "t": {
+       "hi": "लंदन के संग्रहालय तीन सौ साल पुरानी चित्रित बिसातें सँभाले हैं।"
+      }
+     }
+    ]
+   },
+   {
+    "id": "kindness",
+    "title": "Everyone Counts as Family",
+    "title_t": {
+     "hi": "हर कोई परिवार"
+    },
+    "lines": [
+     {
+      "text": "The temple doors open every morning, and anyone may step into the cool dark.",
+      "cue": "diya_lamps",
+      "t": {
+       "hi": "मंदिर के दरवाज़े हर सुबह खुलते हैं, और कोई भी ठंडे अंधेरे में कदम रख सकता है।"
+      }
+     },
+     {
+      "text": "Jasmine sellers press white strings of flowers into the hands of guests.",
+      "cue": "rangoli_colours",
+      "t": {
+       "hi": "चमेली बेचने वाले मेहमानों के हाथों में सफ़ेद फूलों की लड़ियाँ थमा देते हैं।"
+      }
+     },
+     {
+      "text": "Festival crowds make room for strangers, and drums teach them the steps.",
+      "t": {
+       "hi": "त्योहार की भीड़ अजनबियों के लिए जगह बनाती है, और ढोल उन्हें थाप सिखाते हैं।"
+      }
+     },
+     {
+      "text": "Nobody stays a stranger long where temple bells count everyone in.",
+      "cue": "drum_circle",
+      "t": {
+       "hi": "जहाँ मंदिर की घंटियाँ सबको गिनती हैं, वहाँ कोई देर तक अजनबी नहीं रहता।"
+      }
+     },
+     {
+      "text": "From this tower's long shadow comes one promise: every traveller belongs to one family.",
+      "t": {
+       "hi": "इस शिखर की लंबी छाँव से एक वादा आता है, हर मुसाफ़िर एक परिवार का है।"
+      }
+     },
+     {
+      "text": "Stay till the lamps are lit, because evenings belong to everyone.",
+      "cue": "diya_lamps",
+      "t": {
+       "hi": "दीये जलने तक रुकिए, क्योंकि शामें सभी की होती हैं।"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

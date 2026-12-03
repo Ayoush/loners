@@ -1,0 +1,66 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>sfx dev</title>
+<style>
+body{margin:0;background:#17212b;color:#fbf4e4;font-family:system-ui,sans-serif;padding:20px}
+h1{font-size:20px}h2{font-size:15px;color:#f2a33a;margin:22px 0 8px}
+p{font-size:15px;max-width:640px}
+#grid{display:flex;flex-wrap:wrap;gap:8px}
+button{min-width:44px;min-height:44px;border-radius:10px;border:1px solid rgba(23,33,43,.12);
+background:#fbf4e4;color:#17212b;font-size:15px;padding:8px 14px;cursor:pointer}
+button:active{transform:scale(.96)}
+#log{margin-top:16px;font-size:13px;background:#0008;border-radius:8px;padding:8px 12px;min-height:60px;max-width:640px;white-space:pre-wrap}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}
+input[type=number]{width:70px;min-height:44px;font-size:15px;border-radius:8px;border:1px solid #888;padding:4px 8px}
+</style>
+</head><body>
+<h1>Sound effects</h1>
+<p>Each button calls <code>audio.play(name)</code> after <code>unlock()</code> (the click is the gesture).
+Recorded mp3s load lazily from <code>/sfx</code> on first use; missing files fall back to synth.
+Open devtools: there should be no console errors.</p>
+<h2>Samples (recorded)</h2>
+<div id="grid"></div>
+<h2>Synth (no file)</h2>
+<div id="grid2"></div>
+<h2>Distance: playAt(name, metres)</h2>
+<div class="row">
+<input id="dist" type="number" value="12" min="0" max="200">
+<button data-at="elephant">elephant</button>
+<button data-at="tiger">tiger</button>
+<button data-at="train">train</button>
+<button data-at="drums">drums</button>
+<button data-at="win">win</button>
+<button data-at="step">step</button>
+</div>
+<div class="row"><button id="mute">mute: off</button><button id="pre">preload all samples</button></div>
+<div id="log"></div>
+<script type="module">
+import { audio } from '/src/audio.ts';
+const log = document.getElementById('log');
+const say = (m) => { log.textContent = `${new Date().toLocaleTimeString()} ${m}\n${log.textContent}`.slice(0, 2000); };
+const sampled = ['roll','step','hop','move','capture','smash','throw','win','cheer','lose','start','freeze','stamp',
+  'elephant','peacock','tiger','camel','kookaburra','seagulls','train','fireworks','market','drums'];
+const synth = ['click','whoosh','join','chat','count','tag','free','hit','place','pittu','over','fx','edge'];
+const grid = document.getElementById('grid'), grid2 = document.getElementById('grid2');
+for (const n of sampled) {
+  const b = document.createElement('button');
+  b.textContent = n;
+  b.onclick = () => { audio.unlock(); audio.play(n); say(`play('${n}')`); };
+  grid.appendChild(b);
+}
+for (const n of synth) {
+  const b = document.createElement('button');
+  b.textContent = n;
+  b.onclick = () => { audio.unlock(); audio.play(n); say(`play('${n}')`); };
+  grid2.appendChild(b);
+}
+const dist = document.getElementById('dist');
+document.querySelectorAll('[data-at]').forEach((b) => {
+  b.onclick = () => { audio.unlock(); audio.playAt(b.getAttribute('data-at'), Number(dist.value)); say(`playAt('${b.getAttribute('data-at')}', ${dist.value}m)`); };
+});
+const mute = document.getElementById('mute');
+mute.onclick = () => { audio.unlock(); audio.muted = !audio.muted; mute.textContent = `mute: ${audio.muted ? 'on' : 'off'}`; say(`muted=${audio.muted}`); };
+document.getElementById('pre').onclick = () => { audio.unlock(); for (const n of sampled) audio.play(n); say('played all samples (first pass fetches, second pass is cached)'); };
+window.addEventListener('error', (e) => { say(`PAGE ERROR: ${e.message}`); });
+say('ready');
+</script>
+</body></html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>AU kit stage</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#111;font:14px system-ui}
+  #c{position:fixed;inset:0}
+  #ui{position:fixed;left:8px;bottom:8px;right:8px;display:flex;gap:8px;align-items:center;background:#fbf4e4ee;border-radius:10px;padding:8px 10px}
+  #ui select,#ui button{font:inherit}
+  #t{flex:1}
+  #info{position:fixed;left:8px;top:8px;background:#17212bcc;color:#fbf4e4;border-radius:8px;padding:6px 10px;font:12px monospace}
+</style>
+</head>
+<body>
+<div id="c"></div>
+<div id="info">…</div>
+<div id="ui">
+  <select id="ch"></select>
+  <select id="idx"></select>
+  <input id="t" type="range" min="0" max="1" step="0.001" value="0.3">
+  <button id="play">⏸</button>
+  <span id="tt">0.0s</span>
+</div>
+<script type="module">
+import * as THREE from 'three';
+import { makeCharacter } from '/src/place/characters.ts';
+import { kit } from '/src/journey/kits/au.ts';
+
+const q = new URLSearchParams(location.search);
+const container = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+container.appendChild(renderer.domElement);
+
+const scene3 = new THREE.Scene();
+scene3.background = new THREE.Color(kit.land.sky.top);
+scene3.fog = new THREE.Fog(new THREE.Color(kit.land.sky.horizon), 60, 220);
+const hemi = new THREE.HemisphereLight('#bcd6f5', '#8a5a30', 0.9);
+scene3.add(hemi);
+const sun = new THREE.DirectionalLight('#fff2cf', 2.2);
+sun.position.set(30, 48, 18);
+sun.castShadow = true;
+sun.shadow.mapSize.set(1024, 1024);
+sun.shadow.camera.left = -25; sun.shadow.camera.right = 25;
+sun.shadow.camera.top = 25; sun.shadow.camera.bottom = -25;
+scene3.add(sun);
+
+const camera = new THREE.PerspectiveCamera(42, innerWidth / innerHeight, 0.1, 600);
+
+// stand-in road along X + ground
+const flat = new THREE.Mesh(
+  new THREE.PlaneGeometry(500, 200),
+  new THREE.MeshStandardMaterial({ color: kit.land.ground[0], roughness: 1 }),
+);
+flat.rotation.x = -Math.PI / 2;
+flat.position.y = -0.05;
+flat.receiveShadow = true;
+scene3.add(flat);
+const road = new THREE.Mesh(
+  new THREE.BoxGeometry(240, 0.1, 5),
+  new THREE.MeshStandardMaterial({ color: kit.land.road, roughness: 1 }),
+);
+road.position.set(0, 0.02, 15);
+road.receiveShadow = true;
+scene3.add(road);
+
+function mulberry(seed) {
+  let a = seed >>> 0;
+  return () => {
+    a |= 0; a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+const FLORA = q.get('flora') === '1';
+if (FLORA) {
+  kit.land.flora(scene3, -100, 100, mulberry(7), () => 0);
+  const hz = new THREE.Group();
+  hz.position.set(0, 0, -40);
+  kit.land.horizon(hz);
+  scene3.add(hz);
+  camera.position.set(-40, 14, 60);
+  camera.lookAt(0, 2, -20);
+  const info = document.getElementById('info');
+  (function loop() {
+    requestAnimationFrame(loop);
+    renderer.render(scene3, camera);
+    const i = renderer.info;
+    let meshes = 0;
+    scene3.traverse((o) => { if (o.isMesh || o.isInstancedMesh) meshes++; });
+    info.textContent = `flora calls=${i.render.calls} tris=${i.render.triangles} meshes=${meshes}`;
+    window.AU = { calls: i.render.calls, tris: i.render.tris };
+  })();
+} else {
+  // mock SceneCtx
+  const bubbles = [];
+  const say = (rig, text, seconds = 4) => {
+    const c = document.createElement('canvas');
+    c.width = 256; c.height = 96;
+    const g = c.getContext('2d');
+    g.fillStyle = '#fbf4e4';
+    g.strokeStyle = '#17212b'; g.lineWidth = 4;
+    g.beginPath(); g.roundRect(6, 6, 244, 62, 14); g.fill(); g.stroke();
+    g.fillStyle = '#17212b'; g.font = '700 30px sans-serif';
+    g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.fillText(text.slice(0, 14), 128, 38);
+    const tex = new THREE.CanvasTexture(c);
+    tex.colorSpace = THREE.SRGBColorSpace;
+    const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, depthTest: false }));
+    sp.scale.set(2.4, 0.9, 1);
+    sp.position.copy(rig.root.position).add(new THREE.Vector3(0, rig.headHeight + 0.9, 0));
+    scene3.add(sp);
+    bubbles.push({ sp, until: perf() + seconds, tex });
+  };
+  const ctx = {
+    root: new THREE.Group(),
+    heightAt: () => 0,
+    makeCharacter: (look) => makeCharacter(look),
+    phrase: { local: "G'day", latin: "G'day" },
+    say,
+    sound: (n) => console.log('[sound]', n),
+    rng: mulberry(42),
+    radius: 15,
+  };
+  scene3.add(ctx.root);
+
+  const chapters = [...Object.keys(kit.scenes), 'border'];
+  const chSel = document.getElementById('ch');
+  for (const c of chapters) {
+    const o = document.createElement('option');
+    o.value = c; o.textContent = c;
+    chSel.appendChild(o);
+  }
+  chSel.value = q.get('ch') || 'welcome';
+  const idxSel = document.getElementById('idx');
+  function refillIdx() {
+    idxSel.innerHTML = '';
+    const n = chSel.value === 'border' ? 1 : kit.scenes[chSel.value].length;
+    for (let i = 0; i < n; i++) {
+      const o = document.createElement('option');
+      o.value = String(i); o.textContent = 'scene ' + i;
+      idxSel.appendChild(o);
+    }
+    idxSel.value = q.get('i') || '0';
+  }
+  refillIdx();
+
+  let staged = null, T = 0, playing = true;
+  function load() {
+    if (staged) staged.dispose();
+    ctx.root.clear();
+    for (const b of bubbles.splice(0)) { scene3.remove(b.sp); b.tex.dispose(); b.sp.material.dispose(); }
+    const b = chSel.value === 'border' ? kit.border : kit.scenes[chSel.value][Number(idxSel.value)];
+    staged = b(ctx);
+    staged.start();
+    T = 0;
+  }
+  chSel.onchange = () => { refillIdx(); load(); };
+  idxSel.onchange = load;
+  document.getElementById('play').onclick = (e) => { playing = !playing; e.target.textContent = playing ? '⏸' : '▶'; };
+  const slider = document.getElementById('t');
+  const tt = document.getElementById('tt');
+  const info = document.getElementById('info');
+  if (q.get('t')) { load(); T = Number(q.get('t')); playing = false; }
+  else load();
+
+  let last = performance.now();
+  function perf() { return performance.now() / 1000; }
+  function frame(now) {
+    requestAnimationFrame(frame);
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (playing) T += dt;
+    const D = staged.duration;
+    if (T > D) T = q.get('t') ? D - 0.01 : 0;
+    slider.value = String(T / D);
+    tt.textContent = T.toFixed(1) + 's / ' + D.toFixed(0) + 's';
+    staged.update(T, Math.min(dt, 0.05));
+    // active shot drives the camera
+    const s = staged.shots.find((x) => T >= x.from && T <= x.to) || staged.shots[staged.shots.length - 1];
+    const c = s.cam(T);
+    camera.position.copy(c.pos);
+    camera.lookAt(c.look);
+    if (c.fov) { camera.fov = c.fov; camera.updateProjectionMatrix(); }
+    for (let i = bubbles.length - 1; i >= 0; i--) {
+      if (perf() > bubbles[i].until) {
+        const b = bubbles.splice(i, 1)[0];
+        scene3.remove(b.sp); b.tex.dispose(); b.sp.material.dispose();
+      }
+    }
+    renderer.render(scene3, camera);
+    const i = renderer.info;
+    let sceneMeshes = 0;
+    ctx.root.traverse((o) => { if (o.isMesh || o.isInstancedMesh) sceneMeshes++; });
+    info.textContent = `${chSel.value}[${idxSel.value}] t=${T.toFixed(1)} calls=${i.render.calls} tris=${i.render.triangles} sceneMeshes=${sceneMeshes}`;
+    window.AU = { calls: i.render.calls, tris: i.render.triangles, t: T, dur: D, sceneMeshes };
+  }
+  requestAnimationFrame(frame);
+  if (q.get('t')) {
+    slider.oninput = () => { T = Number(slider.value) * staged.duration; };
+  } else {
+    slider.oninput = () => { T = Number(slider.value) * staged.duration; playing = false; document.getElementById('play').textContent = '▶'; };
+  }
+  addEventListener('resize', () => {
+    camera.aspect = innerWidth / innerHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(innerWidth, innerHeight);
+  });
+}
+</script>
+</body>
+</html>

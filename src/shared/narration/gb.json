@@ -1,0 +1,205 @@
+{
+  "london": [
+    {
+      "id": "london-welcome",
+      "kind": "welcome",
+      "title": "The river bridge",
+      "text": "Mind the pigeons and welcome to the river bridge, where red buses rumble over the Thames. The towers rise white above you, and when a tall ship passes the road splits in two and lifts. Find a bench on the embankment and watch the city float by.",
+      "source": "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/tower-bridge"
+    },
+    {
+      "id": "london-history",
+      "kind": "history",
+      "title": "The bridge that opens",
+      "text": "This bridge opened on the thirtieth of June, eighteen ninety four, after eight years of building. Two towers, two high walkways, and a road that opens like a seesaw for ships. The Prince of Wales cut the ribbon for his mother the Queen, and London has loved it ever since.",
+      "source": "https://www.londonmuseum.org.uk/collections/london-stories/tower-bridge/"
+    },
+    {
+      "id": "london-beauty",
+      "kind": "beauty",
+      "title": "Dawn on the river",
+      "text": "Come down to the river path at dawn, when the water runs gold and the cormorants spread their wings to dry. Swans patrol like slow white boats, and the plane trees shake their bark like confetti. The city wakes up quiet, just for you. Tower Bridge stands pink against the morning, waiting for its first ship.",
+      "source": "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/tower-bridge"
+    },
+    {
+      "id": "london-invention",
+      "kind": "invention",
+      "title": "The first tube",
+      "text": "In eighteen sixty three London dug the world's first underground railway, from Paddington to Farringdon. Steam trains ran in a brick tunnel, and thirty thousand people rode on the very first day. A solicitor named Charles Pearson dreamed it up, and every metro on earth copied the idea.",
+      "source": "https://cmsw.mit.edu/the-history-of-the-underground/"
+    },
+    {
+      "id": "london-today",
+      "kind": "today",
+      "title": "The super sewer wakes",
+      "text": "In February twenty twenty five engineers joined the last link of the super sewer under the Thames. After ten years of digging, a fifteen mile tunnel now catches the storm sewage that used to spill. In May the King himself came down to open it, and the river is getting cleaner every month.",
+      "source": "https://tideway.london/news/press-releases/2025/february/london-s-super-sewer-now-fully-connected-promising-a-greener-healthier-river-thames/"
+    },
+    {
+      "id": "london-people",
+      "kind": "people",
+      "title": "How we see it",
+      "text": "We are Londoners, which means the world in one postcode. We queue without thinking, we argue about the best curry on the street, and we will help you with your suitcase on the stairs. The rain never stops us, we just carry on underneath it.",
+      "source": "local voice"
+    },
+    {
+      "id": "london-game",
+      "kind": "game",
+      "title": "What's the Time, Mr Wolf?",
+      "text": "What is the Time Mister Wolf is the creeping game of British playgrounds, and all you need is your feet. Chant the question and step forward by the hours he calls, then run for home when he shouts dinner time, since anyone caught before the line becomes the new wolf.",
+      "source": "https://www.scouts.org.uk/activities/play-what-time-is-it-mr-wolf/"
+    }
+  ],
+  "stonehenge": [
+    {
+      "id": "stonehenge-welcome",
+      "kind": "welcome",
+      "title": "The wide chalk downs",
+      "text": "Welcome to the wide chalk downs, where sheep dot the green and skylarks sing straight up into the blue. The great stones wait on the horizon, older than every church and castle here. Bring a coat, the wind has walked these hills for five thousand years.",
+      "source": "https://thesciencebeat.com/ancient-world/how-old-is-stonehenge/"
+    },
+    {
+      "id": "stonehenge-history",
+      "kind": "history",
+      "title": "Stones from far away",
+      "text": "People raised Stonehenge in stages over fifteen hundred years, starting about five thousand years ago. The small bluestones came all the way from the Welsh hills, a hundred and forty miles of dragging and floating. How they moved them is still the best argument in archaeology.",
+      "source": "https://thesciencebeat.com/ancient-world/how-old-is-stonehenge/"
+    },
+    {
+      "id": "stonehenge-beauty",
+      "kind": "beauty",
+      "title": "Downland in June",
+      "text": "The downland glows in every green, cut by old hedgerows and dotted with thatched cottages the colour of honey. In June the elderflower foams white along the lanes and the swallows stitch the sky. Walk slow and listen for the first cuckoo. From the hillfort the whole plain rolls out like a green sea.",
+      "source": "https://unesco.org.uk/our-network/world-heritage-sites/stonehenge-avebury-and-associated-sites"
+    },
+    {
+      "id": "stonehenge-invention",
+      "kind": "invention",
+      "title": "The vacuum with no bag",
+      "text": "In a Wiltshire coach house James Dyson fought with a clogged vacuum and built one with no bag at all. After five thousand one hundred and twenty seven prototypes his cyclone cleaner worked, and his Malmesbury factory opened in nineteen ninety three. Never giving up is the invention.",
+      "source": "https://en.wikipedia.org/wiki/James_Dyson"
+    },
+    {
+      "id": "stonehenge-today",
+      "kind": "today",
+      "title": "Four chicks on the spire",
+      "text": "In May twenty twenty four four peregrine chicks hatched on the tower of Salisbury Cathedral, and all four learned to fly by August. Volunteers watch them on a webcam as they stoop over the water meadows. The fastest birds on earth, nesting on the tallest spire in Britain.",
+      "source": "https://www.salisburycathedral.org.uk/peregrine-blog-no-3-2024/"
+    },
+    {
+      "id": "stonehenge-people",
+      "kind": "people",
+      "title": "How we see it",
+      "text": "We are downland folk, and we read the weather in the clouds over the plain. We buy our cheese at the farm gate, we know every footpath by its stiles, and we still stop the car for lambs on the road. The stones are our neighbours, and we look after them.",
+      "source": "local voice"
+    },
+    {
+      "id": "stonehenge-game",
+      "kind": "game",
+      "title": "British Bulldog",
+      "text": "British Bulldog is the great chasing game of British schoolyards, played since Victorian times. One bulldog stands in the middle while everyone runs across, anyone caught joins the middle, and the last runner free wins the playground.",
+      "source": "https://en.wikipedia.org/wiki/British_bulldog_(game)"
+    }
+  ],
+  "lakedistrict": [
+    {
+      "id": "lakedistrict-welcome",
+      "kind": "welcome",
+      "title": "The fells and the lake",
+      "text": "Welcome to the fells, where the lakes lie still as glass between green shoulders. Herdwick sheep with their grey wool dot the dry stone walls, and rowing boats wait at the jetty. Pull on your boots, the waterfall is only an hour's walk. In spring the daffodils crowd the shore, just as Wordsworth saw them.",
+      "source": "https://whc.unesco.org/en/decisions/6902/"
+    },
+    {
+      "id": "lakedistrict-history",
+      "kind": "history",
+      "title": "A thousand years of shepherds",
+      "text": "In twenty seventeen these valleys joined the World Heritage List, not for a building but for a way of life. For a thousand years shepherds have grazed the fells in common and built the walls stone by stone. The Herdwick sheep with their grey faces shaped it all.",
+      "source": "https://www.thelakedistrict.com/world-heritage-site/"
+    },
+    {
+      "id": "lakedistrict-beauty",
+      "kind": "beauty",
+      "title": "Ten thousand daffodils",
+      "text": "In April the wild daffodils dance along Ullswater where Wordsworth and his sister Dorothy walked in eighteen oh two. His poem about them, published in eighteen oh seven, is the most loved in England. Stand where he stood and the wind does the rest. Ten thousand saw I at a glance, he wrote, and you will believe him.",
+      "source": "https://wordsworth.org.uk/daffodils/"
+    },
+    {
+      "id": "lakedistrict-invention",
+      "kind": "invention",
+      "title": "The sweet that climbed Everest",
+      "text": "Kendal Mint Cake is the sweet of this town, peppermint and sugar first boiled by Joseph Wiper in eighteen sixty nine. Edmund Hillary carried slabs of it to the top of Everest in nineteen fifty three. Hillary nibbled a bar on the summit on the twenty ninth of May. Minty fuel for the highest feet on earth.",
+      "source": "https://www.cumbriacountyhistory.org.uk/kendal-mint-cake-background"
+    },
+    {
+      "id": "lakedistrict-today",
+      "kind": "today",
+      "title": "Ospreys over the moss",
+      "text": "In July twenty twenty four two osprey chicks took their first flights at Foulshaw Moss, the tenth summer of chicks in a row. Ospreys dive feet first for fish, and the volunteers cheered every splash. In autumn they fly to Africa for winter, and still find their way home. The lake country is a nursery again.",
+      "source": "https://www.cumbriawildlifetrust.org.uk/blog/foulshaw-ospreys-viewpoint/another-successful-season-our-foulshaw-ospreys"
+    },
+    {
+      "id": "lakedistrict-people",
+      "kind": "people",
+      "title": "How we see it",
+      "text": "We are fell folk, and we can walk uphill in weather that turns visitors back. We dry our socks by the fire, we lend you our map, and we know every waterfall by its winter voice. It rains, we shrug, and the fells pay us back in rainbows.",
+      "source": "local voice"
+    },
+    {
+      "id": "lakedistrict-game",
+      "kind": "game",
+      "title": "Stuck in the Mud",
+      "text": "Stuck in the Mud is Britain's favourite game of freeze tag, and all it needs is legs. One player is it, the tagged freeze stiff with legs apart, and a free friend crawls underneath to melt them, so freeze everyone to win.",
+      "source": "https://www.girlguiding.org.uk/what-we-do/blog/10-brilliant-wide-games-to-play/"
+    }
+  ],
+  "_games": [
+    {
+      "id": "mrwolf",
+      "name": "What's the Time, Mr Wolf?",
+      "blurb": "Creep closer on every hour the wolf calls. Run for home at dinner time.",
+      "how": [
+        "Walk toward the wolf while he counts the hours with his back turned.",
+        "Freeze the moment he shouts dinner time, then run. Movers go back to the start line.",
+        "First to touch the wolf wins. Nothing to tap, feet only."
+      ],
+      "engine": "statues",
+      "opts": { "call": "What's the time, Mr Wolf?", "local": "What's the time, Mr Wolf?" },
+      "seats": [1, 16],
+      "fill": 6,
+      "secs": 100,
+      "source": "https://www.scouts.org.uk/activities/play-what-time-is-it-mr-wolf/"
+    },
+    {
+      "id": "bulldog",
+      "name": "British Bulldog",
+      "blurb": "Run the gauntlet across the field. Caught runners join the bulldogs.",
+      "how": [
+        "Run from one side to the other and back when the call comes.",
+        "Tagged in the middle and you become a bulldog in the middle.",
+        "Each crossing scores. Last runner free wins. Nothing to tap."
+      ],
+      "engine": "cross",
+      "opts": { "lanes": 0, "roamers": true },
+      "seats": [2, 16],
+      "fill": 8,
+      "secs": 120,
+      "source": "https://en.wikipedia.org/wiki/British_bulldog_(game)"
+    },
+    {
+      "id": "stuckmud",
+      "name": "Stuck in the Mud",
+      "blurb": "Freeze runners stiff, and melt them free again through the legs.",
+      "how": [
+        "One player is it and chases. Everyone else runs.",
+        "Tagged, you freeze with arms and legs spread wide.",
+        "A free friend crawling under your legs melts you back in. Nothing to tap."
+      ],
+      "engine": "legacy",
+      "opts": { "kind": "vish" },
+      "seats": [2, 20],
+      "fill": 4,
+      "secs": 90,
+      "source": "https://www.girlguiding.org.uk/what-we-do/blog/10-brilliant-wide-games-to-play/"
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+{
+  "chapters": [
+    {
+      "id": "welcome",
+      "lines": [
+        {
+          "cue": "sunrise_sweep",
+          "text": "Flying over China, you cross deserts, karst towers, green deltas, and snow mountains in a single afternoon.",
+          "t": {
+            "zh": "飞越中国，您一个下午就能越过沙漠、喀斯特石峰、绿色三角洲和雪山。"
+          }
+        },
+        {
+          "text": "The Yangtze runs six thousand three hundred kilometres, and the whole rice country drinks from its green water.",
+          "t": {
+            "zh": "长江绵延六千三百公里，整个鱼米之乡都喝着它绿色的水。"
+          }
+        },
+        {
+          "text": "The Yellow River cradles the first farming villages, yellow as wheat and patient as grandmothers.",
+          "t": {
+            "zh": "黄河摇篮里是最初的农耕村落，黄如麦子，耐心如祖母。"
+          }
+        },
+        {
+          "text": "Everest rises on the western edge at eight thousand eight hundred and forty nine metres, holy mother of snows.",
+          "t": {
+            "zh": "珠穆朗玛峰耸立在西缘，高八千八百四十九米，是圣洁的雪山之母。"
+          }
+        },
+        {
+          "cue": "panda",
+          "text": "Pandas tumble through Sichuan bamboo, eighteen hundred strong and growing, and the whole country cheers every cub.",
+          "t": {
+            "zh": "熊猫在四川竹林里打滚，已有一千八百只，还在增加，每只幼崽都让举国欢呼。"
+          }
+        },
+        {
+          "text": "Karst towers rise straight from green plains with mist pouring between them, and desert dunes sing in the far west.",
+          "t": {
+            "zh": "喀斯特石峰从绿色平原拔地而起，云雾在峰间流淌，而远西的沙漠沙丘会唱歌。"
+          }
+        },
+        {
+          "cue": "desert_wind",
+          "text": "Oasis towns bloom green along the old caravan roads, one country holding every weather at once.",
+          "t": {
+            "zh": "绿洲小镇在古商道上开得翠绿，一个国家同时拥有每一种天气。"
+          }
+        },
+        {
+          "text": "Pick a window seat and watch the whole channel change before lunch: desert, river, mountain, and sea.",
+          "t": {
+            "zh": "坐靠窗的位置，看频道在午饭前换个遍：沙漠、江河、高山、大海。"
+          }
+        },
+        {
+          "text": "This is China, and it welcomes you the way mountains welcome rain: completely, and all at once.",
+          "t": {
+            "zh": "这就是中国，它欢迎您，就像群山欢迎雨水：全心全意，一次倾尽所有。"
+          }
+        }
+      ],
+      "title": "Mountains, rivers, one home",
+      "title_t": {
+        "zh": "山河，一个家"
+      }
+    },
+    {
+      "id": "languages",
+      "lines": [
+        {
+          "text": "Fifty six peoples share this country, the Han majority walking beside fifty five minority brothers and sisters.",
+          "t": {
+            "zh": "五十六个民族共享这个国家，汉族多数与五十五个少数民族兄弟姐妹并肩同行。"
+          }
+        },
+        {
+          "text": "The Zhuang of Guangxi count nineteen point six million, the largest minority, singing proudly in their own tongue.",
+          "t": {
+            "zh": "广西壮族有一千九百六十万人，是最大的少数民族，用自己的语言自豪地歌唱。"
+          }
+        },
+        {
+          "text": "Everyday reading needs three to four thousand characters, and children master them stroke by patient stroke.",
+          "t": {
+            "zh": "日常阅读需要三四千个汉字，孩子们一笔一画耐心地掌握它们。"
+          }
+        },
+        {
+          "text": "Pinyin, born in nineteen fifty eight, spells the sounds in Roman letters on every street sign and keyboard.",
+          "t": {
+            "zh": "一九五八年诞生的拼音，用罗马字母在每块路牌和键盘上拼出字音。"
+          }
+        },
+        {
+          "text": "Tibetan, Uyghur, Mongolian, and Zhuang voices still sing, and most minority children grow up happily bilingual.",
+          "t": {
+            "zh": "藏语、维吾尔语、蒙古语和壮语依然在歌唱，大多数少数民族孩子都快乐地长成双语人。"
+          }
+        },
+        {
+          "cue": "greeting_bow",
+          "text": "Say ni hao with a smile and the whole market answers at once; you have spoken the first magic.",
+          "t": {
+            "zh": "笑着说声“你好”，整个市场都会回应：您已经说出了第一句咒语。"
+          }
+        },
+        {
+          "text": "Festivals ring in a dozen languages at once, and the drums need no translation at all.",
+          "t": {
+            "zh": "节日里十几种语言同时响起，而鼓声完全不需要翻译。"
+          }
+        },
+        {
+          "text": "Street signs, keyboards, and poems all share the same characters, dear old friends in brand-new clothes.",
+          "t": {
+            "zh": "路牌、键盘和诗歌用着同样的汉字，老朋友穿上了新衣服。"
+          }
+        },
+        {
+          "text": "Listen closely: China speaks with many voices, but it reads with one heart.",
+          "t": {
+            "zh": "仔细听：中国说着许多种声音，却用同一颗心阅读。"
+          }
+        }
+      ],
+      "title": "Fifty six peoples, one script",
+      "title_t": {
+        "zh": "五十六个民族，一种文字"
+      }
+    },
+    {
+      "id": "diversity",
+      "lines": [
+        {
+          "cue": "market_wakes",
+          "text": "Uyghur bazaars smell of roast lamb while prayer flags snap over high mountain passes far away.",
+          "t": {
+            "zh": "维吾尔巴扎飘着烤羊肉的香，而经幡在远方高高的垭口上猎猎作响。"
+          }
+        },
+        {
+          "text": "Mongol herders still follow the grass, and one train ticket can carry you between three different worlds.",
+          "t": {
+            "zh": "蒙古牧民依然追着草场迁徙，而一张火车票就能带您穿过三个不同的世界。"
+          }
+        },
+        {
+          "text": "The South China Karst lifts stone towers from green plains, listed by UNESCO in twenty fourteen.",
+          "t": {
+            "zh": "中国南方喀斯特从绿色平原托起石峰，二〇一四年列入世界遗产名录。"
+          }
+        },
+        {
+          "cue": "desert_wind",
+          "text": "Taklamakan dunes stretch wider than many countries, yet green oasis towns bloom along their sandy edges.",
+          "t": {
+            "zh": "塔克拉玛干沙漠比许多国家还辽阔，边缘却开着绿色的绿洲小镇。"
+          }
+        },
+        {
+          "cue": "panda",
+          "text": "About eighteen hundred giant pandas roam the bamboo forests now, up from barely a thousand years ago.",
+          "t": {
+            "zh": "如今约有一千八百只大熊猫漫步竹林，比当年一千只出头多了不少。"
+          }
+        },
+        {
+          "text": "In twenty sixteen the world moved them from endangered to vulnerable, a victory written in bamboo.",
+          "t": {
+            "zh": "二〇一六年世界把它们从“濒危”降为“易危”，这是写在竹子上的胜利。"
+          }
+        },
+        {
+          "text": "Every valley seasons its food differently, and every grandmother defends her recipe like a small fortress.",
+          "t": {
+            "zh": "每条山谷的味道都不同，每位祖母都像守小城堡一样捍卫自己的菜谱。"
+          }
+        },
+        {
+          "text": "Diversity here is not a parade but a family dinner: loud, crowded, and full of second helpings.",
+          "t": {
+            "zh": "这里的多样不是游行，而是家宴：热闹、拥挤，还有吃不完的添菜。"
+          }
+        }
+      ],
+      "title": "Every landscape at once",
+      "title_t": {
+        "zh": "所有风景一次看遍"
+      }
+    },
+    {
+      "id": "traditions",
+      "lines": [
+        {
+          "cue": "lanterns_rise",
+          "text": "Spring Festival turns the whole country lantern-red, with dumplings, red envelopes, and journeys home to mother.",
+          "t": {
+            "zh": "春节把整个国家染成灯笼红，有饺子、红包，还有回妈妈家的路。"
+          }
+        },
+        {
+          "text": "UNESCO inscribed it in December twenty twenty four, and the fireworks agreed with the decision loudly.",
+          "t": {
+            "zh": "二〇二四年十二月它列入非遗名录，烟花用巨响表示赞同。"
+          }
+        },
+        {
+          "text": "Dragon boats race to pounding drumbeats while sticky zongzi dumplings honour the poet Qu Yuan.",
+          "t": {
+            "zh": "龙舟在鼓点中竞渡，黏黏的粽子纪念诗人屈原。"
+          }
+        },
+        {
+          "cue": "starry_sky",
+          "text": "At Mid-Autumn families share round mooncakes under the year's fullest moon, nobody missing from the circle.",
+          "t": {
+            "zh": "中秋之夜，家人在一年最圆的月亮下分吃月饼，一个都不能少。"
+          }
+        },
+        {
+          "cue": "tea_pour",
+          "text": "The tea craft, UNESCO-listed in November twenty twenty two, turns pouring into a small ceremony for guests.",
+          "t": {
+            "zh": "二〇二二年十一月列入名录的茶艺，把倒茶变成给客人的小小仪式。"
+          }
+        },
+        {
+          "text": "Guests are served first, the cups are tiny, and nobody ever hurries the second steeping.",
+          "t": {
+            "zh": "客人先喝，杯子小小的，第二泡谁也不会催。"
+          }
+        },
+        {
+          "text": "Spring Festival moves the year's greatest migration, hundreds of millions travelling home for one reunion dinner.",
+          "t": {
+            "zh": "春节启动一年中最大的人口迁徙，数亿人回家，只为一顿团圆饭。"
+          }
+        },
+        {
+          "text": "Celebration here means coming home, and home means everyone is already waiting at the door.",
+          "t": {
+            "zh": "这里的庆祝就是回家，而家意味着大家已经在门口等您。"
+          }
+        }
+      ],
+      "title": "The year turns red and gold",
+      "title_t": {
+        "zh": "一年红似火黄如金"
+      }
+    },
+    {
+      "id": "food",
+      "lines": [
+        {
+          "text": "Eight great cuisines count here, from fiery Sichuan spice to delicate Cantonese morning dim sum.",
+          "t": {
+            "zh": "这里有八大菜系，从火辣的川菜到精致的广式早茶。"
+          }
+        },
+        {
+          "text": "Jiaozi dumplings fold like little silver ingots at New Year, plump with luck and pork and cabbage.",
+          "t": {
+            "zh": "除夕的饺子包成小银元宝，鼓鼓的，全是福气、猪肉和白菜。"
+          }
+        },
+        {
+          "text": "Whole families pleat them together, hiding one peanut for the lucky eater to find and brag about.",
+          "t": {
+            "zh": "全家人围在一起包，藏一颗花生，谁吃到谁就有得吹。"
+          }
+        },
+        {
+          "text": "Birthday noodles are pulled long by hand and never cut, because long noodles mean a long life.",
+          "t": {
+            "zh": "寿面要手工拉得长长的，绝不能切，因为面长命就长。"
+          }
+        },
+        {
+          "cue": "tea_pour",
+          "text": "Spring Longjing tea is picked leaf by leaf, and a guest's cup is always filled first.",
+          "t": {
+            "zh": "西湖龙井一片叶子一片叶子地采，客人的杯子永远先满。"
+          }
+        },
+        {
+          "text": "Tea was first drunk here thousands of years ago, and the debate about the best mountain goes on.",
+          "t": {
+            "zh": "几千年前这里就开始喝茶，关于哪座山最好的争论至今没完。"
+          }
+        },
+        {
+          "cue": "picnic",
+          "text": "At a round table every dish spins within reach, and the host serves the best bites first.",
+          "t": {
+            "zh": "圆桌上每道菜都会转到手边，主人先把最好的夹给客人。"
+          }
+        },
+        {
+          "text": "Leftover dumplings are pan-fried golden the next morning, and nobody in the house complains about seconds.",
+          "t": {
+            "zh": "剩饺子第二天早晨煎得金黄，家里没人抱怨再吃一顿。"
+          }
+        },
+        {
+          "text": "Come hungry, praise the cook, and accept the third helping: resistance is deliciously useless.",
+          "t": {
+            "zh": "饿着来，夸厨师，接受第三次添菜：抵抗美味又徒劳。"
+          }
+        }
+      ],
+      "title": "Dinner is round",
+      "title_t": {
+        "zh": "团圆饭是圆的"
+      }
+    },
+    {
+      "id": "history",
+      "lines": [
+        {
+          "cue": "dragon_dance",
+          "text": "All branches of the Great Wall run twenty one thousand kilometres, a stone dragon that never sleeps.",
+          "t": {
+            "zh": "长城各段加起来两万一千公里，是一条永不睡觉的石头巨龙。"
+          }
+        },
+        {
+          "text": "It winds over ridges and deserts, and every step you climb walks through a hundred years.",
+          "t": {
+            "zh": "它翻山越岭穿沙漠，您登上的每一级台阶都走过一百年。"
+          }
+        },
+        {
+          "text": "The Forbidden City rose between fourteen oh six and fourteen twenty, nine hundred and eighty buildings strong.",
+          "t": {
+            "zh": "紫禁城建于一四〇六年到一四二〇年，足足九百八十座宫殿。"
+          }
+        },
+        {
+          "text": "Twenty four emperors ruled from behind its red walls, and today it is a museum for everyone.",
+          "t": {
+            "zh": "二十四位皇帝在红墙后统治过，如今它是属于大家的博物馆。"
+          }
+        },
+        {
+          "text": "In nineteen seventy four farmers digging a well found eight thousand terracotta soldiers waiting in silence.",
+          "t": {
+            "zh": "一九七四年，挖井的农民发现了八千个兵马俑，静静列阵等候。"
+          }
+        },
+        {
+          "text": "No two faces are alike, and the First Emperor's guard still stands at attention after two thousand years.",
+          "t": {
+            "zh": "没有两张脸相同，秦始皇的卫队两千年后依然挺立。"
+          }
+        },
+        {
+          "text": "Paper, printing, compass, and gunpowder: the Four Great Inventions changed every civilisation on earth.",
+          "t": {
+            "zh": "造纸、印刷、指南针、火药：四大发明改变了地球上每一种文明。"
+          }
+        },
+        {
+          "text": "Cai Lun's paper alone carried a thousand years of poems safely into the future for us.",
+          "t": {
+            "zh": "仅蔡伦的纸，就把一千年的诗歌安稳送到了我们面前。"
+          }
+        }
+      ],
+      "title": "Stones that remember",
+      "title_t": {
+        "zh": "会记忆的石头"
+      }
+    },
+    {
+      "id": "genius",
+      "lines": [
+        {
+          "text": "In the year one hundred and thirty two, Zhang Heng built a bronze jar that felt faraway earthquakes.",
+          "t": {
+            "zh": "公元一三二年，张衡造出一只青铜罐，能感应远方的地震。"
+          }
+        },
+        {
+          "text": "It pointed toward distant quakes days before messengers arrived, the first such instrument on Earth.",
+          "t": {
+            "zh": "它比信使早几天指向震源，是地球上第一台这样的仪器。"
+          }
+        },
+        {
+          "text": "Tu Youyou found the malaria cure in sweet wormwood, guided by an ancient medical text.",
+          "t": {
+            "zh": "屠呦呦从青蒿里找到治疟疾的药，靠的是一本古医书的指引。"
+          }
+        },
+        {
+          "text": "She won the twenty fifteen Nobel Prize, and her cure has saved millions of lives since.",
+          "t": {
+            "zh": "她获得二〇一五年诺贝尔奖，她的药方至今救了数百万人的命。"
+          }
+        },
+        {
+          "cue": "sunrise_sweep",
+          "text": "By the end of twenty twenty four fast rail ran forty eight thousand kilometres: dawn in Beijing, lunch in Shanghai.",
+          "t": {
+            "zh": "到二〇二四年末，高铁通车四万八千公里：北京的清晨出发，上海吃午饭。"
+          }
+        },
+        {
+          "cue": "shooting_star",
+          "text": "On the twenty fifth of June twenty twenty four, Chang'e-6 brought home far-side Moon soil nobody had seen.",
+          "t": {
+            "zh": "二〇二四年六月二十五日，嫦娥六号带回了谁也没见过的月背土壤。"
+          }
+        },
+        {
+          "text": "The far-side samples now travel the world in tiny vials of carefully shared science.",
+          "t": {
+            "zh": "月背样品如今装在小瓶里，把科学分享到全世界。"
+          }
+        },
+        {
+          "text": "Genius here drinks hot tea, eats long noodles, and finishes the sums before the tea cools.",
+          "t": {
+            "zh": "这里的天才喝着热茶、吃着长面，在茶凉之前就算完了数。"
+          }
+        },
+        {
+          "text": "From seismoscope to spaceship, the love here is measuring heaven first, then visiting it.",
+          "t": {
+            "zh": "从地动仪到飞船，这里的热爱是先量好天，再去亲眼看看。"
+          }
+        }
+      ],
+      "title": "Minds that measure heaven",
+      "title_t": {
+        "zh": "丈量天空的头脑"
+      }
+    },
+    {
+      "id": "today",
+      "lines": [
+        {
+          "text": "In twenty twenty four more new solar was installed here than in the rest of the world combined.",
+          "t": {
+            "zh": "二〇二四年这里新增的光伏，比世界其他地方加起来还多。"
+          }
+        },
+        {
+          "text": "Two hundred and seventy seven gigawatts of sun and eighty of wind, all in a single year.",
+          "t": {
+            "zh": "一年之内，太阳能两百七十七吉瓦，风电八十吉瓦。"
+          }
+        },
+        {
+          "text": "From the seventh to the fourteenth of February twenty twenty five, Harbin hosted the snowy Asian Winter Games.",
+          "t": {
+            "zh": "二〇二五年二月七日到十四日，哈尔滨举办了冰雪亚冬会。"
+          }
+        },
+        {
+          "text": "Over twelve hundred athletes from thirty four countries raced under glowing ice sculptures together.",
+          "t": {
+            "zh": "三十四个国家的一千二百多名运动员，在发光的冰雕下同场竞技。"
+          }
+        },
+        {
+          "text": "In August twenty twenty four athletes won forty Olympic golds in Paris, sweeping all diving and table tennis titles.",
+          "t": {
+            "zh": "二〇二四年八月，健儿们在巴黎拿下四十枚奥运金牌，包揽跳水和乒乓球全部冠军。"
+          }
+        },
+        {
+          "text": "On the twentieth of January twenty twenty five, a small Hangzhou lab shared its reasoning mind free with everyone.",
+          "t": {
+            "zh": "二〇二五年一月二十日，杭州一家小实验室把它的推理大脑免费分享给所有人。"
+          }
+        },
+        {
+          "cue": "panda",
+          "text": "In June twenty twenty four pandas returned to America after twenty one years away, and crowds queued to watch them nap.",
+          "t": {
+            "zh": "二〇二四年六月，熊猫时隔二十一年重返美国，人们排长队就为看它们午睡。"
+          }
+        },
+        {
+          "text": "Ice lanterns bigger than houses lit the frozen river, and laughing children skated between their glowing walls.",
+          "t": {
+            "zh": "比房子还大的冰灯点亮了封冻的江面，笑声中的孩子在光墙之间滑冰。"
+          }
+        },
+        {
+          "text": "New panels, new medals, new pandas: that year just kept on giving, like a festival that forgot to end.",
+          "t": {
+            "zh": "新电站、新金牌、新熊猫：那一年好事不断，像一场忘了散场的节日。"
+          }
+        }
+      ],
+      "title": "China right now",
+      "title_t": {
+        "zh": "此刻的中国"
+      }
+    },
+    {
+      "id": "world",
+      "lines": [
+        {
+          "cue": "starry_sky",
+          "text": "Chang'e-6 carried gifts from partners in several countries to the far side of the Moon.",
+          "t": {
+            "zh": "嫦娥六号把好几个国家伙伴的礼物一起带到月球背面。"
+          }
+        },
+        {
+          "text": "Moon soil is now shared science, and the data belongs to students on every continent.",
+          "t": {
+            "zh": "月壤如今是共享的科学，数据属于每个大洲的学生。"
+          }
+        },
+        {
+          "cue": "panda",
+          "text": "Pandas live in zoos across the world as living friendships, with keepers trading notes on bamboo.",
+          "t": {
+            "zh": "熊猫住在世界各地的动物园里，是活着的友谊，饲养员们交流着养竹心得。"
+          }
+        },
+        {
+          "text": "Cubs born abroad fly home to Sichuan, greeted like little heroes returning from a long trip.",
+          "t": {
+            "zh": "在国外出生的幼崽飞回四川，像远行归来的小英雄一样受欢迎。"
+          }
+        },
+        {
+          "text": "In Harbin thirty four countries shared one ice rink, trading pins, noodles, and phone numbers.",
+          "t": {
+            "zh": "在哈尔滨，三十四个国家的选手共用一块冰场，交换徽章、面条和电话号码。"
+          }
+        },
+        {
+          "text": "In twenty twenty four new clean power met eighty one percent of demand growth, mostly with panels from here.",
+          "t": {
+            "zh": "二〇二四年新增清洁电力满足了八成新增需求，多靠这里的电池板。"
+          }
+        },
+        {
+          "text": "Cheaper panels now roof villages on every continent, and the savings buy schoolbooks for children.",
+          "t": {
+            "zh": "更便宜的电池板如今铺满各大洲村庄的屋顶，省下的钱给孩子买了课本。"
+          }
+        },
+        {
+          "text": "When the Moon, the pandas, and the panels all work together, the whole planet feels a little smaller.",
+          "t": {
+            "zh": "当月亮、熊猫和电池板一起出力，整个地球都觉得小了一点。"
+          }
+        },
+        {
+          "text": "One sky, one shared soil: the whole message in five small words, practised every day.",
+          "t": {
+            "zh": "同一片天，同一片土：全部道理就五个字，天天都在践行。"
+          }
+        }
+      ],
+      "title": "Gifts that travel",
+      "title_t": {
+        "zh": "远行的礼物"
+      }
+    },
+    {
+      "id": "beliefs",
+      "lines": [
+        {
+          "text": "He, harmony, is the oldest compass: family before self, and respect before pride, every single day.",
+          "t": {
+            "zh": "“和”是最古老的指南针：家庭先于自己，尊重先于骄傲，日日如此。"
+          }
+        },
+        {
+          "text": "People bow a little lower to those who taught them, and they truly mean the bow.",
+          "t": {
+            "zh": "人们在教过自己的人面前把腰弯得更低，而且是真心的。"
+          }
+        },
+        {
+          "text": "Every tenth of September teachers are honoured, the ones who light up young minds like lanterns.",
+          "t": {
+            "zh": "每年九月十日，人们尊敬老师，是他们点亮了年轻的心，像点灯一样。"
+          }
+        },
+        {
+          "text": "Retired teachers receive visits like family elders, with fruit, tea, and long unhurried conversations.",
+          "t": {
+            "zh": "退休老师像家中长辈一样被探望，带着水果、茶和不赶时间的长谈。"
+          }
+        },
+        {
+          "text": "Spring Festival moves the year's greatest migration, all of it toward mother's cooking and father's laugh.",
+          "t": {
+            "zh": "春节启动一年中最大的迁徙，全部朝着妈妈的饭菜和爸爸的笑声。"
+          }
+        },
+        {
+          "text": "Buddhist temples, Taoist shrines, mosques, and churches share the same streets, borrowing each other's lanterns.",
+          "t": {
+            "zh": "佛寺、道观、清真寺和教堂同在一条街上，互相借着灯笼过节。"
+          }
+        },
+        {
+          "text": "The old book of wisdom opens with joy at friends arriving from far away, and means every word.",
+          "t": {
+            "zh": "古老的智慧之书开篇就为远方来的朋友高兴，而且字字真心。"
+          }
+        },
+        {
+          "cue": "tea_pour",
+          "text": "Kindness here is quiet: a filled cup, a saved seat, a slower walk beside the grandparents.",
+          "t": {
+            "zh": "这里的善良很安静：一杯满上的茶，一个留好的座，陪祖父母放慢的脚步。"
+          }
+        }
+      ],
+      "title": "What we hold dear",
+      "title_t": {
+        "zh": "心中的珍宝"
+      }
+    },
+    {
+      "id": "hospitality",
+      "lines": [
+        {
+          "cue": "tea_pour",
+          "text": "A guest's cup is filled before anyone sits down, and the host pours it holding the pot with two hands.",
+          "t": {
+            "zh": "没人坐下之前，客人的杯子就满了，主人双手捧壶斟茶。"
+          }
+        },
+        {
+          "text": "Guests sit at a round table where every dish spins within reach, and the best bites always land first with you.",
+          "t": {
+            "zh": "客人围坐在圆桌旁，每道菜都会转到手边，最好吃的总先落到您碗里。"
+          }
+        },
+        {
+          "text": "The host serves first, eats last, and smiles the whole time as if hunger were a rumour.",
+          "t": {
+            "zh": "主人先让客、自己最后吃，全程微笑，仿佛饥饿只是个谣言。"
+          }
+        },
+        {
+          "text": "At New Year doors stand open, dumplings steam in dozens, and every visitor counts as a blessing.",
+          "t": {
+            "zh": "过年时家门敞开，几十个饺子冒着热气，每位来客都算福气。"
+          }
+        },
+        {
+          "text": "Stay for one meal and you will be fed for three: that is the local exchange rate, non-negotiable.",
+          "t": {
+            "zh": "留下来吃一顿，您会被喂三顿：这是本地汇率，不讲价。"
+          }
+        },
+        {
+          "text": "Tell a Chinese host you have travelled far and watch their whole face light up like a lantern.",
+          "t": {
+            "zh": "告诉主人您远道而来，看他的整张脸像灯笼一样亮起来。"
+          }
+        },
+        {
+          "text": "Friends from afar are the oldest joy in the oldest book of wisdom, and the book never lies.",
+          "t": {
+            "zh": "有朋自远方来，是最古老的智慧书里最古老的快乐，而这本书从不说谎。"
+          }
+        },
+        {
+          "text": "You arrived a guest and leave a friend: that is the whole trick, and now you know it.",
+          "t": {
+            "zh": "您来时是客人，走时是朋友：全部窍门就这一句，现在您也知道了。"
+          }
+        }
+      ],
+      "title": "Friends from afar",
+      "title_t": {
+        "zh": "有朋自远方来"
+      }
+    }
+  ],
+  "phrase": {
+    "latin": "Ni hao",
+    "local": "你好",
+    "meaning": "hello, peace to you"
+  }
+}

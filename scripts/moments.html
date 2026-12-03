@@ -1,0 +1,74 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>moments dev</title>
+<style>body{margin:0;background:#10141c;color:#fbf4e4;font-family:system-ui}canvas{display:block}
+#ui{position:fixed;bottom:8px;left:8px;z-index:2;font-size:10px;background:#000a;padding:4px 8px;border-radius:8px;max-width:230px;max-height:90px;overflow:auto}
+#ui a{color:#9fd8ff;margin-right:6px;text-decoration:none}#grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;padding:10px;background:#10141c}#grid figure{margin:0;background:#1a222e;border-radius:8px;overflow:hidden}#grid img{width:100%;display:block}#grid figcaption{font-size:15px;padding:4px 8px;color:#fbf4e4}</style>
+</head><body>
+<div id="ui"></div>
+<script type="module">
+import * as THREE from 'three';
+import { createMoments, MOMENT_IDS } from '/src/place/moments/index.ts';
+import { makeCharacter } from '/src/place/characters.ts';
+const q = new URLSearchParams(location.search);
+const ui = document.getElementById('ui');
+// ?sheet=N shows the captured thumbnails as a contact sheet for screenshotting
+if (q.get('sheet')) {
+  const n = +q.get('sheet'), per = 21;
+  const ids = MOMENT_IDS.slice((n - 1) * per, n * per);
+  document.body.innerHTML = `<div id="grid">${ids.map((id) =>
+    `<figure><img src="/shots/mt-${id}.png"><figcaption>${id}</figcaption></figure>`).join('')}</div>`;
+  window.I = 'sheet ' + ids.length;
+} else {
+const cue = q.get('cue') || 'tiger';
+if (q.get('shot')) ui.style.display = 'none';
+ui.innerHTML = `<b>${cue}</b> <span id="i"></span><br>` + MOMENT_IDS.map((id) => `<a href="?cue=${id}">${id}</a>`).join(' ');
+const r = new THREE.WebGLRenderer({ antialias: true });
+r.setSize(800, 500);
+r.toneMapping = THREE.ACESFilmicToneMapping;
+r.shadowMap.enabled = true;
+document.body.append(r.domElement);
+const s = new THREE.Scene();
+s.background = new THREE.Color(0x9fd8ff);
+s.fog = new THREE.Fog(0xcfe4ef, 60, 160);
+const hemi = new THREE.HemisphereLight(0xcfe8ff, 0x8a7a5e, 0.9);
+const sun = new THREE.DirectionalLight(0xffe3b8, 1.6);
+sun.position.set(20, 30, 10);
+sun.castShadow = true;
+s.add(hemi, sun);
+const ground = new THREE.Mesh(new THREE.CircleGeometry(60, 48),
+  new THREE.MeshStandardMaterial({ color: 0x7cc243, roughness: 1 }));
+ground.rotation.x = -Math.PI / 2;
+s.add(ground);
+const statics = new Set([...s.children]);
+const c = new THREE.PerspectiveCamera(55, 1.6, 0.1, 500);
+c.position.set(0, 5, 8);
+const moments = createMoments({
+  scene: s, camera: c, heightAt: () => 0, blockers: [],
+  focus: () => new THREE.Vector3(0, 0, -8),
+  makeCharacter,
+});
+moments.play(cue);
+const camTarget = new THREE.Vector3();
+let p = 0;
+r.setAnimationLoop((tms) => {
+  const t = tms / 1000;
+  moments.update(t, Math.min(0.05, t - p));
+  p = t;
+  const box = new THREE.Box3(), ctr = new THREE.Vector3();
+  const m = s.children.find((o) => !statics.has(o));
+  if (m) {
+    // frame the vignette's bounding box so flyers and risers read well
+    box.setFromObject(m);
+    box.getCenter(ctr);
+    camTarget.set(ctr.x, ctr.y + 1.4, ctr.z + 15);
+    c.position.lerp(camTarget, 0.08);
+    c.lookAt(ctr);
+  }
+  r.render(s, c);
+  const info = `${r.info.render.calls} ${r.info.render.triangles}`;
+  window.I = `cue=${cue} calls=${r.info.render.calls} tris=${r.info.render.triangles} t=${t.toFixed(1)}`;
+  document.getElementById('i').textContent = info;
+});
+}
+</script>
+</body></html>

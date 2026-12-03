@@ -1,0 +1,728 @@
+{
+  "chapters": [
+    {
+      "id": "welcome",
+      "lines": [
+        {
+          "cue": "sunrise_sweep",
+          "text": "Welcome to Egypt, where a green river winds through golden desert and seven thousand years of mornings greet you.",
+          "t": {
+            "ar": "أهلاً بك في مصر، حيث يلتف نهر أخضر عبر صحراء ذهبية وسبعة آلاف عام من الصباحات تحييك."
+          }
+        },
+        {
+          "text": "More than a hundred million neighbours live here, and every one of them has directions, tea, or both for you.",
+          "t": {
+            "ar": "يعيش هنا أكثر من مائة مليون جار، ولكل واحد منهم اتجاهات أو شاي أو الاثنان معاً من أجلك."
+          }
+        },
+        {
+          "text": "The Nile flows north through the whole country, and ninety five in a hundred Egyptians live along its banks.",
+          "t": {
+            "ar": "يجري النيل شمالاً عبر البلاد كلها، وخمسة وتسعون من كل مائة مصري يعيشون على ضفافه."
+          }
+        },
+        {
+          "text": "Three pyramids rise from the sand at Giza, guarded by a lion king with a calm human face.",
+          "t": {
+            "ar": "ترتفع ثلاثة أهرامات من رمال الجيزة، يحرسها ملك أسد بوجه إنساني هادئ."
+          }
+        },
+        {
+          "cue": "felucca_sail",
+          "text": "White sails drift past green fields, camels cross at their own pace, and lanterns glow at dusk.",
+          "t": {
+            "ar": "تنساب الأشرعة البيضاء أمام الحقول الخضراء، وتعبر الجمال على مهلها، وتتوهج الفوانيس عند الغروب."
+          }
+        },
+        {
+          "text": "Coral gardens shine in two seas, while white chalk deserts and singing sands wait quietly inland.",
+          "t": {
+            "ar": "تلمع حدائق المرجان في بحرين، بينما تنتظر صحاري الطباشير البيضاء والرمال المغنية بهدوء في الداخل."
+          }
+        },
+        {
+          "cue": "storks",
+          "text": "Storks rest in the green fields and falcons circle the cliffs, because the wild never left this old land.",
+          "t": {
+            "ar": "تستريح اللقالق في الحقول الخضراء وتحوم الصقور حول المنحدرات، لأن البرية لم تغادر هذه الأرض العريقة."
+          }
+        },
+        {
+          "text": "Feluccas drift past green fields while balloons rise over ancient temples at dawn.",
+          "t": {
+            "ar": "تنساب الفلوكات أمام الحقول الخضراء بينما ترتفع البالونات فوق المعابد العريقة عند الفجر."
+          }
+        },
+        {
+          "text": "Come and stand where time itself learned to walk, and bring a big appetite for stories.",
+          "t": {
+            "ar": "تعال وقف حيث تعلم الزمن نفسه المشي، وأحضر شهية كبيرة للحكايات."
+          }
+        }
+      ],
+      "title": "The river that made a country",
+      "title_t": {
+        "ar": "النهر الذي صنع بلداً"
+      }
+    },
+    {
+      "id": "languages",
+      "title": "A hundred million hellos",
+      "title_t": {
+        "ar": "مائة مليون تحية"
+      },
+      "lines": [
+        {
+          "text": "Egyptian Arabic flows through a hundred million voices, and thanks to films the whole Arab world understands it.",
+          "t": {
+            "ar": "اللهجة المصرية تجري في مائة مليون صوت، وبفضل الأفلام يفهمها العالم العربي كله."
+          }
+        },
+        {
+          "text": "It is warm, witty, and full of jokes, so learn izzayak and every waiter will answer with a story.",
+          "t": {
+            "ar": "هي دافئة ومرحة ومليئة بالنكات، فتعلم كلمة إزيك وسيجيبك كل نادل بحكاية طويلة."
+          }
+        },
+        {
+          "text": "Coptic still sings in churches after two thousand years, the closest echo of the pharaohs' own speech.",
+          "t": {
+            "ar": "لا تزال القبطية تُرتل في الكنائس بعد ألفي عام، أقرب صدى لكلام الفراعنة أنفسهم."
+          }
+        },
+        {
+          "text": "Nubian tongues fill the far south, Berber Siwi fills the oasis gardens, and Bedouin dialects cross Sinai.",
+          "t": {
+            "ar": "تملأ اللغات النوبية أقصى الجنوب، والسيوية الأمازيغية واحات الحدائق، ولهجات البدو تعبر سيناء."
+          }
+        },
+        {
+          "text": "Ancient scribes mastered more than seven hundred picture signs, from wise owls to sacred ankhs.",
+          "t": {
+            "ar": "أتقن الكتبة القدامى أكثر من سبعمائة علامة مصورة، من البوم الحكيم إلى العنخ المقدس."
+          }
+        },
+        {
+          "text": "Schoolchildren trace the same wise owl in museum workshops today, and the bird still looks wise.",
+          "t": {
+            "ar": "يرسم تلاميذ المدارس البومة الحكيمة نفسها في ورش المتاحف اليوم، ولا يزال الطائر يبدو حكيماً."
+          }
+        },
+        {
+          "cue": "lanterns_rise",
+          "text": "Greet people in their own hello and watch their faces light up like little lanterns.",
+          "t": {
+            "ar": "حيِّ الناس بتحيتهم الخاصة وسترى وجوههم تضيء فرحاً كالفوانيس الصغيرة."
+          }
+        },
+        {
+          "text": "Every language here says one thing first: sit down, you are family now.",
+          "t": {
+            "ar": "كل لغة هنا تقول شيئاً واحداً أولاً: اجلس، فأنت من العائلة الآن."
+          }
+        },
+        {
+          "cue": "market_wakes",
+          "text": "Market banter is an art form, with rhymes, jokes, and theatrical price wars before breakfast.",
+          "t": {
+            "ar": "المساومة في السوق فن، بقوافٍ ونكات وحروب أسعار مسرحية قبل الفطور."
+          }
+        }
+      ]
+    },
+    {
+      "id": "diversity",
+      "title": "One river, many shores",
+      "title_t": {
+        "ar": "نهر واحد وشواطئ كثيرة"
+      },
+      "lines": [
+        {
+          "cue": "tea_pour",
+          "text": "Nubians paint their houses blue, pink, and yellow, and sing late into the warm southern nights.",
+          "t": {
+            "ar": "يدهن النوبيون بيوتهم بالأزرق والوردي والأصفر، ويغنون حتى وقت متأخر في ليالي الجنوب الدافئة."
+          }
+        },
+        {
+          "text": "Their language is old, their music joyful, their tea sweet, and their door always open.",
+          "t": {
+            "ar": "لغتهم عريقة، وموسيقاهم مرحة، وشايهم حلو، وبابهم مفتوح دائماً."
+          }
+        },
+        {
+          "text": "Deep in the western desert Siwa hides among palms and salt lakes, where an oracle once spoke.",
+          "t": {
+            "ar": "في عمق الصحراء الغربية تختبئ سيوة بين النخيل وبحيرات الملح، حيث تكلم الوحي يوماً."
+          }
+        },
+        {
+          "text": "Alexander crossed the sands to ask it questions, and you can bathe in its springs today.",
+          "t": {
+            "ar": "عبر الإسكندر الرمال ليسأل الوحي أسئلته، ويمكنك اليوم السباحة في عيونه الدافئة."
+          }
+        },
+        {
+          "text": "Bedouin guides read footprints like newspapers and brew sage tea over fires among granite peaks.",
+          "t": {
+            "ar": "يقرأ مرشدو البدو آثار الأقدام كالصحف، ويغلون شاي المريمية على النار بين قمم الجرانيت."
+          }
+        },
+        {
+          "cue": "waves_crash",
+          "text": "Alexandria faces the sea with cafés and fishing boats, reading poetry to the waves each evening.",
+          "t": {
+            "ar": "تواجه الإسكندرية البحر بالمقاهي ومراكب الصيد، تقرأ الشعر للموج كل مساء."
+          }
+        },
+        {
+          "text": "Greeks, Italians, and Armenians filled its streets, and their bakeries still perfume the corniche.",
+          "t": {
+            "ar": "ملأ اليونانيون والإيطاليون والأرمن شوارعها، ولا تزال مخابزهم تعطر الكورنيش."
+          }
+        },
+        {
+          "cue": "felucca_sail",
+          "text": "Different roots, one river, and everybody rows the same golden boat together.",
+          "t": {
+            "ar": "جذور مختلفة ونهر واحد، والجميع يجدف في نفس المركب الذهبي معاً."
+          }
+        },
+        {
+          "text": "From Delta farms to desert tents, every region seasons Egypt differently and deliciously.",
+          "t": {
+            "ar": "من مزارع الدلتا إلى خيام الصحراء، كل منطقة تُتبل مصر بطريقتها اللذيذة."
+          }
+        }
+      ]
+    },
+    {
+      "id": "traditions",
+      "title": "Lanterns, breezes, and drums",
+      "title_t": {
+        "ar": "فوانيس ونسيم وطبول"
+      },
+      "lines": [
+        {
+          "cue": "lanterns_rise",
+          "text": "When Ramadan comes, coloured fanous lanterns light every street, and children swing them singing.",
+          "t": {
+            "ar": "عندما يأتي رمضان تضيء فوانيس الفانوس الملونة كل شارع، ويمرجحها الأطفال وهم يغنون."
+          }
+        },
+        {
+          "text": "Families gather for the sunset meal, and the old drummer still wakes some lanes with blessings.",
+          "t": {
+            "ar": "تجتمع العائلات على الإفطار، ولا يزال المسحراتي يوقظ بعض الحارات بالدعوات."
+          }
+        },
+        {
+          "cue": "picnic",
+          "text": "Each spring the whole country picnics by the river for Sham El Nessim, a feast four thousand years old.",
+          "t": {
+            "ar": "كل ربيع تخرج البلاد كلها للتنزه على النيل في شم النسيم، وليمة عمرها أربعة آلاف عام."
+          }
+        },
+        {
+          "text": "Salted fish, green onions, and dyed eggs fill the baskets, and the spring breeze gets properly sniffed.",
+          "t": {
+            "ar": "يملأ الفسيخ والبصل الأخضر والبيض الملون السلال، ويُستنشق نسيم الربيع كما يجب."
+          }
+        },
+        {
+          "cue": "folk_dance",
+          "text": "Moulids honour holy figures with chanting, music, and dancers spinning in rainbow skirts till dawn.",
+          "t": {
+            "ar": "تُحيي الموالد الأولياء بالأناشيد والموسيقى وراقصين يدورون بجلاليب قوس قزح حتى الفجر."
+          }
+        },
+        {
+          "text": "At Eid's end ovens fill with kahk cookies, and grandmothers supervise while children steal the broken ones.",
+          "t": {
+            "ar": "في نهاية العيد تمتلئ الأفران بكعك العيد، وتشرف الجدات بينما يسرق الأطفال المكسور منه."
+          }
+        },
+        {
+          "cue": "drum_circle",
+          "text": "Nubian weddings drum for days, with henna swirls and joy bouncing like the river itself.",
+          "t": {
+            "ar": "تدق أفراح النوبة بالطبول أياماً، بالحناء والبهجة التي تقفز كالنهر نفسه."
+          }
+        },
+        {
+          "text": "Guests are fed till they plead for mercy, then fed a little more for the road.",
+          "t": {
+            "ar": "يُطعم الضيوف حتى يسترحموا من الشبع، ثم يُطعمون قليلاً إضافياً لزاد الطريق."
+          }
+        },
+        {
+          "text": "Every celebration ends with full hearts, hennaed hands, and invitations to the next one.",
+          "t": {
+            "ar": "كل احتفال ينتهي بقلوب ممتلئة وأيادٍ مخضبة بالحناء ودعوات للمرة القادمة."
+          }
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Stuffed, fried, and beloved",
+      "title_t": {
+        "ar": "محشي ومقلي ومحبوب"
+      },
+      "lines": [
+        {
+          "text": "Koshary piles rice, lentils, pasta, and chickpeas under tomato sauce and a blizzard of crisp onions.",
+          "t": {
+            "ar": "يرص الكشري الأرز والعدس والمكرونة والحمص تحت صلصة الطماطم وعاصفة من البصل المقرمش."
+          }
+        },
+        {
+          "cue": "bread_oven",
+          "text": "Ful beans simmered overnight with lemon and oil have started Egyptian mornings for centuries.",
+          "t": {
+            "ar": "حبات الفول المدمس على الليمون والزيت تبدأ صباحات المصريين منذ قرون."
+          }
+        },
+        {
+          "text": "Scooped with hot baladi bread, it unites workers, students, and ministers at the same table.",
+          "t": {
+            "ar": "يُغمس بالعيش البلدي الساخن، فيجمع العمال والطلاب والوزراء على مائدة واحدة."
+          }
+        },
+        {
+          "text": "Molokhia's fragrant green leaves, stirred with garlic, once fortified kings and now fortify schoolchildren.",
+          "t": {
+            "ar": "أوراق الملوخية الخضراء العطرة بالثوم قوت الملوك يوماً، وتقوي تلاميذ المدارس اليوم."
+          }
+        },
+        {
+          "text": "Mahshi stuffs vine leaves and peppers with herbed rice, beside taimeya crunching green with herbs.",
+          "t": {
+            "ar": "يحشو المحشي ورق العنب والفلفل بالأرز المتبل، بجانب طعمية خضراء مقرمشة بالأعشاب."
+          }
+        },
+        {
+          "cue": "spice_market",
+          "text": "Mangoes, dates, and guavas perfume summer markets, while cane juice flows from brass presses.",
+          "t": {
+            "ar": "تعطر المانجو والتمر والجوافة أسواق الصيف، بينما يسيل عصير القصب من العصارات النحاسية."
+          }
+        },
+        {
+          "text": "Ruby karkadeh cools wedding guests ice cold, and dessert here is a whole way of life.",
+          "t": {
+            "ar": "الكركديه الياقوتي يبرد ضيوف الأفراح، والحلو هنا أسلوب حياة كامل."
+          }
+        },
+        {
+          "text": "Come hungry, traveller, because saying you already ate has never worked on anyone's mother.",
+          "t": {
+            "ar": "تعال جائعاً أيها المسافر، فقول إنك أكلت لم ينجح أبداً مع أي أم."
+          }
+        },
+        {
+          "text": "Umm ali, warm bread pudding with nuts, arrives bubbling and disappears in minutes.",
+          "t": {
+            "ar": "أم علي، حلوى الخبز الدافئة بالمكسرات، تصل فائرة وتختفي في دقائق."
+          }
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "Neighbours of eternity",
+      "title_t": {
+        "ar": "جيران الأبدية"
+      },
+      "lines": [
+        {
+          "text": "Khufu's pyramid stacked two million stones into a mountain, the tallest thing on earth for thirty eight centuries.",
+          "t": {
+            "ar": "رص هرم خوفو مليوني حجر في جبل، أطول شيء على الأرض لثمانية وثلاثين قرناً."
+          }
+        },
+        {
+          "text": "Its builders quarried, hauled, and lifted six million tonnes with rope, copper, and brilliant organisation.",
+          "t": {
+            "ar": "قطع بناؤه الأحجار وجرّوها ورفعوا ستة ملايين طن بالحبال والنحاس وتنظيم عبقري."
+          }
+        },
+        {
+          "text": "At Thebes a hall of one hundred thirty four columns still holds up the Luxor sky.",
+          "t": {
+            "ar": "في طيبة قاعة بمائة وأربعة وثلاثين عموداً لا تزال تحمل سماء الأقصر."
+          }
+        },
+        {
+          "cue": "falcon",
+          "text": "A sphinx avenue three kilometres long links the temples, ram-headed guardians watching every step.",
+          "t": {
+            "ar": "يربط طريق الكباش بطول ثلاثة كيلومترات بين المعابد، وحراس برؤوس الكباش يراقبون كل خطوة."
+          }
+        },
+        {
+          "cue": "sunrise_sweep",
+          "text": "When the dam threatened Abu Simbel, the world sawed two temples into a thousand blocks and lifted them.",
+          "t": {
+            "ar": "عندما هدد السد أبا سمبل، نشر العالم معبدين إلى ألف قطعة ورفعهما."
+          }
+        },
+        {
+          "text": "Engineers even saved the sunrise, keeping the twice-yearly light that kisses the statues deep inside.",
+          "t": {
+            "ar": "بل أنقذ المهندسون شروق الشمس، محافظين على الضوء الذي يقبل التماثيل في العمق مرتين سنوياً."
+          }
+        },
+        {
+          "text": "Carter found the boy king untouched in nineteen twenty two, with golden mask and five thousand treasures.",
+          "t": {
+            "ar": "وجد كارتر الملك الصبي سليماً في ألف وتسعمائة واثنين وعشرين، بقناع ذهبي وخمسة آلاف كنز."
+          }
+        },
+        {
+          "text": "The Suez Canal opened in eighteen sixty nine, joining two seas so ships need not circle Africa.",
+          "t": {
+            "ar": "افتُتحت قناة السويس في ألف وثمانمائة وتسعة وستين، لتصل بحرين فلا تدور السفن حول أفريقيا."
+          }
+        },
+        {
+          "text": "The past is not behind glass here, it is the neighbour you borrow sugar from.",
+          "t": {
+            "ar": "الماضي ليس خلف زجاج هنا، بل هو الجار الذي تستعير منه السكر."
+          }
+        }
+      ]
+    },
+    {
+      "id": "genius",
+      "title": "Counting stars and atoms",
+      "title_t": {
+        "ar": "عد النجوم والذرات"
+      },
+      "lines": [
+        {
+          "cue": "starry_sky",
+          "text": "Watching Sirius and the floods, ancient scholars invented the three hundred and sixty five day calendar.",
+          "t": {
+            "ar": "بمراقبة الشعرى والفيضان، اخترع العلماء القدامى تقويم الثلاثمائة وخمسة وستين يوماً."
+          }
+        },
+        {
+          "text": "Twelve months of thirty days plus five feast days, and every wall calendar descends from their counting.",
+          "t": {
+            "ar": "اثنا عشر شهراً من ثلاثين يوماً زائد خمسة أيام أعياد، وكل تقويم حائط ينحدر من حسابهم."
+          }
+        },
+        {
+          "text": "Papyrus pressed from river reeds gave the world light writing sheets and the very word for paper.",
+          "t": {
+            "ar": "البردي المضغوط من قصب النهر أعطى العالم أوراق كتابة خفيفة وكلمة ورق نفسها."
+          }
+        },
+        {
+          "text": "Ancient doctors set bones, stitched wounds, and studied the pulse three thousand years before textbooks.",
+          "t": {
+            "ar": "جبّر الأطباء القدامى العظام وخاطوا الجروح ودرسوا النبض قبل الكتب بثلاثة آلاف عام."
+          }
+        },
+        {
+          "text": "Zewail filmed molecules mid-dance with flashes lasting millionths of a billionth of a second.",
+          "t": {
+            "ar": "صوّر زويل الجزيئات وسط الرقص بومضات تدوم جزءاً من مليون من مليار من الثانية."
+          }
+        },
+        {
+          "text": "His Nobel Prize of nineteen ninety nine proved even atoms can be caught in the spotlight.",
+          "t": {
+            "ar": "أثبتت جائزة نوبل التي نالها في ألف وتسعمائة وتسعة وتسعين أن الذرات تُصطاد تحت الأضواء."
+          }
+        },
+        {
+          "cue": "sunrise_sweep",
+          "text": "Benban's seven million panels drink the desert sun and light more than a million homes.",
+          "t": {
+            "ar": "تشرب سبعة ملايين لوح في بنبان شمس الصحراء وتضيء أكثر من مليون بيت."
+          }
+        },
+        {
+          "text": "Cairo's metro opened in nineteen eighty seven, the first underground railway of Africa and the Middle East.",
+          "t": {
+            "ar": "افتُتح مترو القاهرة في ألف وتسعمائة وسبعة وثمانين، أول قطار أنفاق في أفريقيا والشرق الأوسط."
+          }
+        },
+        {
+          "text": "The sun that raised the pyramids now rides the wires, and the inventors keep inventing.",
+          "t": {
+            "ar": "الشمس التي رفعت الأهرامات تجري في الأسلاك اليوم، والمخترعون لا يتوقفون."
+          }
+        }
+      ]
+    },
+    {
+      "id": "today",
+      "title": "New chapters in old Thebes",
+      "title_t": {
+        "ar": "فصول جديدة في طيبة العريقة"
+      },
+      "lines": [
+        {
+          "text": "In November twenty twenty five the Grand Museum opened by the pyramids after twenty years of building.",
+          "t": {
+            "ar": "في نوفمبر ألفين وخمسة وعشرين افتُتح المتحف الكبير عند الأهرامات بعد عشرين عاماً من البناء."
+          }
+        },
+        {
+          "text": "Tutankhamun's whole treasure shines together for the first time, five thousand pieces under one roof.",
+          "t": {
+            "ar": "يلمع كنز توت عنخ آمون كله معاً لأول مرة، خمسة آلاف قطعة تحت سقف واحد."
+          }
+        },
+        {
+          "text": "In February twenty twenty five a Luxor tomb was named Thutmose the Second's, the first pharaoh found since nineteen twenty two.",
+          "t": {
+            "ar": "في فبراير ألفين وخمسة وعشرين سُميت مقبرة بالأقصر لتحتمس الثاني، أول فرعون يُكتشف منذ ألف وتسعمائة واثنين وعشرين."
+          }
+        },
+        {
+          "text": "He waited three thousand five hundred years in a quiet valley, patient as only stone can be.",
+          "t": {
+            "ar": "انتظر ثلاثة آلاف وخمسمائة عام في وادٍ هادئ، صبوراً كما لا تصبر إلا الحجارة."
+          }
+        },
+        {
+          "text": "In November twenty twenty four the world met in Cairo to talk about homes for everyone.",
+          "t": {
+            "ar": "في نوفمبر ألفين وأربعة وعشرين اجتمع العالم في القاهرة للحديث عن بيوت للجميع।"
+          }
+        },
+        {
+          "text": "Rooftop courts buzz in every city, and kids trade tips from their favourite players.",
+          "t": {
+            "ar": "تضج ملاعب الأسطح في كل مدينة، ويتبادل الأطفال النصائح من لاعبيهم المفضلين।"
+          }
+        },
+        {
+          "cue": "sunrise_sweep",
+          "text": "In February twenty twenty five dawn crowds watched sunlight walk sixty metres to kiss three statues.",
+          "t": {
+            "ar": "في فبراير ألفين وخمسة وعشرين شاهدت حشود الفجر ضوء الشمس يمشي ستين متراً ليقبل ثلاثة تماثيل."
+          }
+        },
+        {
+          "cue": "drum_circle",
+          "text": "Outside, Nubian musicians played while the desert woke up and shared tea with everyone.",
+          "t": {
+            "ar": "في الخارج عزف الموسيقيون النوبيون بينما استيقظت الصحراء وشاركت الجميع الشاي."
+          }
+        },
+        {
+          "text": "New chapters of ancient Thebes are still being opened, and you can watch them happen.",
+          "t": {
+            "ar": "فصول جديدة من طيبة العريقة لا تزال تُفتح، ويمكنك مشاهدتها وهي تحدث."
+          }
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "Shortcuts and scholarships",
+      "title_t": {
+        "ar": "طرق مختصرة ومنح"
+      },
+      "lines": [
+        {
+          "text": "The rescue of Abu Simbel inspired the world's heritage convention in nineteen seventy two.",
+          "t": {
+            "ar": "ألهم إنقاذ أبي سمبل اتفاقية التراث العالمي في ألف وتسعمائة واثنين وسبعين."
+          }
+        },
+        {
+          "text": "Today more than a thousand treasures on every continent are guarded by the idea born on Lake Nasser.",
+          "t": {
+            "ar": "اليوم أكثر من ألف كنز في كل قارة تحرسه الفكرة التي وُلدت على بحيرة ناصر."
+          }
+        },
+        {
+          "text": "The canal carries a tenth of world trade through Egyptian waters, from grain to toys to telephones.",
+          "t": {
+            "ar": "تحمل القناة عُشر تجارة العالم عبر المياه المصرية، من الحبوب إلى اللعب إلى الهواتف."
+          }
+        },
+        {
+          "cue": "fishing_boats_return",
+          "text": "Giant ships glide through day and night, guided by pilots who read the water like a book.",
+          "t": {
+            "ar": "تنساب السفن العملاقة ليلاً ونهاراً، يقودها مرشدون مهرة يقرأون الماء كالكتاب المفتوح."
+          }
+        },
+        {
+          "text": "Al-Azhar has taught the world for a thousand years, and its graduates teach on every continent.",
+          "t": {
+            "ar": "يُعلّم الأزهر العالم منذ ألف عام، وخريجوه يُدرّسون في كل قارة."
+          }
+        },
+        {
+          "text": "Knowledge leaves Cairo every graduation day, travelling in every direction with blessings.",
+          "t": {
+            "ar": "تغادر المعرفة القاهرة كل يوم تخرج، مسافرة في كل اتجاه بالبركات."
+          }
+        },
+        {
+          "cue": "tea_pour",
+          "text": "Egyptian blue helmets guard and build in troubled lands, sharing tea and order cup by cup.",
+          "t": {
+            "ar": "تحرس القبعات الزرق المصرية وتبني في الأراضي المضطربة، تشارك الشاي والنظام كوباً بكوب."
+          }
+        },
+        {
+          "text": "Egyptian cotton dresses the world softly, from fine shirts to crisp hotel sheets.",
+          "t": {
+            "ar": "القطن المصري يلبس العالم بنعومة، من القمصان الأنيقة إلى ملاءات الفنادق المقرمشة."
+          }
+        },
+        {
+          "text": "Egypt gives the world shortcuts, scholarships, and rescued sunrises, all with a smile.",
+          "t": {
+            "ar": "تعطي مصر العالم طرقاً مختصرة ومنحاً وشروقاً مُنقذة، كلها بابتسامة."
+          }
+        }
+      ]
+    },
+    {
+      "id": "beliefs",
+      "title": "One street, every prayer",
+      "title_t": {
+        "ar": "شارع واحد وكل صلاة"
+      },
+      "lines": [
+        {
+          "cue": "picnic",
+          "text": "During Ramadan long tables feed anyone passing by, neighbour or stranger.",
+          "t": {
+            "ar": "في رمضان تطعم الموائد الطويلة كل عابر، جاراً أو غريباً।"
+          }
+        },
+        {
+          "text": "No ticket and no questions, just a chair, dates, soup, sweets, and a full warm plate.",
+          "t": {
+            "ar": "بلا تذكرة وبلا أسئلة، فقط كرسي وتمر وشوربة وحلوى وطبق دافئ ممتلئ."
+          }
+        },
+        {
+          "text": "Muslims and Christians have shared these lanes for fourteen centuries, visiting each other's feasts with sweets.",
+          "t": {
+            "ar": "يتشارك المسلمون والمسيحيون هذه الحارات منذ أربعة عشر قرناً، يزورون موائد بعضهم بالحلويات."
+          }
+        },
+        {
+          "text": "Friends fast together and feast together in turn, and the lane loves all their prayers.",
+          "t": {
+            "ar": "يصوم الأصدقاء معاً ويفطرون معاً بالتناوب، والحارة تحب كل صلواتهم."
+          }
+        },
+        {
+          "text": "Older neighbours are called uncle and aunt, and everyone stands when elders enter the room.",
+          "t": {
+            "ar": "يُنادى الجيران الكبار يا عم ويا خالة، ويقف الجميع عندما يدخل الكبار الغرفة."
+          }
+        },
+        {
+          "cue": "picnic",
+          "text": "Friday gathers the family around molokhia and chicken, the week's happiest and noisiest table.",
+          "t": {
+            "ar": "تجمع الجمعة العائلة حول الملوخية والدجاج، أسعد وأصخب مائدة في الأسبوع."
+          }
+        },
+        {
+          "text": "Different faiths, one street, and every prayer wishes the neighbour well.",
+          "t": {
+            "ar": "أديان مختلفة وشارع واحد، وكل صلاة تتمنى الخير للجار."
+          }
+        },
+        {
+          "text": "Mothers light candles in churches while neighbours fast, and both pray for rain.",
+          "t": {
+            "ar": "تشعل الأمهات الشموع في الكنائس بينما يصوم الجيران، والجميع يدعو بالمطر."
+          }
+        },
+        {
+          "text": "Newborns receive seven grains and seven wishes on the seventh-day celebration.",
+          "t": {
+            "ar": "يستقبل المولود سبع حبوب وسبع أمنيات في احتفال اليوم السابع."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hospitality",
+      "title": "The table that grows",
+      "title_t": {
+        "ar": "مائدة تكبر دائماً"
+      },
+      "lines": [
+        {
+          "cue": "tea_pour",
+          "text": "In Egypt tea arrives before everything, before bargaining, before questions, before business itself.",
+          "t": {
+            "ar": "في مصر يصل الشاي قبل كل شيء، قبل المساومة وقبل الأسئلة وقبل العمل نفسه."
+          }
+        },
+        {
+          "text": "Sweet, dark, and steaming, it means you are welcome and nobody is in a hurry.",
+          "t": {
+            "ar": "حلو وداكن ومتصاعد البخار، يعني أنك مرحب بك ولا أحد مستعجل."
+          }
+        },
+        {
+          "text": "Egyptians call themselves people of generosity, and they compete fiercely to pay the bill.",
+          "t": {
+            "ar": "يسمي المصريون أنفسهم أهل الكرم، ويتنافسون بشراسة على دفع الحساب."
+          }
+        },
+        {
+          "text": "A guest's money is famously unwelcome, so argue politely, lose gracefully, and invite them tomorrow.",
+          "t": {
+            "ar": "نقود الضيف مرفوضة بشهرة، فجادل بأدب واخسر بلباقة واعزمهم غداً."
+          }
+        },
+        {
+          "text": "Ask for directions and you may be walked to your bus, with stories the whole way.",
+          "t": {
+            "ar": "اسأل عن الطريق وقد تُصحب إلى أتوبيسك، مع حكايات طوال الطريق."
+          }
+        },
+        {
+          "cue": "picnic",
+          "text": "From painted Nubian doorways to seaside cafés the welcome is identical: sit, eat, stay longer.",
+          "t": {
+            "ar": "من أبواب النوبة الملونة إلى مقاهي البحر الترحيب واحد: اجلس وكُل وابقَ أطول."
+          }
+        },
+        {
+          "text": "Expect to be fed, teased, walked home, and invited back before the evening ends.",
+          "t": {
+            "ar": "توقع أن تُطعم وتُداعب وتُصحب للبيت وتُدعى مجدداً قبل نهاية المساء."
+          }
+        },
+        {
+          "text": "Sugar with the tea is optional, but the second glass is practically law.",
+          "t": {
+            "ar": "السكر مع الشاي اختياري، لكن الكوب الثاني قانون عملياً."
+          }
+        },
+        {
+          "text": "All one human family, and Egypt simply keeps a wide table.",
+          "t": {
+            "ar": "كلنا عائلة إنسانية واحدة، ومصر ببساطة تحتفظ بمائدة واسعة।"
+          }
+        }
+      ]
+    }
+  ],
+  "phrase": {
+    "latin": "Ahlan",
+    "local": "أهلاً",
+    "meaning": "welcome, you are family now"
+  }
+}

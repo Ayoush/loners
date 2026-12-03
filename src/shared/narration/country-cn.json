@@ -1,0 +1,339 @@
+{
+  "welcome": [
+    {
+      "id": "cn-welcome-1",
+      "kind": "welcome",
+      "title": "One country, every weather",
+      "text": "Our country is the third-largest on Earth, holding deserts, karst peaks, great deltas and snow mountains in one embrace. You can eat breakfast noodles in the south while the north is still shovelling snow.",
+      "source": "https://www.britannica.com/place/China"
+    },
+    {
+      "id": "cn-welcome-2",
+      "kind": "welcome",
+      "title": "The long river",
+      "text": "The Yangtze runs about 6,300 kilometres, the longest river in Asia. Rice paddies, misty gorges and bright cities all drink from the same green water.",
+      "source": "https://www.britannica.com/place/Yangtze-River"
+    },
+    {
+      "id": "cn-welcome-3",
+      "kind": "welcome",
+      "title": "The yellow cradle",
+      "text": "The Yellow River is the cradle where our farming villages began, its silt the colour of wheat. We still call its valley the root of our civilisation.",
+      "source": "https://www.britannica.com/place/Huang-He"
+    },
+    {
+      "id": "cn-welcome-4",
+      "kind": "welcome",
+      "title": "The roof beside us",
+      "text": "Everest's north face rises in Tibet at 8,849 metres, the highest mountain on Earth. Climbers bow to her from our side as Qomolangma, holy mother.",
+      "source": "https://www.britannica.com/place/Mount-Everest"
+    }
+  ],
+  "languages": [
+    {
+      "id": "cn-languages-1",
+      "kind": "languages",
+      "title": "Fifty six peoples",
+      "text": "We are 56 officially recognised peoples: the Han majority and 55 minorities sharing one country. Our 2020 census counted the Zhuang of Guangxi at 19.6 million, our largest minority.",
+      "source": "https://en.wikipedia.org/wiki/Ethnic_groups_in_China"
+    },
+    {
+      "id": "cn-languages-2",
+      "kind": "languages",
+      "title": "One script, many songs",
+      "text": "Mandarin joins us all, and our shared characters let a Cantonese grandmother and a Beijing schoolboy read the same poem. Everyday reading needs three to four thousand of them.",
+      "source": "https://www.britannica.com/topic/Chinese-language"
+    },
+    {
+      "id": "cn-languages-3",
+      "kind": "languages",
+      "title": "Letters for sounds",
+      "text": "Pinyin, adopted in 1958, spells our sounds in Roman letters. Every child learns it first, and it lives on every keyboard and street sign in the country.",
+      "source": "https://www.britannica.com/topic/Pinyin-romanization"
+    },
+    {
+      "id": "cn-languages-4",
+      "kind": "languages",
+      "title": "Songs in every valley",
+      "text": "Tibetan, Uyghur, Mongolian and Zhuang voices still sing in their own tongues, and most minority children grow up bilingual. Our festivals ring in a dozen languages at once.",
+      "source": "https://www.chinafaqpage.com/china-in-numbers/how-many-ethnic-groups-china/"
+    }
+  ],
+  "diversity": [
+    {
+      "id": "cn-diversity-1",
+      "kind": "diversity",
+      "title": "Bazaars to grasslands",
+      "text": "Uyghur bazaars smell of roast lamb, Tibetan prayer flags snap over high passes, and Mongol herders still follow the grass. One train ticket can carry you between three worlds.",
+      "source": "https://english.www.gov.cn/"
+    },
+    {
+      "id": "cn-diversity-2",
+      "kind": "diversity",
+      "title": "A forest of stone",
+      "text": "The South China Karst, UNESCO-listed in 2014, lifts tower peaks straight from green plains. Morning mist pours between them like milk, and the rivers run glass-clear.",
+      "source": "https://webarchive.unesco.org/web/20171121093222/http://whc.unesco.org/en/list/1248/multiple=1&unique_number=1965"
+    },
+    {
+      "id": "cn-diversity-3",
+      "kind": "diversity",
+      "title": "The sea of death that lives",
+      "text": "The Taklamakan's singing dunes stretch wider than many countries, yet oasis towns bloom along their edge. Camel bells still cross where Silk Road caravans once walked.",
+      "source": "https://www.britannica.com/place/Takla-Makan-Desert"
+    },
+    {
+      "id": "cn-diversity-4",
+      "kind": "diversity",
+      "title": "The bear that came back",
+      "text": "About 1,800 giant pandas now roam the bamboo forests of Sichuan, up from barely a thousand. In 2016 the world moved them from endangered to vulnerable.",
+      "source": "https://bluedotliving.com/san-diego-zoo-welcomes-giant-pandas/"
+    }
+  ],
+  "traditions": [
+    {
+      "id": "cn-traditions-1",
+      "kind": "traditions",
+      "title": "The great reunion",
+      "text": "Spring Festival sends hundreds of millions of us home for dumplings and red envelopes. UNESCO inscribed it on 4 December 2024, and the whole country glows lantern-red.",
+      "source": "https://english.www.gov.cn/news/202412/05/content_WS6750dd47c6d0868f4e8edab6.html"
+    },
+    {
+      "id": "cn-traditions-2",
+      "kind": "traditions",
+      "title": "Drums on the river",
+      "text": "At Dragon Boat Festival we race long boats to drumbeats and eat sticky zongzi dumplings. We race to honour the poet Qu Yuan, and every village shouts its crew home.",
+      "source": "https://www.unesco.org/en/intangible-cultural-heritage/dragon-boat-festival"
+    },
+    {
+      "id": "cn-traditions-3",
+      "kind": "traditions",
+      "title": "The fullest moon",
+      "text": "At Mid-Autumn we gather under the year's fullest moon to share round mooncakes. The circle of the cake means the circle of the family, nobody missing.",
+      "source": "https://www.britannica.com/topic/Mid-Autumn-Festival"
+    },
+    {
+      "id": "cn-traditions-4",
+      "kind": "traditions",
+      "title": "Tea with patience",
+      "text": "Our tea craft, UNESCO-listed in November 2022, turns pouring into a small ceremony. Guests are served first, the cups are tiny, and nobody hurries the second steeping.",
+      "source": "https://ich.unesco.org/en/RL/traditional-tea-processing-techniques-and-associated-social-practices-in-china-01884"
+    }
+  ],
+  "food": [
+    {
+      "id": "cn-food-1",
+      "kind": "food",
+      "title": "Eight great kitchens",
+      "text": "We count eight great cuisines, from fiery Sichuan to delicate Cantonese dim sum. A Chinese menu is a map, and every province insists its kitchen is best.",
+      "source": "https://www.britannica.com/topic/Chinese-cuisine"
+    },
+    {
+      "id": "cn-food-2",
+      "kind": "food",
+      "title": "Little silver ingots",
+      "text": "Jiaozi dumplings are folded at New Year like old silver ingots, plump with luck. Whole families pleat them together, hiding one peanut for the lucky eater.",
+      "source": "https://en.wikipedia.org/wiki/Jiaozi"
+    },
+    {
+      "id": "cn-food-3",
+      "kind": "food",
+      "title": "Noodles you must not cut",
+      "text": "Birthday noodles are pulled long by hand and never cut, because long noodles mean a long life. We slurp them whole while everyone laughs and wishes you years.",
+      "source": "https://www.britannica.com/topic/noodle"
+    },
+    {
+      "id": "cn-food-4",
+      "kind": "food",
+      "title": "The first cup",
+      "text": "Tea was first drunk in China thousands of years ago, and spring Longjing is still picked leaf by leaf. A guest's cup is filled before anyone sits down.",
+      "source": "https://www.britannica.com/plant/tea"
+    }
+  ],
+  "history": [
+    {
+      "id": "cn-history-1",
+      "kind": "history",
+      "title": "Ten thousand li of wall",
+      "text": "All branches of the Great Wall together run 21,196 kilometres, counted by a national survey in 2012. It winds over ridges like a stone dragon that never sleeps.",
+      "source": "https://english.visitbeijing.com.cn/article/47ONeMxjwn2"
+    },
+    {
+      "id": "cn-history-2",
+      "kind": "history",
+      "title": "Nine hundred and eighty palaces in one",
+      "text": "The Forbidden City, built 1406 to 1420 with 980 buildings, is the largest palace complex on Earth and UNESCO-listed since 1987. Twenty-four emperors ruled from behind its red walls.",
+      "source": "https://culturalheritageonline.com/places/forbidden-city-beijing-china/"
+    },
+    {
+      "id": "cn-history-3",
+      "kind": "history",
+      "title": "The army underground",
+      "text": "In 1974 farmers digging a well found the terracotta army, about 8,000 soldiers guarding the First Emperor. UNESCO listed the mausoleum in 1987, and no two faces are alike.",
+      "source": "https://whc.unesco.org/en/list/441"
+    },
+    {
+      "id": "cn-history-4",
+      "kind": "history",
+      "title": "Four gifts to the world",
+      "text": "Paper, printing, the compass and gunpowder, our Four Great Inventions, changed every civilisation. Cai Lun's paper alone carried a thousand years of poems to the future.",
+      "source": "https://www.britannica.com/topic/Four-Great-Inventions"
+    }
+  ],
+  "genius": [
+    {
+      "id": "cn-genius-1",
+      "kind": "genius",
+      "title": "The jar that felt earthquakes",
+      "text": "In 132 CE Zhang Heng built a bronze jar that pointed toward distant earthquakes days before messengers arrived. His seismoscope was the first of its kind in the world.",
+      "source": "https://www.britannica.com/topic/seismograph"
+    },
+    {
+      "id": "cn-genius-2",
+      "kind": "genius",
+      "title": "Sweet wormwood",
+      "text": "Tu Youyou found the malaria cure artemisinin in sweet wormwood, guided by a 1,700-year-old medical text. She won the 2015 Nobel Prize, and her cure has saved millions.",
+      "source": "https://www.britannica.com/biography/tu-youyou"
+    },
+    {
+      "id": "cn-genius-3",
+      "kind": "genius",
+      "title": "Half the planet's fast trains",
+      "text": "By the end of 2024 we ran 48,000 kilometres of high-speed rail, over 70 percent of the world total. Dawn in Beijing, lunch in Shanghai, five hundred kilometres an hour.",
+      "source": "https://www.railjournal.com/passenger/high-speed/china-targets-400km-h-high-speed-network/"
+    },
+    {
+      "id": "cn-genius-4",
+      "kind": "genius",
+      "title": "Footprints on the far side",
+      "text": "On 25 June 2024 Chang'e-6 brought home the first soil ever taken from the Moon's far side. No human eye had seen that ground until our lander touched it.",
+      "source": "https://www-digitaltrends-com.nproxy.org/space/change-6-sample-landed/"
+    }
+  ],
+  "today": [
+    {
+      "id": "cn-today-1",
+      "kind": "today",
+      "title": "More sun than the rest combined",
+      "text": "In 2024 China installed more new solar power than the rest of the world combined, 277 gigawatts of sun and 80 of wind. Our deserts now bloom with blue panels.",
+      "source": "https://ember-energy.org/latest-updates/wind-and-solar-generate-over-a-quarter-of-chinas-electricity-for-the-first-month-on-record/"
+    },
+    {
+      "id": "cn-today-2",
+      "kind": "today",
+      "title": "Ice lanterns in Harbin",
+      "text": "From 7 to 14 February 2025 Harbin hosted the Asian Winter Games, with over 1,270 athletes from 34 countries and regions. The ice sculptures glowed bigger than buildings.",
+      "source": "https://english.www.gov.cn/news/202502/02/content_WS679edb4cc6d0868f4e8ef517.html"
+    },
+    {
+      "id": "cn-today-3",
+      "kind": "today",
+      "title": "Forty golds in Paris",
+      "text": "In August 2024 our athletes won 40 Olympic golds in Paris, sweeping every diving and table tennis title. The divers scored so cleanly the water barely splashed.",
+      "source": "https://www.theworldofchinese.com/2024/08/paris-roundup-china-brings-home-40-olympic-gold-medals"
+    },
+    {
+      "id": "cn-today-4",
+      "kind": "today",
+      "title": "An open mind from Hangzhou",
+      "text": "On 20 January 2025 a small Hangzhou lab released its DeepSeek R1 reasoning model free and open for the world. Students everywhere could download a frontier mind.",
+      "source": "https://nrb.bg/en/deepseek-viral-claims-recycle-2025-model-as-new/"
+    },
+    {
+      "id": "cn-today-5",
+      "kind": "today",
+      "title": "Pandas return to America",
+      "text": "In June 2024 Yun Chuan and Xin Bao arrived at San Diego Zoo, the first pandas in America in 21 years. Crowds queued for hours just to watch them nap.",
+      "source": "https://nationalday365.com/national-panda-day/"
+    }
+  ],
+  "world": [
+    {
+      "id": "cn-world-1",
+      "kind": "world",
+      "title": "Four flags on the Moon",
+      "text": "Chang'e-6 carried instruments from Europe, France, Italy and Pakistan to the far side. Moon soil is now shared science, and the data belongs to everyone.",
+      "source": "http://spacetoday.net/getarticle.php3?id=447576"
+    },
+    {
+      "id": "cn-world-2",
+      "kind": "world",
+      "title": "Bears that build bridges",
+      "text": "Our pandas live in zoos across the world as living friendships, with cubs born abroad flying home to Sichuan. Keepers in two countries trade notes on bamboo.",
+      "source": "https://www.smithsonianmag.com/smart-news/two-pandas-arrive-at-the-san-diego-zoo-the-first-to-enter-the-us-in-21-years-180984636/"
+    },
+    {
+      "id": "cn-world-3",
+      "kind": "world",
+      "title": "Blue helmets too",
+      "text": "We send more peacekeepers than any other permanent member of the UN Security Council, engineers and doctors in six missions. Our field hospitals treat everyone.",
+      "source": "https://en.people.cn/n3/2024/0531/c90000-20176575.html"
+    },
+    {
+      "id": "cn-world-4",
+      "kind": "world",
+      "title": "Powering the green turn",
+      "text": "In 2024 our new clean power met 81 percent of our own demand growth, bending the world's carbon curve. Cheaper panels from our factories now roof villages on every continent.",
+      "source": "https://ember-energy.org/latest-insights/global-electric-review-2025/the-big-picture/"
+    }
+  ],
+  "beliefs": [
+    {
+      "id": "cn-beliefs-1",
+      "kind": "beliefs",
+      "title": "Harmony first",
+      "text": "He, harmony, is our oldest compass: family before self, respect for elders and teachers, peace between neighbours. We bow a little lower to those who taught us.",
+      "source": "https://www.britannica.com/topic/Confucianism"
+    },
+    {
+      "id": "cn-beliefs-2",
+      "kind": "beliefs",
+      "title": "A day for teachers",
+      "text": "Every 10 September since 1985 we celebrate Teachers' Day, when pupils honour the ones who raised their minds. Retired teachers receive visits like family elders.",
+      "source": "https://english.www.gov.cn/"
+    },
+    {
+      "id": "cn-beliefs-3",
+      "kind": "beliefs",
+      "title": "Home for dinner",
+      "text": "Spring Festival moves the largest human migration on Earth, all of it toward mother's cooking. No distance is too far when reunion dinner is waiting.",
+      "source": "https://english.www.gov.cn/news/202412/05/content_WS6750dd47c6d0868f4e8edab6.html"
+    },
+    {
+      "id": "cn-beliefs-4",
+      "kind": "beliefs",
+      "title": "Many temples, one street",
+      "text": "Buddhist temples, Taoist shrines, mosques and churches stand on the same streets, and festivals borrow each other's lanterns. We believe respect multiplies.",
+      "source": "https://www.britannica.com/place/China-religion"
+    }
+  ],
+  "hospitality": [
+    {
+      "id": "cn-hospitality-1",
+      "kind": "hospitality",
+      "title": "Tea before words",
+      "text": "A guest's cup is filled before anyone sits down, and the host pours with two hands. Refusing the first cup is impossible; accepting the third means family.",
+      "source": "https://ich.unesco.org/en/RL/traditional-tea-processing-techniques-and-associated-social-practices-in-china-01884"
+    },
+    {
+      "id": "cn-hospitality-2",
+      "kind": "hospitality",
+      "title": "The round table",
+      "text": "We seat guests at a round table where every dish spins within reach, and the host serves the best bites first. Nobody leaves a Chinese table hungry, ever.",
+      "source": "https://www.britannica.com/topic/Chinese-cuisine"
+    },
+    {
+      "id": "cn-hospitality-3",
+      "kind": "hospitality",
+      "title": "Friends from afar",
+      "text": "Our oldest book of wisdom opens with joy at friends arriving from far away. Tell a Chinese host you have travelled far and watch their face light up.",
+      "source": "https://www.britannica.com/topic/Confucianism"
+    },
+    {
+      "id": "cn-hospitality-4",
+      "kind": "hospitality",
+      "title": "New Year doors",
+      "text": "At Spring Festival our doors stand open, dumplings steam in dozens, and every visitor is counted as blessing. Stay for one meal and you will be fed for three.",
+      "source": "https://english.www.gov.cn/news/202412/05/content_WS6750dd47c6d0868f4e8edab6.html"
+    }
+  ]
+}

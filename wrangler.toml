@@ -1,0 +1,28 @@
+name = "loners"
+main = "worker/index.ts"
+compatibility_date = "2026-10-20"
+
+[assets]
+directory = "./dist"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*", "/room/*"]
+
+[[durable_objects.bindings]]
+name = "ROOM"
+class_name = "Room"
+
+[[durable_objects.bindings]]
+name = "PRESENCE"
+class_name = "Presence"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Room", "Presence"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "loners"
+database_id = "local-only-replace-before-deploy"
+
+[triggers]
+crons = ["17 3 * * *"]

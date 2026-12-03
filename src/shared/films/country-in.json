@@ -1,0 +1,661 @@
+{
+  "chapters": [
+    {
+      "id": "welcome",
+      "lines": [
+        {
+          "text": "Flying over India, you see everything at once: white peaks, green deltas, golden desert, and blue sea.",
+          "t": {
+            "hi": "भारत के ऊपर उड़ते हुए आप सब कुछ एक साथ देखते हैं: सफ़ेद चोटियाँ, हरे डेल्टा, सुनहरा रेगिस्तान और नीला समुद्र।"
+          }
+        },
+        {
+          "text": "Kanchenjunga stands guard in the east, eight thousand five hundred and eighty six metres of snow and silence.",
+          "t": {
+            "hi": "पूर्व में कंचनजंगा पहरा देती है: आठ हज़ार पाँच सौ छियासी मीटर बर्फ़ और ख़ामोशी।"
+          }
+        },
+        {
+          "text": "Below it more than a billion people wake up together, stretching, arguing, laughing, sharing one enormous morning.",
+          "t": {
+            "hi": "उसके नीचे एक अरब से ज़्यादा लोग एक साथ जागते हैं, अँगड़ाई लेते, बहस करते, हँसते हुए एक विशाल सुबह बाँटते हैं।"
+          }
+        },
+        {
+          "text": "The Ganga slides two thousand five hundred kilometres from ice to ocean, and lamps float on her every evening.",
+          "t": {
+            "hi": "गंगा बर्फ़ से सागर तक दो हज़ार पाँच सौ किलोमीटर बहती है, और हर शाम उस पर दीये तैरते हैं।"
+          }
+        },
+        {
+          "cue": "elephant",
+          "text": "In the misty Western Ghats elephants walk where hornbills argue overhead, in forests the world has listed and protected.",
+          "t": {
+            "hi": "धुंधले पश्चिमी घाट में हाथी चलते हैं जहाँ ऊपर धनेश चिड़ियाँ शोर मचाती हैं, ऐसे जंगलों में जिन्हें दुनिया ने सूचीबद्ध किया है।"
+          }
+        },
+        {
+          "cue": "monsoon_clouds",
+          "text": "Monsoon clouds pile up like mountains, burst over the red earth, and children dance screaming in the first rain.",
+          "t": {
+            "hi": "मानसून के बादल पहाड़ों जैसे उमड़ते हैं, लाल धरती पर बरसते हैं, और बच्चे पहली बारिश में चिल्लाते हुए नाचते हैं।"
+          }
+        },
+        {
+          "cue": "peacock",
+          "text": "Peacocks scream from the neem trees, impossibly blue, as if the sky fell down and grew legs.",
+          "t": {
+            "hi": "नीम के पेड़ों से मोर चीखते हैं, असंभव रूप से नीले, जैसे आसमान गिरकर टाँगों पर चलने लगा हो।"
+          }
+        },
+        {
+          "text": "This is India, and it greets you the way family does: loudly, warmly, and all at once.",
+          "t": {
+            "hi": "यह भारत है, और यह आपका स्वागत परिवार की तरह करता है: ज़ोर से, गर्मजोशी से, और एक साथ।"
+          }
+        }
+      ],
+      "title": "A land of rivers and light",
+      "title_t": {
+        "hi": "नदियों और रोशनी की धरती"
+      }
+    },
+    {
+      "id": "languages",
+      "lines": [
+        {
+          "text": "India speaks one hundred and twenty one mother tongues, and the Constitution honours twenty two of them by name.",
+          "t": {
+            "hi": "भारत एक सौ इक्कीस मातृभाषाएँ बोलता है, और संविधान उनमें से बाईस का नाम लेकर सम्मान करता है।"
+          }
+        },
+        {
+          "cue": "train",
+          "text": "Ride one night by train and the language outside your window changes twice before breakfast is served.",
+          "t": {
+            "hi": "रात भर रेल में सफ़र कीजिए, और नाश्ता मिलने से पहले खिड़की के बाहर की भाषा दो बार बदल जाती है।"
+          }
+        },
+        {
+          "text": "Hindi in its curving Devanagari script carries the most voices, with English working helpfully beside it everywhere.",
+          "t": {
+            "hi": "घुमावदार देवनागरी लिपि में हिंदी सबसे ज़्यादा आवाज़ें लेकर चलती है, और हर जगह अंग्रेज़ी मदद से साथ चलती है।"
+          }
+        },
+        {
+          "text": "Tamil poetry, two thousand years old, is still sung at weddings and memorised by proud schoolchildren.",
+          "t": {
+            "hi": "दो हज़ार साल पुरानी तमिल कविता आज भी शादियों में गाई जाती है और स्कूली बच्चे उसे गर्व से याद करते हैं।"
+          }
+        },
+        {
+          "text": "Sanskrit, mother of many tongues here, still opens mornings with chants older than the pyramids of Egypt.",
+          "t": {
+            "hi": "यहाँ की कई भाषाओं की माँ संस्कृत आज भी सुबहों की शुरुआत मिस्र के पिरामिडों से पुराने मंत्रों से करती है।"
+          }
+        },
+        {
+          "cue": "greeting_bow",
+          "text": "Say namaste with folded hands and the whole market softens, because you have spoken the best word first.",
+          "t": {
+            "hi": "हाथ जोड़कर नमस्ते कहिए और पूरा बाज़ार नरम पड़ जाता है, क्योंकि आपने सबसे अच्छा शब्द सबसे पहले बोला है।"
+          }
+        },
+        {
+          "text": "Children here hop between three languages before lunch and think nothing of it at all.",
+          "t": {
+            "hi": "यहाँ बच्चे दोपहर के खाने से पहले तीन भाषाओं में कूदते-फिरते हैं और इसे कोई बड़ी बात नहीं समझते।"
+          }
+        },
+        {
+          "text": "Listen closely: India is not noisy, it is multilingual, which only sounds the same at first.",
+          "t": {
+            "hi": "ध्यान से सुनिए: भारत शोरगुल वाला नहीं है, वह बहुभाषी है, जो शुरुआत में एक जैसा ही लगता है।"
+          }
+        }
+      ],
+      "title": "A hundred ways to say mother",
+      "title_t": {
+        "hi": "माँ कहने के सौ तरीक़े"
+      }
+    },
+    {
+      "id": "diversity",
+      "lines": [
+        {
+          "text": "Twenty eight states and eight territories share this country, each with its own dress, drum, and dinner.",
+          "t": {
+            "hi": "अट्ठाईस राज्य और आठ केंद्र शासित प्रदेश इस देश को बाँटते हैं, हर एक की अपनी पोशाक, ढोल और थाली है।"
+          }
+        },
+        {
+          "text": "Four great faiths were born on this soil, and every other faith of the world found a home here.",
+          "t": {
+            "hi": "चार महान धर्म इसी मिट्टी में जन्मे, और दुनिया के हर दूसरे धर्म को यहाँ घर मिला।"
+          }
+        },
+        {
+          "text": "In Kaziranga's tall grass the one-horned rhino lumbers on, saved from the very edge of vanishing.",
+          "t": {
+            "hi": "काज़ीरंगा की लंबी घास में एक सींग वाला गैंडा धमधमाता चलता है, विलुप्ति के कगार से बचाया हुआ।"
+          }
+        },
+        {
+          "cue": "camel_caravan",
+          "text": "Camel bells ring over the Thar while far eastern hills drink eleven metres of rain in a year.",
+          "t": {
+            "hi": "थार में ऊँटों की घंटियाँ बजती हैं, जबकि सुदूर पूर्वी पहाड़ियाँ साल में ग्यारह मीटर बारिश पीती हैं।"
+          }
+        },
+        {
+          "cue": "tiger",
+          "text": "The tiger count found three thousand six hundred and eighty two wild cats, three quarters of Earth's wild tigers.",
+          "t": {
+            "hi": "बाघों की गिनती में तीन हज़ार छह सौ बयासी जंगली बाघ मिले, धरती के जंगली बाघों का तीन-चौथाई।"
+          }
+        },
+        {
+          "cue": "folk_dance",
+          "text": "Garba dancers spin through nine nights in Gujarat, and UNESCO itself applauded them in December twenty twenty three.",
+          "t": {
+            "hi": "गुजरात में गरबा नर्तक नौ रातों तक घूमते हैं, और दिसंबर दो हज़ार तेईस में यूनेस्को ने स्वयं तालियाँ बजाईं।"
+          }
+        },
+        {
+          "cue": "peacock",
+          "text": "The peacock, the national bird, fans blue-green fire in forests and villages, and dusk is its stage.",
+          "t": {
+            "hi": "राष्ट्रीय पक्षी मोर जंगलों और गाँवों में नीली-हरी आग फैलाता है, और साँझ उसका मंच है।"
+          }
+        },
+        {
+          "text": "Unity here is not sameness; it is a thali, many small bowls together on one big round plate.",
+          "t": {
+            "hi": "यहाँ एकता एकरूपता नहीं है; वह थाली है, एक बड़ी गोल थाली में कई छोटी कटोरियाँ।"
+          }
+        }
+      ],
+      "title": "Many peoples, one thali",
+      "title_t": {
+        "hi": "कई लोग, एक थाली"
+      }
+    },
+    {
+      "id": "traditions",
+      "lines": [
+        {
+          "cue": "diya_lamps",
+          "text": "At Diwali every windowsill gets lined with little oil lamps, inviting light itself to come home for dinner.",
+          "t": {
+            "hi": "दीवाली पर हर खिड़की पर तेल के छोटे दीये सजते हैं, रोशनी को ही खाने पर घर बुलाते हुए।"
+          }
+        },
+        {
+          "text": "Sweet boxes travel from house to house until nobody remembers who made which box, and nobody cares.",
+          "t": {
+            "hi": "मिठाई के डिब्बे घर-घर घूमते हैं जब तक कोई याद नहीं रखता कि कौन-सा डिब्बा किसने बनाया, और किसी को परवाह नहीं।"
+          }
+        },
+        {
+          "cue": "colour_festival",
+          "text": "At Holi pink and yellow powder flies at everyone loved, and strangers turn into friends by noon.",
+          "t": {
+            "hi": "होली पर गुलाबी और पीला गुलाल हर प्यारे पर उड़ता है, और अजनबी दोपहर तक दोस्त बन जाते हैं।"
+          }
+        },
+        {
+          "text": "From January to February twenty twenty five, over six hundred and sixty million pilgrims gathered at Prayagraj.",
+          "t": {
+            "hi": "जनवरी से फ़रवरी दो हज़ार पच्चीस तक प्रयागराज में छह सौ साठ मिलियन से ज़्यादा श्रद्धालु इकट्ठे हुए।"
+          }
+        },
+        {
+          "text": "The Kumbh Mela gathers more people in peace than anything else on Earth, a sea of tents and faith.",
+          "t": {
+            "hi": "कुंभ मेला धरती पर सबसे ज़्यादा लोगों को शांति से जोड़ता है, तंबुओं और आस्था का सागर।"
+          }
+        },
+        {
+          "text": "Every dawn millions unroll a mat and breathe with yoga, and on the twenty first of June the world joins in.",
+          "t": {
+            "hi": "हर भोर लाखों लोग चटाई बिछाकर योग से साँस लेते हैं, और इक्कीस जून को पूरी दुनिया साथ जुड़ती है।"
+          }
+        },
+        {
+          "text": "Pongal boils new rice in Tamil Nadu, Bihu drums shake Assam, and Lohri fires warm the Punjabi winter.",
+          "t": {
+            "hi": "तमिलनाडु में पोंगल नया चावल उबालता है, बीहू के ढोल असम हिलाते हैं, और लोहड़ी की आग पंजाबी सर्दी सेंकती है।"
+          }
+        },
+        {
+          "text": "The calendar has no empty month; celebration is simply how sweet gratitude gets remembered here.",
+          "t": {
+            "hi": "कैलेंडर में कोई खाली महीना नहीं; उत्सव बस मीठे आभार को याद रखने का तरीका है।"
+          }
+        }
+      ],
+      "title": "Festivals of light and colour",
+      "title_t": {
+        "hi": "रोशनी और रंग के त्योहार"
+      }
+    },
+    {
+      "id": "food",
+      "lines": [
+        {
+          "cue": "spice_market",
+          "text": "Kitchens grind black pepper, cardamom, and saffron fresh each morning, and the whole lane already knows the menu.",
+          "t": {
+            "hi": "रसोइयाँ हर सुबह काली मिर्च, इलायची और केसर ताज़ा पीसती हैं, और पूरी गली को मेन्यू पहले से पता होता है।"
+          }
+        },
+        {
+          "text": "The dosa arrives golden and crisp, two thousand years of breakfast folded around spiced potato and chutney.",
+          "t": {
+            "hi": "डोसा सुनहरा और कुरकुरा आता है, मसालेदार आलू और चटनी में लिपटा दो हज़ार साल पुराना नाश्ता।"
+          }
+        },
+        {
+          "text": "It always gets torn with eager fingers, because fingers remember flavours that forks never learn.",
+          "t": {
+            "hi": "इसे हमेशा उत्सुक उँगलियों से तोड़ा जाता है, क्योंकि उँगलियाँ वे स्वाद याद रखती हैं जो काँटे कभी नहीं सीखते।"
+          }
+        },
+        {
+          "text": "Assam and Darjeeling grow teas the world queues for, brewed strong with ginger in every station stall.",
+          "t": {
+            "hi": "असम और दार्जिलिंग ऐसी चाय उगाते हैं जिसके लिए दुनिया कतार लगाती है, हर स्टेशन की दुकान पर अदरक के साथ कड़क बनती है।"
+          }
+        },
+        {
+          "text": "Mangoes arrive in summer like visiting royalty, over a thousand varieties, and every family defends its favourite.",
+          "t": {
+            "hi": "गर्मियों में आम मेहमान राजाओं की तरह आते हैं, एक हज़ार से ज़्यादा क़िस्में, और हर परिवार अपनी पसंदीदा की रक्षा करता है।"
+          }
+        },
+        {
+          "text": "At Amritsar the free kitchen feeds a hundred thousand people a day, everyone sitting side by side in one line.",
+          "t": {
+            "hi": "अमृतसर में मुफ़्त लंगर रोज़ एक लाख लोगों को खिलाता है, सभी एक पंक्ति में साथ-साथ बैठते हैं।"
+          }
+        },
+        {
+          "cue": "market_wakes",
+          "text": "Meals are served on banana leaves and steel thalis, and second helpings are not requested but enforced.",
+          "t": {
+            "hi": "खाना केले के पत्तों और स्टील की थालियों में परोसा जाता है, और दूसरी परोस माँगी नहीं जाती, थोपी जाती है।"
+          }
+        },
+        {
+          "text": "Come hungry, eat slowly, and praise the cook loudly: those are the only table manners that matter.",
+          "t": {
+            "hi": "भूखे आइए, धीरे खाइए, और रसोइए की ज़ोर से तारीफ़ कीजिए: यही एकमात्र मेज़-शिष्टाचार है जो मायने रखता है।"
+          }
+        }
+      ],
+      "title": "Eat with your fingers",
+      "title_t": {
+        "hi": "उँगलियों से खाइए"
+      }
+    },
+    {
+      "id": "history",
+      "lines": [
+        {
+          "text": "Mohenjo-daro laid straight streets and a Great Bath four thousand six hundred years ago, all in baked brick.",
+          "t": {
+            "hi": "मोहनजोदड़ो ने चार हज़ार छह सौ साल पहले सीधी गलियाँ और एक महान स्नानागार बनाए, सब पकी ईंटों में।"
+          }
+        },
+        {
+          "text": "Nalanda housed ten thousand students and two thousand teachers in the fifth century, a true university town.",
+          "t": {
+            "hi": "नालंदा में पाँचवीं सदी में दस हज़ार छात्र और दो हज़ार शिक्षक रहते थे, एक सच्चा विश्वविद्यालय नगर।"
+          }
+        },
+        {
+          "cue": "sunrise_sweep",
+          "text": "The Taj Mahal rose from sixteen thirty two, and at dawn its marble still blushes pink while nobody speaks.",
+          "t": {
+            "hi": "ताज महल सोलह सौ बत्तीस से उठा, और भोर में उसका संगमरमर आज भी गुलाबी शरमाता है जबकि कोई बोलता नहीं।"
+          }
+        },
+        {
+          "cue": "chess_in_park",
+          "text": "Chaturanga marched across boards here by the sixth century, and slowly grew into the chess the planet plays.",
+          "t": {
+            "hi": "छठी सदी तक चतुरंग यहाँ शतरंज की बिसातों पर चलता था, और धीरे-धीरे वही शतरंज बना जो आज ग्रह खेलता है।"
+          }
+        },
+        {
+          "text": "Every grandmaster today still moves an Indian piece, whether they know its birthplace or not.",
+          "t": {
+            "hi": "आज का हर ग्रैंडमास्टर अब भी एक भारतीय मोहरा चलता है, चाहे उसे जन्मस्थान पता हो या नहीं।"
+          }
+        },
+        {
+          "text": "In nineteen forty seven a new flag rose, and the Constitution promised every citizen an equal, precious vote.",
+          "t": {
+            "hi": "उन्नीस सौ सैंतालीस में नया झंडा लहराया, और संविधान ने हर नागरिक को बराबर, अनमोल वोट का वादा किया।"
+          }
+        },
+        {
+          "text": "Walk any old city and the centuries stack up: a temple, a tomb, a bakery, all on one street.",
+          "t": {
+            "hi": "किसी भी पुराने शहर में चलिए और सदियाँ जम जाती हैं: एक मंदिर, एक मक़बरा, एक बेकरी, सब एक गली में।"
+          }
+        },
+        {
+          "text": "The past is not lived in here, but it still lives very comfortably close, like a kind neighbour.",
+          "t": {
+            "hi": "यहाँ अतीत में रहा नहीं जाता, पर वह अब भी बहुत आराम से पास रहता है, किसी दयालु पड़ोसी की तरह।"
+          }
+        }
+      ],
+      "title": "Five thousand years deep",
+      "title_t": {
+        "hi": "पाँच हज़ार साल गहरा"
+      }
+    },
+    {
+      "id": "genius",
+      "lines": [
+        {
+          "text": "In six twenty eight Brahmagupta wrote the first rules for zero as a number, and every computer still obeys him.",
+          "t": {
+            "hi": "छह सौ अट्ठाईस में ब्रह्मगुप्त ने शून्य को संख्या मानने के पहले नियम लिखे, और हर कंप्यूटर आज भी उनकी मानता है।"
+          }
+        },
+        {
+          "text": "C. V. Raman asked sunlight what it was made of, and won the nineteen thirty Nobel Prize for the answer.",
+          "t": {
+            "hi": "सी. वी. रमन ने धूप से पूछा कि वह बनी किससे है, और जवाब के लिए उन्नीस सौ तीस का नोबेल पुरस्कार जीता।"
+          }
+        },
+        {
+          "text": "Sushruta performed surgery two thousand years ago, practising on fruit and gourds before ever touching skin.",
+          "t": {
+            "hi": "सुश्रुत ने दो हज़ार साल पहले शल्यक्रिया की, त्वचा छूने से पहले फलों और तुम्बियों पर अभ्यास करते हुए।"
+          }
+        },
+        {
+          "cue": "starry_sky",
+          "text": "On the twenty third of August twenty twenty three schoolchildren stayed up past midnight to watch the Moon landing.",
+          "t": {
+            "hi": "तेईस अगस्त दो हज़ार तेईस को स्कूली बच्चे चाँद पर उतरता यान देखने आधी रात के बाद तक जागे रहे।"
+          }
+        },
+        {
+          "text": "Chandrayaan touched the lunar south pole softly, where no craft had ever softly landed.",
+          "t": {
+            "hi": "चंद्रयान चंद्र दक्षिणी ध्रुव पर नरमी से उतरा, जहाँ कोई यान कभी नरमी से उतरा नहीं था।"
+          }
+        },
+        {
+          "text": "Ayurveda reads the pulse, the herbs, and the seasons, healing with food and routine for centuries.",
+          "t": {
+            "hi": "आयुर्वेद नब्ज़, जड़ी-बूटियाँ और ऋतुएँ पढ़ता है, सदियों से भोजन और दिनचर्या से उपचार करता है।"
+          }
+        },
+        {
+          "text": "A vegetable seller and a taxi driver settle bills with one whistle of a code, no wallet needed.",
+          "t": {
+            "hi": "सब्ज़ी वाला और टैक्सी ड्राइवर एक कोड की सीटी से हिसाब चुकाते हैं, बटुए की ज़रूरत नहीं।"
+          }
+        },
+        {
+          "cue": "tea_pour",
+          "text": "Genius here wears slippers, drinks cutting chai, and solves the problem before the kettle even boils.",
+          "t": {
+            "hi": "यहाँ प्रतिभा चप्पल पहनती है, कटिंग चाय पीती है, और केतली उबलने से पहले ही समस्या सुलझा देती है।"
+          }
+        }
+      ],
+      "title": "Zero and beyond",
+      "title_t": {
+        "hi": "शून्य और उसके पार"
+      }
+    },
+    {
+      "id": "today",
+      "lines": [
+        {
+          "text": "In September twenty twenty four the country crossed ninety gigawatts of solar power, led by Rajasthan's blue deserts.",
+          "t": {
+            "hi": "सितंबर दो हज़ार चौबीस में देश ने नब्बे गीगावाट सौर ऊर्जा पार की, अगुवाई राजस्थान के नीले रेगिस्तानों ने की।"
+          }
+        },
+        {
+          "text": "From January to February twenty twenty five, six hundred and sixty million pilgrims gathered together at Prayagraj.",
+          "t": {
+            "hi": "जनवरी से फ़रवरी दो हज़ार पच्चीस तक प्रयागराज में छह सौ साठ मिलियन श्रद्धालु एक साथ इकट्ठे हुए।"
+          }
+        },
+        {
+          "text": "In June twenty twenty five Shubhanshu Shukla floated into the space station, and schoolchildren stayed up watching.",
+          "t": {
+            "hi": "जून दो हज़ार पच्चीस में शुभांशु शुक्ला अंतरिक्ष स्टेशन में तैरे, और स्कूली बच्चे जागकर देखते रहे।"
+          }
+        },
+        {
+          "cue": "starry_sky",
+          "text": "On the thirtieth of July twenty twenty five, NASA and ISRO launched their shared radar eye from Sriharikota.",
+          "t": {
+            "hi": "तीस जुलाई दो हज़ार पच्चीस को नासा और इसरो ने श्रीहरिकोटा से अपनी साझा रडार आँख छोड़ी।"
+          }
+        },
+        {
+          "text": "The new eye will watch forests, ice, and crops every twelve days, and share every picture free.",
+          "t": {
+            "hi": "यह नई आँख हर बारह दिन में जंगल, बर्फ़ और फ़सलें देखेगी, और हर तस्वीर मुफ़्त बाँटेगी।"
+          }
+        },
+        {
+          "text": "In August twenty twenty four the hockey team took Olympic bronze in Paris, and Neeraj threw javelin silver.",
+          "t": {
+            "hi": "अगस्त दो हज़ार चौबीस में हॉकी टीम पेरिस में ओलंपिक कांस्य लाई, और नीरज ने भाले में रजत फेंका।"
+          }
+        },
+        {
+          "text": "The same desert sun that once scorched the fields now lights millions of homes every evening.",
+          "t": {
+            "hi": "वही रेगिस्तानी धूप जो कभी खेत झुलसाती थी, अब हर शाम लाखों घर रोशन करती है।"
+          }
+        },
+        {
+          "cue": "sunrise_sweep",
+          "text": "The tricolour rose in Paris twice in one evening, bronze for the team and silver for the spear.",
+          "t": {
+            "hi": "पेरिस में तिरंगा एक ही शाम दो बार लहराया, टीम के लिए कांस्य और भाले के लिए रजत।"
+          }
+        }
+      ],
+      "title": "India right now",
+      "title_t": {
+        "hi": "आज का भारत"
+      }
+    },
+    {
+      "id": "world",
+      "lines": [
+        {
+          "cue": "sunrise_sweep",
+          "text": "Every twenty first of June the world bends and breathes along, one hundred and seventy seven nations deep.",
+          "t": {
+            "hi": "हर इक्कीस जून को दुनिया साथ झुकती और साँस लेती है, पूरे एक सौ सतहत्तर देशों की गहराई तक।"
+          }
+        },
+        {
+          "text": "Parks from Lima to Lucknow fill with yoga at sunrise on that one shared June morning.",
+          "t": {
+            "hi": "उस एक साझा जून सुबह लीमा से लखनऊ तक पार्क सूर्योदय पर योग से भर जाते हैं।"
+          }
+        },
+        {
+          "text": "One hundred seventy seven nations once backed the call for a yoga day, hands joined across every sea.",
+          "t": {
+            "hi": "एक सौ सतहत्तर देशों ने एक बार योग दिवस के आह्वान का साथ दिया, हर सागर पार हाथ जुड़े।"
+          }
+        },
+        {
+          "text": "Yoga teachers carry mats, music, and festivals along, and leave friends behind wherever they serve.",
+          "t": {
+            "hi": "योग शिक्षक साथ चटाई, संगीत और त्योहार ले जाते हैं, और जहाँ सिखाते हैं वहाँ दोस्त छोड़ आते हैं।"
+          }
+        },
+        {
+          "text": "The Solar Alliance in Gurugram helps sunshine countries share cheap solar power and trained hands.",
+          "t": {
+            "hi": "गुरुग्राम में सौर गठबंधन धूप वाले देशों को सस्ती सौर ऊर्जा और प्रशिक्षित हाथ बाँटने में मदद करता है।"
+          }
+        },
+        {
+          "cue": "shooting_star",
+          "text": "NISAR is half Indian, half American, and its free data will warn farmers on every continent.",
+          "t": {
+            "hi": "निसार आधा भारतीय, आधा अमेरिकी है, और उसका मुफ़्त डेटा हर महाद्वीप के किसानों को चेताएगा।"
+          }
+        },
+        {
+          "text": "Doctors and engineers from here serve in far clinics and villages, stitching wounds and teaching children.",
+          "t": {
+            "hi": "यहाँ के डॉक्टर और इंजीनियर दूर के क्लीनिकों और गाँवों में सेवा करते हैं, घाव सीते और बच्चों को पढ़ाते हैं।"
+          }
+        },
+        {
+          "text": "One breath, one planet: the whole message in four small words, practised daily by a billion people.",
+          "t": {
+            "hi": "एक साँस, एक ग्रह: पूरे संदेश चार छोटे शब्दों में, जिसे एक अरब लोग रोज़ जीते हैं।"
+          }
+        }
+      ],
+      "title": "Gifts for the planet",
+      "title_t": {
+        "hi": "ग्रह के लिए उपहार"
+      }
+    },
+    {
+      "id": "beliefs",
+      "lines": [
+        {
+          "text": "In seventeen thirty, three hundred and sixty three villagers gave their lives hugging khejri trees in the desert.",
+          "t": {
+            "hi": "सत्रह सौ तीस में तीन सौ तिरसठ ग्रामीणों ने रेगिस्तान में खेजड़ी पेड़ों से लिपटकर जान दे दी।"
+          }
+        },
+        {
+          "text": "Amrita Devi's name is heard here before spelling age, and trees are still planted for grandchildren.",
+          "t": {
+            "hi": "अमृता देवी का नाम यहाँ वर्णमाला से पहले सुना जाता है, और पोते-पोतियों के लिए आज भी पेड़ लगाए जाते हैं।"
+          }
+        },
+        {
+          "text": "Atithi Devo Bhava: the guest is God, says the oldest wisdom, so no visitor here goes unfed.",
+          "t": {
+            "hi": "अतिथि देवो भव: मेहमान भगवान है, कहता है सबसे पुराना ज्ञान, इसलिए यहाँ कोई मेहमान भूखा नहीं जाता।"
+          }
+        },
+        {
+          "text": "Vasudhaiva Kutumbakam: the world is one family, and everyone at the table gets a share.",
+          "t": {
+            "hi": "वसुधैव कुटुम्बकम: दुनिया एक परिवार है, और मेज़ पर हर एक को हिस्सा मिलता है।"
+          }
+        },
+        {
+          "cue": "elephant",
+          "text": "Ahimsa means doing no harm, practised on marching ants as well as on elephants.",
+          "t": {
+            "hi": "अहिंसा का अर्थ है कोई हानि न करना, कतार में चलती चींटियों पर भी और हाथियों पर भी।"
+          }
+        },
+        {
+          "text": "Elders' feet are touched for blessing, the crows are fed first, and Gandhi taught the world that gentle strength moves mountains.",
+          "t": {
+            "hi": "बुज़ुर्गों के पैर आशीर्वाद के लिए छुए जाते हैं, कौओं को पहले खिलाया जाता है, और गांधी ने दुनिया को सिखाया कि कोमल शक्ति पहाड़ हिलाती है।"
+          }
+        },
+        {
+          "text": "Temples, mosques, churches, and gurudwaras share the same streets, and festivals happily borrow each other's sweets.",
+          "t": {
+            "hi": "मंदिर, मस्जिद, चर्च और गुरुद्वारे एक ही गलियाँ बाँटते हैं, और त्योहार ख़ुशी से एक-दूसरे की मिठाइयाँ उधार लेते हैं।"
+          }
+        },
+        {
+          "cue": "diya_lamps",
+          "text": "Belief here is not argued but lived: in lamps lit, trees planted, and strangers fed every day.",
+          "t": {
+            "hi": "यहाँ आस्था पर बहस नहीं होती, वह जी जाती है: जलते दीयों में, लगाए पेड़ों में, और रोज़ खिलाए अजनबियों में।"
+          }
+        }
+      ],
+      "title": "What we hold dear",
+      "title_t": {
+        "hi": "हमारे दिल की धरोहर"
+      }
+    },
+    {
+      "id": "hospitality",
+      "lines": [
+        {
+          "cue": "tea_pour",
+          "text": "Tea arrives before you finish your hello, and refusing a second cup means staying for dinner instead.",
+          "t": {
+            "hi": "आपका नमस्ते पूरा होने से पहले चाय आ जाती है, और दूसरा कप मना करना यानी खाने पर रुकना।"
+          }
+        },
+        {
+          "text": "At the Golden Temple anyone may sit and eat, a hundred thousand a day, and nobody asks your name.",
+          "t": {
+            "hi": "स्वर्ण मंदिर में कोई भी बैठकर खा सकता है, रोज़ एक लाख लोग, और कोई आपका नाम नहीं पूछता।"
+          }
+        },
+        {
+          "text": "The rotis never stop coming, the volunteers never stop smiling, and the floor welcomes every knee equally.",
+          "t": {
+            "hi": "रोटियाँ आनी कभी बंद नहीं होतीं, सेवादार मुस्कुराना कभी बंद नहीं करते, और फ़र्श हर घुटने का बराबर स्वागत करता है।"
+          }
+        },
+        {
+          "cue": "diya_lamps",
+          "text": "At Diwali and Holi doors stand open, and the sweet boxes travel both ways down the lane.",
+          "t": {
+            "hi": "दीवाली और होली पर दरवाज़े खुले रहते हैं, और मिठाई के डिब्बे गली में दोनों दिशाओं में घूमते हैं।"
+          }
+        },
+        {
+          "text": "In Rajasthan they say Padharo Mhare Desh, come to our land, and they truly mean it like family.",
+          "t": {
+            "hi": "राजस्थान में वे कहते हैं पधारो म्हारे देश, और परिवार की तरह सचमुच यही मतलब रखते हैं।"
+          }
+        },
+        {
+          "text": "Saying you already ate has never worked on anyone's mother here, so save room and surrender happily.",
+          "t": {
+            "hi": "आप खा चुके हैं यह बात यहाँ किसी की माँ पर कभी काम नहीं करती, इसलिए जगह बचाइए और ख़ुशी से हार मानिए।"
+          }
+        },
+        {
+          "text": "Children are sent to fetch the guest's bag while elders rise to offer the very best chair.",
+          "t": {
+            "hi": "बच्चों को मेहमान का थैला लाने भेजा जाता है जबकि बुज़ुर्ग सबसे अच्छी कुर्सी देने उठ खड़े होते हैं।"
+          }
+        },
+        {
+          "text": "You came as a guest and leave as family: that is the whole trick, and now you know it.",
+          "t": {
+            "hi": "आप मेहमान बनकर आए और परिवार बनकर जाएँगे: यही पूरी तरकीब है, और अब आप इसे जानते हैं।"
+          }
+        }
+      ],
+      "title": "The guest is God",
+      "title_t": {
+        "hi": "अतिथि ही भगवान है"
+      }
+    }
+  ],
+  "phrase": {
+    "latin": "Namaste",
+    "local": "नमस्ते",
+    "meaning": "I bow to the divine in you"
+  }
+}

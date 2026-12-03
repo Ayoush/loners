@@ -1,0 +1,354 @@
+{
+  "ae": [
+    {
+      "id": "ae-welcome-1",
+      "kind": "welcome",
+      "title": "Seven emirates, one flag",
+      "text": "The United Arab Emirates gathers seven emirates under one flag, from Abu Dhabi's islands to Fujairah's mountains. They united on the second of December nineteen seventy one, and the whole country celebrates that day with fireworks. Seven crowns, one family, and guests at every table.",
+      "source": "https://u.ae/en/about-the-uae/history"
+    },
+    {
+      "id": "ae-welcome-2",
+      "kind": "welcome",
+      "title": "Two hundred nationalities",
+      "text": "About ten million people live here, and roughly nine in ten arrived from abroad, forming some two hundred nationalities. On one street you may hear Arabic, English, Hindi, Tagalog, and Farsi before lunch. Everyone is from somewhere, and everyone is building here together.",
+      "source": "https://u.ae/en/about-the-uae/fact-sheet"
+    },
+    {
+      "id": "ae-welcome-3",
+      "kind": "welcome",
+      "title": "Desert, mountain, and sea",
+      "text": "Orange dunes roll in the Empty Quarter, the Hajar mountains hide cool wadis and old forts, and mangrove channels shelter crabs and herons. Arabian oryx roam the reserves and falcons circle the cliffs. Three landscapes share one small country, and each one surprises.",
+      "source": "https://visitabudhabi.ae/en/things-to-do/nature-and-wildlife/natural-wonders/tel-moreeb"
+    },
+    {
+      "id": "ae-welcome-4",
+      "kind": "welcome",
+      "title": "The creek that started it",
+      "text": "Dubai Creek, a sheltered inlet some fourteen kilometres long, launched this whole story with pearls and trade winds. Wooden abras still ferry people across for a single dirham. Stand on the wharf at dusk and you can smell spice, salt, and diesel, the perfume of old Dubai.",
+      "source": "https://whc.unesco.org/en/tentativelists/5662"
+    },
+    {
+      "id": "ae-languages-1",
+      "kind": "languages",
+      "title": "The poetry of the desert",
+      "text": "Arabic is the official language, and the Emirati dialect carries centuries of desert poetry in its rhythms. Nabati poems praise camels, rain, and generous hosts. Greetings stretch long and warm, asking after your family, your health, and your journey.",
+      "source": "https://u.ae/en/about-the-uae/culture"
+    },
+    {
+      "id": "ae-languages-2",
+      "kind": "languages",
+      "title": "English everywhere",
+      "text": "English is spoken across the Emirates in business, schools, and souks, so visitors are rarely lost for words. Road signs pair Arabic and English side by side. Children switch between the two without noticing, the way their grandparents switched between harbours.",
+      "source": "https://u.ae/en/about-the-uae/culture"
+    },
+    {
+      "id": "ae-languages-3",
+      "kind": "languages",
+      "title": "A hundred market tongues",
+      "text": "In the souks you will hear Hindi, Urdu, Malayalam, Tagalog, and Farsi alongside Arabic, each community keeping its mother tongue alive. Radio stations broadcast in a dozen languages. The fish seller may greet you in four before you choose your hammour.",
+      "source": "https://u.ae/en/about-the-uae/culture"
+    },
+    {
+      "id": "ae-languages-4",
+      "kind": "languages",
+      "title": "Marhaba and ahlan",
+      "text": "Marhaba and ahlan wa sahlan open every conversation, both meaning you are welcome here. As-salamu alaykum answers with peace upon you too. Learn these three and use them with a smile, and the whole Emirates will slow down to chat.",
+      "source": "https://u.ae/en/about-the-uae/culture"
+    },
+    {
+      "id": "ae-diversity-1",
+      "kind": "diversity",
+      "title": "Seven different flavours",
+      "text": "Each emirate keeps its own flavour: Abu Dhabi the capital of islands and mangroves, Dubai the trader, Sharjah the reader, Fujairah the mountain coast. Drive an hour and the skyline, the accent, and the lunch all change. One country, seven welcoming committees.",
+      "source": "https://u.ae/en/about-the-uae/emirates"
+    },
+    {
+      "id": "ae-diversity-2",
+      "kind": "diversity",
+      "title": "Oasis people and sea people",
+      "text": "Liwa's families farm dates under the dunes as their ancestors did from the fifteen hundreds, while coastal families sailed dhows to distant ports. Desert patience and sailor daring raised the same children. Today's towers grew from both kinds of wisdom.",
+      "source": "https://yeppa.com/destinations/liwa-oasis"
+    },
+    {
+      "id": "ae-diversity-3",
+      "kind": "diversity",
+      "title": "Churches, temples, and mosques",
+      "text": "Churches, Hindu temples, and Sikh gurdwaras stand alongside mosques across the Emirates, each welcoming its community. The first traditional Hindu stone temple of the region opened in Abu Dhabi in February twenty twenty four. Faiths here are neighbours, and good neighbours visit.",
+      "source": "https://www.baps.org/News/2024/Dedication-Assembly--Inauguration-of-BAPS-Hindu-Mandir-25371.aspx"
+    },
+    {
+      "id": "ae-diversity-4",
+      "kind": "diversity",
+      "title": "The festival of all nations",
+      "text": "Dubai's Global Village gathers pavilions from some ninety cultures each winter, with food, crafts, and dances from every continent. Families spend whole evenings travelling the world on foot. It is the country in miniature: everyone performing, everyone tasting, everyone friends.",
+      "source": "https://www.visitdubai.com/en/whats-on/global-village"
+    },
+    {
+      "id": "ae-traditions-1",
+      "kind": "traditions",
+      "title": "Kings of the sky",
+      "text": "Falconry has trained hawks here for thousands of years, and falcons still travel on passports with their owners. The Abu Dhabi Falcon Hospital treats thousands of birds a year, the largest such hospital on earth. A falcon on the glove is the oldest Emirati handshake.",
+      "source": "https://www.falconhospital.com"
+    },
+    {
+      "id": "ae-traditions-2",
+      "kind": "traditions",
+      "title": "Robots on racing camels",
+      "text": "Camel racing here is steered by robots. Since two thousand five, small remote-controlled riders have sat on racing camels, worked by owners driving alongside the track. Engineers built them to keep the ancient sport alive in modern hands, and the camels run as fast as ever.",
+      "source": "https://www.newscientist.com/article/1920771/robot-camel-jockeys-take-to-the-track"
+    },
+    {
+      "id": "ae-traditions-3",
+      "kind": "traditions",
+      "title": "Pearls and trade winds",
+      "text": "Dubai grew from its creek, and a Venetian pearl merchant wrote about its pearling beds as early as fifteen eighty seven. Divers held their breath for minutes, gathering oysters by hand. The towers remember the divers, and the souk still sells their shining harvest.",
+      "source": "https://whc.unesco.org/en/tentativelists/5662"
+    },
+    {
+      "id": "ae-traditions-4",
+      "kind": "traditions",
+      "title": "The swaying line",
+      "text": "Al Ayala dancers sway in two facing lines, chanting poetry while drums and sticks beat time. UNESCO listed the art in twenty fourteen. Weddings, victories, and national days all move to its rhythm. Join the line and the drums will teach your feet.",
+      "source": "https://ich.unesco.org/en/state/united-arab-emirates-AE?cp=AE&topic=en-state"
+    },
+    {
+      "id": "ae-traditions-5",
+      "kind": "traditions",
+      "title": "Weaving the tent",
+      "text": "Bedouin women weave Sadu on ground looms, geometric patterns in red, black, and white that once clothed the tents. UNESCO honoured the craft with listing in twenty twenty five. Mothers teach daughters finger by finger, and every stripe remembers a journey.",
+      "source": "https://ich.unesco.org/en/state/united-arab-emirates-AE?cp=AE&topic=en-state"
+    },
+    {
+      "id": "ae-food-1",
+      "kind": "food",
+      "title": "The wedding pot",
+      "text": "Harees, slow-cooked wheat and meat beaten to silk, feeds weddings and Ramadan nights across the Emirates. One great pot serves the whole neighbourhood. Grandmothers judge every spoonful, and the host who runs out is lovingly teased for a year.",
+      "source": "https://u.ae/en/about-the-uae/culture"
+    },
+    {
+      "id": "ae-food-2",
+      "kind": "food",
+      "title": "Rice of the sailors",
+      "text": "Machboos piles spiced rice with fish or meat, flavoured with dried lime that sailors carried on long voyages. Every family claims the truest recipe. Friday lunch without machboos is barely Friday at all.",
+      "source": "https://u.ae/en/about-the-uae/culture"
+    },
+    {
+      "id": "ae-food-3",
+      "kind": "food",
+      "title": "Golden dumplings",
+      "text": "Luqaimat, crisp golden dumplings drizzled with date syrup, appear at every celebration and roadside stall. Children eat them hot, swinging their legs. The honeyed crunch is the taste of Emirati happiness, according to every child surveyed.",
+      "source": "https://u.ae/en/about-the-uae/culture"
+    },
+    {
+      "id": "ae-food-4",
+      "kind": "food",
+      "title": "The queen of fruits",
+      "text": "Date palms shade every oasis, and the khalas date is the beloved queen of the harvest. The Liwa date festival crowns the finest bunches each July with millions in prizes. Dates open every meal, sweeten every guest, and fuel every desert journey.",
+      "source": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-mansour-bin-zayed-21st-liwa-date-festival-to-take-place-in-al-dhafra-region/"
+    },
+    {
+      "id": "ae-food-5",
+      "kind": "food",
+      "title": "Chocolate from camel milk",
+      "text": "Dubai invented a new kind of chocolate. In two thousand eight, a Dubai company spent four years learning to turn camel milk into smooth milk chocolate, the first of its kind anywhere. The camels live on a local farm, and the bars now travel the world as the taste of the desert.",
+      "source": "https://www.schokoladenmuseum.de/en/blog/al-nassma-15-years-of-camel-milk-chocolate/"
+    },
+    {
+      "id": "ae-history-1",
+      "kind": "history",
+      "title": "The white fort",
+      "text": "The oldest building in Abu Dhabi is Qasr Al Hosn, a coral stone watchtower raised around the seventeen nineties. The Bani Yas tribe built it to guard the island's only fresh water well, and the settlement grew up in its shade. In twenty eighteen the fort reopened as a museum.",
+      "source": "https://experienceabudhabi.com/qasr-al-hosn/"
+    },
+    {
+      "id": "ae-history-2",
+      "kind": "history",
+      "title": "The day of the union",
+      "text": "On the second of December nineteen seventy one, six emirates joined as one nation, with the seventh following weeks later. Sheikh Zayed, the founding father, is remembered for planting trees, building schools, and welcoming all. Union Day fills every street with flags and parades.",
+      "source": "https://u.ae/en/about-the-uae/history"
+    },
+    {
+      "id": "ae-history-3",
+      "kind": "history",
+      "title": "A monastery in the desert",
+      "text": "On Sir Bani Yas island archaeologists uncovered a Christian monastery from around six hundred AD, with churches and courtyards facing the sea. Monks prayed here a thousand years before the towers. The island now shelters wildlife too, so oryx graze where prayers once rose.",
+      "source": "https://www.britannica.com/place/Abu-Dhabi-emirate-United-Arab-Emirates"
+    },
+    {
+      "id": "ae-history-4",
+      "kind": "history",
+      "title": "Children of the creek",
+      "text": "In eighteen thirty three some eight hundred Bani Yas tribespeople settled the Dubai creek banks, and pearls and trade winds turned their fishing village into a port the whole Gulf knew. Dhows still unload beside the old souks. Old Dubai is the memory and new Dubai is the pride.",
+      "source": "https://whc.unesco.org/en/tentativelists/5662"
+    },
+    {
+      "id": "ae-history-5",
+      "kind": "history",
+      "title": "Wind towers and coral stone",
+      "text": "Old lanes of coral stone houses rise with wind towers that catch the sea breeze and pour it indoors, cooling homes without a wire. The Al Fahidi quarter keeps them standing. Architects study them today, because the old coolers still beat the heat beautifully.",
+      "source": "https://whc.unesco.org/en/tentativelists/5662"
+    },
+    {
+      "id": "ae-genius-1",
+      "kind": "genius",
+      "title": "A needle eight hundred metres high",
+      "text": "The Burj Khalifa rises eight hundred and twenty eight metres, the tallest building humans have ever raised, holding the record since twenty ten. Its fountains dance a hundred and fifty metres into the air. At the top, the whole Gulf glitters like spilled coins.",
+      "source": "https://www.britannica.com/topic/Burj-Khalifa"
+    },
+    {
+      "id": "ae-genius-2",
+      "kind": "genius",
+      "title": "Hope reaches Mars",
+      "text": "On the ninth of February twenty twenty one, the Hope Probe slipped into orbit around Mars, the first Arab mission to another world. It launched from Japan, braked for twenty seven minutes, and began mapping the red planet's skies. A fiftieth birthday gift from a young country to science.",
+      "source": "https://www.mediaoffice.ae/en/news/2021/Feb/09-02/Khalifa%20bin%20Zayed%20and%20Mohammed%20bin%20Rashid%20and%20Mohammed%20bin%20Zayed%20congratulate%20UAE%20people"
+    },
+    {
+      "id": "ae-genius-3",
+      "kind": "genius",
+      "title": "Six months among the stars",
+      "text": "In twenty twenty three astronaut Sultan Al Neyadi spent six months aboard the International Space Station, the longest Arab space mission ever. He became the first Arab to walk in space, floating outside for seven hours. His crewmates were American and Russian, and they shared everything.",
+      "source": "https://www.mediaoffice.abudhabi/en/technology/sultan-al-neyadi-to-complete-longest-ever-arab-space-mission-on-4-september-2023/"
+    },
+    {
+      "id": "ae-genius-4",
+      "kind": "genius",
+      "title": "Power without smoke",
+      "text": "In September twenty twenty four, the fourth reactor at Barakah switched on, completing the Arab world's first nuclear power station. The four units supply about a quarter of the country's electricity. It is clean power enough for millions of homes, running day and night.",
+      "source": "https://u.ae/en/information-and-services/environment-and-energy/water-and-energy/types-of-energy-sources/nuclear-energy"
+    },
+    {
+      "id": "ae-genius-5",
+      "kind": "genius",
+      "title": "A museum like rain",
+      "text": "Abu Dhabi built the Arab world's first universal museum, the Louvre Abu Dhabi, opened in twenty seventeen. Its vast silvery dome, a hundred and eighty metres across, floats over white galleries like a palm frond roof. Sunlight falls through the pattern, and the art inside tells one shared human story.",
+      "source": "https://visitabudhabi.ae/en/things-to-do/culture/museums-and-art/louvre-abu-dhabi"
+    },
+    {
+      "id": "ae-genius-6",
+      "kind": "genius",
+      "title": "Islands shaped like palms",
+      "text": "Engineers raised palm-shaped islands from the sea, visible from space, with homes, hotels, and marinas on their fronds. Satellites photograph them for postcards. The sea gave sand, and imagination gave the shape.",
+      "source": "https://www.visitdubai.com/en/places-to-visit/palm-jumeirah"
+    },
+    {
+      "id": "ae-today-1",
+      "kind": "today",
+      "title": "A reef for the future",
+      "text": "In April twenty twenty four, Dubai launched Dubai Reef, the largest project of its kind in the world. Twenty thousand specially shaped reef modules will be lowered into the sea over four years. Underwater footage released in July twenty twenty five already shows sea life settling in.",
+      "source": "https://www.dubaidet.gov.ae/newsroom/press-releases/2024/04/dubai-reef-inauguration?print"
+    },
+    {
+      "id": "ae-today-2",
+      "kind": "today",
+      "title": "Clean power day and night",
+      "text": "In September twenty twenty four, the fourth reactor at Barakah switched on, completing the Arab world's first nuclear power station. The four units now supply about a quarter of the country's electricity without carbon smoke. It is enough clean power for some sixteen million electric cars.",
+      "source": "https://u.ae/en/information-and-services/environment-and-energy/water-and-energy/types-of-energy-sources/nuclear-energy"
+    },
+    {
+      "id": "ae-today-3",
+      "kind": "today",
+      "title": "A temple of harmony",
+      "text": "In February twenty twenty four, Abu Dhabi opened the region's first traditional Hindu stone temple, raised on gifted land with royal blessing. Carved by hand from pink sandstone and marble, it welcomed all faiths to its opening festival. Harmony here is built in stone, not just spoken.",
+      "source": "https://www.baps.org/News/2024/Dedication-Assembly--Inauguration-of-BAPS-Hindu-Mandir-25371.aspx"
+    },
+    {
+      "id": "ae-today-4",
+      "kind": "today",
+      "title": "One house, three prayers",
+      "text": "The Abrahamic Family House on Saadiyat Island opened its mosque, church, and synagogue to worshippers in February twenty twenty three. Three beautiful houses of faith share one garden and one welcome centre. Neighbours of different prayers meet here for tea and talk.",
+      "source": "https://www.mediaoffice.abudhabi/en/tourism/saif-bin-zayed-and-nahyan-bin-mubarak-inaugurate-abudhabi-abrahamic-family-house/"
+    },
+    {
+      "id": "ae-today-5",
+      "kind": "today",
+      "title": "The date festival",
+      "text": "In July twenty twenty five, Liwa City hosted the twenty first Liwa Date Festival, with farmers showing prize bunches of Khalas, Dabbas, and Fard dates. More than eight million dirhams in prizes celebrated the harvest. The date palm feeds us, shades us, and still brings the oasis together.",
+      "source": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-mansour-bin-zayed-21st-liwa-date-festival-to-take-place-in-al-dhafra-region/"
+    },
+    {
+      "id": "ae-world-1",
+      "kind": "world",
+      "title": "Science shared with everyone",
+      "text": "The Hope Probe sends its maps of Martian skies to scientists everywhere, free for any researcher on earth. Its data centre welcomes students and professors from all nations. A small country reached another planet, then handed the telescope to humanity.",
+      "source": "https://www.emiratesmarsmission.ae"
+    },
+    {
+      "id": "ae-world-2",
+      "kind": "world",
+      "title": "The clean energy capital",
+      "text": "Abu Dhabi hosts the headquarters of the International Renewable Energy Agency, where nations gather to plan the world's clean power. The Masdar company builds solar and wind farms across dozens of countries. Desert sunshine now lights homes on every continent.",
+      "source": "https://www.irena.org"
+    },
+    {
+      "id": "ae-world-3",
+      "kind": "world",
+      "title": "Hands that hurry to help",
+      "text": "Emirati aid reaches disaster-hit families worldwide, from field hospitals to food convoys, among the most generous giving per person on earth. Red Crescent volunteers fly out within days of floods and quakes. Giving quietly and quickly is the national habit.",
+      "source": "https://www.mofa.gov.ae/en/foreign-aid"
+    },
+    {
+      "id": "ae-world-4",
+      "kind": "world",
+      "title": "Building the road to the moon",
+      "text": "Emirati engineers are building an airlock for the future Gateway station that will orbit the moon, working with space agencies from many nations. An Emirati will fly to the station too. The road to the moon is being paved with international friendship.",
+      "source": "https://www.mbrsc.ae"
+    },
+    {
+      "id": "ae-beliefs-1",
+      "kind": "beliefs",
+      "title": "The year of tolerance",
+      "text": "The Emirates named twenty nineteen the Year of Tolerance, and opened the Abrahamic Family House where a mosque, a church, and a synagogue share one garden. Respect here is policy and practice at once. Different prayers rise from Saadiyat, and the sea breeze carries them all kindly.",
+      "source": "https://www.mediaoffice.abudhabi/en/tourism/saif-bin-zayed-and-nahyan-bin-mubarak-inaugurate-abudhabi-abrahamic-family-house/"
+    },
+    {
+      "id": "ae-beliefs-2",
+      "kind": "beliefs",
+      "title": "Charity begins at home",
+      "text": "Giving to the poor, caring for orphans, and feeding neighbours are among the highest values, practised by people of all faiths here. Ramadan sees millions of meals shared. The holy month teaches generosity, and the habit lasts all year.",
+      "source": "https://www.mofa.gov.ae/en/foreign-aid"
+    },
+    {
+      "id": "ae-beliefs-3",
+      "kind": "beliefs",
+      "title": "Elders first",
+      "text": "Elders are greeted first, served first, and seated in the honoured place, a respect every child learns early. Their stories settle disputes and their blessings open weddings. Grey hair here is a crown, and the young compete to polish it.",
+      "source": "https://abudhabiculture.ae/en/cultural-resources/publications/emirati-traditional-games"
+    },
+    {
+      "id": "ae-beliefs-4",
+      "kind": "beliefs",
+      "title": "The open majlis",
+      "text": "The majlis, the open sitting room UNESCO listed in twenty fifteen, welcomes neighbours and strangers to talk and rest. Coffee is poured, news is shared, and no one is turned away. Every community keeps one, and every heart keeps one too.",
+      "source": "https://ich.unesco.org/en/state/united-arab-emirates-AE?cp=AE&topic=en-state"
+    },
+    {
+      "id": "ae-hospitality-1",
+      "kind": "hospitality",
+      "title": "Coffee before questions",
+      "text": "Arabic coffee, gahwa, arrives before anything else: poured from a long golden pot into tiny cups, with sweet dates alongside. UNESCO listed the ritual as a symbol of generosity in twenty fifteen. Three cups are custom, and the third means you are family.",
+      "source": "https://ich.unesco.org/en/state/united-arab-emirates-AE?cp=AE&topic=en-state"
+    },
+    {
+      "id": "ae-hospitality-2",
+      "kind": "hospitality",
+      "title": "The door is open",
+      "text": "We keep the majlis habit: the door open, the coffee hot, the conversation long. We are sea people and desert people at once, and we measure wealth in guests, not things. If you sit with us, you will leave with sand in your shoes.",
+      "source": "https://abudhabiculture.ae/en/cultural-resources/publications/emirati-traditional-games"
+    },
+    {
+      "id": "ae-hospitality-3",
+      "kind": "hospitality",
+      "title": "Fed before you ask",
+      "text": "Guests are fed before they can explain they already ate: harees, dates, luqaimat, and more gahwa. The host watches your plate like a hawk, a friendly one. Leaving hungry is considered a failure of the whole household.",
+      "source": "https://u.ae/en/about-the-uae/culture"
+    },
+    {
+      "id": "ae-hospitality-4",
+      "kind": "hospitality",
+      "title": "One human family",
+      "text": "From creek abras to dune camps, the welcome never changes: you arrived a stranger and you leave a friend. The desert taught patience, the sea taught generosity, and both taught kindness. We are all one human family, and our door stays open.",
+      "source": "https://u.ae/en/about-the-uae/culture"
+    }
+  ]
+}

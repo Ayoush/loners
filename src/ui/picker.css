@@ -1,0 +1,262 @@
+/* Character picker: his cream-card look — live 3D turntable on the left,
+   cream pill controls on the right. Full-screen paper sheet. */
+.pk-back {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: rgba(40, 30, 20, 0.35);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #3b2a1a;
+  font-family: "Mukta", system-ui, sans-serif;
+  font-weight: 400;
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  justify-content: center;
+  box-sizing: border-box;
+  padding-top: calc(16px + env(safe-area-inset-top));
+  padding-bottom: calc(16px + env(safe-area-inset-bottom));
+}
+
+.pk-sheet {
+  display: flex;
+  gap: 20px;
+  align-items: stretch;
+  max-width: 720px;
+  width: 100%;
+  margin: auto;
+  background: #f6edd8;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  box-sizing: border-box;
+  max-height: 100%;
+}
+
+.pk-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  flex: none;
+}
+
+.pk-canvas {
+  width: 280px;
+  height: 320px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #e9d9bd;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  touch-action: none;
+  cursor: grab;
+  outline-offset: 3px;
+}
+
+.pk-canvas:active { cursor: grabbing; }
+.pk-canvas:focus-visible { outline: 3px solid #1673c9; }
+
+.pk-hint {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 400;
+  color: #6b5a41;
+}
+
+.pk-form {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  min-height: 0;
+}
+
+.pk-head h2 {
+  font-family: "Baloo 2", "Mukta", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  margin: 0;
+  color: #3b2a1a;
+}
+
+.pk-sub {
+  margin: 2px 0 10px;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.pk-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pk-row-label {
+  font-family: "Baloo 2", "Mukta", system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  margin-top: 8px;
+}
+
+.pk-bases {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pk-base {
+  font: inherit;
+  font-size: 14px;
+  color: #3b2a1a;
+  background: #fffdf6;
+  border: 2px solid #d8c49a;
+  border-radius: 999px;
+  padding: 8px 14px;
+  min-height: 44px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.pk-base[aria-checked="true"] {
+  background: #3b2a1a;
+  color: #f6edd8;
+  border-color: #3b2a1a;
+}
+
+.pk-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pk-swatch {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 0;
+  border: 3px solid #fffdf6;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.pk-swatch[aria-checked="true"] {
+  border-color: #3b2a1a;
+  box-shadow: 0 0 0 2px #3b2a1a, 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.pk-none {
+  font: inherit;
+  font-size: 14px;
+  color: #3b2a1a;
+  background: #fffdf6;
+  border: 2px dashed #b89a6a;
+  border-radius: 999px;
+  padding: 6px 12px;
+  min-height: 44px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.pk-none[aria-checked="true"] {
+  background: #3b2a1a;
+  color: #f6edd8;
+  border-style: solid;
+  border-color: #3b2a1a;
+}
+
+.pk-name {
+  display: block;
+  font-family: "Baloo 2", "Mukta", system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  margin-top: 10px;
+}
+
+.pk-text {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 4px;
+  padding: 8px 16px;
+  font: inherit;
+  color: #3b2a1a;
+  background: #fffdf6;
+  border: 2px solid #d8c49a;
+  border-radius: 999px;
+  outline: none;
+}
+
+.pk-namehelp {
+  margin: 4px 0 0;
+  font-size: 14px;
+  font-weight: 400;
+  color: #6b5a41;
+}
+
+/* pinned bar: Start is always visible; the options scroll above it */
+.pk-actions {
+  flex: none;
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(59, 42, 26, 0.15);
+}
+
+.pk-btn {
+  font: inherit;
+  font-size: 15px;
+  border-radius: 999px;
+  padding: 10px 18px;
+  min-height: 48px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  border: 2px solid #3b2a1a;
+}
+
+.pk-btn:active { transform: translateY(1px); }
+
+.pk-shuffle, .pk-back-btn {
+  background: #fffdf6;
+  color: #3b2a1a;
+}
+
+.pk-go {
+  flex: 1;
+  background: #c9442f;
+  border-color: #c9442f;
+  color: #fff;
+  font-size: 17px;
+}
+
+.pk-back :focus-visible { outline: 3px solid #1673c9; outline-offset: 2px; }
+
+/* Small screens (and short landscape): stack, scroll the whole sheet, keep
+   Start pinned with sticky so no swatch, field or button can hide. */
+@media (max-width: 640px), (max-height: 700px) {
+  .pk-sheet {
+    flex-direction: column; align-items: center; max-width: 360px; gap: 8px; padding: 14px;
+    max-height: calc(100vh - 32px); max-height: calc(100dvh - 32px);
+    overflow-y: auto;
+  }
+  .pk-stage { flex: none; }
+  .pk-form { width: 100%; overflow: visible; }
+  .pk-scroll { overflow: visible; flex: none; }
+  .pk-canvas { width: 200px; height: 190px; }
+  .pk-hint { display: none; }
+  .pk-head h2 { font-size: 20px; }
+  .pk-sub { margin-bottom: 6px; }
+  .pk-row-label { margin-top: 6px; }
+  .pk-actions { position: sticky; bottom: 0; background: #f6edd8; padding-bottom: 4px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pk-btn:active { transform: none; }
+}

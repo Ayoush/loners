@@ -1,0 +1,461 @@
+{
+  "chapters": [
+    {
+      "id": "welcome",
+      "lines": [
+        {
+          "text": "Welcome to Australia, where the sun works overtime and the welcome is even warmer.",
+          "cue": "sunrise_sweep"
+        },
+        {
+          "text": "White sails rise over beautiful Sydney Harbour, and the green ferries draw lace across the blue."
+        },
+        {
+          "cue": "dolphins",
+          "text": "Playful dolphins race the bow waves while kookaburras laugh loudly from the shady fig trees."
+        },
+        {
+          "text": "The Twelve Apostles rise from the wild Southern Ocean, tall limestone giants in the drifting mist."
+        },
+        {
+          "text": "Quokkas grin on sunny Rottnest Island, the happiest little animals on the entire planet."
+        },
+        {
+          "text": "The Great Barrier Reef gardens the tropical sea for two thousand shining kilometres of coral."
+        },
+        {
+          "cue": "desert_wind",
+          "text": "Inland the red earth glows, dry spinifex shivers, and emus stride the far horizon."
+        },
+        {
+          "text": "Great Uluru shifts from rust to purple at dusk, and the quiet watchers fall silent."
+        },
+        {
+          "cue": "waves_crash",
+          "text": "Soft white silica beaches squeak underfoot while green turtles paddle the warm shallows."
+        },
+        {
+          "text": "Darwin's famous sunsets fling bright orange across the harbour as the steamy night markets open."
+        },
+        {
+          "text": "You arrived a total stranger, and the warm beach already saved you a sunny towel."
+        }
+      ],
+      "title": "Sun, surf, and red earth"
+    },
+    {
+      "id": "languages",
+      "lines": [
+        {
+          "text": "Aboriginal and Torres Strait Islander languages sang across this wide land for sixty five thousand years."
+        },
+        {
+          "text": "Two hundred and fifty ancient tongues named every waterhole, desert wind, and hopping wallaby."
+        },
+        {
+          "text": "About one hundred and twenty still sound today, and proud schoolchildren learn them on country."
+        },
+        {
+          "text": "Aboriginal kids learn language out on country itself, with elders, songs, and tablets together."
+        },
+        {
+          "text": "Mandarin, Arabic, Vietnamese, and Punjabi flavour a quarter of Aussie homes at dinner."
+        },
+        {
+          "cue": "market_wakes",
+          "text": "Busy city markets haggle in six languages before breakfast, and everyone eats well."
+        },
+        {
+          "text": "Graceful Auslan signs the news, the footy, and bedtime stories with flying hands."
+        },
+        {
+          "text": "Lovely place names sing the country: Wollongong, Parramatta, Kakadu, and Uluru itself."
+        },
+        {
+          "cue": "greeting_bow",
+          "text": "G'day, mate, no worries: cheerful slang that shortens everything except friendship."
+        },
+        {
+          "text": "Greek, Italian, and Cantonese grandparents run the friendly corner milk bars."
+        },
+        {
+          "text": "One wide brown country, and every single word gets a fair go."
+        }
+      ],
+      "title": "First words, sixty thousand years old"
+    },
+    {
+      "id": "diversity",
+      "lines": [
+        {
+          "text": "A quarter of Australians were born overseas, and half have a parent who was too."
+        },
+        {
+          "cue": "market_wakes",
+          "text": "Banh mi, souvlaki, and dim sum share the same hungry city street."
+        },
+        {
+          "text": "Harmony Week paints March orange with street parades, dance, and shared plates."
+        },
+        {
+          "cue": "lanterns_rise",
+          "text": "Eid festivals light Lakemba's cold winter nights with sweets and glowing lanterns."
+        },
+        {
+          "cue": "folk_dance",
+          "text": "NAIDOC Week honours sixty thousand years of living culture every July, with art and dance."
+        },
+        {
+          "text": "Art markets sell ancient stories painted, woven, and carved by their proud owners."
+        },
+        {
+          "cue": "fireworks",
+          "text": "Diwali fireworks sparkle over Parramatta's wide river parklands every October."
+        },
+        {
+          "text": "Two hundred nationalities trade lunchbox snacks in the busy sunny schoolyard daily."
+        },
+        {
+          "text": "Mardi Gras turns Sydney to glitter for one enormous February parade, born back in nineteen seventy eight."
+        },
+        {
+          "text": "Bring a plate, pull up a spare chair, and you are family, Australian style."
+        }
+      ],
+      "title": "Born everywhere, at home here"
+    },
+    {
+      "id": "traditions",
+      "lines": [
+        {
+          "text": "The great Melbourne Cup stops the whole nation on the first Tuesday of November."
+        },
+        {
+          "text": "Offices sweep for winners, silly hats wobble, and fast horses thunder home at three."
+        },
+        {
+          "text": "The Boxing Day Test fills the great stadium with ninety thousand cheering fans."
+        },
+        {
+          "cue": "starry_sky",
+          "text": "Christmas Eve glows with Carols by Candlelight, sung together in the park since nineteen thirty eight."
+        },
+        {
+          "cue": "cricket_kids",
+          "text": "Long summer means backyard cricket: one bat, one tennis ball, and loudly argued rules."
+        },
+        {
+          "text": "Grandma fields in rubber thongs, and the littlest cousin always gets to bowl."
+        },
+        {
+          "cue": "beach_lifeguards",
+          "text": "Little nippers learn surf rescue young, racing boards between the red flags all summer."
+        },
+        {
+          "text": "Tamworth guitars tune up for January's famous country music week in the heat."
+        },
+        {
+          "text": "Country shows award giant pumpkins, prize bulls, and perfect scones, then everyone naps."
+        },
+        {
+          "text": "The Big Pineapple and Big Banana guide every classic family road trip up the coast."
+        },
+        {
+          "text": "Traditions here always end with sunscreen, laughter, and a second helping."
+        }
+      ],
+      "title": "Races, carols, and backyard cricket"
+    },
+    {
+      "id": "food",
+      "lines": [
+        {
+          "text": "The humble meat pie rules the footy: hot pastry, minced beef, and tomato sauce."
+        },
+        {
+          "cue": "picnic",
+          "text": "Pasties, sausage rolls, and lamingtons stack the busy school fete tables every term."
+        },
+        {
+          "text": "Lamingtons dipped in chocolate and coconut were born in sunny Queensland around nineteen hundred."
+        },
+        {
+          "text": "Vegemite spreads thin on hot buttered toast, salty, dark, and fiercely loved."
+        },
+        {
+          "text": "Damper bakes in glowing campfire coals, torn open and dripping with golden honey."
+        },
+        {
+          "text": "Barramundi grills whole with lemon myrtle down by the slow brown river."
+        },
+        {
+          "text": "Tim Tams beg to be slammed: bite both ends, then sip hot Milo through."
+        },
+        {
+          "cue": "market_wakes",
+          "text": "Weekend markets sell Bowen mangoes, macadamias, and mud crabs by the heavy kilo."
+        },
+        {
+          "text": "The backyard barbecue feeds the whole street: snags, chops, onions, and stories."
+        },
+        {
+          "text": "Mango season turns hot December into a sticky-fingered heaven for absolutely everyone."
+        },
+        {
+          "text": "No one ever leaves an Aussie table hungry, shy, or without a new nickname."
+        }
+      ],
+      "title": "Pies, barbies, and Tim Tams"
+    },
+    {
+      "id": "history",
+      "lines": [
+        {
+          "text": "Madjedbebe shows people lived on this wide continent sixty five thousand years ago."
+        },
+        {
+          "text": "Ancient rock galleries still teach law, seasons, and glittering star maps to visitors."
+        },
+        {
+          "cue": "butterflies",
+          "text": "Bright butterflies drift where artists painted long before the pyramids ever rose."
+        },
+        {
+          "text": "Six states joined into one young nation on the very first of January."
+        },
+        {
+          "text": "Nineteen oh one stitched a vast continent together with one new constitution."
+        },
+        {
+          "text": "South Australia gave women the vote and a voice in parliament in eighteen ninety four."
+        },
+        {
+          "text": "Great Uluru came home to the Anangu people in nineteen eighty five, in trust forever."
+        },
+        {
+          "text": "The mighty Snowy Scheme tunnelled mountains with workers from thirty different countries."
+        },
+        {
+          "cue": "sunrise_sweep",
+          "text": "White sails rose over the harbour in nineteen seventy three, bright against the blue."
+        },
+        {
+          "text": "Green and gold ferries have crossed the sparkling harbour for generations of commuters."
+        },
+        {
+          "text": "Old stories, new chapters, and the very next page is all yours."
+        }
+      ],
+      "title": "Sixty five thousand years and counting"
+    },
+    {
+      "id": "genius",
+      "lines": [
+        {
+          "text": "David Warren built the black box in nineteen fifty three, remembering a fiery crash."
+        },
+        {
+          "text": "Now every airliner carries his memory, and every flight lands a little safer."
+        },
+        {
+          "text": "Graeme Clark switched on the first cochlear implant in nineteen seventy eight for his father."
+        },
+        {
+          "text": "Hundreds of thousands hear birdsong now because one determined man refused silence."
+        },
+        {
+          "text": "CSIRO scientists patented the core of fast wi-fi, and your video calls ride it."
+        },
+        {
+          "text": "Ian Frazer's clever vaccine guards millions of girls and boys against cancer worldwide."
+        },
+        {
+          "cue": "waterfall_mist",
+          "text": "The dual-flush button saves litres in every bathroom, every single day of the year."
+        },
+        {
+          "text": "Polymer banknotes foil forgers with clever plastic money invented right here."
+        },
+        {
+          "cue": "fishing_boats_return",
+          "text": "Flying doctors have reached far lonely stations by radio and plane since nineteen twenty eight."
+        },
+        {
+          "text": "The Hills Hoist lifts washing over a million sunny suburban backyards every week."
+        },
+        {
+          "text": "Big country, bright ideas, and help that flies to you."
+        }
+      ],
+      "title": "Inventions that travel the world"
+    },
+    {
+      "id": "today",
+      "lines": [
+        {
+          "text": "September twenty twenty five: bright sunshine beat coal for the first whole month ever."
+        },
+        {
+          "text": "Renewables made nine point two terawatt hours against coal's eight point eight, meters spinning backwards."
+        },
+        {
+          "cue": "sunrise_sweep",
+          "text": "Suburban rooftop solar led the charge, whole streets selling sunshine back to the grid."
+        },
+        {
+          "text": "Sydney's driverless metro slid beneath the busy harbour in twenty twenty four."
+        },
+        {
+          "text": "Wind and solar passed half the main grid in late twenty twenty five."
+        },
+        {
+          "text": "Solar farms bloom across the dry red outback, with sheep grazing between the panels."
+        },
+        {
+          "text": "August twenty twenty four brought record-high coral cover on the northern Reef."
+        },
+        {
+          "cue": "sea_turtle",
+          "text": "Northern cover hit thirty nine point five percent, central thirty four, turtles gliding above."
+        },
+        {
+          "cue": "koala",
+          "text": "Queensland planted gum trees for koalas, seedlings in the ground and hope in the branches."
+        },
+        {
+          "text": "Big batteries steady the grid all the way from Torrens to Townsville."
+        },
+        {
+          "text": "The wide country keeps healing itself, one panel and one polyp at a time."
+        }
+      ],
+      "title": "Good news, fresh off the reef"
+    },
+    {
+      "id": "world",
+      "lines": [
+        {
+          "cue": "beach_lifeguards",
+          "text": "Surf lifesavers have volunteered on the hot beaches since Bondi in nineteen oh seven."
+        },
+        {
+          "text": "Thousands of rescues happen each long season between the red and yellow flags."
+        },
+        {
+          "text": "Clubbies now teach surf safety on beaches all around the world."
+        },
+        {
+          "cue": "waves_crash",
+          "text": "Clean Up Australia began in nineteen ninety with one sparkling harbour, and millions joined."
+        },
+        {
+          "text": "Millions of willing volunteers have cleared beaches, parks, and bush ever since."
+        },
+        {
+          "text": "Reef know-how sails to coral nations in toolkits and training boats."
+        },
+        {
+          "text": "Australian firefighters lend crews to blazes overseas every single season."
+        },
+        {
+          "text": "Flying eye doctors restore sight on Pacific islands every year, free of charge."
+        },
+        {
+          "text": "Surf clubs twin with Pacific beaches, sharing boards, training, and rescue drills."
+        },
+        {
+          "text": "What the beach teaches freely, the whole world gladly learns by heart."
+        }
+      ],
+      "title": "Lifesavers without borders"
+    },
+    {
+      "id": "beliefs",
+      "lines": [
+        {
+          "text": "An Acknowledgement of Country opens schooldays, meetings, and weekend matches with respect."
+        },
+        {
+          "text": "Elders past and present are honoured before any business begins at all."
+        },
+        {
+          "text": "True mateship means nobody eats alone at the school table, ever."
+        },
+        {
+          "text": "New kids get shown around, and the shy ones get quietly adopted."
+        },
+        {
+          "cue": "picnic",
+          "text": "The school fete raises good money for the flying doctors every single year."
+        },
+        {
+          "text": "Neighbourhood tool libraries lend ladders, drills, and lawnmowers completely free."
+        },
+        {
+          "text": "During fires and floods, spare rooms open across whole districts within hours."
+        },
+        {
+          "text": "Help arrives in dusty utes, with barbecues, blankets, and jokes."
+        },
+        {
+          "cue": "picnic",
+          "text": "Meals on Wheels drivers deliver hot lunch and warm chats to doorsteps daily."
+        },
+        {
+          "text": "The CWA serves fresh scones and lobbies hard for the bush every year."
+        },
+        {
+          "text": "One wide sky, many stories, and room for every belief."
+        }
+      ],
+      "title": "Mateship and many hands"
+    },
+    {
+      "id": "hospitality",
+      "lines": [
+        {
+          "cue": "picnic",
+          "text": "The backyard barbecue invitation is sacred: bring a salad, stay for stories."
+        },
+        {
+          "text": "Nobody stays a stranger after sausages; the happy dog approves you first."
+        },
+        {
+          "text": "The big esky gets packed for you: cold drinks, ice, and extra snags."
+        },
+        {
+          "text": "A shout at the milk bar means your hot coffee is already paid for."
+        },
+        {
+          "cue": "beach_lifeguards",
+          "text": "Lifesavers watch every swimmer free, all summer, between the flags."
+        },
+        {
+          "text": "Campers share firewood and damper with the tent pitched next door."
+        },
+        {
+          "text": "The country bakery saves a warm roll and a story for dusty travellers."
+        },
+        {
+          "text": "Christmas lunch invites the backpackers with nowhere else to go."
+        },
+        {
+          "cue": "greeting_bow",
+          "text": "A cheerful G'day costs nothing, and it pays you back all day."
+        },
+        {
+          "text": "Travellers get lifts, hats, and spring magpie warnings without even asking."
+        },
+        {
+          "text": "Different journeys, one human family, and the kettle never cools."
+        }
+      ],
+      "title": "Bring a salad, stay for stories"
+    }
+  ],
+  "phrase": {
+    "latin": "G'day",
+    "local": "G'day",
+    "meaning": "hello, mate, good to see you"
+  }
+}

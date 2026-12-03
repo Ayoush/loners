@@ -1,0 +1,388 @@
+{
+  "welcome": [
+    {
+      "id": "in-welcome-1",
+      "kind": "welcome",
+      "title": "From snow to sea",
+      "text": "Our country runs from the snowy Himalaya to the warm sea at Kanyakumari, three thousand kilometres of mountains, rivers, deserts and forests. Kanchenjunga rises 8,586 metres on our eastern border, the third-highest peak anywhere on Earth.",
+      "source": "https://www.britannica.com/place/Kangchenjunga"
+    },
+    {
+      "id": "in-welcome-2",
+      "kind": "welcome",
+      "title": "One land, a billion dreams",
+      "text": "More than 1.45 billion of us live here, the largest national family in the world. Every morning begins in a dozen tongues at once, with temple bells, school songs and the whistle of the pressure cooker.",
+      "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IN"
+    },
+    {
+      "id": "in-welcome-3",
+      "kind": "welcome",
+      "title": "Mother Ganga",
+      "text": "The Ganga flows about 2,510 kilometres from Himalayan ice to the Bay of Bengal. We call her mother, and millions of lamps float on her water every evening.",
+      "source": "https://www.britannica.com/place/Ganges-River"
+    },
+    {
+      "id": "in-welcome-4",
+      "kind": "welcome",
+      "title": "The green mountains",
+      "text": "The Western Ghats run green along our western coast, a UNESCO World Heritage chain of monsoon forests. Elephants, hornbills and wild orchids live in their mist.",
+      "source": "https://whc.unesco.org/en/list/1342"
+    }
+  ],
+  "languages": [
+    {
+      "id": "in-languages-1",
+      "kind": "languages",
+      "title": "One hundred and twenty one tongues",
+      "text": "Our census counts 121 mother tongues, and the Constitution honours 22 of them as official languages. A train ride of one night can change the language outside your window twice.",
+      "source": "https://www.educationaboutasia.org/article/1666/galley/3322/download/"
+    },
+    {
+      "id": "in-languages-2",
+      "kind": "languages",
+      "title": "Namaste",
+      "text": "Hindi in its Devanagari script is our most widely spoken first language, and English works everywhere beside it. Say namaste with folded hands and every door softens.",
+      "source": "https://www.britannica.com/topic/Hindi-language"
+    },
+    {
+      "id": "in-languages-3",
+      "kind": "languages",
+      "title": "Two thousand years of Tamil",
+      "text": "Tamil poetry composed two thousand years ago is still sung at weddings and taught in schools. It is one of the oldest living classical languages on Earth.",
+      "source": "https://www.britannica.com/topic/Tamil-language"
+    },
+    {
+      "id": "in-languages-4",
+      "kind": "languages",
+      "title": "Sanskrit, the mother",
+      "text": "Sanskrit, the language of the Vedas, is the mother of many of our languages. Its chants still open our mornings, and its words for peace and welcome live in every tongue.",
+      "source": "https://www.britannica.com/topic/Sanskrit-language"
+    }
+  ],
+  "diversity": [
+    {
+      "id": "in-diversity-1",
+      "kind": "diversity",
+      "title": "Twenty eight states, one family",
+      "text": "We are 28 states and 8 union territories, each with its own dress, drum and dinner. Four religions were born on this soil, and every great faith of the world prays here.",
+      "source": "https://www.britannica.com/place/India"
+    },
+    {
+      "id": "in-diversity-2",
+      "kind": "diversity",
+      "title": "Rhinos in the tall grass",
+      "text": "In Kaziranga's tall grass lives the great one-horned rhinoceros, saved from the edge and now numbering in the thousands. The park is UNESCO-listed since 1985.",
+      "source": "https://whc.unesco.org/en/list/337"
+    },
+    {
+      "id": "in-diversity-3",
+      "kind": "diversity",
+      "title": "Camels west, clouds east",
+      "text": "Camel bells ring over the Thar Desert in the west while Mawsynram in our eastern hills drinks eleven metres of rain a year. We keep both an umbrella and a water pot.",
+      "source": "https://www.britannica.com/place/Thar-Desert"
+    },
+    {
+      "id": "in-diversity-4",
+      "kind": "diversity",
+      "title": "A festival every lane",
+      "text": "Garba dancers of Gujarat spin through Navratri nights, a dance UNESCO honoured in December 2023. Somewhere in India, a drum is playing right now.",
+      "source": "https://www.thedailyjagran.com/india/garba-gujarat-folk-dance-declared-intangible-heritage-by-unesco-becomes-15th-indian-entry-to-list-10118571"
+    },
+    {
+      "id": "in-diversity-5",
+      "kind": "diversity",
+      "title": "The striped census",
+      "text": "Our 2022 tiger count found 3,682 wild tigers, about 75 percent of all wild tigers on Earth. Project Tiger began in 1973 with nine reserves and never gave up.",
+      "source": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1943922&reg=48&lang=2"
+    },
+    {
+      "id": "in-diversity-6",
+      "kind": "diversity",
+      "title": "Our blue-green bird",
+      "text": "The Indian peafowl is our national bird, flashing impossible blue-green fans in forests and villages. Its cry at dusk means the rains are thinking of coming.",
+      "source": "https://www.britannica.com/animal/Indian-peafowl"
+    }
+  ],
+  "traditions": [
+    {
+      "id": "in-traditions-1",
+      "kind": "traditions",
+      "title": "Diwali lights",
+      "text": "At Diwali we line every windowsill with little oil lamps to welcome light home. Sweets travel from house to house until nobody remembers who made which box.",
+      "source": "https://www.britannica.com/topic/Diwali-Hindu-festival"
+    },
+    {
+      "id": "in-traditions-2",
+      "kind": "traditions",
+      "title": "Holi colours",
+      "text": "At Holi, spring's festival, we throw clouds of pink and yellow gulal at everyone we love. For one morning, strangers and friends look exactly the same.",
+      "source": "https://www.britannica.com/topic/Holi"
+    },
+    {
+      "id": "in-traditions-3",
+      "kind": "traditions",
+      "title": "The great gathering",
+      "text": "The Kumbh Mela, UNESCO-listed since 2017, is the largest peaceful gathering on Earth. From January to February 2025 over 660 million people bathed at Prayagraj.",
+      "source": "https://ich.unesco.org/en/RL/kumbh-mela-01258"
+    },
+    {
+      "id": "in-traditions-4",
+      "kind": "traditions",
+      "title": "Yoga mornings",
+      "text": "Yoga, born here thousands of years ago and UNESCO-listed in 2016, still opens millions of our mornings. On 21 June the whole world now stretches with us.",
+      "source": "https://ich.unesco.org/en/RL/yoga-01163"
+    },
+    {
+      "id": "in-traditions-5",
+      "kind": "traditions",
+      "title": "Harvest songs",
+      "text": "Every harvest has its festival: Pongal boils new rice in Tamil Nadu, Bihu drums shake Assam, Lohri bonfires warm Punjab. We thank the grain before we eat it.",
+      "source": "https://www.britannica.com/place/India"
+    }
+  ],
+  "food": [
+    {
+      "id": "in-food-1",
+      "kind": "food",
+      "title": "A garden of spices",
+      "text": "We grow dozens of spice varieties, from Kerala black pepper to Kashmir saffron. Grind them fresh each morning and the whole lane knows what is cooking.",
+      "source": "https://www.indianspices.com"
+    },
+    {
+      "id": "in-food-2",
+      "kind": "food",
+      "title": "The crisp dosa",
+      "text": "The dosa, a thin golden crepe of fermented rice and lentils, has fed South India for two thousand years. We eat it with our fingers, folded around spiced potato.",
+      "source": "https://en.wikipedia.org/wiki/Dosa_(food)"
+    },
+    {
+      "id": "in-food-3",
+      "kind": "food",
+      "title": "A proper cup of chai",
+      "text": "Assam and Darjeeling grow some of the world's great teas, and India is among its largest growers. We brew ours with milk, ginger and a lot of conversation.",
+      "source": "https://www.teaboard.gov.in"
+    },
+    {
+      "id": "in-food-4",
+      "kind": "food",
+      "title": "Everyone eats",
+      "text": "At Amritsar's Golden Temple the free kitchen serves 75,000 to 100,000 meals every day. Rich and poor sit in one line, and volunteers wash every plate.",
+      "source": "https://www.scientificamerican.com/blog/food-matters/the-logistics-of-one-of-the-largest-langars/"
+    },
+    {
+      "id": "in-food-5",
+      "kind": "food",
+      "title": "King of fruits",
+      "text": "The mango is our national fruit, with more than a thousand varieties and only thirty grown commercially. Alphonso, Dasheri and Langra each have armies of fans.",
+      "source": "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=94707&reg=48&lang=2"
+    }
+  ],
+  "history": [
+    {
+      "id": "in-history-1",
+      "kind": "history",
+      "title": "A planned city, 4600 years ago",
+      "text": "Mohenjo-daro, UNESCO-listed since 1980, was a planned Indus city with straight streets and the Great Bath. Four thousand six hundred years ago, our ancestors already loved order.",
+      "source": "https://whc.unesco.org/en/list/138"
+    },
+    {
+      "id": "in-history-2",
+      "kind": "history",
+      "title": "The university of ten thousand",
+      "text": "Nalanda in the 5th century was the world's first residential university, with 10,000 students and 2,000 teachers. UNESCO listed its ruins in 2016.",
+      "source": "https://cultureandheritage.org/nalanda-mahavihara"
+    },
+    {
+      "id": "in-history-3",
+      "kind": "history",
+      "title": "A poem in marble",
+      "text": "The Taj Mahal, begun in 1632 and UNESCO-listed in 1983, draws millions of visitors a year. At dawn its marble blushes pink, and for a moment nobody speaks.",
+      "source": "https://www.adaagra.org.in/monuments/taj-mahal"
+    },
+    {
+      "id": "in-history-4",
+      "kind": "history",
+      "title": "The game of kings",
+      "text": "Chaturanga, the war game of ancient India, flourished here by the 6th century and grew into the chess the world plays. Every grandmaster moves an Indian piece.",
+      "source": "https://www.britannica.com/topic/chess/History"
+    },
+    {
+      "id": "in-history-5",
+      "kind": "history",
+      "title": "Free and equal",
+      "text": "Independence came in 1947, and our Constitution gave every adult citizen an equal vote. The world's largest elections still run on that promise.",
+      "source": "https://www.britannica.com/place/India"
+    }
+  ],
+  "genius": [
+    {
+      "id": "in-genius-1",
+      "kind": "genius",
+      "title": "The gift of zero",
+      "text": "In 628 CE the astronomer Brahmagupta wrote the first rules for calculating with zero as a number. Every phone and rocket today counts on his shunya.",
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/"
+    },
+    {
+      "id": "in-genius-2",
+      "kind": "genius",
+      "title": "Light that told its name",
+      "text": "C. V. Raman won the 1930 Nobel Prize in Physics for showing how light scatters and tells the nature of matter. He did the work in Calcutta with Indian-made instruments.",
+      "source": "https://www.nobelprize.org/prizes/physics/1930/summary/"
+    },
+    {
+      "id": "in-genius-3",
+      "kind": "genius",
+      "title": "The first surgeon",
+      "text": "Sushruta, practising more than two thousand years ago, described hundreds of operations and instruments. His students learned surgery on fruit and cloth before touching skin.",
+      "source": "https://www.britannica.com/biography/Sushruta"
+    },
+    {
+      "id": "in-genius-4",
+      "kind": "genius",
+      "title": "Money on a whistle",
+      "text": "In December 2024 our phone-based UPI crossed 16.73 billion payments in a single month. A vegetable seller and a taxi driver settle bills with one whistle of a code.",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2093795&reg=3&lang=2"
+    },
+    {
+      "id": "in-genius-5",
+      "kind": "genius",
+      "title": "First at the south pole",
+      "text": "On 23 August 2023 Chandrayaan-3 landed near the Moon's south pole, the first nation ever there and the fourth to soft-land on the Moon. Schoolchildren watched it live.",
+      "source": "https://www.rationaltimes.com/timeline/india-in-space"
+    },
+    {
+      "id": "in-genius-6",
+      "kind": "genius",
+      "title": "The science of life",
+      "text": "Ayurveda, our ancient science of life, heals with herbs, diet and daily routine. Millions still begin their day with its warm water and turmeric.",
+      "source": "https://www.britannica.com/topic/Ayurveda"
+    }
+  ],
+  "today": [
+    {
+      "id": "in-today-1",
+      "kind": "today",
+      "title": "Rooftops of blue glass",
+      "text": "In September 2024 India crossed 90 gigawatts of solar power, led by Rajasthan with 24.2 gigawatts. The same desert sun that scorched our fields now lights millions of homes.",
+      "source": "https://www.pv-magazine.com/2024/10/22/india-surpasses-90-gw-of-installed-solar-capacity/"
+    },
+    {
+      "id": "in-today-2",
+      "kind": "today",
+      "title": "Six hundred and sixty million lamps",
+      "text": "From January to February 2025 the Maha Kumbh at Prayagraj welcomed over 660 million pilgrims in 45 days. Volunteers served food around the clock and lost children were all found.",
+      "source": "https://www.hinduismtoday.com/magazine/july-august-september-2025/maha-kumbh-mela-prayag-2025"
+    },
+    {
+      "id": "in-today-3",
+      "kind": "today",
+      "title": "Our man in orbit",
+      "text": "In June 2025 Group Captain Shubhanshu Shukla became the first Indian to enter the International Space Station. Schoolchildren stayed up past midnight to watch him float inside.",
+      "source": "https://www.airnews.in/articles/eb301c563f-astronaut-shubhanshu-shukla-details-instinctive-gaganyaan-leap-ahead-of-2027-crewed-flight"
+    },
+    {
+      "id": "in-today-4",
+      "kind": "today",
+      "title": "Eyes with NASA",
+      "text": "On 30 July 2025 NASA and ISRO launched NISAR together from Sriharikota, the first radar satellite they built as equal partners. It will watch forests, ice and crops every twelve days.",
+      "source": "https://www.nasa.gov/news-release/nasa-isro-satellite-lifts-off-to-track-earths-changing-surfaces/"
+    },
+    {
+      "id": "in-today-5",
+      "kind": "today",
+      "title": "Bronze and silver in Paris",
+      "text": "In August 2024 our hockey team won Olympic bronze in Paris, beating Spain two goals to one, while Neeraj Chopra threw 89.45 metres for javelin silver. Ten of the hockey heroes came from Punjab.",
+      "source": "https://www.sportskeeda.com/summer-olympics/paris-olympics-2024-india-s-results-august-8-neeraj-chopra-wins-historic-silver-india-s-men-s-hockey-team-take-home-bronze"
+    }
+  ],
+  "world": [
+    {
+      "id": "in-world-1",
+      "kind": "world",
+      "title": "One breath, one planet",
+      "text": "Every 21 June the world bends and breathes with us on the International Day of Yoga, co-sponsored by 177 nations. Parks from Lima to Lucknow fill at sunrise.",
+      "source": "https://www.WHO.int/news/detail/21-06-2025-international-day-of-yoga"
+    },
+    {
+      "id": "in-world-2",
+      "kind": "world",
+      "title": "Blue helmets",
+      "text": "More than 300,000 of our soldiers have served in over 50 United Nations peacekeeping missions, the largest total of any country. Our doctors and engineers still serve in nine missions today.",
+      "source": "https://pminewyork.gov.in/IndiaatUNGA?id=NTczMA"
+    },
+    {
+      "id": "in-world-3",
+      "kind": "world",
+      "title": "Sunshine countries",
+      "text": "The International Solar Alliance, headquartered in Gurugram, unites sunshine-rich countries to share cheap solar power. Our engineers train solar mamas from villages across Africa and Asia.",
+      "source": "https://isolaralliance.org/"
+    },
+    {
+      "id": "in-world-4",
+      "kind": "world",
+      "title": "Half and half with NASA",
+      "text": "NISAR is the first Earth mission NASA and ISRO built as a true equal partnership, half and half. Its free data will warn farmers and fishermen on every continent.",
+      "source": "https://science.nasa.gov/blogs/nisar/"
+    }
+  ],
+  "beliefs": [
+    {
+      "id": "in-beliefs-1",
+      "kind": "beliefs",
+      "title": "The trees people hugged",
+      "text": "In 1730, 363 Bishnoi villagers led by Amrita Devi gave their lives hugging khejri trees to save them. We still grow up hearing her name before we can spell it.",
+      "source": "https://www.sahapedia.org/when-amrita-devi-and-362-bishnois-sacrificed-their-lives-for-the-khejri-tree"
+    },
+    {
+      "id": "in-beliefs-2",
+      "kind": "beliefs",
+      "title": "The guest is God",
+      "text": "Atithi Devo Bhava, the guest is God, comes from our most ancient Upanishads. If you visit, you will be fed, and saying you already ate will not save you.",
+      "source": "https://www.britannica.com/topic/Upanishad"
+    },
+    {
+      "id": "in-beliefs-3",
+      "kind": "beliefs",
+      "title": "The world is one family",
+      "text": "Vasudhaiva Kutumbakam, the world is one family, is written in our oldest scriptures. We mean it the way a grandmother means it: everyone gets a share.",
+      "source": "https://www.britannica.com/topic/Hinduism"
+    },
+    {
+      "id": "in-beliefs-4",
+      "kind": "beliefs",
+      "title": "Gentle strength",
+      "text": "Ahimsa, doing no harm, is our oldest promise, carried to the world by Gandhi. We touch our elders' feet for blessing and feed crows before ourselves.",
+      "source": "https://www.britannica.com/topic/ahimsa"
+    }
+  ],
+  "hospitality": [
+    {
+      "id": "in-hospitality-1",
+      "kind": "hospitality",
+      "title": "Tea before business",
+      "text": "Come to our house and tea arrives before you have finished your hello. Refusing a second cup is allowed only if you agree to stay for dinner.",
+      "source": "https://www.britannica.com/topic/Hinduism"
+    },
+    {
+      "id": "in-hospitality-2",
+      "kind": "hospitality",
+      "title": "Sit in our line",
+      "text": "At the Golden Temple anyone may sit in the langar line and eat, 75,000 to 100,000 people a day. Nobody asks your name, and the rotis never stop coming.",
+      "source": "https://www.scientificamerican.com/blog/food-matters/the-logistics-of-one-of-the-largest-langars/"
+    },
+    {
+      "id": "in-hospitality-3",
+      "kind": "hospitality",
+      "title": "Doors open at Diwali",
+      "text": "At Diwali and Holi our doors stand open and the sweet boxes travel both ways. A stranger on the road is a guest who simply arrived early.",
+      "source": "https://www.britannica.com/topic/Diwali-Hindu-festival"
+    },
+    {
+      "id": "in-hospitality-4",
+      "kind": "hospitality",
+      "title": "Come to our land",
+      "text": "In Rajasthan they say Padharo Mhare Desh, come to our land, and mean it like family. Stay with us once and you will leave with a turban, a blessing and a second home.",
+      "source": "https://www.britannica.com/place/Rajasthan"
+    }
+  ]
+}

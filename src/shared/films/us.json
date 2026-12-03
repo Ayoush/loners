@@ -1,0 +1,751 @@
+{
+  "redrock": {
+    "phrase": {
+      "local": "Howdy",
+      "latin": "Howdy",
+      "meaning": "hello friend, glad you made it"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "Red rock country",
+        "lines": [
+          {
+            "text": "Welcome to red rock country, where tall cliffs glow rust red at sunrise.",
+            "cue": "sunrise_sweep"
+          },
+          {
+            "text": "Ahead stands Delicate Arch, forty six feet high and thirty two across."
+          },
+          {
+            "text": "It is the largest free standing arch in the park, and everybody loves it."
+          },
+          {
+            "text": "Tie your shoes tight, because the slickrock trail climbs all the way there."
+          },
+          {
+            "text": "Stay till late, and the Milky Way pours across the dark like spilled sugar.",
+            "cue": "starry_sky"
+          },
+          {
+            "text": "Slickrock glows underfoot, and the trail blazes lead on."
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "Two thousand arches",
+        "lines": [
+          {
+            "text": "First this land was guarded as a monument in nineteen twenty nine."
+          },
+          {
+            "text": "Then it grew into a full national park in nineteen seventy one."
+          },
+          {
+            "text": "Rangers have counted more than two thousand stone arches here so far."
+          },
+          {
+            "text": "Delicate Arch is the most loved, and every family keeps a secret one."
+          },
+          {
+            "text": "Walk slowly, read the signs, and leave every stone exactly where it lies."
+          },
+          {
+            "text": "Dark Sky Park status keeps the Milky Way spilling overhead.",
+            "cue": "starry_sky"
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "A heart made by hands",
+        "lines": [
+          {
+            "text": "In December nineteen eighty two, Utah surgeons tried something nobody had dared."
+          },
+          {
+            "text": "A dying dentist named Barney Clark received a new heart made by human hands."
+          },
+          {
+            "text": "The Jarvik Seven was the first permanent artificial heart ever placed in a person."
+          },
+          {
+            "text": "He lived with it for a hundred and twelve days, surrounded by care."
+          },
+          {
+            "text": "Every artificial heart since owes something to that snowy Salt Lake night.",
+            "cue": "starry_sky"
+          },
+          {
+            "text": "The Smithsonian keeps the pump that kept a dentist alive."
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "How we see it",
+        "lines": [
+          {
+            "text": "Desert weekends count arches and trailheads, not shopping malls.",
+            "cue": "deer"
+          },
+          {
+            "text": "Ask about Saturday and the answer is a trail, never a shopping mall."
+          },
+          {
+            "text": "Every car gets waved through the one lane roadworks, and water gets shared.",
+            "cue": "picnic"
+          },
+          {
+            "text": "Shade and a breeze beat all cooling ever made, or so the saying goes."
+          },
+          {
+            "text": "Come thirsty and leave as a friend, because nobody stays a stranger long."
+          },
+          {
+            "text": "Slickrock burns shoe rubber by noon, and nobody minds a bit."
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "The lake is climbing back",
+        "lines": [
+          {
+            "text": "Good news came in twenty twenty four, after two winters of heavy snow.",
+            "cue": "snowfall"
+          },
+          {
+            "text": "In May the Great Salt Lake stood about six feet above its record low."
+          },
+          {
+            "text": "Water covered lakebed that had lain bare and dusty for years."
+          },
+          {
+            "text": "Pelicans returned to rest, and the shoreline birds came back too."
+          },
+          {
+            "text": "People here still save every drop, because the lake has a long climb ahead."
+          },
+          {
+            "text": "Four thousand one ninety five feet: a seven year high for the south arm."
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Red Light, Green Light",
+        "lines": [
+          {
+            "text": "Red Light Green Light has filled these schoolyards for generations."
+          },
+          {
+            "text": "One caller turns away while the whole crowd creeps silently closer."
+          },
+          {
+            "text": "Run while the caller looks away, and freeze the instant you hear red light."
+          },
+          {
+            "text": "Anyone seen moving goes straight back to the start line."
+          },
+          {
+            "text": "All you need is your feet, a friend, and a loud clear voice."
+          },
+          {
+            "text": "Grandmother's Footsteps across the ocean, same freeze, same giggles."
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "Water shared at the trailhead",
+        "lines": [
+          {
+            "text": "Here kindness looks like a wave at the dusty one lane roadworks."
+          },
+          {
+            "text": "Every car waits its turn, and every driver waves the next one through.",
+            "cue": "greeting_bow"
+          },
+          {
+            "text": "Hikers share their water at the trailhead, because the desert punishes the careless."
+          },
+          {
+            "text": "Nobody stays a stranger long where water is shared and shade is offered.",
+            "cue": "picnic"
+          },
+          {
+            "text": "Different trails, one desert, one human family walking it together."
+          },
+          {
+            "text": "The wave costs nothing here, and it spends beautifully."
+          }
+        ]
+      }
+    ]
+  },
+  "newyork": {
+    "phrase": {
+      "local": "Welcome",
+      "latin": "Welcome",
+      "meaning": "this harbor belongs to you too"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "The harbor park",
+        "lines": [
+          {
+            "text": "Welcome to the harbor park, where the ferry slides past the green lady.",
+            "cue": "fishing_boats_return"
+          },
+          {
+            "text": "She was a gift from France, raised high in eighteen eighty six."
+          },
+          {
+            "text": "Her torch wears a coat of real gold leaf, and it catches the sun.",
+            "cue": "sunrise_sweep"
+          },
+          {
+            "text": "Find a bench, watch the gulls, and count the sails going by."
+          },
+          {
+            "text": "Kick off the day slowly, because the harbor likes unhurried friends."
+          },
+          {
+            "text": "Gulls write white commas over the green harbour water."
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "A gift across the sea",
+        "lines": [
+          {
+            "text": "France gave America the statue to honor a young friendship."
+          },
+          {
+            "text": "She was dedicated on the twenty eighth of October, eighteen eighty six.",
+            "cue": "fireworks"
+          },
+          {
+            "text": "Her frame was built by Gustave Eiffel, the tower man of Paris."
+          },
+          {
+            "text": "The torch you see today is a nineteen eighty six replacement."
+          },
+          {
+            "text": "Her copper flame wears twenty four karat gold, and glows for miles."
+          },
+          {
+            "text": "National Monument since nineteen twenty four, restored for the centennial."
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "The word game from Queens",
+        "lines": [
+          {
+            "text": "In nineteen thirty eight, an out of work architect in Queens mixed two games."
+          },
+          {
+            "text": "Alfred Butts crossed a crossword with a game of luck at his kitchen table.",
+            "cue": "chess_in_park"
+          },
+          {
+            "text": "He counted letter tiles by hand to fix what every letter should score."
+          },
+          {
+            "text": "So Q is worth ten, while humble E is worth only one."
+          },
+          {
+            "text": "His word game now brings families together all around the world."
+          },
+          {
+            "text": "Lexiko becomes Scrabble, and Jackson Heights deals the tiles."
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "How we see it",
+        "lines": [
+          {
+            "text": "Harbour folk are stitched together by bridges and clanking ferries."
+          },
+          {
+            "text": "Breakfast comes from a cart, and the subway seat gets given up.",
+            "cue": "market_wakes"
+          },
+          {
+            "text": "Directions get given even when the giver runs late."
+          },
+          {
+            "text": "Ask where home is, and the answer is always the train line."
+          },
+          {
+            "text": "Five boroughs, one harbor, and every block has its own loud opinion."
+          },
+          {
+            "text": "The bridges hum all night, stitching five boroughs into one."
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "Oysters back in the bay",
+        "lines": [
+          {
+            "text": "Good news bubbled up in July twenty twenty four, right in Jamaica Bay.",
+            "cue": "fish_jump"
+          },
+          {
+            "text": "The state planted fifty thousand young oysters, part of a plan for twenty million."
+          },
+          {
+            "text": "Each oyster filters the water as it grows, quietly cleaning the bay."
+          },
+          {
+            "text": "The young reefs already shelter small fish among their shells.",
+            "cue": "waves_crash"
+          },
+          {
+            "text": "The harbor is slowly turning alive again, one oyster at a time."
+          },
+          {
+            "text": "Twenty million oysters by twenty twenty five, the harbour drinking clean."
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Capture the Flag",
+        "lines": [
+          {
+            "text": "Capture the Flag rules the summer camps, with two teams and two flags."
+          },
+          {
+            "text": "Dash across the field and grab their flag without being tagged.",
+            "cue": "football_kids"
+          },
+          {
+            "text": "Tagged runners wait in jail until a free teammate springs them loose."
+          },
+          {
+            "text": "Carry their flag home safely, and your whole side wins the day."
+          },
+          {
+            "text": "All you need is a field, two flags, and fast loyal friends."
+          },
+          {
+            "text": "Lübeck writes the rules in eighteen sixty, Baden-Powell spreads them."
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "A seat offered underground",
+        "lines": [
+          {
+            "text": "Here kindness is a subway seat offered before you even ask."
+          },
+          {
+            "text": "Strangers give directions with their whole hands, even when they are late.",
+            "cue": "greeting_bow"
+          },
+          {
+            "text": "Nobody lets you look lost for long on a New York corner."
+          },
+          {
+            "text": "Everyone looks out for each other underground, and means it aboveground too."
+          },
+          {
+            "text": "Five boroughs, one beating heart, one human family riding together."
+          },
+          {
+            "text": "The metro map gets decoded together, one line at a time."
+          }
+        ]
+      }
+    ]
+  },
+  "ohio": {
+    "phrase": {
+      "local": "Come on over",
+      "latin": "Come on over",
+      "meaning": "supper is on and there is pie"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "Fair week",
+        "lines": [
+          {
+            "text": "Welcome to fair week, when the whole county rolls into town.",
+            "cue": "fireworks"
+          },
+          {
+            "text": "The barns smell of hay and popcorn, and the midway glitters bright."
+          },
+          {
+            "text": "Kids save tickets all year for the pie contests and the prize pigs.",
+            "cue": "market_wakes"
+          },
+          {
+            "text": "Ride the Ferris wheel to the top, and count the corn for miles."
+          },
+          {
+            "text": "By August the stalks stand taller than your dad and rustle like paper."
+          },
+          {
+            "text": "The 127th fair rolls out in August, bigger than the town."
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "The great snake of earth",
+        "lines": [
+          {
+            "text": "Down south a great snake of earth winds along a wooded ridge."
+          },
+          {
+            "text": "Serpent Mound runs nearly half a kilometer, raised about a thousand years ago."
+          },
+          {
+            "text": "The Fort Ancient people built it, and nobody knows its full meaning."
+          },
+          {
+            "text": "Walk its coils slowly, because you are walking one of America's oldest artworks."
+          },
+          {
+            "text": "Bring quiet feet and big eyes, since the old snake deserves both."
+          },
+          {
+            "text": "Four hundred eleven metres of embankment, and not one straight line."
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "Two bicycles and the sky",
+        "lines": [
+          {
+            "text": "Two bicycle mechanics from Dayton taught the whole world to fly."
+          },
+          {
+            "text": "Wilbur and Orville studied birds and wind in their little repair shop.",
+            "cue": "cyclists"
+          },
+          {
+            "text": "On the seventeenth of December, nineteen oh three, their plane left the ground."
+          },
+          {
+            "text": "Twelve seconds in the air, and every map on earth changed forever.",
+            "cue": "kite_festival"
+          },
+          {
+            "text": "It all started with two brothers, two wheels, and one wild idea."
+          },
+          {
+            "text": "The Wright Cycle Company fixes wheels to fund the wind."
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "How we see it",
+        "lines": [
+          {
+            "text": "County fair people always show up for each other.",
+            "cue": "market_wakes"
+          },
+          {
+            "text": "A covered dish arrives when somebody new moves onto the road."
+          },
+          {
+            "text": "Every kid's pig gets cheered at the show ring, win or lose."
+          },
+          {
+            "text": "Strong opinions about pie get defended sweetly here.",
+            "cue": "picnic"
+          },
+          {
+            "text": "Ask for directions and a map gets drawn on a napkin."
+          },
+          {
+            "text": "Sweet corn boils the minute it leaves the stalk, or not at all."
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "The day the sun went out",
+        "lines": [
+          {
+            "text": "In April twenty twenty four the moon's shadow swept right over Ohio.",
+            "cue": "starry_sky"
+          },
+          {
+            "text": "It was the first total eclipse here since eighteen oh six."
+          },
+          {
+            "text": "More than a hundred and fifty thousand people watched from the state parks."
+          },
+          {
+            "text": "For four minutes the birds went quiet and the stars came out.",
+            "cue": "sunrise_sweep"
+          },
+          {
+            "text": "The next one comes in twenty ninety nine, so this one will have to glow."
+          },
+          {
+            "text": "One hundred fifty thousand eyes turn upward from the state parks."
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Cornhole",
+        "lines": [
+          {
+            "text": "Cornhole is the cookout game of the Midwest, and it starts with corn."
+          },
+          {
+            "text": "Two slanted boards face each other across the grass, with bags in every hand.",
+            "cue": "picnic"
+          },
+          {
+            "text": "Lob your bag onto the board, or slide it sweetly into the hole."
+          },
+          {
+            "text": "The hole is worth three, and the first past twenty one takes the bragging rights."
+          },
+          {
+            "text": "Nobody leaves after one game, because the rematch is the real game."
+          },
+          {
+            "text": "Bags once held dried corn, and the name stuck."
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "A covered dish for newcomers",
+        "lines": [
+          {
+            "text": "Here kindness arrives as a covered dish when you move in."
+          },
+          {
+            "text": "Neighbors feed you first and ask your name somewhere in the middle.",
+            "cue": "greeting_bow"
+          },
+          {
+            "text": "Every kid's pig gets a cheer at the show ring, whatever the judges say."
+          },
+          {
+            "text": "Nobody sits alone at the fair, because the blanket always has room.",
+            "cue": "picnic"
+          },
+          {
+            "text": "Different farms, one county fair, one human family sharing pie."
+          },
+          {
+            "text": "Judges smile, pigs shine, and every ribbon finds a wall."
+          }
+        ]
+      }
+    ]
+  },
+  "keys": {
+    "phrase": {
+      "local": "Take it easy",
+      "latin": "Take it easy",
+      "meaning": "you are on island time now"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "The lighthouse key",
+        "lines": [
+          {
+            "text": "Welcome to the lighthouse key, where the road hops from island to island.",
+            "cue": "waves_crash"
+          },
+          {
+            "text": "The water turns every shade of blue, sometimes all before lunch."
+          },
+          {
+            "text": "The old lighthouse has kept watch here since the eighteen forties."
+          },
+          {
+            "text": "Brown pelicans fold their wings and drop like stones for their supper."
+          },
+          {
+            "text": "Kick off your shoes now, because you will hardly need them."
+          },
+          {
+            "text": "Gulls ride the bridge rails, waiting for the fishing boats.",
+            "cue": "fishing_boats_return"
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "Flagler's railway over the sea",
+        "lines": [
+          {
+            "text": "In nineteen twelve a railroad finally reached Key West over open water.",
+            "cue": "train"
+          },
+          {
+            "text": "More than a hundred miles of track ran straight across the sea."
+          },
+          {
+            "text": "People called it Flagler's Folly until the first train rolled in."
+          },
+          {
+            "text": "It arrived on the twenty second of January, and the whole island cheered."
+          },
+          {
+            "text": "Steel rails tied the last island to the mainland, at least for a while."
+          },
+          {
+            "text": "Flagler's final project, and his boldest road over water."
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "Our pie, the state pie",
+        "lines": [
+          {
+            "text": "The pie was born right here, from tiny sour limes and sweet milk."
+          },
+          {
+            "text": "Sailors and sponge fishermen carried the limes, and Key West cooks made them sing.",
+            "cue": "market_wakes"
+          },
+          {
+            "text": "Egg yolks and a crumb crust hold it all sweetly together."
+          },
+          {
+            "text": "In two thousand and six Florida named it the official state pie.",
+            "cue": "picnic"
+          },
+          {
+            "text": "One bite tastes like sunshine arguing gently with the sea."
+          },
+          {
+            "text": "The first of July, two thousand six: the pie becomes law."
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "How we see it",
+        "lines": [
+          {
+            "text": "Conchs are born here, or here long enough to earn the name."
+          },
+          {
+            "text": "Evenings gather to applaud the sunset, musicians and all.",
+            "cue": "fishing_boats_return"
+          },
+          {
+            "text": "Every sunset gets waved at, even the thousandth."
+          },
+          {
+            "text": "The dock gets shared with the pelicans, and flat tires get fixed first.",
+            "cue": "cyclists"
+          },
+          {
+            "text": "Slow down, stay for pie, and you are already one of the gang."
+          },
+          {
+            "text": "Since the late sixties, sunset gets its daily applause."
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "Planting the reef back",
+        "lines": [
+          {
+            "text": "Good news swam in during February twenty twenty five, off Key Largo.",
+            "cue": "dolphins"
+          },
+          {
+            "text": "Divers planted tough young corals at Carysfort Reef for the fifth anniversary."
+          },
+          {
+            "text": "Scientists chose strains that survived the hot summer, the reef's best fighters."
+          },
+          {
+            "text": "The goal is a quarter of the reef alive with coral again.",
+            "cue": "fish_jump"
+          },
+          {
+            "text": "Bit by bit the rainbow of the reef is coming home."
+          },
+          {
+            "text": "The fifth anniversary plants hope that survives the heat."
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Sharks and Minnows",
+        "lines": [
+          {
+            "text": "Sharks and Minnows fills these pools and playgrounds every single summer."
+          },
+          {
+            "text": "One hungry shark waits in the middle while the minnows line the shore.",
+            "cue": "beach_lifeguards"
+          },
+          {
+            "text": "Cross from side to side without being tagged to stay a minnow."
+          },
+          {
+            "text": "The caught join the sharks, until the last minnow swimming wins the sea.",
+            "cue": "dolphins"
+          },
+          {
+            "text": "Squealing is allowed, and splashing is practically required."
+          },
+          {
+            "text": "Tag means join the sharks, and the sea keeps score."
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "Fixed before you ask",
+        "lines": [
+          {
+            "text": "Here kindness is a fixed flat tire before you even think to ask."
+          },
+          {
+            "text": "Nobody watches a stranger struggle with a dock rope or a heavy cooler.",
+            "cue": "greeting_bow"
+          },
+          {
+            "text": "Sunset applause is shared with whoever stands beside you, friend or not yet."
+          },
+          {
+            "text": "Stay for pie, stay for the sunset, and stay for each other."
+          },
+          {
+            "text": "Many islands, one long road over the sea, one human family."
+          },
+          {
+            "text": "The cooler opens for strangers here, and the ice never runs out."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,277 @@
+<!-- GB kit dev stage: ground, sky, light, stand-in road along X. Plays one
+  scene (?ch=<chapter>&i=<index>) with its movie shots, scrubbable via t.
+  ?flora=1 shows the flora road dressing instead. -->
+<body style="margin:0;background:#000"><div id="app" style="position:fixed;inset:0"></div>
+<div id="hud" style="position:fixed;left:8px;top:8px;z-index:5;font:13px Mukta,sans-serif;color:#fff;background:rgba(20,25,35,.72);padding:8px 10px;border-radius:10px;max-width:min(92vw,560px)">
+  <span id="title">gb kit</span><br>
+  <button id="play">pause</button>
+  <input id="scrub" type="range" min="0" max="1" step="0.001" value="0" style="width:min(50vw,320px)">
+  <span id="clock">0.0s</span> <span id="shot"></span><br>
+  <span id="stats"></span>
+</div>
+<div class="bar top" style="position:fixed;left:0;right:0;top:0;height:7vh;background:#000;z-index:4;display:none"></div>
+<div class="bar bot" style="position:fixed;left:0;right:0;bottom:0;height:7vh;background:#000;z-index:4;display:none"></div>
+<script type="module">
+import * as THREE from 'three';
+import { makeCharacter } from '/src/place/characters.ts';
+import { kit } from '/src/journey/kits/gb.ts';
+import { makeSheep } from '/src/journey/kits/gb-animals.ts';
+
+const q = new URLSearchParams(location.search);
+const el = document.getElementById('app');
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+el.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+const sky = kit.land.sky;
+scene.background = new THREE.Color(sky.top).lerp(new THREE.Color(sky.horizon), 0.55);
+scene.fog = new THREE.Fog(sky.horizon, 40, 170);
+const camera = new THREE.PerspectiveCamera(55, innerWidth / innerHeight, 0.1, 600);
+camera.position.set(-10, 6, 18);
+
+const sun = new THREE.DirectionalLight(sky.sun, 2.4);
+sun.position.set(18, 30, 12);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+sun.shadow.camera.left = -25; sun.shadow.camera.right = 25;
+sun.shadow.camera.top = 25; sun.shadow.camera.bottom = -25;
+scene.add(sun);
+scene.add(new THREE.HemisphereLight('#c8d4e0', '#4a5a3a', 0.7));
+
+// Ground: green clearing + stand-in road along X at z=+radius.
+const RADIUS = 14;
+const ground = new THREE.Mesh(new THREE.CircleGeometry(60, 40),
+  new THREE.MeshStandardMaterial({ color: kit.land.ground[0], roughness: 0.95 }));
+ground.rotation.x = -Math.PI / 2;
+ground.receiveShadow = true;
+scene.add(ground);
+const road = new THREE.Mesh(new THREE.PlaneGeometry(120, 5),
+  new THREE.MeshStandardMaterial({ color: kit.land.road, roughness: 0.95 }));
+road.rotation.x = -Math.PI / 2;
+road.position.set(0, 0.02, RADIUS);
+road.receiveShadow = true;
+scene.add(road);
+
+function bubble(text) {
+  const c = document.createElement('canvas');
+  c.width = 512; c.height = 160;
+  const g = c.getContext('2d');
+  g.fillStyle = '#fbf4e4';
+  g.beginPath();
+  g.roundRect(6, 6, 500, 118, 28);
+  g.fill();
+  g.strokeStyle = '#17212b'; g.lineWidth = 5; g.stroke();
+  g.beginPath(); g.moveTo(220, 124); g.lineTo(256, 156); g.lineTo(292, 124); g.closePath();
+  g.fill(); g.stroke();
+  g.fillStyle = '#17212b';
+  g.font = '700 52px "Baloo 2", Mukta, sans-serif';
+  g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.fillText(text.slice(0, 18), 256, 66);
+  const t = new THREE.CanvasTexture(c);
+  t.colorSpace = THREE.SRGBColorSpace;
+  return t;
+}
+
+let seed = 7;
+const rng = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+
+function makeCtx(root) {
+  return {
+    root,
+    heightAt: () => 0,
+    makeCharacter,
+    phrase: { local: 'Cheers', latin: 'Cheers' },
+    say(rig, text, seconds = 2) {
+      const tex = bubble(text);
+      const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, depthWrite: false }));
+      sp.scale.set(2.6, 0.8, 1);
+      sp.position.y = (rig.headHeight || 1.5) + 0.9;
+      rig.root.add(sp);
+      setTimeout(() => { rig.root.remove(sp); sp.material.dispose(); tex.dispose(); }, seconds * 1000);
+    },
+    sound(name) { console.log('[kit-sound]', name); },
+    rng,
+    radius: RADIUS,
+  };
+}
+
+const bars = [...document.querySelectorAll('.bar')];
+let staged = null; // { scene, root, t, playing }
+let floraMode = q.get('flora') === '1';
+
+if (q.get('probe') === 'rig') {
+  const root = new THREE.Group();
+  scene.add(root);
+  const rig = makeCharacter({ base: 'fisher', coat: '#c9442f', hat: '#0b3d91', skin: '#f3e6cf' });
+  root.add(rig.root);
+  camera.position.set(2.5, 1.8, 4);
+  camera.lookAt(0, 1, 0);
+  camera.position.set(2.5, 1.8, 4);
+  camera.lookAt(0, 1, 0);
+  const probeRig = rig;
+  setInterval(() => {
+    probeRig.update(0, 0.016, 0);
+    renderer.render(scene, camera);
+    const info = renderer.info;
+    window.__kitInfo = { calls: info.render.calls, tris: info.render.triangles };
+  }, 50);
+  throw new Error('__probe_mode__');
+}
+
+// Reduced-count probe: 3 villagers + 3 sheep = 6 figures, the brief's minimum,
+// staged with the same builders and merged-animal method as the full scenes.
+if (q.get('probe') === 'small') {
+  const root = new THREE.Group();
+  scene.add(root);
+  const looks = [
+    { base: 'fisher', coat: '#c9442f', hat: '#0b3d91', skin: '#f3e6cf' },
+    { base: 'kid', coat: '#2f6b4f', hat: 'none', skin: '#e8c39a' },
+    { base: 'grandma', coat: '#7a4a8a', hat: 'none', skin: '#f3e6cf' },
+  ];
+  const rigs = looks.map((look, i) => {
+    const rig = makeCharacter(look);
+    rig.root.position.set(-3 + i * 3, 0, 1);
+    root.add(rig.root);
+    return rig;
+  });
+  const flock = [0, 1, 2].map((i) => {
+    const s = makeSheep(0.9);
+    s.group.position.set(-3 + i * 3, 0, -3);
+    root.add(s.group);
+    return s;
+  });
+  camera.position.set(0, 3.2, 10);
+  camera.lookAt(0, 1, -1);
+  let pt = 0;
+  setInterval(() => {
+    pt += 0.016;
+    for (const r of rigs) r.update(0, 0.016, 0);
+    for (const s of flock) s.update(pt, 0.016, false);
+    renderer.render(scene, camera);
+    const info = renderer.info;
+    window.__kitInfo = { calls: info.render.calls, tris: info.render.triangles };
+  }, 50);
+  throw new Error('__probe_mode__');
+}
+
+function teardown() {
+  if (!staged) return;
+  staged.scene.dispose();
+  scene.remove(staged.root);
+  staged = null;
+}
+
+function setup() {
+  teardown();
+  const root = new THREE.Group();
+  scene.add(root);
+  if (floraMode) {
+    document.getElementById('title').textContent = 'gb flora stretch';
+    kit.land.flora(root, -100, 100, rng, () => 0);
+    kit.land.horizon?.(root);
+    staged = { flora: true, root, t: 0 };
+    return;
+  }
+  if (q.get('border') === '1') {
+    document.getElementById('title').textContent = 'gb border';
+    const sc = kit.border(makeCtx(root));
+    sc.start();
+    staged = { scene: sc, root, t: 0, playing: true, ch: '__border', i: 0, border: true };
+    return;
+  }
+  const ch = q.get('ch') ?? 'welcome';
+  const i = Number(q.get('i') ?? '0') || 0;
+  const builders = kit.scenes[ch];
+  document.getElementById('title').textContent = `gb ${ch}[${i}] of ${builders?.length ?? 0}`;
+  if (!builders || !builders[i]) { document.getElementById('title').textContent += ' MISSING'; return; }
+  const ctx = makeCtx(root);
+  const sc = builders[i](ctx);
+  sc.start();
+  staged = { scene: sc, root, t: 0, playing: true, ch, i };
+}
+
+const scrub = document.getElementById('scrub');
+const clockEl = document.getElementById('clock');
+const shotEl = document.getElementById('shot');
+const statsEl = document.getElementById('stats');
+const playBtn = document.getElementById('play');
+playBtn.onclick = () => { if (staged) { staged.playing = !staged.playing; playBtn.textContent = staged.playing ? 'pause' : 'play'; } };
+
+function fastForward(sc, to) {
+  // Re-run from 0 in fixed steps so scrubbing replays cues deterministically.
+  sc.start();
+  let t = 0;
+  const ctx0 = sc;
+  void ctx0;
+  while (t < to - 0.001) {
+    const dt = Math.min(0.05, to - t);
+    sc.update(t + dt, dt);
+    t += dt;
+  }
+  return t;
+}
+
+scrub.addEventListener('input', () => {
+  if (!staged || staged.flora) return;
+  const { ch, i, border } = staged;
+  teardown();
+  const root = new THREE.Group();
+  scene.add(root);
+  const sc = border ? kit.border(makeCtx(root)) : kit.scenes[ch][i](makeCtx(root));
+  const dur = sc.duration;
+  const to = Number(scrub.value) * dur;
+  const t = fastForward(sc, to);
+  staged = { scene: sc, root, t, playing: false, ch, i, border };
+  playBtn.textContent = 'play';
+});
+
+setup();
+
+let last = performance.now();
+function frame(now) {
+  requestAnimationFrame(frame);
+  const dt = Math.min(0.05, (now - last) / 1000);
+  last = now;
+  if (staged && !staged.flora) {
+    const sc = staged.scene;
+    if (staged.playing) {
+      staged.t += dt;
+      if (staged.t >= sc.duration) { staged.t = sc.duration; staged.playing = false; playBtn.textContent = 'play'; }
+      sc.update(staged.t, dt);
+    }
+    scrub.value = String(staged.t / sc.duration);
+    clockEl.textContent = staged.t.toFixed(1) + 's / ' + sc.duration.toFixed(0) + 's';
+    const sh = sc.shots.find((s) => staged.t >= s.from && staged.t <= s.to);
+    shotEl.textContent = sh ? `shot ${sc.shots.indexOf(sh) + 1}/${sc.shots.length}` : '(between shots)';
+    bars.forEach((b) => (b.style.display = sh ? 'block' : 'none'));
+    if (sh) {
+      const f = sh.cam(Math.min(staged.t, sh.to));
+      camera.position.copy(f.pos);
+      camera.lookAt(f.look);
+      camera.fov = f.fov ?? 55;
+      camera.updateProjectionMatrix();
+    }
+  } else if (staged?.flora) {
+    const t = now / 1000;
+    camera.position.set(Math.sin(t * 0.1) * 30, 8, 30 + Math.cos(t * 0.1) * 6);
+    camera.lookAt(0, 1, 0);
+    clockEl.textContent = 'flora';
+  }
+  renderer.render(scene, camera);
+  const info = renderer.info;
+  statsEl.textContent = `calls ${info.render.calls} tris ${info.render.triangles}`;
+  window.__kitInfo = { calls: info.render.calls, tris: info.render.triangles };
+}
+requestAnimationFrame(frame);
+addEventListener('resize', () => {
+  camera.aspect = innerWidth / innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight);
+});
+</script>

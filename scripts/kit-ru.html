@@ -1,0 +1,179 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>RU kit dev stage</title>
+<style>
+body{margin:0;background:#10141c;color:#fbf4e4;font-family:system-ui}canvas{display:block}
+#ui{position:fixed;top:8px;left:8px;z-index:2;font-size:12px;background:#000a;padding:6px 10px;border-radius:8px}
+#ui a{color:#9fd8ff;margin-right:6px;text-decoration:none}
+#bar{position:fixed;left:0;right:0;height:7vh;background:#000;z-index:1}
+#bar.top{top:0}#bar.bot{bottom:0}
+#ctl{position:fixed;bottom:calc(7vh + 8px);left:8px;z-index:2;font-size:12px;background:#000a;padding:6px 10px;border-radius:8px}
+#stats{position:fixed;bottom:calc(7vh + 8px);right:8px;z-index:2;font-size:12px;background:#000a;padding:6px 10px;border-radius:8px}
+</style></head><body>
+<div id="bar" class="top"></div><div id="bar" class="bot"></div>
+<div id="ui"></div>
+<div id="ctl"><input id="scrub" type="range" min="0" max="30" step="0.1" value="0" style="width:220px"> <span id="t"></span></div>
+<div id="stats"></div>
+<script type="module">
+import * as THREE from 'three';
+import { makeCharacter } from '/src/place/characters.ts';
+import { kit } from '/src/journey/kits/ru.ts';
+import { mulberry32 } from '/src/noise.ts';
+
+const q = new URLSearchParams(location.search);
+const ui = document.getElementById('ui');
+const r = new THREE.WebGLRenderer({ antialias: true });
+r.setSize(innerWidth, innerHeight);
+r.toneMapping = THREE.ACESFilmicToneMapping;
+r.shadowMap.enabled = true;
+r.shadowMap.type = THREE.PCFSoftShadowMap;
+document.body.append(r.domElement);
+
+const s = new THREE.Scene();
+const land = kit.land;
+s.background = new THREE.Color(land.sky.horizon);
+s.fog = new THREE.Fog(land.sky.horizon, 55, 190);
+s.add(new THREE.HemisphereLight(new THREE.Color('#b4c8e0'), new THREE.Color('#3a4a35'), 0.85));
+const sun = new THREE.DirectionalLight(new THREE.Color(land.sky.sun), 1.7);
+sun.position.set(24, 34, 18);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+sun.shadow.camera.left = -30; sun.shadow.camera.right = 30;
+sun.shadow.camera.top = 30; sun.shadow.camera.bottom = -30;
+sun.shadow.camera.far = 120;
+s.add(sun);
+
+const rng = mulberry32(1234);
+const bubbles = [];
+
+if (q.get('flora')) {
+  ui.innerHTML = '<b>RU flora stretch</b>';
+  const gnd = new THREE.Mesh(new THREE.CircleGeometry(120, 48),
+    new THREE.MeshStandardMaterial({ color: new THREE.Color(land.ground[0]), roughness: 1 }));
+  gnd.rotation.x = -Math.PI / 2;
+  gnd.receiveShadow = true;
+  s.add(gnd);
+  const road = new THREE.Mesh(new THREE.PlaneGeometry(220, 3.4),
+    new THREE.MeshStandardMaterial({ color: new THREE.Color(land.road), roughness: 1 }));
+  road.rotation.x = -Math.PI / 2;
+  road.position.y = 0.05;
+  road.receiveShadow = true;
+  s.add(road);
+  const root = new THREE.Group();
+  s.add(root);
+  land.flora(root, -100, 100, rng, () => 0);
+  if (land.horizon) {
+    const h = new THREE.Group();
+    s.add(h);
+    land.horizon(h);
+  }
+  const c = new THREE.PerspectiveCamera(55, innerWidth / innerHeight, 0.1, 600);
+  c.position.set(-14, 4.2, 17);
+  c.lookAt(10, 2.2, -2);
+  window.I = 'flora ready';
+  r.setAnimationLoop(() => {
+    r.render(s, c);
+    window.I = r.info.render.calls + ' calls ' + r.info.render.triangles + ' tris';
+    document.getElementById('stats').textContent = window.I;
+  });
+} else {
+  const ch = q.get('ch') || 'welcome';
+  const idx = +(q.get('i') || 0);
+  const builders = kit.scenes[ch] || [];
+  const names = Object.keys(kit.scenes);
+  ui.innerHTML = `<b>RU ${ch} #${idx}</b><br>` +
+    names.map((n) => `<a href="?ch=${n}&i=0">${n}</a>`).join(' ') +
+    `<br>` + builders.map((_, k) => `<a href="?ch=${ch}&i=${k}">scene${k}</a>`).join(' ');
+  const gnd = new THREE.Mesh(new THREE.CircleGeometry(40, 40),
+    new THREE.MeshStandardMaterial({ color: new THREE.Color(land.ground[0]), roughness: 1 }));
+  gnd.rotation.x = -Math.PI / 2;
+  gnd.receiveShadow = true;
+  s.add(gnd);
+  const road = new THREE.Mesh(new THREE.PlaneGeometry(60, 3.4),
+    new THREE.MeshStandardMaterial({ color: new THREE.Color(land.road), roughness: 1 }));
+  road.rotation.x = -Math.PI / 2;
+  road.position.set(0, 0.04, 9);
+  road.receiveShadow = true;
+  s.add(road);
+
+  let clockT = +(q.get('t') || 0);
+  const ctx = {
+    root: new THREE.Group(),
+    heightAt: () => 0,
+    makeCharacter,
+    phrase: { local: 'Спасибо', latin: 'Spasibo' },
+    say(rig, text, seconds = 3) {
+      const cv = document.createElement('canvas');
+      cv.width = 512; cv.height = 128;
+      const g = cv.getContext('2d');
+      g.fillStyle = '#fbf4e4';
+      g.beginPath();
+      g.roundRect(6, 6, 500, 92, 22);
+      g.fill();
+      g.fillStyle = '#17212b';
+      g.font = '600 40px Mukta, sans-serif';
+      g.textAlign = 'center';
+      g.fillText(text.slice(0, 24), 256, 66);
+      const tex = new THREE.CanvasTexture(cv);
+      tex.colorSpace = THREE.SRGBColorSpace;
+      const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, depthTest: false }));
+      sp.scale.set(3.4, 0.85, 1);
+      sp.position.y = rig.headHeight + 0.7;
+      rig.root.add(sp);
+      bubbles.push({ sp, until: clockT + seconds, tex });
+    },
+    sound() {},
+    rng,
+    radius: 15,
+  };
+  s.add(ctx.root);
+  const build = ch === 'border' ? kit.border : builders[idx];
+  if (!build) { ui.innerHTML += '<br><b>no such scene</b>'; throw new Error('no scene'); }
+  const staged = build(ctx);
+  staged.start();
+
+  const c = new THREE.PerspectiveCamera(55, innerWidth / innerHeight, 0.1, 600);
+  // fast-forward so ?t= screenshots land on the highlight without waiting
+  if (clockT > 0) {
+    for (let ft = 0; ft < clockT; ft += 1 / 30) staged.update(ft, 1 / 30);
+  }
+  let last = performance.now();
+  const scrub = document.getElementById('scrub');
+  scrub.max = String(staged.duration);
+  scrub.addEventListener('input', () => { clockT = +scrub.value; });
+  const qshot = q.get('shot');
+  r.setAnimationLoop(() => {
+    const now = performance.now();
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (!document.hidden && !+q.get('freeze')) clockT = Math.min(staged.duration, clockT + dt);
+    staged.update(clockT, dt);
+    for (let i = bubbles.length - 1; i >= 0; i--) {
+      if (clockT > bubbles[i].until) {
+        const bb = bubbles[i];
+        bb.sp.parent?.remove(bb.sp);
+        bb.sp.material.dispose();
+        bb.tex.dispose();
+        bubbles.splice(i, 1);
+      }
+    }
+    let sh = staged.shots[staged.shots.length - 1];
+    if (qshot !== null && staged.shots[+qshot]) {
+      sh = staged.shots[+qshot];
+    } else {
+      for (const cand of staged.shots) {
+        if (clockT >= cand.from && clockT < cand.to) { sh = cand; break; }
+      }
+    }
+    const v = sh.cam(clockT);
+    c.position.copy(v.pos);
+    c.lookAt(v.look);
+    if (v.fov) { c.fov = v.fov; c.updateProjectionMatrix(); }
+    r.render(s, c);
+    scrub.value = String(clockT);
+    document.getElementById('t').textContent = clockT.toFixed(1) + 's / ' + staged.duration + 's';
+    window.I = r.info.render.calls + ' calls ' + r.info.render.triangles + ' tris';
+    document.getElementById('stats').textContent = window.I;
+  });
+}
+</script>
+</body></html>

@@ -1,0 +1,354 @@
+{
+  "eg": [
+    {
+      "id": "eg-welcome-1",
+      "kind": "welcome",
+      "title": "The river that made a country",
+      "text": "Egypt is the gift of the Nile, a green ribbon of fields winding through golden desert for some twelve hundred kilometres. About ninety five percent of Egyptians live on a small ribbon of land along its banks. Without the river there would be no bread, no cities, and no pyramids.",
+      "source": "https://www.britannica.com/place/Egypt"
+    },
+    {
+      "id": "eg-welcome-2",
+      "kind": "welcome",
+      "title": "A hundred million neighbours",
+      "text": "More than a hundred million people call Egypt home, the most populous Arab country on earth. Cairo's streets hum with twenty million voices, markets, music, and taxi horns. You will never walk far without someone offering directions, tea, or both.",
+      "source": "https://www.britannica.com/place/Egypt"
+    },
+    {
+      "id": "eg-welcome-3",
+      "kind": "welcome",
+      "title": "Seven thousand years of mornings",
+      "text": "People have farmed this valley for some seven thousand years, and the pyramids have watched over it for four and a half thousand. Egyptians measure history the way farmers measure fields, in seasons that always return. Come and stand where time itself learned to walk.",
+      "source": "https://www.britannica.com/place/Egypt"
+    },
+    {
+      "id": "eg-welcome-4",
+      "kind": "welcome",
+      "title": "Two seas and a great lake",
+      "text": "Egypt touches the Mediterranean in the north and the Red Sea in the east, with Lake Nasser shining in the far south. Coral gardens, white beaches, and fishing boats line the coasts. Between the waters lie deserts of white chalk, black basalt, and singing sand.",
+      "source": "https://www.britannica.com/place/Egypt"
+    },
+    {
+      "id": "eg-languages-1",
+      "kind": "languages",
+      "title": "The dialect everyone understands",
+      "text": "Egyptian Arabic is spoken by some hundred million people, and thanks to films and songs it is understood across the whole Arab world. It is warm, witty, and full of jokes. Learn izzayak, how are you, and every waiter will answer with a story.",
+      "source": "https://www.britannica.com/place/Egypt"
+    },
+    {
+      "id": "eg-languages-2",
+      "kind": "languages",
+      "title": "The last voice of the pharaohs",
+      "text": "Coptic, the final form of the ancient Egyptian language, still sings in church liturgy after more than two thousand years. Its letters borrowed from Greek keep the old sounds alive. When the choir chants, you are hearing the closest echo of the pharaohs' own speech.",
+      "source": "https://www.britannica.com/place/Coptic-language"
+    },
+    {
+      "id": "eg-languages-3",
+      "kind": "languages",
+      "title": "Nubian, Siwi, and Bedouin tongues",
+      "text": "In the far south Nubian families speak Nobiin and Kenuzi, in Siwa oasis Berber Siwi fills the palm gardens, and Bedouin dialects cross Sinai. Egypt holds a whole chorus of mother tongues. Each one carries recipes, proverbs, and lullabies found nowhere else.",
+      "source": "https://en.wikipedia.org/wiki/Languages_of_Egypt"
+    },
+    {
+      "id": "eg-languages-4",
+      "kind": "languages",
+      "title": "Seven hundred picture signs",
+      "text": "Ancient hieroglyphs used more than seven hundred picture signs, from owls to ankhs, carved on every temple wall. Scribes trained for years to master them. Schoolchildren today trace the same owl in museum workshops, and the bird still looks wise.",
+      "source": "https://www.britannica.com/art/hieroglyph"
+    },
+    {
+      "id": "eg-diversity-1",
+      "kind": "diversity",
+      "title": "Children of the Nile",
+      "text": "Nubians in the far south paint their houses in blues, pinks, and yellows, sing late into warm nights, and welcome guests with sweet tea. Their language is old, their music joyful, and their door always open. The Nile runs through everything they are.",
+      "source": "https://tourism-villages.unwto.org/en/villages/gharb-suhayl-egypt/"
+    },
+    {
+      "id": "eg-diversity-2",
+      "kind": "diversity",
+      "title": "The oasis of the oracle",
+      "text": "Siwa oasis lies deep in the western desert, ringed by palms and salt lakes, where Berber families farm olives and dates. Alexander the Great once crossed the desert to consult its oracle. Visitors still bathe in Cleopatra's spring and sleep under impossible stars.",
+      "source": "https://www.britannica.com/place/Siwa-oasis-Egypt"
+    },
+    {
+      "id": "eg-diversity-3",
+      "kind": "diversity",
+      "title": "Sinai's mountain people",
+      "text": "Bedouin tribes in Sinai herd goats among granite peaks, guide climbers up the mountain paths, and brew sage tea over open fires. Their woven rugs carry the colours of the rocks. They read footprints the way city folk read newspapers.",
+      "source": "https://www.britannica.com/place/Egypt"
+    },
+    {
+      "id": "eg-diversity-4",
+      "kind": "diversity",
+      "title": "Alexandria's sea breeze",
+      "text": "Alexandria faces the Mediterranean with corniche cafés, fishing boats, and a sea wind that smells of salt and books. Greeks, Italians, and Armenians once filled its streets, and their bakeries remain. The city reads poetry to the waves every single evening.",
+      "source": "https://www.britannica.com/place/Alexandria-Egypt"
+    },
+    {
+      "id": "eg-traditions-1",
+      "kind": "traditions",
+      "title": "Lanterns for Ramadan",
+      "text": "When Ramadan comes, coloured glass lanterns called fanous light every street and balcony. Children swing them singing, and families gather for the sunset meal. The mesaharati drummer still walks some lanes before dawn, waking sleepers with blessings and rhymes.",
+      "source": "https://www.britannica.com/place/Egypt"
+    },
+    {
+      "id": "eg-traditions-2",
+      "kind": "traditions",
+      "title": "The oldest picnic on earth",
+      "text": "Every spring Egyptians celebrate Sham El Nessim, the snifﬁng of the breeze, a festival some four thousand five hundred years old. Families picnic by the river with salted fish, green onions, and dyed eggs. Pharaohs smelled the same breeze, and approved.",
+      "source": "https://www.britannica.com/place/Egypt"
+    },
+    {
+      "id": "eg-traditions-3",
+      "kind": "traditions",
+      "title": "Saints' birthdays",
+      "text": "Moulids honour saints and holy figures with nights of music, Sufi chanting, and spinning tanoura dancers in layered skirts. Crowds share sweets and blessings till dawn. Whether in a Delta town or a desert shrine, the whole neighbourhood turns out to celebrate.",
+      "source": "https://www.britannica.com/place/Egypt"
+    },
+    {
+      "id": "eg-traditions-4",
+      "kind": "traditions",
+      "title": "Cookies for the feast",
+      "text": "At the end of Ramadan ovens fill with kahk, round butter cookies stamped with patterns and dusted with sugar. Grandmothers supervise strictly and children steal the broken ones. The feast is not official until the sugar dusts your best clothes.",
+      "source": "https://en.wikipedia.org/wiki/Kahk"
+    },
+    {
+      "id": "eg-traditions-5",
+      "kind": "traditions",
+      "title": "Nubian wedding nights",
+      "text": "Nubian weddings last for days, with drums, joyful ululation, and dances that bounce like the river itself. Henna decorates hands in swirling patterns. Guests are fed till they plead for mercy, then fed a little more for the road.",
+      "source": "https://tourism-villages.unwto.org/en/villages/gharb-suhayl-egypt/"
+    },
+    {
+      "id": "eg-food-1",
+      "kind": "food",
+      "title": "The people's dish",
+      "text": "Koshary piles rice, lentils, pasta, and chickpeas under tomato sauce and crisp onions, the beloved national dish. It was born in Cairo's working streets and now fills grand restaurants too. One plate feeds a family, and the onion crunch is mandatory.",
+      "source": "https://en.wikipedia.org/wiki/Kushari"
+    },
+    {
+      "id": "eg-food-2",
+      "kind": "food",
+      "title": "Beans for breakfast",
+      "text": "Ful medames, fava beans slow-cooked overnight with lemon and olive oil, has started Egyptian mornings for centuries. It is scooped with hot baladi bread and eaten with green onions. Workers, students, and ministers all eat the same beans, and all agree.",
+      "source": "https://en.wikipedia.org/wiki/Ful_medames"
+    },
+    {
+      "id": "eg-food-3",
+      "kind": "food",
+      "title": "Green soup of the pharaohs",
+      "text": "Molokhia, a fragrant green soup of jute leaves with garlic and coriander, is stirred with love and served over rice with chicken or rabbit. Legend says it fortified ancient kings. Children who claim to dislike green things finish the bowl anyway.",
+      "source": "https://en.wikipedia.org/wiki/Mulukhiyah"
+    },
+    {
+      "id": "eg-food-4",
+      "kind": "food",
+      "title": "Stuffed everything",
+      "text": "Mahshi fills vine leaves, peppers, and courgettes with herbed rice, simmered in tomato and broth. Taimeya, Egypt's green falafel of fava beans and herbs, crunches beside it. No table is complete without something stuffed, something fried, and someone urging you to eat more.",
+      "source": "https://en.wikipedia.org/wiki/Mahshi"
+    },
+    {
+      "id": "eg-food-5",
+      "kind": "food",
+      "title": "Sweet as a mango",
+      "text": "Egyptian mangoes, dates, and guavas perfume every summer market, and sugar cane juice flows from brass presses on every corner. Karkadeh, ruby hibiscus tea, cools wedding guests ice cold. Dessert here is not a course, it is a way of life.",
+      "source": "https://www.britannica.com/place/Egypt"
+    },
+    {
+      "id": "eg-history-1",
+      "kind": "history",
+      "title": "A mountain for a king",
+      "text": "The Great Pyramid rose as the tomb of King Khufu in the twenty sixth century BC, stacking some two point three million blocks into a mountain of stone. It stood as the tallest thing humans had built for more than three thousand eight hundred years. Nothing like it had ever stood on earth before.",
+      "source": "https://artsandculture.google.com/entity/胡夫金字塔/m036mk"
+    },
+    {
+      "id": "eg-history-2",
+      "kind": "history",
+      "title": "Thebes rises again",
+      "text": "Three thousand years ago Luxor was Thebes, the religious heart of Egypt, where nearly every king added courts and gateways to Karnak. A hall of one hundred and thirty four giant columns still holds up the sky. A sphinx avenue nearly three kilometres long links the temples.",
+      "source": "https://egymonuments.gov.eg/en/archaeological-sites/karnak"
+    },
+    {
+      "id": "eg-history-3",
+      "kind": "history",
+      "title": "The mountain that moved",
+      "text": "When the High Dam threatened to drown Abu Simbel, engineers from around the world sawed both temples into over a thousand blocks and rebuilt them sixty five metres higher. The rescue took four years, from nineteen sixty four to nineteen sixty eight. Even the sunrise was saved.",
+      "source": "https://www.geographyworlds.com/blog/abu-simbel-egypt-site/"
+    },
+    {
+      "id": "eg-history-4",
+      "kind": "history",
+      "title": "The boy king's gold",
+      "text": "In nineteen twenty two Howard Carter found Tutankhamun's tomb almost untouched, with a golden mask and more than five thousand treasures inside. The boy king ruled briefly and died young, yet became the most famous pharaoh of all. His mask smiles at visitors to this day.",
+      "source": "https://www.britannica.com/biography/Tutankhamen"
+    },
+    {
+      "id": "eg-history-5",
+      "kind": "history",
+      "title": "The canal between seas",
+      "text": "The Suez Canal opened in eighteen sixty nine, joining the Mediterranean to the Red Sea so ships need not circle Africa. Its waters carry a large share of the world's trade every day. Egyptians dug it with their hands, and the world still sails through it.",
+      "source": "https://www.britannica.com/topic/Suez-Canal"
+    },
+    {
+      "id": "eg-genius-1",
+      "kind": "genius",
+      "title": "Three hundred and sixty five days",
+      "text": "Ancient Egyptians watched the star Sirius and the Nile floods and invented the three hundred and sixty five day calendar. Twelve months of thirty days plus five feast days kept the kingdom in rhythm. Every calendar on your wall descends from their patient counting.",
+      "source": "https://www.britannica.com/science/Egyptian-calendar"
+    },
+    {
+      "id": "eg-genius-2",
+      "kind": "genius",
+      "title": "Paper from the river",
+      "text": "Papyrus, pressed from river reeds, gave the world its first light writing surface and its very word for paper. Scribes carried scrolls that unrolled whole libraries. Without the marsh plant, books as we know them might never have existed.",
+      "source": "https://www.britannica.com/technology/papyrus-writing-material"
+    },
+    {
+      "id": "eg-genius-3",
+      "kind": "genius",
+      "title": "Doctors of the ancient world",
+      "text": "Egyptian physicians set broken bones, stitched wounds, and wrote medical handbooks some three thousand five hundred years ago. The Edwin Smith papyrus describes the brain, the pulse, and careful observation. Healers from other lands travelled here to learn.",
+      "source": "https://www.britannica.com/science/history-of-medicine"
+    },
+    {
+      "id": "eg-genius-4",
+      "kind": "genius",
+      "title": "The fastest camera on earth",
+      "text": "Egyptian-born Ahmed Zewail won the nineteen ninety nine Nobel Prize in chemistry for filming molecules in motion, a science called femtochemistry. His camera flashes lasted millionths of a billionth of a second. He showed the world that even atoms can be photographed mid-dance.",
+      "source": "https://www.nobelprize.org/prizes/chemistry/1999/zewail/facts/"
+    },
+    {
+      "id": "eg-genius-5",
+      "kind": "genius",
+      "title": "A sea of solar panels",
+      "text": "Benban solar park near Aswan spreads some seven million panels across thirty seven square kilometres of desert, one of the largest solar farms on earth. Its power reaches about one point eight gigawatts, lighting more than a million homes. The sun that built the pyramids now fills the wires.",
+      "source": "https://www.afdb.org/en/success-stories/egypt-benban-model-clean-energy-production-africa-60169"
+    },
+    {
+      "id": "eg-genius-6",
+      "kind": "genius",
+      "title": "The first metro of two continents",
+      "text": "Cairo opened its metro in nineteen eighty seven, the first underground railway in all of Africa and the Middle East. Its trains now carry millions every day beneath the thousand-year-old streets. Getting to work under the pyramids beats getting stuck above them.",
+      "source": "https://en.wikipedia.org/wiki/Cairo_Metro"
+    },
+    {
+      "id": "eg-today-1",
+      "kind": "today",
+      "title": "A new museum for old wonders",
+      "text": "In November twenty twenty five, Egypt opened the Grand Egyptian Museum beside the plateau after about twenty years of building. It holds the whole treasure of Tutankhamun together for the first time, more than five thousand pieces. The museum sits just two kilometres from the pyramids themselves.",
+      "source": "https://the-past.com/ancient-egypt/156/feature/the-grand-egyptian-museum/"
+    },
+    {
+      "id": "eg-today-2",
+      "kind": "today",
+      "title": "A tomb found",
+      "text": "In February twenty twenty five, archaeologists announced a tomb near Luxor as that of King Thutmose the Second. It is the first pharaoh's tomb found since Tutankhamun's in nineteen twenty two, waiting some three thousand five hundred years. New chapters of ancient Thebes are still being opened.",
+      "source": "https://phys.org/news/2025-02-tomb-egyptian-pharaoh-luxor-tutankhamun.pdf"
+    },
+    {
+      "id": "eg-today-3",
+      "kind": "today",
+      "title": "The game's fastest hands",
+      "text": "Egyptian players top the world squash rankings, men and women alike, winning title after title through twenty twenty four and twenty twenty five. Rooftop courts and club ladders forge champions from childhood. Small ball, four walls, and the whole world is learning Egyptian footwork.",
+      "source": "https://www.psasquashtour.com"
+    },
+    {
+      "id": "eg-today-4",
+      "kind": "today",
+      "title": "The sun festival",
+      "text": "In February twenty twenty five, travellers gathered before dawn outside the Great Temple for the sun festival. Just after sunrise, light travelled sixty metres down the hall and lit the faces of three of the four statues. Outside, Nubian musicians played while the desert woke up.",
+      "source": "https://www.encounterstravel.com/nz/blog/everything-you-need-to-know-about-the-abu-simbel-sun-festival"
+    },
+    {
+      "id": "eg-today-5",
+      "kind": "today",
+      "title": "The world meets in Cairo",
+      "text": "In November twenty twenty four, Cairo hosted the World Urban Forum, the United Nations gathering on the future of cities, with tens of thousands attending. Mayors and planners walked the old streets for ideas. The oldest big city taught the youngest ones a few tricks.",
+      "source": "https://unhabitat.org/wuf"
+    },
+    {
+      "id": "eg-world-1",
+      "kind": "world",
+      "title": "Saving world heritage",
+      "text": "The campaign to save Abu Simbel inspired countries to sign the World Heritage Convention in nineteen seventy two. Egypt's rescue became the world's rescue. Today more than a thousand treasures on every continent are protected by the idea born on Lake Nasser's shore.",
+      "source": "https://whc.unesco.org/pg.cfm?cid=82&l=en&id=497&&"
+    },
+    {
+      "id": "eg-world-2",
+      "kind": "world",
+      "title": "The shortcut of nations",
+      "text": "The Suez Canal carries about a tenth of all world trade through Egypt's waters, from grain to toys to telephones. Pilots guide giant ships through day and night. When the world shops, it often sails past Port Said first.",
+      "source": "https://www.suezcanal.gov.eg"
+    },
+    {
+      "id": "eg-world-3",
+      "kind": "world",
+      "title": "A thousand years of scholarships",
+      "text": "Al-Azhar in Cairo has taught students from across the world for more than a thousand years, and its scholarships still bring thousands each year. They study, then carry the learning home to teach others. Knowledge leaves Cairo every graduation day, in every direction.",
+      "source": "https://www.britannica.com/topic/Al-Azhar-University"
+    },
+    {
+      "id": "eg-world-4",
+      "kind": "world",
+      "title": "Blue helmets from the Nile",
+      "text": "Egyptian soldiers and police serve as United Nations peacekeepers in troubled lands, among the largest contributors from the region. They guard, build, and befriend. The valley that invented order shares it with the world, one patrol at a time.",
+      "source": "https://peacekeeping.un.org/en/troop-and-police-contributors"
+    },
+    {
+      "id": "eg-beliefs-1",
+      "kind": "beliefs",
+      "title": "Tables for everyone",
+      "text": "During Ramadan long charity tables called mawaid al-rahman feed anyone passing by, rich or poor, neighbour or stranger. Volunteers serve dates, soup, and sweets till midnight. No ticket, no questions, just a chair and a full plate.",
+      "source": "https://www.britannica.com/place/Egypt"
+    },
+    {
+      "id": "eg-beliefs-2",
+      "kind": "beliefs",
+      "title": "Neighbours in faith",
+      "text": "Muslims and Coptic Christians have shared these streets for fourteen centuries, celebrating each other's feasts with visits and sweets. Friends fast together and feast together in turn. Different prayers rise from the same lane, and the lane loves them all.",
+      "source": "https://www.britannica.com/place/Egypt"
+    },
+    {
+      "id": "eg-beliefs-3",
+      "kind": "beliefs",
+      "title": "Uncle and aunt",
+      "text": "Egyptians call older neighbours uncle and aunt, whether related or not, and stand when elders enter the room. Advice from grandparents settles most debates. Respect is not taught from books here, it is served with tea from childhood.",
+      "source": "https://mail.egyptfortravel.com/egypt-travel-blog/explore-egypt-culture-and-people"
+    },
+    {
+      "id": "eg-beliefs-4",
+      "kind": "beliefs",
+      "title": "Friday family lunch",
+      "text": "Friday gathers the whole family around molokhia and roast chicken, the week's happiest table. Grandparents bless the children, and the children compete to serve them. Work can wait, phones can wait, but grandmother's soup waits for no one.",
+      "source": "https://mail.egyptfortravel.com/egypt-travel-blog/explore-egypt-culture-and-people"
+    },
+    {
+      "id": "eg-hospitality-1",
+      "kind": "hospitality",
+      "title": "Tea before business",
+      "text": "In Egypt tea arrives before anything else: before bargaining, before questions, before business. Sweet, dark, and steaming, it means you are welcome and unhurried. Refusing is nearly impossible, and finishing earns you another glass.",
+      "source": "https://mail.egyptfortravel.com/egypt-travel-blog/explore-egypt-culture-and-people"
+    },
+    {
+      "id": "eg-hospitality-2",
+      "kind": "hospitality",
+      "title": "People of generosity",
+      "text": "Egyptians call themselves ahl al-karam, people of generosity, and they compete to pay the bill. A guest's money is famously unwelcome at the table. Argue politely, lose gracefully, and invite them back tomorrow.",
+      "source": "https://mail.egyptfortravel.com/egypt-travel-blog/explore-egypt-culture-and-people"
+    },
+    {
+      "id": "eg-hospitality-3",
+      "kind": "hospitality",
+      "title": "Walked to the bus",
+      "text": "Ask for directions and you may be walked all the way to your bus stop, with stories along the way. We grow up with the pyramids on the horizon, so monuments feel like neighbours. If you visit, expect to be fed, teased, and invited back.",
+      "source": "https://mail.egyptfortravel.com/egypt-travel-blog/explore-egypt-culture-and-people"
+    },
+    {
+      "id": "eg-hospitality-4",
+      "kind": "hospitality",
+      "title": "One human family",
+      "text": "From Nubian painted doorways to Alexandrian cafés, the welcome is the same: sit, eat, stay a little longer. The river taught us that everything flows and everything returns. We are all one human family, and Egypt keeps the biggest table.",
+      "source": "https://mail.egyptfortravel.com/egypt-travel-blog/explore-egypt-culture-and-people"
+    }
+  ]
+}

@@ -1,0 +1,1356 @@
+{
+  "guilin": {
+    "phrase": {
+      "local": "谢谢",
+      "latin": "Xie xie",
+      "meaning": "Thank you"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "Forest of Sweet Osmanthus",
+        "title_t": {
+          "zh": "甜蜜桂花林"
+        },
+        "lines": [
+          {
+            "text": "Limestone towers rise like green candles from the flat river plain.",
+            "t": {
+              "zh": "石灰岩峰像绿蜡烛，立在平坦的江畔平原上。"
+            }
+          },
+          {
+            "text": "Morning mist pours between them like milk, doubling every peak in green glass.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "zh": "晨雾像牛奶一样在峰间流淌，每座峰都映在绿玻璃江面。"
+            }
+          },
+          {
+            "text": "The clear Li River carries your raft past poem after poem of hills.",
+            "cue": "fishing_boats_return",
+            "t": {
+              "zh": "清澈的漓江载着你的竹筏，漂过一首首写满青山的诗。"
+            }
+          },
+          {
+            "text": "In autumn the whole city smells of apricot and honey from tiny gold blossoms.",
+            "t": {
+              "zh": "秋天一到，整座城飘着杏香蜜香，那是小小金桂开花的味道。"
+            }
+          },
+          {
+            "text": "Float gently, count the peaks drifting past, and breathe the sweet air.",
+            "t": {
+              "zh": "轻轻漂着吧，数一数漂过的山峰，深吸一口甜甜的空气。"
+            }
+          },
+          {
+            "text": "The city cooks perfume, sweets, and tea from the tiny gold flowers.",
+            "t": {
+              "zh": "这座城用小小金花做香水、桂花糖和桂花茶。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "Birds That Fish",
+        "title_t": {
+          "zh": "会捕鱼的鸟"
+        },
+        "lines": [
+          {
+            "text": "For more than a thousand years, fishers here work the river with birds.",
+            "cue": "cormorant_boat",
+            "t": {
+              "zh": "一千多年来，这里的渔民都带着鸟儿在江上劳作。"
+            }
+          },
+          {
+            "text": "At dusk bamboo rafts slide out, each swinging a warm swaying lantern.",
+            "cue": "lanterns_rise",
+            "t": {
+              "zh": "黄昏竹筏一排排滑出，每只上面晃着一盏暖暖的灯。"
+            }
+          },
+          {
+            "text": "Trained cormorants dive like arrows while the old men sing them home.",
+            "t": {
+              "zh": "鸬鹚像箭一样扎进水里，老人们唱着歌唤它们回家。"
+            }
+          },
+          {
+            "text": "A loose ring at each neck saves the biggest fish for the boat.",
+            "t": {
+              "zh": "每只鸟脖子上都松松地套着一个环，把最大的鱼留给船上的人。"
+            }
+          },
+          {
+            "text": "What once fed families now glows as a lantern lit memory kept.",
+            "cue": "fishing_boats_return",
+            "t": {
+              "zh": "从前养家糊口的活计，如今变成灯火里珍藏的回忆。"
+            }
+          },
+          {
+            "text": "Song fishermen work these waters a thousand years ago, lanterns swaying.",
+            "t": {
+              "zh": "宋朝的渔民一千年前就在这水上劳作，灯火摇曳。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "The Canal Over the Mountains",
+        "title_t": {
+          "zh": "翻山越岭的运河"
+        },
+        "lines": [
+          {
+            "text": "Two thousand two hundred years ago, engineers cut a canal through these hills.",
+            "cue": "fishing_boats_return",
+            "t": {
+              "zh": "两千两百年前，工匠们在群山中开凿出一条运河。"
+            }
+          },
+          {
+            "text": "The Qin builders join two great river basins with one patient ditch.",
+            "t": {
+              "zh": "秦朝的工匠用一条耐心挖出的水渠，连通了两大流域。"
+            }
+          },
+          {
+            "text": "It counts as the oldest contour canal anywhere in the world.",
+            "t": {
+              "zh": "它是全世界最古老的等高运河。"
+            }
+          },
+          {
+            "text": "Grain boats and poetry have floated this water ever since that day.",
+            "cue": "market_wakes",
+            "t": {
+              "zh": "从那天起，运粮的船和诗人的诗篇就一直漂在这条水上。"
+            }
+          },
+          {
+            "text": "No pumps drive it, only clever levels, and it still carries boats.",
+            "t": {
+              "zh": "没水泵推它，靠聪明的落差设计，直到今天还在行船。"
+            }
+          },
+          {
+            "text": "Ordered in two fourteen before the common era, it links two rivers.",
+            "t": {
+              "zh": "公元前二一四年下令开凿，连通了两条大江。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "River People",
+        "title_t": {
+          "zh": "江畔人家"
+        },
+        "lines": [
+          {
+            "text": "The osmanthus season rules the year, and autumn turns the lanes to honey.",
+            "cue": "blossom_fall",
+            "t": {
+              "zh": "桂花季主宰着一年，秋天把小巷都酿成了蜜。"
+            }
+          },
+          {
+            "text": "Families gather the blossoms for tea, cakes, and honeyed sweets.",
+            "cue": "tea_pour",
+            "t": {
+              "zh": "家家采桂花，做茶做糕，还熬香甜桂花糖。"
+            }
+          },
+          {
+            "text": "Rafts glide gently, songs ripple over the water, and neighbours wave back.",
+            "t": {
+              "zh": "竹筏轻轻滑行，歌声落在江面上，邻居们挥手回应。"
+            }
+          },
+          {
+            "text": "Children learn the river's moods before they learn their multiplications.",
+            "t": {
+              "zh": "孩子先读懂江水脾气，再背乘法口诀。"
+            }
+          },
+          {
+            "text": "Every guest gets welcomed like family finally returning home.",
+            "t": {
+              "zh": "每一位客人到来，都像久别的家人终于回家。"
+            }
+          },
+          {
+            "text": "Mid autumn brings the sweetest bloom, and the city starts making sweets.",
+            "t": {
+              "zh": "中秋带来最甜的花期，城里开始熬糖做糕。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "The River Runs Clear",
+        "title_t": {
+          "zh": "江水变清了"
+        },
+        "lines": [
+          {
+            "text": "In April twenty twenty four, the province publishes its green river report.",
+            "t": {
+              "zh": "二零二四年四月，省里公布了绿色江河报告。"
+            }
+          },
+          {
+            "text": "The Li scores high for the third straight year, clear as grandmothers remember.",
+            "t": {
+              "zh": "漓江连续第三年拿到高分，清澈得像奶奶记忆中的样子。"
+            }
+          },
+          {
+            "text": "Clean air graces the valley on almost every day of the year.",
+            "t": {
+              "zh": "山谷里一年中几乎天天都是清新的好空气。"
+            }
+          },
+          {
+            "text": "Visitors now find the clearest water grandparents ever knew.",
+            "t": {
+              "zh": "客人们如今看到的，是爷爷奶奶见过最清的江水。"
+            }
+          },
+          {
+            "text": "Rafts get polished proudly, because the whole world watches this river.",
+            "cue": "fishing_boats_return",
+            "t": {
+              "zh": "竹筏被擦得锃亮，因为全世界都在看着这条江。"
+            }
+          },
+          {
+            "text": "Ninety eight point six percent of days wear blue sky and clean air.",
+            "cue": "rainbow",
+            "t": {
+              "zh": "百分之九十八点六的日子，都是蓝天和清新空气。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "One Two Three, Wooden Man",
+        "title_t": {
+          "zh": "一二三，木头人"
+        },
+        "lines": [
+          {
+            "text": "One caller turns away and chants while the rest creep closer.",
+            "cue": "picnic",
+            "t": {
+              "zh": "一个人背过身去念儿歌，其他人悄悄往前挪。"
+            }
+          },
+          {
+            "text": "The rhyme rings out one two three, and small feet freeze mid step.",
+            "t": {
+              "zh": "儿歌念到一二三，小脚丫们正好僵在半路上。"
+            }
+          },
+          {
+            "text": "When the caller spins round shouting wooden man, everyone turns to stone.",
+            "t": {
+              "zh": "喊话的人猛地转身，大喊木头人，所有人立刻变成石头。"
+            }
+          },
+          {
+            "text": "Wobblers get caught, statues survive, and the bravest creeps closest.",
+            "t": {
+              "zh": "晃了被抓，站稳留下，最勇敢的挪得最近。"
+            }
+          },
+          {
+            "text": "Every lane and schoolyard knows this freeze, and every child owns it.",
+            "t": {
+              "zh": "条条小巷、个个操场都玩这个定格游戏，孩子们个个是高手。"
+            }
+          },
+          {
+            "text": "Winners reach the wall untouched, and losers gladly start the chant.",
+            "t": {
+              "zh": "赢的人毫发无损摸到墙，输的人开开心心起头领念。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "Family Returning Home",
+        "title_t": {
+          "zh": "家人回家"
+        },
+        "lines": [
+          {
+            "text": "When blossoms open, neighbours share tea, cakes, and sweets freely.",
+            "cue": "tea_pour",
+            "t": {
+              "zh": "桂花一开，邻居大方分享茶、糕点和甜甜的桂花糖。"
+            }
+          },
+          {
+            "text": "Lanes smell like honey, and every door stands open to passersby.",
+            "t": {
+              "zh": "小巷飘着蜜香，每扇门都为路过的人开着。"
+            }
+          },
+          {
+            "text": "Raft men slow their poles to trade news with strangers on bridges.",
+            "cue": "fishing_boats_return",
+            "t": {
+              "zh": "筏工放慢竹篙，和桥上的陌生人聊几句新鲜事。"
+            }
+          },
+          {
+            "text": "Nobody hurries past a guest here without an invitation to sit.",
+            "t": {
+              "zh": "在这儿，谁也不会匆匆路过客人，总请他坐一坐。"
+            }
+          },
+          {
+            "text": "From these sweet smelling hills comes one song: all people drift one river.",
+            "t": {
+              "zh": "在这飘香的群山里，传出一首歌，全人类都漂在同一条江上。"
+            }
+          },
+          {
+            "text": "A slow pole, a waved hello, and strangers leave as friends.",
+            "t": {
+              "zh": "竹篙一慢，一声问候，陌生人离开时成了朋友。"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "beijing": {
+    "phrase": {
+      "local": "你好",
+      "latin": "Ni hao",
+      "meaning": "Hello"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "Our Hutong Yard",
+        "title_t": {
+          "zh": "胡同小院"
+        },
+        "lines": [
+          {
+            "text": "Grey brick lanes wind past red lacquered doors older than memory.",
+            "t": {
+              "zh": "灰砖小巷弯弯曲曲，穿过一扇扇比记忆还老的红漆大门。"
+            }
+          },
+          {
+            "text": "These courtyard homes shelter families for more than seven hundred years.",
+            "t": {
+              "zh": "这些四合院庇护了一代代人家，已经七百多年了。"
+            }
+          },
+          {
+            "text": "Neighbours perch on small stools, trading news over steaming cups.",
+            "cue": "tea_pour",
+            "t": {
+              "zh": "邻居们坐小马扎上，就着热茶聊新鲜事。"
+            }
+          },
+          {
+            "text": "Park your bicycle by the wall and greet every cat by name.",
+            "cue": "greeting_bow",
+            "t": {
+              "zh": "把自行车靠墙停好，和每一只猫打招呼，叫得出它们的名字。"
+            }
+          },
+          {
+            "text": "Come inside for tea, because the kettle already sings for you.",
+            "t": {
+              "zh": "进来喝杯茶吧，水壶已经为你唱起歌了。"
+            }
+          },
+          {
+            "text": "Alley life grows through the Yuan years, twelve seventy one onward.",
+            "t": {
+              "zh": "胡同生活从元朝长起，从一二七一年开始。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "Prayers for Harvest",
+        "title_t": {
+          "zh": "为丰收祈祷"
+        },
+        "lines": [
+          {
+            "text": "The Temple of Heaven rises in fourteen twenty under the Yongle emperor.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "zh": "永乐年间，公元一四二零年，天坛拔地而起。"
+            }
+          },
+          {
+            "text": "Ming and Qing emperors pray here each year for generous harvests.",
+            "t": {
+              "zh": "明清皇帝每年都来，祈求风调雨顺、五谷丰登。"
+            }
+          },
+          {
+            "text": "The blue tiled hall floats above three white marble terraces.",
+            "t": {
+              "zh": "蓝色琉璃瓦的大殿，高高坐在三层白色石台上。"
+            }
+          },
+          {
+            "text": "Press your ear to the round Echo Wall and hear whispers travel.",
+            "t": {
+              "zh": "把耳朵贴上圆圆的回音壁，听听悄悄话是怎样传过去的。"
+            }
+          },
+          {
+            "text": "Children press their ears to the wall and giggle at travelling whispers.",
+            "t": {
+              "zh": "孩子们把小耳朵贴在墙上，听着传来的悄悄话咯咯笑。"
+            }
+          },
+          {
+            "text": "The round hall rises thirty eight metres, praying to the sky itself.",
+            "t": {
+              "zh": "圆形大殿高高升起三十八米，向苍天祈祷。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "Painted Faces",
+        "title_t": {
+          "zh": "大花脸"
+        },
+        "lines": [
+          {
+            "text": "Painted faces crowd this stage, with high sleeves and thundering drums.",
+            "cue": "drum_circle",
+            "t": {
+              "zh": "花脸挤满了戏台，水袖高扬，锣鼓隆隆。"
+            }
+          },
+          {
+            "text": "Songs from many regions blend into one dazzling opera born right here.",
+            "t": {
+              "zh": "各地的小调融在一起，就在这里唱成了一出绚丽的京剧。"
+            }
+          },
+          {
+            "text": "Drums and clappers drive tales of heroes, clowns, and clever ghosts.",
+            "cue": "folk_dance",
+            "t": {
+              "zh": "锣鼓檀板推故事，有英雄、小丑，还有机灵鬼怪。"
+            }
+          },
+          {
+            "text": "In twenty ten, the world inscribes it as living heritage for all humanity.",
+            "t": {
+              "zh": "二零一零年，它被列入人类非物质文化遗产。"
+            }
+          },
+          {
+            "text": "Theatres still fill nightly, and every gasp lands exactly on cue.",
+            "cue": "lanterns_rise",
+            "t": {
+              "zh": "戏园子如今夜夜满座，每一声惊叹都恰好落在点子上。"
+            }
+          },
+          {
+            "text": "Two hundred years of painted faces, and the drums never stop.",
+            "t": {
+              "zh": "两百年的花脸，锣鼓从没停过。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "Our Alley, Our Home",
+        "title_t": {
+          "zh": "胡同就是家"
+        },
+        "lines": [
+          {
+            "text": "The alley feels like home itself, as much as the house behind the door.",
+            "t": {
+              "zh": "胡同就像家本身，和门后的小屋一样亲。"
+            }
+          },
+          {
+            "text": "Scallion pancakes travel over walls, and football gets argued over tea.",
+            "cue": "tea_pour",
+            "t": {
+              "zh": "葱油饼翻墙头送来送去，喝着茶也为足球争红脸。"
+            }
+          },
+          {
+            "text": "Every cat answers to its name, and every dog knows the bicycles.",
+            "cue": "cyclists",
+            "t": {
+              "zh": "每只猫都认得自己的名字，每条狗都认得胡同里的自行车。"
+            }
+          },
+          {
+            "text": "New towers rise around, but the courtyard heart beats the same.",
+            "t": {
+              "zh": "周围盖起了一座座高楼，可四合院的心跳还是老样子。"
+            }
+          },
+          {
+            "text": "Loud, warm, and always ready, an extra stool waits by the door.",
+            "t": {
+              "zh": "热热闹闹、随时待客，家门口总备着一张多余的小马扎。"
+            }
+          },
+          {
+            "text": "Seven hundred years of neighbours, and the kettle still sings.",
+            "t": {
+              "zh": "七百年的邻居，水壶还在唱歌。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "The Axis Is World Heritage",
+        "title_t": {
+          "zh": "中轴线成了世界遗产"
+        },
+        "lines": [
+          {
+            "text": "In July twenty twenty four, the Central Axis joins the World Heritage list.",
+            "cue": "fireworks",
+            "t": {
+              "zh": "二零二四年七月，北京中轴线列入世界遗产名录。"
+            }
+          },
+          {
+            "text": "Seven point eight kilometres run from drum towers to the old south gate.",
+            "t": {
+              "zh": "从钟鼓楼到南边的老城门，整整七点八公里。"
+            }
+          },
+          {
+            "text": "It becomes China's fifty ninth treasure, and bells ring across the city.",
+            "cue": "drum_circle",
+            "t": {
+              "zh": "它成了中国的第五十九处世界遗产，钟声响遍全城。"
+            }
+          },
+          {
+            "text": "Lions dance in the streets while the whole city walks the axis together.",
+            "t": {
+              "zh": "大街上舞起狮子，全城人一起走上中轴线。"
+            }
+          },
+          {
+            "text": "History lines up straight here, and strollers walk down its middle.",
+            "cue": "dragon_dance",
+            "t": {
+              "zh": "历史在这里排成一条直线，散步的人就走在正中间。"
+            }
+          },
+          {
+            "text": "Seven point eight kilometres link fifteen groups of old towers and gates.",
+            "t": {
+              "zh": "七点八公里连起十五组古塔和城门。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "The Eagle and the Chicks",
+        "title_t": {
+          "zh": "老鹰捉小鸡"
+        },
+        "lines": [
+          {
+            "text": "One eagle swoops while a mother hen spreads wide to guard her line.",
+            "cue": "eagle",
+            "t": {
+              "zh": "一只老鹰俯冲下来，鸡妈妈张开翅膀，紧紧护住身后的队伍。"
+            }
+          },
+          {
+            "text": "Chicks cling to each other behind her, squealing with every near miss.",
+            "t": {
+              "zh": "小鸡们在她身后紧紧拉着衣角，每次差点被抓都尖叫起来。"
+            }
+          },
+          {
+            "text": "The eagle circles cleverly, feints left, then dashes for the last chick.",
+            "cue": "eagle",
+            "t": {
+              "zh": "老鹰机灵地绕圈，先往左虚晃一下，再猛扑向最后那只小鸡。"
+            }
+          },
+          {
+            "text": "Tagged chicks swap roles with joy, and the whole game begins again.",
+            "t": {
+              "zh": "被抓到的小鸡开开心心换上新角色，游戏又从头开始。"
+            }
+          },
+          {
+            "text": "Courtyards across the capital still echo with this happy screaming.",
+            "t": {
+              "zh": "京城各院子里，至今回荡着快乐的尖叫声。"
+            }
+          },
+          {
+            "text": "The hen spreads wide, and no eagle passes her wings.",
+            "t": {
+              "zh": "鸡妈妈张开翅膀，老鹰休想从她翅下经过。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "An Extra Stool by the Door",
+        "title_t": {
+          "zh": "门口多一张马扎"
+        },
+        "lines": [
+          {
+            "text": "An extra stool always waits by the door for whoever passes by.",
+            "t": {
+              "zh": "家门口，总有一张多余的小马扎，等着路过的人。"
+            }
+          },
+          {
+            "text": "Scallion pancakes travel over the wall to neighbours who smell them first.",
+            "cue": "picnic",
+            "t": {
+              "zh": "谁先闻到葱油饼的香味，饼就翻过墙头送到谁家。"
+            }
+          },
+          {
+            "text": "Nobody argues long here, because tea cools faster than tempers do.",
+            "t": {
+              "zh": "在这里谁也不吵长架，因为茶凉得比火气还快。"
+            }
+          },
+          {
+            "text": "Newcomers get taught every cat's name before the week's end.",
+            "t": {
+              "zh": "新搬来的人，一星期内就能叫出每只猫的名字。"
+            }
+          },
+          {
+            "text": "From the grey brick alley waves one greeting: every stranger arrives as a neighbour.",
+            "t": {
+              "zh": "从灰砖胡同里飘出一句问候，每个陌生人到来时，都是邻居。"
+            }
+          },
+          {
+            "text": "The kettle sings for strangers too, before the first hello.",
+            "cue": "tea_pour",
+            "t": {
+              "zh": "水壶也为陌生人歌唱，在第一声问候之前。"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "dunhuang": {
+    "phrase": {
+      "local": "欢迎",
+      "latin": "Huan ying",
+      "meaning": "Welcome"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "Caves in the Cliffs",
+        "title_t": {
+          "zh": "峭壁上的石窟"
+        },
+        "lines": [
+          {
+            "text": "An oasis glows green between tall dunes, with painted caves in the cliffs.",
+            "cue": "desert_wind",
+            "t": {
+              "zh": "高高的沙丘之间，一块绿洲闪着光，峭壁上藏着画满壁画的石窟。"
+            }
+          },
+          {
+            "text": "Four hundred and ninety two grottoes honeycomb the rock with murals.",
+            "t": {
+              "zh": "四百九十二个洞窟布满崖壁，像蜂巢一样缀满壁画。"
+            }
+          },
+          {
+            "text": "Smiling clay figures wait inside, lit by one small lamp at a time.",
+            "t": {
+              "zh": "微笑的泥塑在里面等着，一次只点一盏小灯照亮它们。"
+            }
+          },
+          {
+            "text": "Tie your scarf against the sand and step into the cool dark.",
+            "t": {
+              "zh": "系紧围巾挡住风沙，一脚踏进清凉的黑暗里。"
+            }
+          },
+          {
+            "text": "A thousand years of colour sleep here, waiting for your eyes.",
+            "t": {
+              "zh": "一千年的色彩在这里沉睡，等着你的眼睛来唤醒。"
+            }
+          },
+          {
+            "text": "Crescent Lake glows below the singing dunes, two thousand years unbroken.",
+            "cue": "waterfall_mist",
+            "t": {
+              "zh": "鸣沙山下月牙泉闪着光，两千年不断流。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "A Thousand Years of Paint",
+        "title_t": {
+          "zh": "一千年的丹青"
+        },
+        "lines": [
+          {
+            "text": "Monks begin carving here in the fourth century, one cave at a time.",
+            "cue": "desert_wind",
+            "t": {
+              "zh": "早在公元四世纪，僧人们就从这里开始，一个洞一个洞地开凿。"
+            }
+          },
+          {
+            "text": "For a thousand years each dynasty adds its own greens and golds.",
+            "t": {
+              "zh": "一千年来，每个朝代都添上自己的青绿和金黄。"
+            }
+          },
+          {
+            "text": "Kings, merchants, and pilgrims pay for walls of paradise before crossing.",
+            "cue": "market_wakes",
+            "t": {
+              "zh": "国王、商人、香客们赶路前，都捐钱画下满墙极乐世界。"
+            }
+          },
+          {
+            "text": "One sealed cave hides tens of thousands of scrolls until nineteen hundred.",
+            "t": {
+              "zh": "一座封存的石窟藏着几万卷经书，直到一九零零年才重见天日。"
+            }
+          },
+          {
+            "text": "The desert keeps secrets well, and this one waited a thousand years.",
+            "t": {
+              "zh": "大漠最会保守秘密，这个秘密一等就是一千年。"
+            }
+          },
+          {
+            "text": "Sixteen kingdoms paint these walls, from the fourth century to the Yuan.",
+            "t": {
+              "zh": "十六个朝代在这里作画，从四世纪画到元朝。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "The First Printed Book",
+        "title_t": {
+          "zh": "第一本印出来的书"
+        },
+        "lines": [
+          {
+            "text": "This desert hides the oldest dated printed book in the world.",
+            "cue": "lanterns_rise",
+            "t": {
+              "zh": "这片大漠里，藏着全世界有确切年份的最早印本书。"
+            }
+          },
+          {
+            "text": "The Diamond Sutra rolls off the blocks in eight six eight.",
+            "t": {
+              "zh": "金刚经在八六八年雕版印出。"
+            }
+          },
+          {
+            "text": "A man named Wang Jie pays for it to honour his parents.",
+            "t": {
+              "zh": "一位名叫王玠的人出钱印它，为了报答父母的恩情。"
+            }
+          },
+          {
+            "text": "Six hundred years before Gutenberg, ancestors print words by the thousand.",
+            "t": {
+              "zh": "比古登堡早六百年，老祖宗一次就印出成千上万的字。"
+            }
+          },
+          {
+            "text": "Ink, paper, and patience beat the desert's thirst for forgetting.",
+            "t": {
+              "zh": "墨、纸和耐心，打败了大漠让人遗忘的干渴。"
+            }
+          },
+          {
+            "text": "One carved block prints a thousand words, and the desert keeps them safe.",
+            "t": {
+              "zh": "一块雕版印出千言万语，大漠把它们好好收藏。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "Oasis People",
+        "title_t": {
+          "zh": "绿洲人家"
+        },
+        "lines": [
+          {
+            "text": "Life runs between tall dunes and one stubborn green spring.",
+            "cue": "desert_wind",
+            "t": {
+              "zh": "日子住在高高的沙丘之间，守着一眼倔强的清泉。"
+            }
+          },
+          {
+            "text": "Strangers get greeted like returning travellers, dusty boots and all.",
+            "t": {
+              "zh": "陌生人上门，就当远行的亲人回家，鞋上带土也亲。"
+            }
+          },
+          {
+            "text": "Noodles and tea get shared first, then every guest gets pointed toward sunset caves.",
+            "cue": "tea_pour",
+            "t": {
+              "zh": "面条和热茶先端上桌，再指引每位客人去看晚霞中的石窟。"
+            }
+          },
+          {
+            "text": "The desert teaches patience, and the murals teach that beauty needs centuries.",
+            "t": {
+              "zh": "大漠教会我们耐心，壁画告诉我们，美需要几百年养成。"
+            }
+          },
+          {
+            "text": "Evenings end with sand in shoes and colour in dreams.",
+            "t": {
+              "zh": "每个傍晚结束时，鞋里装满沙子，梦里装满色彩。"
+            }
+          },
+          {
+            "text": "Dust on the boots, songs on the lips, and murals in the heart.",
+            "t": {
+              "zh": "靴上沾尘，嘴里哼歌，心里装着壁画。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "The Caves Go Digital",
+        "title_t": {
+          "zh": "石窟走进数字世界"
+        },
+        "lines": [
+          {
+            "text": "In January twenty twenty five, the province promises to bring relics home digitally.",
+            "t": {
+              "zh": "二零二五年一月，省里承诺用数字技术把文物带回家。"
+            }
+          },
+          {
+            "text": "Artists image every brushstroke in two and three dimensions for the future.",
+            "t": {
+              "zh": "艺术家们把每一笔壁画都拍成二维和三维的影像，留给未来。"
+            }
+          },
+          {
+            "text": "Hundreds of painted caves already wait in the Digital Dunhuang library.",
+            "t": {
+              "zh": "几百个彩绘洞窟，已经在数字敦煌图书馆里等着大家。"
+            }
+          },
+          {
+            "text": "Soon anyone on Earth can wander these cliffs from their own room.",
+            "t": {
+              "zh": "不久，地球上任何人都能坐在自家屋里，漫步这些峭壁。"
+            }
+          },
+          {
+            "text": "A thousand years of paint now travels at the speed of light.",
+            "cue": "shooting_star",
+            "t": {
+              "zh": "一千年的丹青，如今以光的速度旅行。"
+            }
+          },
+          {
+            "text": "Two hundred ninety five caves recorded by May twenty twenty four.",
+            "t": {
+              "zh": "到二零二四年五月，已经记录了二百九十五个洞窟。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Arrows Into the Pot",
+        "title_t": {
+          "zh": "往壶里投箭"
+        },
+        "lines": [
+          {
+            "text": "Long ago, players tossed arrows at a tall pot.",
+            "t": {
+              "zh": "很久以前，人们爱把箭往高高的壶里投。"
+            }
+          },
+          {
+            "text": "The old Book of Rites sets it down as a polite contest.",
+            "cue": "greeting_bow",
+            "t": {
+              "zh": "古老的礼记里，就把它记成一项讲礼貌的比赛。"
+            }
+          },
+          {
+            "text": "Host and guest take turns, with crooked arrows and all.",
+            "t": {
+              "zh": "主人和客人轮流上场，哪怕箭投歪了也没关系。"
+            }
+          },
+          {
+            "text": "Children here still throw for the closest landing, laughing at wild bounces.",
+            "t": {
+              "zh": "这里的孩子如今还比谁投得最近，看着乱蹦的箭哈哈大笑。"
+            }
+          },
+          {
+            "text": "Manners matter as much as aim, so bow before you throw.",
+            "cue": "greeting_bow",
+            "t": {
+              "zh": "礼貌和准头一样重要，所以投之前先鞠个躬。"
+            }
+          },
+          {
+            "text": "Four arrows a round, and every hall keeps its own tall pot.",
+            "t": {
+              "zh": "每轮四支箭，每个厅堂都有自己的高壶。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "Like Returning Travellers",
+        "title_t": {
+          "zh": "像迎接归人"
+        },
+        "lines": [
+          {
+            "text": "Strangers arrive dusty, and get greeted like returning travellers.",
+            "t": {
+              "zh": "客人一身尘土，被像迎接归家的亲人一样迎接。"
+            }
+          },
+          {
+            "text": "Noodles and tea appear first, because questions can wait their turn.",
+            "t": {
+              "zh": "面条和热茶先上桌，因为问题可以慢慢再问。"
+            }
+          },
+          {
+            "text": "Then every guest gets pointed toward the caves glowing at sunset.",
+            "cue": "lanterns_rise",
+            "t": {
+              "zh": "然后每位客人被指引，去看晚霞中发光的石窟。"
+            }
+          },
+          {
+            "text": "The oasis shares its shade with anyone the desert sends along.",
+            "t": {
+              "zh": "绿洲把阴凉分给每一个大漠送来的人。"
+            }
+          },
+          {
+            "text": "From this green spring in the sand, one memory stays: kindness never runs dry.",
+            "cue": "waterfall_mist",
+            "t": {
+              "zh": "在这沙漠中的清泉边，留下一眼泉的记忆，善意永远不会干涸。"
+            }
+          },
+          {
+            "text": "The well rope never rests here, because thirst never sleeps.",
+            "t": {
+              "zh": "这里的井绳从不休息，因为口渴从不睡觉。"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "hangzhou": {
+    "phrase": {
+      "local": "请喝茶",
+      "latin": "Qing he cha",
+      "meaning": "Please have some tea"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "City of West Lake",
+        "title_t": {
+          "zh": "西湖之城"
+        },
+        "lines": [
+          {
+            "text": "Two long causeways cross shining water under willows and peach trees.",
+            "cue": "fishing_boats_return",
+            "t": {
+              "zh": "两条长堤跨过波光湖水，柳树桃树垂在一旁。"
+            }
+          },
+          {
+            "text": "Pagodas crown the hills while poets picnic where you now stand.",
+            "cue": "picnic",
+            "t": {
+              "zh": "宝塔戴在群山头顶，诗人们曾在你站的地方野餐。"
+            }
+          },
+          {
+            "text": "Rent a bicycle at dusk and taste the new tea by the shore.",
+            "cue": "cyclists",
+            "t": {
+              "zh": "黄昏租一辆自行车，在湖边尝一口新茶。"
+            }
+          },
+          {
+            "text": "Watch the lights come on across the lake like slow fireflies.",
+            "cue": "fireflies",
+            "t": {
+              "zh": "看对岸的灯一盏盏亮起来，像慢悠悠的萤火虫。"
+            }
+          },
+          {
+            "text": "A thousand years of visitors sigh here, and now you join them.",
+            "t": {
+              "zh": "一千年来的游人都在这里轻轻叹息，如今你也加入了他们。"
+            }
+          },
+          {
+            "text": "Three small islands float like dishes on the wide green table.",
+            "t": {
+              "zh": "三座小岛像碟子，浮在宽宽的绿桌面上。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "The Poets' Causeways",
+        "title_t": {
+          "zh": "诗人的长堤"
+        },
+        "lines": [
+          {
+            "text": "Two poet governors dredge this shallow lake and raise its long causeways.",
+            "t": {
+              "zh": "两位诗人太守疏浚了这片浅湖，修起了长长的湖堤。"
+            }
+          },
+          {
+            "text": "Bai Juyi and Su Dongpo plant willows and write poems that travel China.",
+            "t": {
+              "zh": "白居易和苏东坡种下杨柳，写下传遍中国的诗篇。"
+            }
+          },
+          {
+            "text": "Their verses make this lake famous, and the causeways still carry their names.",
+            "cue": "fishing_boats_return",
+            "t": {
+              "zh": "他们的诗让这湖出了名，长堤至今还用着他们的名字。"
+            }
+          },
+          {
+            "text": "In twenty eleven, the world honours the whole landscape of lake and hills.",
+            "t": {
+              "zh": "二零一一年，西湖连同群山一起被列入世界遗产。"
+            }
+          },
+          {
+            "text": "Tea gardens count as heritage too, because leaves shape this shore.",
+            "cue": "picnic",
+            "t": {
+              "zh": "茶园也算遗产的一部分，因为是茶叶塑造了这片湖岸。"
+            }
+          },
+          {
+            "text": "Su Shi builds his causeway in ten eighty nine, stone by smiling stone.",
+            "t": {
+              "zh": "苏东坡在一零八九年修起长堤，一石一笑。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "Woven Silk",
+        "title_t": {
+          "zh": "织丝绸"
+        },
+        "lines": [
+          {
+            "text": "Hangzhou weaves silk for centuries, fine enough to grace festival robes.",
+            "cue": "market_wakes",
+            "t": {
+              "zh": "杭州织了几百年的丝绸，精细到能做节日的礼服。"
+            }
+          },
+          {
+            "text": "Worms, reels, dyes, and looms grow into one complete riverside craft.",
+            "t": {
+              "zh": "蚕、缫丝、染色、织机，长成江畔一门完整的手艺。"
+            }
+          },
+          {
+            "text": "The world inscribes this silk craft as heritage in two thousand and nine.",
+            "t": {
+              "zh": "二零零九年，这门丝织手艺被列入世界非物质文化遗产。"
+            }
+          },
+          {
+            "text": "Old looms still click in the museum beside the lake today.",
+            "t": {
+              "zh": "湖边的博物馆里，老织机至今还在咔哒作响。"
+            }
+          },
+          {
+            "text": "Every scarf here carries a thousand caterpillars' worth of patience.",
+            "cue": "butterflies",
+            "t": {
+              "zh": "这里的每条丝巾，都藏着上千条蚕儿攒下的耐心。"
+            }
+          },
+          {
+            "text": "The silk museum stands by the lake, looms still clicking inside.",
+            "t": {
+              "zh": "丝绸博物馆站在湖边，里面的织机还在咔哒响。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "Our Year Is Tea",
+        "title_t": {
+          "zh": "我们的一年是茶"
+        },
+        "lines": [
+          {
+            "text": "Spring sends whole families uphill to pick the tender top leaves.",
+            "cue": "tea_pour",
+            "t": {
+              "zh": "春天一到，全家人都上山，采最嫩的芽头。"
+            }
+          },
+          {
+            "text": "Two leaves and a bud fill each basket before the sun climbs high.",
+            "t": {
+              "zh": "太阳升高之前，两叶一芽装满了每只竹篮。"
+            }
+          },
+          {
+            "text": "The new brew gets drunk with roasted chestnuts while still warm.",
+            "t": {
+              "zh": "新茶趁热喝，还要配上烤得香喷喷的栗子。"
+            }
+          },
+          {
+            "text": "At dusk walkers stroll the causeways, arguing which garden blooms best.",
+            "cue": "blossom_fall",
+            "t": {
+              "zh": "黄昏人们在堤上散步，争论哪家园子开得最美。"
+            }
+          },
+          {
+            "text": "Everyone gets welcomed at this lake, and nobody stays a stranger.",
+            "t": {
+              "zh": "来这湖边的人都受欢迎，谁也不会一直是陌生人。"
+            }
+          },
+          {
+            "text": "The first pick before the spring rains brings the sweetest price.",
+            "t": {
+              "zh": "春雨前的第一拨采摘，带着最甜的身价。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "A Whale from Hangzhou",
+        "title_t": {
+          "zh": "来自杭州的鲸鱼"
+        },
+        "lines": [
+          {
+            "text": "In January twenty twenty five, a small local team shares a clever model freely.",
+            "cue": "shooting_star",
+            "t": {
+              "zh": "二零二五年一月，本地一家小团队免费分享了一个聪明的模型。"
+            }
+          },
+          {
+            "text": "Its little blue whale tops the app charts within days of release.",
+            "t": {
+              "zh": "它的小蓝鲸标志发布几天，就登上了应用榜首。"
+            }
+          },
+          {
+            "text": "Programmers everywhere download it free, students and teachers first.",
+            "t": {
+              "zh": "各地的程序员免费下载它，学生和老师先用上。"
+            }
+          },
+          {
+            "text": "The quiet lakeside city suddenly shakes the entire tech world awake.",
+            "t": {
+              "zh": "安静的湖畔小城，一下子震醒了整个科技圈。"
+            }
+          },
+          {
+            "text": "Poets once launched verses here, and now ideas launch instead.",
+            "cue": "lanterns_rise",
+            "t": {
+              "zh": "从前诗人在这里放飞诗句，如今在这里放飞想法。"
+            }
+          },
+          {
+            "text": "Apps around the world copy the whale, the lake barely ripples.",
+            "t": {
+              "zh": "全世界的软件都学这条鲸鱼，湖面几乎没起波澜。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Little Aeroplanes",
+        "title_t": {
+          "zh": "小飞机"
+        },
+        "lines": [
+          {
+            "text": "Little aeroplanes stand ready on the board, engines humming with mischief.",
+            "cue": "chess_in_park",
+            "t": {
+              "zh": "小飞机排好队，马达哼哼响，透着调皮劲儿。"
+            }
+          },
+          {
+            "text": "Each player hurries two planes home around the paper skies.",
+            "t": {
+              "zh": "每位玩家赶着两架小飞机，绕过纸的天空飞回家。"
+            }
+          },
+          {
+            "text": "Friendly corners launch you forward while friends bump you back.",
+            "t": {
+              "zh": "友好的角落送你往前飞，朋友却把你撞回起点。"
+            }
+          },
+          {
+            "text": "The game grows in the twentieth century from India's racing Ludo.",
+            "t": {
+              "zh": "这个游戏在二十世纪从印度的陆多棋演变而来。"
+            }
+          },
+          {
+            "text": "It now counts among China's classic modern board games for rainy days.",
+            "cue": "passing_shower",
+            "t": {
+              "zh": "如今它是下雨天中国家庭最经典的棋盘游戏之一。"
+            }
+          },
+          {
+            "text": "Jungle and Luzhanqi sit beside it on the rainy day shelf.",
+            "t": {
+              "zh": "斗兽棋和陆战棋挨着它，摆在雨天架子上。"
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "Please Have Some Tea",
+        "title_t": {
+          "zh": "请喝杯茶"
+        },
+        "lines": [
+          {
+            "text": "The first spring tea never gets drunk alone, but shared with guests.",
+            "cue": "tea_pour",
+            "t": {
+              "zh": "头春茶从不一个人独享，一定要和客人一起喝。"
+            }
+          },
+          {
+            "text": "Please have some tea opens every visit, and refills never stop coming.",
+            "t": {
+              "zh": "请喝茶是每次见面的开场白，续水从来不停。"
+            }
+          },
+          {
+            "text": "Chestnuts roast while stories stretch, and the lake listens along.",
+            "t": {
+              "zh": "栗子烤着，故事讲着，湖水也陪着一起听。"
+            }
+          },
+          {
+            "text": "Boats slow for waving strangers, because everyone here belongs to the shore.",
+            "cue": "fishing_boats_return",
+            "t": {
+              "zh": "船会为挥手的陌生人慢下来，因为在这里，人人都属于湖岸。"
+            }
+          },
+          {
+            "text": "From this misty lake comes one cup for all: humanity drinks together.",
+            "cue": "lotus_bloom",
+            "t": {
+              "zh": "在这烟雨湖畔，斟出一杯，全人类共饮一杯茶。"
+            }
+          },
+          {
+            "text": "West Lake's water brews the tea it serves, a perfect circle.",
+            "t": {
+              "zh": "用西湖水泡茶待客，多么圆满。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

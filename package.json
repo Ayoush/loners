@@ -1,0 +1,25 @@
+{
+  "name": "loners",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler d1 execute DB --local --file worker/schema.sql --yes && (vite --port 5190 --strictPort & wrangler dev --port 8795)",
+    "build": "tsc --noEmit && tsc --noEmit -p worker && vite build",
+    "test": "node --test 'src/**/*.test.ts'",
+    "play": "vite build && wrangler d1 execute DB --local --file worker/schema.sql --yes && wrangler dev --port 8795"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261125.1",
+    "@types/three": "^0.170.0",
+    "playwright-core": "^1.65.1",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6",
+    "wrangler": "^4.168.0"
+  },
+  "license": "AGPL-3.0-only",
+  "description": "A free multiplayer globe: travel to a country, hear its story, play its local games with whoever is there.",
+  "repository": "github:Ayoush/loners"
+}

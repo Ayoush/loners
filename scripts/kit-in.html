@@ -1,0 +1,154 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>kit IN stage</title>
+<style>
+html,body{margin:0;height:100%;background:#10141c;overflow:hidden}
+#app{position:fixed;inset:0}
+#bar{position:fixed;left:0;right:0;bottom:0;background:rgba(10,14,20,.82);color:#fbf4e4;
+ font:13px/1.4 system-ui,sans-serif;padding:8px 12px;display:flex;gap:12px;align-items:center;z-index:5}
+#bar input[type=range]{flex:1}
+#bars{position:fixed;left:0;right:0;height:0;z-index:4;pointer-events:none}
+#bars.top{top:0}#bars.bot{bottom:0}
+.lb{background:#000}
+#bubs{position:fixed;inset:0;pointer-events:none;z-index:3;overflow:hidden}
+.bub{position:absolute;transform:translate(-50%,-100%);background:#fbf4e4;color:#17212b;
+ border-radius:10px;padding:3px 9px;font:600 14px/1.3 "Mukta",system-ui,sans-serif;white-space:nowrap}
+#meta{position:fixed;top:8px;left:10px;color:#fbf4e4;font:12px monospace;z-index:5;
+ background:rgba(10,14,20,.7);padding:4px 8px;border-radius:6px}
+</style>
+</head><body>
+<div id="app"></div><div id="bubs"></div>
+<div id="bars" class="top lb"></div><div id="bars2"></div>
+<div id="meta"></div>
+<div id="bar"><span id="lbl"></span><input id="scrub" type="range" min="0" max="1000" value="0"><span id="t"></span></div>
+<script type="module">
+import * as THREE from 'three';
+import { kit } from '/src/journey/kits/in.ts';
+import { makeCharacter } from '/src/place/characters.ts';
+const q = new URLSearchParams(location.search);
+const ch = q.get('ch') || 'welcome';
+const idx = Number(q.get('i') || '0');
+const shotNo = Number(q.get('s') || '-1');
+const T = q.get('t') !== null ? Number(q.get('t')) : -1;
+
+const app = document.getElementById('app');
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+app.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(kit.land.sky.horizon);
+scene.fog = new THREE.Fog(new THREE.Color(kit.land.sky.horizon), 60, 450);
+const camera = new THREE.PerspectiveCamera(55, innerWidth / innerHeight, 0.1, 800);
+// Gradient sky dome from the kit's own sky colours.
+{
+  const top = new THREE.Color(kit.land.sky.top), hor = new THREE.Color(kit.land.sky.horizon);
+  const sg = new THREE.SphereGeometry(600, 16, 12);
+  const cols = [];
+  const pa = sg.attributes.position;
+  const c = new THREE.Color();
+  for (let i = 0; i < pa.count; i++) {
+    const k = THREE.MathUtils.clamp(pa.getY(i) / 600, -0.1, 1);
+    c.copy(hor).lerp(top, Math.pow(Math.max(0, k), 0.6));
+    cols.push(c.r, c.g, c.b);
+  }
+  sg.setAttribute('color', new THREE.BufferAttribute(new Float32Array(cols), 3));
+  const dome = new THREE.Mesh(sg, new THREE.MeshBasicMaterial({ vertexColors: true, side: THREE.BackSide, fog: false }));
+  scene.add(dome);
+}
+const sun = new THREE.DirectionalLight(new THREE.Color(kit.land.sky.sun), 2.4);
+sun.position.set(30, 26, 18);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+sun.shadow.camera.left = -25; sun.shadow.camera.right = 25;
+sun.shadow.camera.top = 25; sun.shadow.camera.bottom = -25;
+scene.add(sun, new THREE.HemisphereLight(0xbfd8f2, 0x5a6e35, 0.6));
+
+// Stand-in ground + road along X.
+const ground = new THREE.Mesh(new THREE.CircleGeometry(60, 40),
+  new THREE.MeshStandardMaterial({ color: new THREE.Color(kit.land.ground[0]), roughness: 1 }));
+ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+const road = new THREE.Mesh(new THREE.PlaneGeometry(220, 3.4),
+  new THREE.MeshStandardMaterial({ color: new THREE.Color(kit.land.road), roughness: 1 }));
+road.rotation.x = -Math.PI / 2; road.position.set(0, 0.02, 14); road.receiveShadow = true; scene.add(road);
+// Flora both sides of the road, horizon silhouettes.
+{
+  let s = 12345;
+  const rng = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  kit.land.flora(scene, -110, 110, rng, () => 0);
+  kit.land.horizon?.(scene);
+}
+
+const builders = ch === 'flora' ? null : ch === 'border' ? [kit.border] : kit.scenes[ch];
+const bubs = document.getElementById('bubs');
+function proj(x, y, z) {
+  const v = new THREE.Vector3(x, y, z).project(camera);
+  return [(v.x * 0.5 + 0.5) * innerWidth, (-v.y * 0.5 + 0.5) * innerHeight];
+}
+const ctx = {
+  root: new THREE.Group(), heightAt: () => 0, makeCharacter,
+  phrase: { local: 'नमस्ते', latin: 'Namaste' },
+  say(rig, text, seconds = 5) {
+    const el = document.createElement('div');
+    el.className = 'bub'; el.textContent = text; bubs.appendChild(el);
+    const p = rig.root.position;
+    const tick = () => {
+      const [x, y] = proj(p.x, p.y + (rig.headHeight || 1.6) + 0.35, p.z);
+      el.style.left = x + 'px'; el.style.top = y + 'px';
+    };
+    tick(); rig.root.userData.bub = tick;
+    setTimeout(() => el.remove(), seconds * 1000);
+  },
+  sound() {}, rng: (() => { let a = 999; return () => (a = (a * 16807) % 2147483647) / 2147483647; })(),
+  radius: 14,
+};
+scene.add(ctx.root);
+let staged = null, dur = 30;
+if (builders) {
+  staged = builders[Math.min(idx, builders.length - 1)](ctx);
+  dur = staged.duration;
+  staged.start();
+}
+const lbl = document.getElementById('lbl'), tm = document.getElementById('t');
+const scrub = document.getElementById('scrub');
+lbl.textContent = ch + ' #' + idx;
+let t = 0, playing = T < 0, last = performance.now();
+if (T >= 0) scrub.value = String((T / dur) * 1000);
+addEventListener('keydown', (e) => { if (e.key === ' ') playing = !playing; });
+scrub.addEventListener('input', () => { t = (Number(scrub.value) / 1000) * dur; });
+const meta = document.getElementById('meta');
+const clock = new THREE.Clock();
+function frame() {
+  requestAnimationFrame(frame);
+  const dt = Math.min(0.05, clock.getDelta());
+  if (playing && staged) {
+    t += dt;
+    if (t > dur) t = 0;
+    scrub.value = String((t / dur) * 1000);
+  } else if (staged && T < 0) {
+    t = (Number(scrub.value) / 1000) * dur;
+  }
+  if (T >= 0) t = T;
+  if (staged) staged.update(t, dt);
+  ctx.root.traverse((o) => { if (o.userData.bub) o.userData.bub(); });
+  // Camera: follow this scene's shots (or the forced ?s= shot).
+  let shots = staged ? staged.shots : [];
+  if (shotNo >= 0 && shots[shotNo]) shots = [shots[shotNo]];
+  let hit = shots.find((s) => t >= s.from && t <= s.to) || shots[shots.length - 1];
+  if (hit) {
+    const f = hit.cam(THREE.MathUtils.clamp(t, hit.from, hit.to));
+    camera.position.copy(f.pos); camera.lookAt(f.look);
+    if (f.fov) { camera.fov = f.fov; camera.updateProjectionMatrix(); }
+  } else { camera.position.set(0, 8, 30); camera.lookAt(0, 1, 0); }
+  renderer.render(scene, camera);
+  tm.textContent = t.toFixed(1) + 's / ' + dur.toFixed(0) + 's';
+  meta.textContent = `${renderer.info.render.calls} calls ${Math.round(renderer.info.render.triangles / 1000)}k tris`;
+  window.I = { ch, idx, t: Math.round(t * 10) / 10, calls: renderer.info.render.calls, tris: renderer.info.render.triangles };
+}
+frame();
+</script>
+</body></html>

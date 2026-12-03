@@ -1,0 +1,1013 @@
+{
+  "paris": {
+    "phrase": {
+      "local": "Bonjour",
+      "latin": "Bon-ZHOOR",
+      "meaning": "Good day, I am glad to see you"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "The lawn by the tower",
+        "title_t": {
+          "fr": "La pelouse près de la tour"
+        },
+        "lines": [
+          {
+            "text": "Welcome to Paris, city of light and long green lawns.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "fr": "Bienvenue à Paris, ville de lumière et de grandes pelouses vertes."
+            }
+          },
+          {
+            "text": "You stand on the great grass by the Iron Lady herself.",
+            "t": {
+              "fr": "Vous êtes sur la grande pelouse, au pied de la Dame de fer elle-même."
+            }
+          },
+          {
+            "text": "Carousels turn, chestnut trees rustle, and boats slide along the river below.",
+            "t": {
+              "fr": "Les manèges tournent, les marronniers bruissent, et les bateaux glissent sur le fleuve en contrebas."
+            }
+          },
+          {
+            "text": "Seven million visitors climb her every year, yet the grass always saves room for you.",
+            "cue": "picnic",
+            "t": {
+              "fr": "Sept millions de visiteurs la gravissent chaque année, et pourtant la pelouse garde toujours une place pour vous."
+            }
+          },
+          {
+            "text": "Come, sit here, and listen while the city hums.",
+            "t": {
+              "fr": "Venez, asseyez-vous ici, et écoutez la ville chanter doucement."
+            }
+          },
+          {
+            "text": "No other paid monument on Earth draws a longer queue.",
+            "t": {
+              "fr": "Aucun autre monument payant au monde n'attire une plus longue file."
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "The tower of the fair",
+        "title_t": {
+          "fr": "La tour de la grande fête"
+        },
+        "lines": [
+          {
+            "text": "The tower above you was the gateway to the great fair of eighteen eighty nine.",
+            "t": {
+              "fr": "La tour au-dessus de vous était la porte de la grande fête de mille huit cent quatre-vingt-neuf."
+            }
+          },
+          {
+            "text": "It rose for the eighteen eighty nine fair, built in just over two years.",
+            "cue": "fireworks",
+            "t": {
+              "fr": "Elle s'élevait pour la fête de mille huit cent quatre-vingt-neuf, bâtie en à peine plus de deux ans."
+            }
+          },
+          {
+            "text": "Gustave Eiffel raised her from eighteen eighty seven to the spring of eighteen eighty nine.",
+            "t": {
+              "fr": "Gustave Eiffel l'a élevée de mille huit cent quatre-vingt-sept au printemps de mille huit cent quatre-vingt-neuf."
+            }
+          },
+          {
+            "text": "At three hundred and thirty metres she stood the tallest ever built.",
+            "t": {
+              "fr": "Haute de trois cent trente mètres, elle était la plus haute construction jamais bâtie."
+            }
+          },
+          {
+            "text": "Since nineteen ninety one she belongs to the world, treasured with the Seine shores.",
+            "t": {
+              "fr": "Depuis mille neuf cent quatre-vingt-onze, elle appartient au monde entier, chérie avec les rives de la Seine."
+            }
+          },
+          {
+            "text": "Two years of rivets, and Paris learns to love iron lace.",
+            "t": {
+              "fr": "Deux ans de rivets, et Paris apprend à aimer la dentelle de fer."
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "The night movies were born",
+        "title_t": {
+          "fr": "La nuit où le cinéma est né"
+        },
+        "lines": [
+          {
+            "text": "Step into December of eighteen ninety five and take a seat.",
+            "t": {
+              "fr": "Entrez en décembre mille huit cent quatre-vingt-quinze, et prenez place."
+            }
+          },
+          {
+            "text": "In a basement room off the boulevard, two brothers threaded a brand new machine.",
+            "t": {
+              "fr": "Dans une salle en sous-sol près du boulevard, deux frères ont enfilé une machine toute neuve."
+            }
+          },
+          {
+            "text": "Auguste and Louis Lumiere projected ten short films for a paying crowd.",
+            "t": {
+              "fr": "Auguste et Louis Lumière ont projeté dix petits films devant un public payant."
+            }
+          },
+          {
+            "text": "Only thirty five people paid one franc that night, yet within days all Paris wanted a seat.",
+            "cue": "starry_sky",
+            "t": {
+              "fr": "Trente-cinq personnes seulement ont payé un franc ce soir-là, et pourtant, en quelques jours, tout Paris voulait une place."
+            }
+          },
+          {
+            "text": "The movies were born here, in the dark, with live piano and gasps.",
+            "t": {
+              "fr": "Le cinéma est né ici, dans le noir, entre piano en direct et soupirs émerveillés."
+            }
+          },
+          {
+            "text": "The Grand Café hosts the show at fourteen boulevard des Capucines.",
+            "t": {
+              "fr": "Le Grand Café accueille la séance au quatorze boulevard des Capucines."
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "Our daily bread",
+        "title_t": {
+          "fr": "Notre pain de chaque jour"
+        },
+        "lines": [
+          {
+            "text": "Every morning the queue forms at the same bakery, half asleep and hopeful.",
+            "cue": "bread_oven",
+            "t": {
+              "fr": "Chaque matin, la queue s'allonge devant la même boulangerie, à moitié endormie et pleine d'espoir."
+            }
+          },
+          {
+            "text": "The baguette is not just bread here. It is a morning ritual.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "fr": "La baguette, ici, ce n'est pas que du pain. C'est un rituel du matin."
+            }
+          },
+          {
+            "text": "UNESCO agreed in twenty twenty two, listing the craft as heritage of humanity.",
+            "t": {
+              "fr": "L'UNESCO a été d'accord en deux mille vingt-deux, classant ce savoir-faire au patrimoine de l'humanité."
+            }
+          },
+          {
+            "text": "Regulars tap the crust to check the crackle, then tear the warm end on the way home.",
+            "t": {
+              "fr": "Les habitués tapotent la croûte pour vérifier le croustillant, puis croquent le quignon encore chaud sur le chemin du retour."
+            }
+          },
+          {
+            "text": "You are forgiven for doing the same. A day without the baker feels unfinished.",
+            "t": {
+              "fr": "On vous pardonne de faire pareil. Un jour sans le boulanger semble inachevé."
+            }
+          },
+          {
+            "text": "November twenty twenty two seals the honour, and the ovens glow a little prouder.",
+            "t": {
+              "fr": "Novembre deux mille vingt-deux scelle l'honneur, et les fours brillent un peu plus fiers."
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "Swimming in the Seine",
+        "title_t": {
+          "fr": "Se baigner dans la Seine"
+        },
+        "lines": [
+          {
+            "text": "Happy news from July of twenty twenty five. The river belongs to swimmers again.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "fr": "Bonne nouvelle de juillet deux mille vingt-cinq. Le fleuve appartient de nouveau aux nageurs."
+            }
+          },
+          {
+            "text": "After a great clean up, Paris opened three free bathing spots.",
+            "t": {
+              "fr": "Après un grand nettoyage, Paris a ouvert trois baignades gratuites."
+            }
+          },
+          {
+            "text": "You can swim near the tower at Grenelle, by the island, or east at Bercy.",
+            "t": {
+              "fr": "On peut nager près de la tour à Grenelle, vers l'île, ou à l'est à Bercy."
+            }
+          },
+          {
+            "text": "For the first time in more than a hundred years, since nineteen twenty three, the water is yours.",
+            "t": {
+              "fr": "Pour la première fois depuis plus de cent ans, depuis mille neuf cent vingt-trois, l'eau est à vous."
+            }
+          },
+          {
+            "text": "Look along the quays and you will see why UNESCO treasured these banks, bridge after bridge from every century.",
+            "t": {
+              "fr": "Regardez le long des quais, et vous comprendrez pourquoi l'UNESCO chérit ces rives, pont après pont, de chaque siècle."
+            }
+          },
+          {
+            "text": "Bring a towel, jump in, and wave at the tower from the middle of the river.",
+            "cue": "picnic",
+            "t": {
+              "fr": "Prenez une serviette, sautez à l'eau, et faites signe à la tour depuis le milieu du fleuve."
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "One, two, three, sun",
+        "title_t": {
+          "fr": "Un, deux, trois, soleil"
+        },
+        "lines": [
+          {
+            "text": "The statues game here is called one, two, three, sun.",
+            "t": {
+              "fr": "Le jeu de statues ici s'appelle un, deux, trois, soleil."
+            }
+          },
+          {
+            "text": "The caller faces the wall and chants in French while the rest creep closer behind.",
+            "t": {
+              "fr": "Le meneur face au mur chante en français pendant que les autres s'approchent doucement derrière."
+            }
+          },
+          {
+            "text": "When the word sun is sung, the caller spins, and every mover must freeze like a statue.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "fr": "Quand le mot soleil est chanté, le meneur se retourne, et chacun doit se figer comme une statue."
+            }
+          },
+          {
+            "text": "Anyone caught mid step walks all the way back to start, to giggles and groans.",
+            "t": {
+              "fr": "Celui qu'on surprend en plein pas retourne tout au bout, sous les rires et les soupirs."
+            }
+          },
+          {
+            "text": "The first to touch the wall becomes the caller, and the chant begins again.",
+            "t": {
+              "fr": "Le premier qui touche le mur devient meneur, et la chanson recommence."
+            }
+          },
+          {
+            "text": "Shout the three words loud, because cheating ears hear everything.",
+            "t": {
+              "fr": "Criez bien fort les trois mots, car les oreilles tricheuses entendent tout."
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "Bread is for sharing",
+        "title_t": {
+          "fr": "Le pain est fait pour être partagé"
+        },
+        "lines": [
+          {
+            "text": "Here is how Paris cares. Bread is for sharing, never for keeping.",
+            "cue": "bread_oven",
+            "t": {
+              "fr": "Voici comment Paris prend soin. Le pain est fait pour être partagé, jamais gardé."
+            }
+          },
+          {
+            "text": "The queue at the bakery looks after its own, saving places and sharing news.",
+            "t": {
+              "fr": "La queue à la boulangerie veille sur les siens, on garde les places et on partage les nouvelles."
+            }
+          },
+          {
+            "text": "Regulars tear the warm end on the way home, and hand half to whoever walks beside them.",
+            "cue": "picnic",
+            "t": {
+              "fr": "Les habitués croquent le quignon chaud sur le chemin du retour, et en offrent la moitié à qui marche près d'eux."
+            }
+          },
+          {
+            "text": "A visitor is never just a visitor. You are a neighbour for the length of a loaf.",
+            "t": {
+              "fr": "Un visiteur n'est jamais seulement un visiteur. Vous êtes un voisin le temps d'une miche."
+            }
+          },
+          {
+            "text": "From Paris to every table on earth, one family breaks the same warm bread.",
+            "t": {
+              "fr": "De Paris à chaque table du monde, une seule famille rompt le même pain chaud."
+            }
+          },
+          {
+            "text": "A warm loaf says welcome better than a thousand words.",
+            "t": {
+              "fr": "Une miche chaude dit bienvenue mieux que mille mots."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "provence": {
+    "phrase": {
+      "local": "Merci",
+      "latin": "Mair-SEE",
+      "meaning": "Thank you, from the heart"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "The humming village",
+        "title_t": {
+          "fr": "Le village qui fredonne"
+        },
+        "lines": [
+          {
+            "text": "Welcome to the lavender village, where the whole summer hums.",
+            "t": {
+              "fr": "Bienvenue dans le village de lavande, où tout l'été fredonne."
+            }
+          },
+          {
+            "text": "Cicadas sing in the plane trees, swallows stitch the evening sky, and purple rows climb the hill.",
+            "cue": "butterflies",
+            "t": {
+              "fr": "Les cigales chantent dans les platanes, les hirondelles cousent le ciel du soir, et les rangs violets grimpent la colline."
+            }
+          },
+          {
+            "text": "A Roman aqueduct guards the valley, and the boules court by the fountain is never empty for long.",
+            "t": {
+              "fr": "Un aqueduc romain garde la vallée, et le terrain de boules près de la fontaine n'est jamais vide bien longtemps."
+            }
+          },
+          {
+            "text": "Between mid June and mid July the Valensole plateau turns to a purple sea, humming with bees.",
+            "t": {
+              "fr": "De la mi-juin à la mi-juillet, le plateau de Valensole devient une mer violette qui bourdonne d'abeilles."
+            }
+          },
+          {
+            "text": "Breathe in, slow down, and stay a while. The fountain is already waiting.",
+            "cue": "picnic",
+            "t": {
+              "fr": "Respirez, ralentissez, et restez un moment. La fontaine vous attend déjà."
+            }
+          },
+          {
+            "text": "The third Sunday of July crowns the harvest with music and dancing.",
+            "cue": "folk_dance",
+            "t": {
+              "fr": "Le troisième dimanche de juillet couronne la récolte en musique et en dansant."
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "The bridge that carries water",
+        "title_t": {
+          "fr": "Le pont qui porte l'eau"
+        },
+        "lines": [
+          {
+            "text": "Near the village stands the tallest Roman aqueduct ever raised.",
+            "t": {
+              "fr": "Près du village se dresse le plus haut aqueduc romain jamais construit."
+            }
+          },
+          {
+            "text": "Two thousand years ago, engineers carried river water fifty kilometres to the city of Nimes.",
+            "cue": "waterfall_mist",
+            "t": {
+              "fr": "Il y a deux mille ans, des ingénieurs menaient l'eau du fleuve sur cinquante kilomètres jusqu'à la ville de Nîmes."
+            }
+          },
+          {
+            "text": "Three tiers of golden arches rise nearly forty nine metres, fitted with astonishing precision.",
+            "t": {
+              "fr": "Trois étages d'arches dorées s'élèvent à près de quarante-neuf mètres, ajustés avec une précision étonnante."
+            }
+          },
+          {
+            "text": "It served the city for five centuries, and the stones still stand like a giant honeycomb.",
+            "t": {
+              "fr": "Il a servi la ville pendant cinq siècles, et les pierres se dressent encore comme un géant de miel."
+            }
+          },
+          {
+            "text": "UNESCO listed it in nineteen eighty five, a wonder of the ancient world.",
+            "t": {
+              "fr": "L'UNESCO l'a classé en mille neuf cent quatre-vingt-cinq, merveille du monde antique."
+            }
+          },
+          {
+            "text": "Forty eight metres from river to top, measured stone by stone.",
+            "t": {
+              "fr": "Quarante-huit mètres du fleuve au sommet, mesurés pierre par pierre."
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "The honest soap",
+        "title_t": {
+          "fr": "Le savon honnête"
+        },
+        "lines": [
+          {
+            "text": "The coast gave the world its most honest soap.",
+            "cue": "market_wakes",
+            "t": {
+              "fr": "La côte a donné au monde son savon le plus honnête."
+            }
+          },
+          {
+            "text": "By sixteen eighty eight, the soap makers of Marseille were so famous that pure olive oil became the law.",
+            "t": {
+              "fr": "En mille six cent quatre-vingt-huit, les savonniers de Marseille étaient si célèbres que l'huile d'olive pure est devenue la loi."
+            }
+          },
+          {
+            "text": "Only pure olive oil, never animal fat, cooked in great cauldrons.",
+            "cue": "bread_oven",
+            "t": {
+              "fr": "Rien que de l'huile d'olive pure, jamais de graisse animale, cuite dans de grandes chaudières."
+            }
+          },
+          {
+            "text": "Every stamped cube carries that promise still, and one block lasts for months.",
+            "t": {
+              "fr": "Chaque cube frappé porte encore cette promesse, et un seul bloc dure des mois."
+            }
+          },
+          {
+            "text": "Grandmothers here swore by it, and hands still smell of olives and sun.",
+            "t": {
+              "fr": "Les grands-mères d'ici ne juraient que par lui, et les mains sentent encore l'olive et le soleil."
+            }
+          },
+          {
+            "text": "That law still guards every cube, three centuries later.",
+            "t": {
+              "fr": "Cette loi garde encore chaque cube, trois siècles plus tard."
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "The road of the flocks",
+        "title_t": {
+          "fr": "La route des troupeaux"
+        },
+        "lines": [
+          {
+            "text": "Every June the streets fill to cheer the flocks climbing to summer grass.",
+            "cue": "sheep_flock",
+            "t": {
+              "fr": "Chaque juin, les rues se remplissent pour applaudir les troupeaux qui montent vers les pâturages d'été."
+            }
+          },
+          {
+            "text": "More than three thousand sheep parade through town, with goats, donkeys, dogs, and shepherds in festival dress.",
+            "t": {
+              "fr": "Plus de trois mille moutons défilent dans la ville, avec chèvres, ânes, chiens et bergers en habits de fête."
+            }
+          },
+          {
+            "text": "Keepers guard this old road, honoured by UNESCO in twenty twenty three.",
+            "t": {
+              "fr": "Des gardiens veillent sur cette vieille route, honorée par l'UNESCO en deux mille vingt-trois."
+            }
+          },
+          {
+            "text": "When the bells fade up the valley, everyone knows summer has truly begun.",
+            "t": {
+              "fr": "Quand les cloches s'éloignent dans la vallée, chacun sait que l'été a vraiment commencé."
+            }
+          },
+          {
+            "text": "Then the square dances till the cicadas give up and join in.",
+            "cue": "folk_dance",
+            "t": {
+              "fr": "Alors la place danse jusqu'à ce que les cigales abandonnent et se joignent à la fête."
+            }
+          },
+          {
+            "text": "Saint-Rémy dresses for the parade, and the whole town smells of wool.",
+            "t": {
+              "fr": "Saint-Rémy s'habille pour le défilé, et toute la ville sent la laine."
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "A star on earth",
+        "title_t": {
+          "fr": "Une étoile sur terre"
+        },
+        "lines": [
+          {
+            "text": "Big science is rising here in Provence, and all eyes watch the cranes turn.",
+            "t": {
+              "fr": "La grande science s'élève ici en Provence, et tous les regards suivent les grues qui tournent."
+            }
+          },
+          {
+            "text": "In April of twenty twenty five, engineers lowered the first giant ring of a star machine into its cradle.",
+            "t": {
+              "fr": "En avril deux mille vingt-cinq, des ingénieurs ont descendu le premier anneau géant d'une machine-étoile dans son berceau."
+            }
+          },
+          {
+            "text": "Thirty five nations are building this fusion heart together, hoping to light homes with the power of the sun.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "fr": "Trente-cinq nations construisent ensemble ce cœur de fusion, espérant éclairer les maisons avec la force du soleil."
+            }
+          },
+          {
+            "text": "The giant ring slid into place three weeks early, a performance the director called a record.",
+            "t": {
+              "fr": "L'anneau géant s'est mis en place trois semaines en avance, une performance que le directeur a appelée un record."
+            }
+          },
+          {
+            "text": "Dream of the day the lavender dries under light borrowed from a star.",
+            "cue": "starry_sky",
+            "t": {
+              "fr": "Rêvez du jour où la lavande séchera sous une lumière empruntée à une étoile."
+            }
+          },
+          {
+            "text": "Saint-Paul-lès-Durance hosts the star machine, proud and careful.",
+            "t": {
+              "fr": "Saint-Paul-lès-Durance accueille la machine-étoile, fière et soigneuse."
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Petanque at the fountain",
+        "title_t": {
+          "fr": "La pétanque à la fontaine"
+        },
+        "lines": [
+          {
+            "text": "The game here is petanque, born right here in nineteen hundred and seven.",
+            "t": {
+              "fr": "Le jeu d'ici, c'est la pétanque, née ici même en mille neuf cent sept."
+            }
+          },
+          {
+            "text": "In the fishing town of La Ciotat, Jules Lenoir, stiff with rheumatism, stopped running up to throw.",
+            "t": {
+              "fr": "Dans le port de pêche de La Ciotat, Jules Lenoir, raidi par les rhumatismes, a cessé de courir pour lancer."
+            }
+          },
+          {
+            "text": "He tossed his steel balls from a painted circle instead, and the whole dusty square approved.",
+            "t": {
+              "fr": "Il a lancé ses boules d'acier depuis un cercle tracé, et toute la place poussiéreuse a approuvé."
+            }
+          },
+          {
+            "text": "Now children and grandparents share the court, aiming their boules at the little wooden jack.",
+            "cue": "picnic",
+            "t": {
+              "fr": "Aujourd'hui enfants et grands-parents partagent le terrain, visant leurs boules vers le petit cochonnet de bois."
+            }
+          },
+          {
+            "text": "Closest ball takes the point, and the whole square argues about it with a smile.",
+            "t": {
+              "fr": "La boule la plus proche marque le point, et toute la place en débat avec le sourire."
+            }
+          },
+          {
+            "text": "Young players grow from benjamins to juniors today.",
+            "t": {
+              "fr": "Les jeunes joueurs grandissent des benjamins aux juniors aujourd'hui."
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "No gate stays shut",
+        "title_t": {
+          "fr": "Aucun portail ne reste fermé"
+        },
+        "lines": [
+          {
+            "text": "Here is how Provence cares. When the lavender ripens, no gate stays shut.",
+            "cue": "butterflies",
+            "t": {
+              "fr": "Voici comment la Provence prend soin. Quand la lavande mûrit, aucun portail ne reste fermé."
+            }
+          },
+          {
+            "text": "Farmers open their gates and breathe out perfume with their distilleries, welcoming every walker.",
+            "t": {
+              "fr": "Les fermiers ouvrent leurs grilles et partagent le parfum de leurs distilleries, accueillant chaque promeneur."
+            }
+          },
+          {
+            "text": "At the July festival, neighbours share bread, olives, and honey from the same purple fields.",
+            "cue": "market_wakes",
+            "t": {
+              "fr": "À la fête de juillet, les voisins partagent pain, olives et miel venus des mêmes champs violets."
+            }
+          },
+          {
+            "text": "A stranger leaves with a sprig in the buttonhole and honey on the fingers.",
+            "t": {
+              "fr": "L'étranger repart avec un brin à la boutonnière et du miel plein les doigts."
+            }
+          },
+          {
+            "text": "From the purple hills to every home on earth, one family gathers at the same summer table.",
+            "cue": "picnic",
+            "t": {
+              "fr": "Des collines violettes à chaque maison du monde, une seule famille se rassemble à la même table d'été."
+            }
+          },
+          {
+            "text": "Perfume follows walkers home, and the summer follows the perfume.",
+            "t": {
+              "fr": "Le parfum suit les promeneurs jusque chez eux, et l'été suit le parfum."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "montsaintmichel": {
+    "phrase": {
+      "local": "Bienvenue",
+      "latin": "Byan-vuh-NOO",
+      "meaning": "Welcome, come right in"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "The rock in the tides",
+        "title_t": {
+          "fr": "Le rocher dans les marées"
+        },
+        "lines": [
+          {
+            "text": "Welcome to the rock in the tides, rising from miles of shining sand.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "fr": "Bienvenue sur le rocher dans les marées, dressé au milieu de kilomètres de sable brillant."
+            }
+          },
+          {
+            "text": "Twice a day the sea races back to hug it, and gulls cry over the ramparts.",
+            "cue": "waves_crash",
+            "t": {
+              "fr": "Deux fois par jour, la mer revient vite l'enlacer, et les mouettes crient au-dessus des remparts."
+            }
+          },
+          {
+            "text": "Sheep graze the salty meadows below, and the abbey glows gold at the very top.",
+            "cue": "sheep_flock",
+            "t": {
+              "fr": "Les moutons broutent les prés salés en bas, et l'abbaye brille d'or tout en haut."
+            }
+          },
+          {
+            "text": "The sea can rush in as fast as a galloping horse, climbing fourteen metres up the rock.",
+            "t": {
+              "fr": "La mer peut monter aussi vite qu'un cheval au galop, grimpant de quatorze mètres le long du rocher."
+            }
+          },
+          {
+            "text": "Come barefoot across the sands with a guide, climb the winding street, and look out to forever.",
+            "t": {
+              "fr": "Venez pieds nus sur les sables avec un guide, montez la rue qui serpente, et regardez jusqu'à l'infini."
+            }
+          },
+          {
+            "text": "Seals rest on the sandbanks, and curlews stitch the evening air.",
+            "t": {
+              "fr": "Les phoques se reposent sur les bancs de sable, et les courlis cousent l'air du soir."
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "A thousand years of pilgrims",
+        "title_t": {
+          "fr": "Mille ans de pèlerins"
+        },
+        "lines": [
+          {
+            "text": "For a thousand years, pilgrims have climbed this rock, and the abbey grew with their prayers.",
+            "t": {
+              "fr": "Depuis mille ans, les pèlerins gravissent ce rocher, et l'abbaye a grandi avec leurs prières."
+            }
+          },
+          {
+            "text": "Church upon crypt upon chapel rose between the eleventh and the sixteenth centuries.",
+            "t": {
+              "fr": "Église sur crypte sur chapelle se sont élevées entre le onzième et le seizième siècle."
+            }
+          },
+          {
+            "text": "At the very top stands a golden archangel, ninety two metres over the bay.",
+            "t": {
+              "fr": "Tout en haut se dresse un archange doré, à quatre-vingt-douze mètres au-dessus de la baie."
+            }
+          },
+          {
+            "text": "Travellers, traders, and pilgrims have all passed through its gates.",
+            "t": {
+              "fr": "Voyageurs, marchands et pèlerins ont tous franchi ses portes."
+            }
+          },
+          {
+            "text": "UNESCO listed the mount and its bay in nineteen seventy nine, calling the abbey the wonder of the west.",
+            "t": {
+              "fr": "L'UNESCO a classé le mont et sa baie en mille neuf cent soixante-dix-neuf, nommant l'abbaye merveille de l'Occident."
+            }
+          },
+          {
+            "text": "Fifteen metres of tide return twice daily, among the highest in France.",
+            "cue": "waves_crash",
+            "t": {
+              "fr": "Quinze mètres de marée reviennent deux fois par jour, parmi les plus hauts de France."
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "The omelette of the mount",
+        "title_t": {
+          "fr": "L'omelette du mont"
+        },
+        "lines": [
+          {
+            "text": "In eighteen eighty eight, a cook named Annette Poulard opened her inn by the great gate.",
+            "cue": "bread_oven",
+            "t": {
+              "fr": "En mille huit cent quatre-vingt-huit, une cuisinière nommée la mère Poulard a ouvert son auberge près de la grande porte."
+            }
+          },
+          {
+            "text": "Pilgrims arrived hungry off the sands, so she beat eggs in copper bowls to a cloud.",
+            "t": {
+              "fr": "Les pèlerins arrivaient affamés des sables, alors elle battait les œufs en nuages dans des bassines de cuivre."
+            }
+          },
+          {
+            "text": "She cooked them fast and golden over a wood fire, and the hungry never waited long.",
+            "t": {
+              "fr": "Elle les cuisait vite et dorés au feu de bois, et les affamés n'attendaient jamais longtemps."
+            }
+          },
+          {
+            "text": "Chefs have copied her for more than a hundred years, but only here does it taste of sea wind.",
+            "cue": "desert_wind",
+            "t": {
+              "fr": "Les chefs la copient depuis plus de cent ans, mais c'est seulement ici qu'elle a goût de vent marin."
+            }
+          },
+          {
+            "text": "Come hungry, like the very first pilgrims, and leave with a warm and happy heart.",
+            "t": {
+              "fr": "Venez affamés, comme les tout premiers pèlerins, et repartez le cœur chaud et content."
+            }
+          },
+          {
+            "text": "Her inn still stands by the gate, serving clouds to hungry walkers.",
+            "t": {
+              "fr": "Son auberge se dresse encore près de la porte, servant des nuages aux marcheurs affamés."
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "Shepherds of the salty grass",
+        "title_t": {
+          "fr": "Bergers de l'herbe salée"
+        },
+        "lines": [
+          {
+            "text": "They are shepherds of the salty grass, reading the sky the way grandparents did.",
+            "cue": "sheep_flock",
+            "t": {
+              "fr": "Ce sont des bergers de l'herbe salée, qui lisent le ciel comme le faisaient les grands-parents."
+            }
+          },
+          {
+            "text": "Their sheep graze the herbus, the meadows the highest tides wash with salt.",
+            "t": {
+              "fr": "Leurs moutons broutent les herbus, ces prés que les plus hautes marées lavent de sel."
+            }
+          },
+          {
+            "text": "Twice a day the shepherds watch the water and move the flocks before it returns.",
+            "cue": "waves_crash",
+            "t": {
+              "fr": "Deux fois par jour, les bergers surveillent l'eau et déplacent les troupeaux avant son retour."
+            }
+          },
+          {
+            "text": "Their lamb carries the protected name, tender and faintly of the sea.",
+            "t": {
+              "fr": "Leur agneau porte le nom protégé, tendre avec un léger goût de mer."
+            }
+          },
+          {
+            "text": "Taste it once, and you will understand the patience, the pride, and the tides.",
+            "t": {
+              "fr": "Goûtez-le une fois, et vous comprendrez la patience, la fierté et les marées."
+            }
+          },
+          {
+            "text": "Lambs graze seventy days on salt grass before earning the name.",
+            "t": {
+              "fr": "Les agneaux paissent soixante-dix jours l'herbe salée avant de mériter le nom."
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "A festival of light",
+        "title_t": {
+          "fr": "Une fête de lumière"
+        },
+        "lines": [
+          {
+            "text": "Lovely news from the summer of twenty twenty six. The region throws open a festival of light.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "fr": "Jolie nouvelle de l'été deux mille vingt-six. La région a ouvert une fête de lumière."
+            }
+          },
+          {
+            "text": "Seventy five art projects bloomed in forty three towns, from great museums to tiny village halls.",
+            "cue": "blossom_fall",
+            "t": {
+              "fr": "Soixante-quinze œuvres d'art ont fleuri dans quarante-trois villes, des grands musées aux petites salles de village."
+            }
+          },
+          {
+            "text": "It marked a hundred years since Claude Monet, who painted his light on the cliffs and water.",
+            "t": {
+              "fr": "Elle marquait les cent ans de Claude Monet, qui a peint sa lumière sur les falaises et l'eau."
+            }
+          },
+          {
+            "text": "Some one and a half million visitors came to look, and to paint a little themselves.",
+            "t": {
+              "fr": "Près d'un million et demi de visiteurs sont venus regarder, et peindre un peu eux-mêmes."
+            }
+          },
+          {
+            "text": "Bring a brush, borrow the light, and leave a little colour behind.",
+            "t": {
+              "fr": "Apportez un pinceau, empruntez la lumière, et laissez un peu de couleur derrière vous."
+            }
+          },
+          {
+            "text": "The twenty ninth of May opens the gates, and September closes them gently.",
+            "t": {
+              "fr": "Le vingt-neuf mai ouvre les portes, et septembre les referme doucement."
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "La marelle",
+        "title_t": {
+          "fr": "La marelle"
+        },
+        "lines": [
+          {
+            "text": "The hopping game here is la marelle, chalked on every playground in France.",
+            "t": {
+              "fr": "Le jeu à cloche-pied d'ici, c'est la marelle, tracée à la craie sur chaque cour de France."
+            }
+          },
+          {
+            "text": "You toss a flat stone onto the numbered squares, then hop on one foot toward heaven.",
+            "cue": "starry_sky",
+            "t": {
+              "fr": "On lance un palet sur les cases numérotées, puis on saute à cloche-pied vers le ciel."
+            }
+          },
+          {
+            "text": "Both feet may rest only on the wide earth and sky squares, and never on a line.",
+            "t": {
+              "fr": "Les deux pieds ne peuvent se poser que sur les larges cases de terre et de ciel, jamais sur une ligne."
+            }
+          },
+          {
+            "text": "A wobble sends you back to the start, to cheers, chalk dust, and try again.",
+            "t": {
+              "fr": "Un faux pas vous renvoie au départ, sous les bravos, la poussière de craie, et on recommence."
+            }
+          },
+          {
+            "text": "The child who clears every square first wins, hopping home like a champion.",
+            "t": {
+              "fr": "L'enfant qui termine toutes les cases en premier gagne, et rentre en sautillant comme un champion."
+            }
+          },
+          {
+            "text": "Roman travellers chalk the first squares, two thousand years ago.",
+            "t": {
+              "fr": "Les voyageurs romains tracent les premières cases, il y a deux mille ans."
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "No pilgrim climbs unfed",
+        "title_t": {
+          "fr": "Aucun pèlerin ne monte sans manger"
+        },
+        "lines": [
+          {
+            "text": "Here is how the mount cares. For a thousand years, no pilgrim has climbed unfed.",
+            "cue": "bread_oven",
+            "t": {
+              "fr": "Voici comment le mont prend soin. Depuis mille ans, aucun pèlerin ne monte sans manger."
+            }
+          },
+          {
+            "text": "Inns by the gate still feed hungry arrivals first and ask questions later.",
+            "t": {
+              "fr": "Les auberges près de la porte nourrissent encore les arrivants affamés d'abord, et posent les questions après."
+            }
+          },
+          {
+            "text": "Shepherds share the high path, guides lend a hand across the flats, and every bell rings welcome.",
+            "cue": "sheep_flock",
+            "t": {
+              "fr": "Les bergers partagent le haut sentier, les guides tendent la main sur les sables, et chaque cloche sonne bienvenue."
+            }
+          },
+          {
+            "text": "Strangers arrive tired and leave as friends, carrying omelette warmth down the hill.",
+            "t": {
+              "fr": "Les étrangers arrivent fatigués et repartent amis, emportant la chaleur de l'omelette en bas de la colline."
+            }
+          },
+          {
+            "text": "From the tidal rock to every shore on earth, one family keeps a light on for travellers.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "fr": "Du rocher des marées à chaque rivage du monde, une seule famille garde une lumière allumée pour les voyageurs."
+            }
+          },
+          {
+            "text": "The gate never locks at supper time, and the bowls never empty.",
+            "t": {
+              "fr": "La porte ne se verrouille jamais à l'heure du souper, et les bols ne se vident jamais."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

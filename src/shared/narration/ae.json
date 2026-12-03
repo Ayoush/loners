@@ -1,0 +1,208 @@
+{
+  "dubai": [
+    {
+      "id": "dubai-welcome",
+      "kind": "welcome",
+      "title": "Where Dubai Began",
+      "text": "Welcome to the Creek, where Dubai began. Wooden abras ferry people across the water for a single dirham, dhows unload beside the old souks, and wind towers rise over lanes of coral stone houses. Stand on the wharf at dusk and you can smell spice, salt, and diesel. This is the old heart beating inside a new city.",
+      "source": "https://whc.unesco.org/en/tentativelists/5662"
+    },
+    {
+      "id": "dubai-history",
+      "kind": "history",
+      "title": "Pearls and Trade Winds",
+      "text": "Dubai grew from this creek, a sheltered inlet some fourteen kilometres long. A Venetian pearl merchant wrote about its pearling beds as early as fifteen eighty seven, and in eighteen thirty three some eight hundred Bani Yas tribespeople settled its banks. Pearls and trade winds turned a fishing village into a port the whole Gulf knew.",
+      "source": "https://whc.unesco.org/en/tentativelists/5662"
+    },
+    {
+      "id": "dubai-beauty",
+      "kind": "beauty",
+      "title": "Pink Against the Towers",
+      "text": "At the head of the creek lies a green surprise, the Ras Al Khor sanctuary, where thousands of greater flamingos feed in the shallows with skyscrapers behind them. The wetland is protected under the Ramsar Convention, and more than three thousand flamingos have been counted here. Come at golden hour, when the whole flock glows pink.",
+      "source": "https://rsis.ramsar.org/sites/default/files/rsiswp_search/exports/Ramsar-Sites-annotated-summary-United-Arab-Emirates.pdf"
+    },
+    {
+      "id": "dubai-invention",
+      "kind": "invention",
+      "title": "Chocolate from Camel Milk",
+      "text": "Dubai invented a new kind of chocolate. In two thousand eight, a Dubai company spent four years learning to turn camel milk into smooth milk chocolate, the first of its kind anywhere. The camels live on a local farm, and the bars now travel the world as the taste of the desert.",
+      "source": "https://www.schokoladenmuseum.de/en/blog/al-nassma-15-years-of-camel-milk-chocolate/"
+    },
+    {
+      "id": "dubai-today",
+      "kind": "today",
+      "title": "A Reef for the Future",
+      "text": "In April twenty twenty four, Dubai launched Dubai Reef, the largest project of its kind in the world. Twenty thousand specially shaped reef modules will be lowered into the sea over four years, giving fish and coral new homes. Underwater footage released in July twenty twenty five already shows sea life settling in.",
+      "source": "https://www.dubaidet.gov.ae/newsroom/press-releases/2024/04/dubai-reef-inauguration?print"
+    },
+    {
+      "id": "dubai-people",
+      "kind": "people",
+      "title": "Children of the Creek",
+      "text": "We are children of the creek and the sea, traders and hosts by habit. We start the day with dates and Arabic coffee, close deals with a handshake and a story, and treat a guest like family within the hour. Old Dubai is our memory and new Dubai is our pride, and we love them both the same.",
+      "source": "https://whc.unesco.org/en/tentativelists/5662"
+    },
+    {
+      "id": "dubai-game",
+      "kind": "game",
+      "title": "Al Ghommaidah",
+      "text": "Al Ghommaidah is the Gulf's blindfold chase, played by children across the Emirates for generations. One child covers their eyes while the others clap, sing, and call out to confuse them. Whoever gets caught takes the blindfold next, so the best listeners never stay blindfolded for long.",
+      "source": "https://view.genially.com:443/5fc33658c4fe941003b2c9b9"
+    }
+  ],
+  "abudhabi": [
+    {
+      "id": "abudhabi-welcome",
+      "kind": "welcome",
+      "title": "The Cultural Shore",
+      "text": "Welcome to Abu Dhabi's cultural shore, where a floating lace dome rises from the sea. The Corniche curves past white sand and calm water, mangrove channels hide herons and crabs, and the galleries invite slow looking. Walk softly here, look closely, and let the city set your pace.",
+      "source": "https://visitabudhabi.ae/en/things-to-do/culture/museums-and-art/louvre-abu-dhabi"
+    },
+    {
+      "id": "abudhabi-history",
+      "kind": "history",
+      "title": "The White Fort",
+      "text": "The city's oldest building is Qasr Al Hosn, a coral stone watchtower raised around the seventeen nineties. The Bani Yas tribe built it to guard the island's only fresh water well, and the settlement grew up in its shade. In twenty eighteen the fort reopened as a museum, and its sun hardened walls still tell the story.",
+      "source": "https://experienceabudhabi.com/qasr-al-hosn/"
+    },
+    {
+      "id": "abudhabi-beauty",
+      "kind": "beauty",
+      "title": "Two Green Worlds",
+      "text": "Just outside the city, two green worlds wait. Mangrove National Park spreads seven square miles of tidal channels, best seen by kayak past herons and crabs. Further inland, Al Wathba wetland holds great flocks of greater flamingos, pink against the desert. Bring quiet, and both places will show you everything.",
+      "source": "https://www.nationalgeographic.com/travel/article/abu-dhabi-national-parks-wilderness-reserves"
+    },
+    {
+      "id": "abudhabi-invention",
+      "kind": "invention",
+      "title": "A Museum Like Rain",
+      "text": "Abu Dhabi built the Arab world's first universal museum, the Louvre Abu Dhabi, opened in twenty seventeen. Its vast silvery dome, a hundred and eighty metres across, floats over white galleries like a palm frond roof. Sunlight falls through the pattern onto the visitors below, and the art inside tells one shared human story.",
+      "source": "https://visitabudhabi.ae/en/things-to-do/culture/museums-and-art/louvre-abu-dhabi"
+    },
+    {
+      "id": "abudhabi-today",
+      "kind": "today",
+      "title": "Clean Power Day and Night",
+      "text": "In September twenty twenty four, the fourth reactor at Barakah switched on, completing the Arab world's first nuclear power station. The four units now supply about a quarter of the country's electricity without carbon smoke. It is enough clean power for some sixteen million electric cars, and it runs day and night.",
+      "source": "https://u.ae/en/information-and-services/environment-and-energy/water-and-energy/types-of-energy-sources/nuclear-energy"
+    },
+    {
+      "id": "abudhabi-people",
+      "kind": "people",
+      "title": "The Majlis Habit",
+      "text": "We keep the majlis habit: the door open, the coffee hot, the conversation long. We are sea people and desert people at once, and we measure wealth in guests, not things. If you sit with us, you will hear about pearl divers and poets, and you will leave with sand in your shoes.",
+      "source": "https://abudhabiculture.ae/en/cultural-resources/publications/emirati-traditional-games"
+    },
+    {
+      "id": "abudhabi-game",
+      "kind": "game",
+      "title": "Al Teela",
+      "text": "Al Teela is the Emirates' marble game, played with small glass marbles in dust circles for generations. Children crouch low, steady one hand on the ground, and flick their shooter with care. It takes focus and a steady hand to knock a rival marble clean out of the ring.",
+      "source": "https://www.live-uae.com/en/article/516/popular-games-in-the-uae-the-most-famous-traditional-games-and-their-old-names"
+    }
+  ],
+  "liwa": [
+    {
+      "id": "liwa-welcome",
+      "kind": "welcome",
+      "title": "Deep in Bedouin Country",
+      "text": "Welcome to Liwa, a green ribbon of farms at the edge of the Empty Quarter. Orange dunes rise behind the palm gardens like frozen waves, camels cross the road at their own pace, and the quiet stretches for miles. The air smells of dust and dates. You are deep in Bedouin country now.",
+      "source": "https://visitabudhabi.ae/en/things-to-do/nature-and-wildlife/natural-wonders/tel-moreeb"
+    },
+    {
+      "id": "liwa-history",
+      "kind": "history",
+      "title": "The Oasis of Roots",
+      "text": "Liwa is the ancestral home of the Bani Yas tribes, who farmed dates here from the fifteen hundreds using water hidden under the sand. The ruling families of both Abu Dhabi and Dubai trace their roots to this oasis. In seventeen sixty one, tribesmen travelling from Liwa found fresh water on Abu Dhabi island, and the coast's great story began.",
+      "source": "https://yeppa.com/destinations/liwa-oasis"
+    },
+    {
+      "id": "liwa-beauty",
+      "kind": "beauty",
+      "title": "The Tallest Dune",
+      "text": "The dunes here are the tallest in the country. Tel Moreeb rises more than three hundred metres with a fifty degree face, so steep that festival races climb it every season. Walk partway up at sunset and the sand turns from gold to rose to violet under your feet.",
+      "source": "https://visitabudhabi.ae/en/things-to-do/nature-and-wildlife/natural-wonders/tel-moreeb"
+    },
+    {
+      "id": "liwa-invention",
+      "kind": "invention",
+      "title": "Robots on Racing Camels",
+      "text": "Camel racing here is steered by robots. Since two thousand five, small remote controlled riders have sat on racing camels, worked by owners driving alongside the track. Engineers in the Gulf built them to keep the ancient sport alive in modern hands, and the camels run as fast as ever.",
+      "source": "https://www.newscientist.com/article/1920771/robot-camel-jockeys-take-to-the-track"
+    },
+    {
+      "id": "liwa-today",
+      "kind": "today",
+      "title": "The Date Festival",
+      "text": "In July twenty twenty five, Liwa City hosted the twenty first Liwa Date Festival, with farmers showing prize bunches of Khalas, Dabbas, and Fard dates. More than eight million dirhams in prizes celebrated the harvest, alongside auctions, crafts, and falconry. The date palm feeds us, shades us, and still brings the whole oasis together.",
+      "source": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-mansour-bin-zayed-21st-liwa-date-festival-to-take-place-in-al-dhafra-region/"
+    },
+    {
+      "id": "liwa-people",
+      "kind": "people",
+      "title": "Oasis People",
+      "text": "We are oasis people: we know every palm in the garden and every camel by name. We greet you with dates and coffee before we ask your name, and we mean it when we say stay for dinner. The desert taught us patience, and the harvest taught us to share.",
+      "source": "https://bookmysafari.ae/guide/bedouin-culture-uae/"
+    },
+    {
+      "id": "liwa-game",
+      "kind": "game",
+      "title": "Al Dasees",
+      "text": "Al Dasees is the Emirates' own hide and seek, played by groups of three or more among dunes and houses. One child searches and tries to catch the others, while everyone else hides, dodges, and runs. The dunes of Liwa make the hiding very good and the seeking very hard.",
+      "source": "https://www.live-uae.com/en/article/516/popular-games-in-the-uae-the-most-famous-traditional-games-and-their-old-names"
+    }
+  ],
+  "_games": {
+    "dubai": {
+      "id": "ghommaidah",
+      "engine": "blind",
+      "name": "Al Ghommaidah",
+      "localName": "الغميضة",
+      "blurb": "Blindfolded, catch your friends by their claps and calls.",
+      "how": [
+        "Seeker: follow the footstep ripples and walk into someone to catch them.",
+        "Everyone else: sneak close, tap Poke or press Space, then run.",
+        "Caught players take the blindfold. First to five pokes wins."
+      ],
+      "opts": {},
+      "seats": [2, 16],
+      "fill": 6,
+      "secs": 90,
+      "source": "https://view.genially.com:443/5fc33658c4fe941003b2c9b9"
+    },
+    "abudhabi": {
+      "id": "teela",
+      "engine": "toss",
+      "name": "Al Teela",
+      "localName": "التيلة",
+      "blurb": "Flick your shooter and knock every marble out of the ring.",
+      "how": [
+        "Flick your shooter into the ring. Knock a target marble clean out to score.",
+        "Each knockout scores one and you shoot again from where your shooter stops.",
+        "Outside the ring means back to the line. Empty the ring or lead at the whistle."
+      ],
+      "opts": { "mode": "marble" },
+      "seats": [1, 8],
+      "fill": 4,
+      "secs": 180,
+      "source": "https://www.live-uae.com/en/article/516/popular-games-in-the-uae-the-most-famous-traditional-games-and-their-old-names"
+    },
+    "liwa": {
+      "id": "dasees",
+      "engine": "jail",
+      "name": "Al Dasees",
+      "localName": "الدسيس",
+      "blurb": "Hide among the dunes, dodge the seeker, free your friends.",
+      "how": [
+        "Runners scatter while the seeker counts, then hide.",
+        "Caught runners wait at the base. A free runner touching the base frees them all.",
+        "Runners win if anyone is still free at the whistle. Nothing to tap."
+      ],
+      "opts": {},
+      "seats": [2, 16],
+      "fill": 8,
+      "secs": 120,
+      "source": "https://sih.shj.ae/house-of-traditional-games"
+    }
+  }
+}

@@ -1,0 +1,1005 @@
+{
+  "masada": {
+    "phrase": {
+      "local": "שלום",
+      "latin": "sha-LOM",
+      "meaning": "Peace be with you"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "Hello from the salt sea",
+        "title_t": {
+          "he": "שלום לכם מחוף ים המלח"
+        },
+        "lines": [
+          {
+            "text": "Welcome to the shore of the salt sea, glittering turquoise between white salt flowers.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "he": "ברוכים הבאים לחוף של ים המלח, טורקיז נוצץ בין פרחי מלח לבנים."
+            }
+          },
+          {
+            "text": "Above it rises the flat topped rock of Masada, and ibex pick their way along the cliffs.",
+            "cue": "ibex",
+            "t": {
+              "he": "מעליו מתרומם הסלע שטוח הראש של מצדה, ויעלים מפלסים את דרכם לאורך הצוקים."
+            }
+          },
+          {
+            "text": "Date palms rustle in the hot wind, and the water is so salty you cannot sink.",
+            "t": {
+              "he": "דקלי תמר מרשרשים ברוח החמה, והמים כל כך מלוחים שאי אפשר לשקוע."
+            }
+          },
+          {
+            "text": "This is the lowest water on earth, nine times saltier than the ocean, and it holds you like a hand.",
+            "t": {
+              "he": "אלו המים הנמוכים בעולם, מלוחים פי תשעה מהאוקיינוס, והם מחזיקים אתכם כמו יד."
+            }
+          },
+          {
+            "text": "Float a while, travellers, and look up at the fortress. It has waited two thousand years for you.",
+            "t": {
+              "he": "צופו קצת, מטיילים, והביטו למעלה אל המצודה. היא חיכתה לכם אלפיים שנה."
+            }
+          },
+          {
+            "text": "The surface sits four hundred thirty metres below the sea, the lowest open water on Earth.",
+            "t": {
+              "he": "פני המים נמצאים ארבע מאות שלושים מטר מתחת לפני הים, המים הפתוחים הנמוכים בעולם."
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "Herod's desert fortress",
+        "title_t": {
+          "he": "מצודת המדבר של הורדוס"
+        },
+        "lines": [
+          {
+            "text": "Above you stands the desert fortress of King Herod, built more than two thousand years ago.",
+            "cue": "desert_wind",
+            "t": {
+              "he": "מעליכם עומדת מצודת המדבר של המלך הורדוס, שנבנתה לפני יותר מאלפיים שנה."
+            }
+          },
+          {
+            "text": "It crowns a rock four hundred metres over the plain, six hundred metres long and three hundred wide.",
+            "t": {
+              "he": "היא מכתירה סלע ארבע מאות מטר מעל המישור, שש מאות מטר אורך ושלוש מאות רוחב."
+            }
+          },
+          {
+            "text": "Storerooms, palaces, and baths cling to the flat top, kept perfect by the dry air.",
+            "t": {
+              "he": "מחסנים, ארמונות ומרחצאות נצמדים לראש השטוח, ונשמרים מושלם בזכות האוויר היבש."
+            }
+          },
+          {
+            "text": "UNESCO listed Masada in two thousand and one as a treasure of the whole world.",
+            "t": {
+              "he": "אונסקו רשמה את מצדה בשנת אלפיים ואחת כאוצר של כל העולם."
+            }
+          },
+          {
+            "text": "Climb it to watch the sun rise, and the stones blush pink before you do.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "he": "טפסו אליה לראות את הזריחה, והאבנים יסמיקו בוורוד לפניכם."
+            }
+          },
+          {
+            "text": "Herod rules from thirty seven to four before the common era.",
+            "t": {
+              "he": "הורדוס מלך משלושים ושבע עד ארבע לפני הספירה."
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "Drink drop by drop",
+        "title_t": {
+          "he": "לשתות טיפה טיפה"
+        },
+        "lines": [
+          {
+            "text": "This desert taught the world how to drink drop by drop.",
+            "cue": "waterfall_mist",
+            "t": {
+              "he": "המדבר הזה לימד את העולם איך לשתות טיפה טיפה."
+            }
+          },
+          {
+            "text": "In the nineteen sixties, engineer Simcha Blass and the farmers of one kibbutz turned a leaking pipe into an idea.",
+            "t": {
+              "he": "בשנות השישים, המהנדס שמחה בלס והחקלאים של קיבוץ אחד הפכו צינור דולף לרעיון."
+            }
+          },
+          {
+            "text": "Tiny drippers feed each plant exactly what it needs, no more, no less.",
+            "t": {
+              "he": "טפטפות זעירות נותנות לכל צמח בדיוק מה שהוא צריך, לא יותר ולא פחות."
+            }
+          },
+          {
+            "text": "They called the company Netafim, and today their drippers water crops in more than a hundred countries.",
+            "t": {
+              "he": "קראו לחברה נטפים, והיום הטפטפות שלהן משקות יבולים ביותר ממאה מדינות."
+            }
+          },
+          {
+            "text": "The date palms sip, and none is wasted. Every drop arrives with its name on it.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "he": "דקלי התמר לוגמים, ושום דבר לא מתבזבז. כל טיפה מגיעה בדיוק לכתובת שלה."
+            }
+          },
+          {
+            "text": "Drippers now water crops in one hundred ten countries and counting.",
+            "cue": "butterflies",
+            "t": {
+              "he": "הטפטפות משקות היום יבולים במאה ועשר מדינות ועוד."
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "People of the oasis",
+        "title_t": {
+          "he": "אנשי נווה המדבר"
+        },
+        "lines": [
+          {
+            "text": "These are people of the oasis, and the spring at Ein Gedi is their beating heart.",
+            "t": {
+              "he": "אלו אנשי הנווה, והמעיין בעין גדי הוא הלב הפועם שלהם."
+            }
+          },
+          {
+            "text": "Travellers walk the trails beside the ibex with their great curved horns, hundreds strong.",
+            "cue": "ibex",
+            "t": {
+              "he": "מטיילים הולכים בשבילים לצד היעלים עם הקרניים הגדולות המעוקלות, מאות במספר."
+            }
+          },
+          {
+            "text": "They nearly vanished once, and now theirs is the largest herd in the country.",
+            "t": {
+              "he": "פעם הם כמעט נעלמו, והיום העדר שלהם הוא הגדול במדינה."
+            }
+          },
+          {
+            "text": "They drink at the waterfalls and pose on the cliffs without fear, like tiny kings.",
+            "cue": "waterfall_mist",
+            "t": {
+              "he": "הם שותים במפלים ועומדים על הצוקים בלי פחד, כמו מלכים קטנים."
+            }
+          },
+          {
+            "text": "When the desert gives you water, share it, as the ibex show every day.",
+            "t": {
+              "he": "כשהמדבר נותן לכם מים, חלקו אותם, כמו שהיעלים מראים כל יום."
+            }
+          },
+          {
+            "text": "They nearly vanished in the nineteen seventies, then rangers brought them back.",
+            "t": {
+              "he": "הם כמעט נעלמו בשנות השבעים, ואז שומרים החזירו אותם."
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "New beds by the salt sea",
+        "title_t": {
+          "he": "מיטות חדשות על שפת ים המלח"
+        },
+        "lines": [
+          {
+            "text": "Fresh building news from March of twenty twenty five, from the shore at Ein Bokek.",
+            "t": {
+              "he": "חדשות בנייה טריות ממרץ אלפיים עשרים וחמש, מהחוף בעין בוקק."
+            }
+          },
+          {
+            "text": "Builders opened a grand new events hall and started a huge hotel quarter, the first new beds in twenty years.",
+            "cue": "fireworks",
+            "t": {
+              "he": "הבונים פתחו אולם אירועים חדש ומפואר והתחילו רובע מלונות ענק, המיטות החדשות הראשונות זה עשרים שנה."
+            }
+          },
+          {
+            "text": "A finished promenade already links the beaches for walkers and cyclists.",
+            "cue": "cyclists",
+            "t": {
+              "he": "טיילת גמורה כבר מחברת את החופים להולכים ולרוכבים."
+            }
+          },
+          {
+            "text": "The salt sea that healed travellers for centuries is welcoming them in comfort now.",
+            "t": {
+              "he": "ים המלח שריפא מטיילים במשך מאות שנים מקבל אותם עכשיו בנוחות."
+            }
+          },
+          {
+            "text": "New rooms, same ancient water. The float feels even better with a soft bed waiting.",
+            "t": {
+              "he": "חדרים חדשים, אותם מים עתיקים. הציפה מרגישה עוד יותר טוב כשמיטה רכה מחכה."
+            }
+          },
+          {
+            "text": "Eight hundred million shekels will build the new quarter, the first beds in twenty years.",
+            "t": {
+              "he": "שמונה מאות מיליון שקלים יבנו את הרובע החדש, המיטות הראשונות זה עשרים שנה."
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Gogaim, the apricot pits",
+        "title_t": {
+          "he": "גוגואים, גרעיני המשמש"
+        },
+        "lines": [
+          {
+            "text": "The desert game here is gogaim, played with smooth apricot pits.",
+            "cue": "desert_wind",
+            "t": {
+              "he": "משחק המדבר כאן הוא גוגואים, משחקים בו עם גרעיני משמש חלקים."
+            }
+          },
+          {
+            "text": "When summer brings the harvest, children save the pits, and sweet pits are currency.",
+            "t": {
+              "he": "כשהקיץ מביא את הקציר, הילדים שומרים את הגרעינים, וגרעינים מתוקים הם מטבע."
+            }
+          },
+          {
+            "text": "You flick them at a target pit, or toss them through the holes of a shoebox.",
+            "t": {
+              "he": "מקפיצים אותם לעבר גרעין מטרה, או זורקים אותם דרך החורים של קופסת נעליים."
+            }
+          },
+          {
+            "text": "Big holes are worth little and little holes worth much, so aim small.",
+            "t": {
+              "he": "חורים גדולים שווים מעט וחורים קטנים שווים הרבה, אז כוונו לקטן."
+            }
+          },
+          {
+            "text": "The child with the fullest pocket at dusk wins the day, and the sweetest snack.",
+            "cue": "picnic",
+            "t": {
+              "he": "הילד עם הכיס המלא ביותר בדמדומים מנצח את היום, ואת החטיף המתוק ביותר."
+            }
+          },
+          {
+            "text": "Some aim at walls and cans, but the shoebox holes pay the best.",
+            "t": {
+              "he": "יש שמכוונים לקירות ופחיות, אבל חורי קופסת הנעליים משלמים הכי טוב."
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "Shared drop by drop",
+        "title_t": {
+          "he": "חולקים טיפה טיפה"
+        },
+        "lines": [
+          {
+            "text": "Here is how the desert cares. When water appears, it is shared, drop by precious drop.",
+            "t": {
+              "he": "ככה המדבר דואג. כשמים מופיעים, חולקים אותם, טיפה יקרה אחר טיפה יקרה."
+            }
+          },
+          {
+            "text": "At Ein Gedi, people and ibex drink from the same spring, and nobody chases anyone away.",
+            "cue": "ibex",
+            "t": {
+              "he": "בעין גדי, אנשים ויעלים שותים מאותו מעיין, ואף אחד לא מגרש אף אחד."
+            }
+          },
+          {
+            "text": "Travellers are floated, fed with dates, and pointed to shade before they ask.",
+            "cue": "picnic",
+            "t": {
+              "he": "מטיילים מושטים, מאכילים בתמרים, ומראים להם צל לפני שהם מבקשים."
+            }
+          },
+          {
+            "text": "The desert is strict, so its people are gentle. That is the law of the dry lands.",
+            "t": {
+              "he": "המדבר קשוח מאוד, ולכן אנשיו עדינים מאוד. זה החוק של הארצות היבשות."
+            }
+          },
+          {
+            "text": "From this salt sea to every shore on earth, one family floats in the same strange water.",
+            "t": {
+              "he": "מים המלח הזה עד כל חוף בעולם, משפחה אחת צפה באותם מים מוזרים."
+            }
+          },
+          {
+            "text": "The spring at Ein Gedi never closes, and neither does its welcome.",
+            "t": {
+              "he": "המעיין בעין גדי אף פעם לא נסגר, וגם קבלת הפנים שלו לא."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "telaviv": {
+    "phrase": {
+      "local": "סבבה",
+      "latin": "sa-BA-ba",
+      "meaning": "Great, all good, no worries"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "Hello from the White City",
+        "title_t": {
+          "he": "שלום מהעיר הלבנה"
+        },
+        "lines": [
+          {
+            "text": "Welcome to the White City by the sea, drawn in white curves on the sand.",
+            "cue": "waves_crash",
+            "t": {
+              "he": "ברוכים הבאים לעיר הלבנה על שפת הים, מצוירת בקווים לבנים על החול."
+            }
+          },
+          {
+            "text": "Tel Aviv began in nineteen hundred and nine, when families drew lots for plots on the dunes.",
+            "t": {
+              "he": "תל אביב התחילה באלף תשע מאות ותשע, כשמשפחות הגרילו מגרשים על החולות."
+            }
+          },
+          {
+            "text": "Fig trees shade the boulevards, bougainvillea spills over balconies, and the promenade hums with bicycles and paddles.",
+            "cue": "cyclists",
+            "t": {
+              "he": "עצי תאנה מצלים על השדרות, בוגנוויליה נשפכת מהמרפסות, והטיילת מזמזמת מאופניים ומטקות."
+            }
+          },
+          {
+            "text": "Come as you are, exactly as you are. The city will keep up, barely.",
+            "t": {
+              "he": "בואו כמו שאתם, בדיוק כמו שאתם. העיר תעמוד בקצב, בקושי."
+            }
+          },
+          {
+            "text": "Matkot paddles crack on these beaches since the nineteen twenties.",
+            "t": {
+              "he": "מחבטי המטקות מצלצלים בחופים האלה מאז שנות העשרים."
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "Four thousand white houses",
+        "title_t": {
+          "he": "ארבעת אלפים בתים לבנים"
+        },
+        "lines": [
+          {
+            "text": "Look up, and you will see why UNESCO listed the White City in two thousand and three.",
+            "t": {
+              "he": "הביטו למעלה, ותבינו למה אונסקו רשמה את העיר הלבנה בשנת אלפיים ושלוש."
+            }
+          },
+          {
+            "text": "More than four thousand buildings from the nineteen thirties rise in white curves and long balconies.",
+            "t": {
+              "he": "יותר מארבעת אלפים בניינים משנות השלושים מתרוממים בקווים לבנים ומרפסות ארוכות."
+            }
+          },
+          {
+            "text": "A Scottish planner drew a garden city, and architects trained at the Bauhaus built it in the sun.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "he": "מתכנן סקוטי צייר עיר גנים, ואדריכלים שלמדו בבאוהאוס בנו אותה בשמש."
+            }
+          },
+          {
+            "text": "Nowhere else on earth holds so many, where people live, work, and nap in every one.",
+            "t": {
+              "he": "בשום מקום אחר בעולם אין כל כך הרבה, ואנשים גרים, עובדים ומנמנמים בכולם."
+            }
+          },
+          {
+            "text": "Four thousand white cubes, one blue sea. The math works beautifully.",
+            "t": {
+              "he": "ארבעת אלפים קוביות לבנות, ים כחול אחד. החשבון עובד יפה."
+            }
+          },
+          {
+            "text": "A garden city plan draws green streets through the white blocks.",
+            "cue": "butterflies",
+            "t": {
+              "he": "תוכנית עיר גנים מציירת רחובות ירוקים בין הקוביות הלבנות."
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "The little flower that pinged",
+        "title_t": {
+          "he": "הפרח הקטן שצפצף לעולם"
+        },
+        "lines": [
+          {
+            "text": "The whole world learned to say uh oh because of this city.",
+            "t": {
+              "he": "כל העולם למד להגיד או או בזכות העיר הזאת."
+            }
+          },
+          {
+            "text": "In nineteen ninety six, four young programmers in a small Tel Aviv startup released ICQ.",
+            "cue": "fireworks",
+            "t": {
+              "he": "באלף תשע מאות תשעים ושש, ארבעה מתכנתים צעירים בסטארטאפ תל אביבי קטן הוציאו את איי סי קיו."
+            }
+          },
+          {
+            "text": "It was the first chat program the whole internet used, with its flower logo and famous sound.",
+            "t": {
+              "he": "זו הייתה תוכנת הצ'אט הראשונה שכל האינטרנט השתמש בה, עם לוגו הפרח והצליל המפורסם."
+            }
+          },
+          {
+            "text": "Strangers became friends one ping at a time, across oceans and time zones.",
+            "t": {
+              "he": "זרים הפכו לחברים פינג אחר פינג, מעבר לאוקיינוסים ואזורי זמן."
+            }
+          },
+          {
+            "text": "Every message app you tap today grew from that little flower. You are welcome.",
+            "t": {
+              "he": "כל אפליקציית הודעות שאתם מקליקים עליה היום צמחה מהפרח הקטן ההוא. בבקשה."
+            }
+          },
+          {
+            "text": "November ninety six: four students click send, and the internet answers.",
+            "t": {
+              "he": "נובמבר תשעים ושש: ארבעה סטודנטים לוחצים שלח, והאינטרנט עונה."
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "The city that never stops",
+        "title_t": {
+          "he": "העיר שלא עוצרת לרגע"
+        },
+        "lines": [
+          {
+            "text": "This is the city that never stops, and it means it kindly.",
+            "cue": "cyclists",
+            "t": {
+              "he": "זאת העיר שלא עוצרת, והיא מתכוונת לזה באהבה."
+            }
+          },
+          {
+            "text": "On Friday afternoons the whole town drifts to the sand with paddles, drums, and somebody's guitar.",
+            "cue": "drum_circle",
+            "t": {
+              "he": "בימי שישי אחר הצהריים כל העיר נסחפת לחול עם מטקות, תופים, והגיטרה של מישהו."
+            }
+          },
+          {
+            "text": "Strangers join the matkot rally, children dig harbours for the waves, and nobody checks the time.",
+            "t": {
+              "he": "זרים מצטרפים לראלי המטקות, ילדים חופרים נמלים לגלים, ואף אחד לא בודק את השעה."
+            }
+          },
+          {
+            "text": "Kilometres of promenade run from Jaffa to the port, past surfers, drummers, and backgammon in the shade.",
+            "cue": "surf_lesson",
+            "t": {
+              "he": "קילומטרים של טיילת רצים מיפו עד הנמל, ליד גולשים, מתופפים, ושש בש בצל."
+            }
+          },
+          {
+            "text": "Work can wait till Sunday. The sea cannot.",
+            "t": {
+              "he": "העבודה יכולה לחכות עד יום ראשון. הים לא."
+            }
+          },
+          {
+            "text": "That is the whole philosophy here, and it fits in one beach bag.",
+            "cue": "picnic",
+            "t": {
+              "he": "זאת כל הפילוסופיה כאן, והיא נכנסת בתיק חוף אחד."
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "Forty five thousand runners",
+        "title_t": {
+          "he": "ארבעים וחמישה אלף רצים"
+        },
+        "lines": [
+          {
+            "text": "Fleet footed news from February of twenty twenty five. The city ran as one.",
+            "t": {
+              "he": "חדשות קלילות רגליים מפברואר אלפיים עשרים וחמש. העיר רצה כאחד."
+            }
+          },
+          {
+            "text": "More than forty five thousand runners poured through the streets for the Tel Aviv marathon.",
+            "t": {
+              "he": "יותר מארבעים וחמישה אלף רצים זרמו ברחובות במרתון תל אביב."
+            }
+          },
+          {
+            "text": "From Jaffa's old lanes to the sea promenade and back, elites chased the record.",
+            "cue": "waves_crash",
+            "t": {
+              "he": "מהסמטאות העתיקות של יפו עד טיילת הים ובחזרה, הטובים רדפו אחרי השיא."
+            }
+          },
+          {
+            "text": "Hundreds flew in from abroad, and the rest just cheered till hands hurt.",
+            "t": {
+              "he": "מאות טסו מחוץ לארץ, והשאר פשוט עודדו עד שכאבו הידיים."
+            }
+          },
+          {
+            "text": "The sea clapped, the drums pounded, and every finisher got the same sunrise.",
+            "cue": "drum_circle",
+            "t": {
+              "he": "הים מחא כפיים, התופים הלמו, וכל מי שסיים קיבל את אותה זריחה."
+            }
+          },
+          {
+            "text": "Friday, the twenty eighth of February: the whole sea road belongs to runners.",
+            "t": {
+              "he": "יום שישי, עשרים ושמונה בפברואר: כל כביש הים שייך לרצים."
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Machanayim, two camps",
+        "title_t": {
+          "he": "מחניים, שני מחנות"
+        },
+        "lines": [
+          {
+            "text": "The dodge game here is machanayim, which means two camps.",
+            "t": {
+              "he": "משחק ההתחמקות כאן הוא מחניים, שפירושו שני מחנות."
+            }
+          },
+          {
+            "text": "The court is split in two, each team holds its half, and brave runners hide deep across the line.",
+            "t": {
+              "he": "המגרש מחולק לשניים, כל קבוצה מחזיקה את החצי שלה, ורצים אמיצים מתחבאים עמוק מעבר לקו."
+            }
+          },
+          {
+            "text": "One ball, thrown hard, can burn you out in a single thump.",
+            "t": {
+              "he": "כדור אחד, זרוק חזק, יכול לשרוף אותך בחבטה אחת."
+            }
+          },
+          {
+            "text": "But catch it clean and the thrower walks instead, to roars and disbelief.",
+            "t": {
+              "he": "אבל תפסת נקי והזורק הולך במקומך, לקול שאגות וחוסר אמונה."
+            }
+          },
+          {
+            "text": "Schoolyards from Haifa to Eilat play it, shouting in two languages at once.",
+            "cue": "football_kids",
+            "t": {
+              "he": "בחצרות בתי ספר מחיפה עד אילת משחקים את זה, צועקים בשתי שפות בבת אחת."
+            }
+          },
+          {
+            "text": "A circle forms too, with one runner dodging in the middle.",
+            "t": {
+              "he": "גם מעגל נוצר, עם רץ אחד מתחמק באמצע."
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "The sea always waits for you",
+        "title_t": {
+          "he": "הים תמיד מחכה רק לך"
+        },
+        "lines": [
+          {
+            "text": "Here is how Tel Aviv cares. On Friday the beach belongs to everyone.",
+            "cue": "picnic",
+            "t": {
+              "he": "ככה תל אביב דואגת. ביום שישי החוף שייך לכולם."
+            }
+          },
+          {
+            "text": "Strangers are handed a spare paddle, a drum, or somebody's guitar, no questions asked.",
+            "cue": "drum_circle",
+            "t": {
+              "he": "זרים מקבלים מטקה ספייר, תוף, או הגיטרה של מישהו, בלי שאלות."
+            }
+          },
+          {
+            "text": "Children's sand harbours welcome all engineers, and the waves approve every design.",
+            "t": {
+              "he": "נמלי החול של הילדים מקבלים כל מהנדס, והגלים מאשרים כל תכנון."
+            }
+          },
+          {
+            "text": "Nobody checks the time, nobody checks your story. The sea cannot wait, but it always waits for you.",
+            "t": {
+              "he": "אף אחד לא בודק את השעה, אף אחד לא בודק את הסיפור שלך. הים לא יכול לחכות, אבל הוא תמיד מחכה לך."
+            }
+          },
+          {
+            "text": "From this promenade to every waterfront on earth, one family shares one long Friday.",
+            "t": {
+              "he": "מהטיילת הזאת עד כל חוף בעולם, משפחה אחת חולקת יום שישי ארוך אחד."
+            }
+          },
+          {
+            "text": "A famous painting from nineteen thirty two already shows the paddles game.",
+            "t": {
+              "he": "ציור מפורסם מאלף תשע מאות שלושים ושתיים כבר מראה את משחק המטקות."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "galilee": {
+    "phrase": {
+      "local": "תודה",
+      "latin": "to-DA",
+      "meaning": "Thank you, kindly"
+    },
+    "chapters": [
+      {
+        "id": "arrive",
+        "title": "Hello from the lake",
+        "title_t": {
+          "he": "שלום לכם מהאגם שלנו"
+        },
+        "lines": [
+          {
+            "text": "Welcome to the lake that sits below the sea, blue between green hills.",
+            "t": {
+              "he": "ברוכים הבאים לאגם שיושב מתחת לפני הים, כחול בין גבעות ירוקות."
+            }
+          },
+          {
+            "text": "Fishing boats cross the water, banana groves line the shore, and white egrets stand like punctuation.",
+            "cue": "fishing_boats_return",
+            "t": {
+              "he": "סירות דיג חוצות את המים, מטעי בננות עומדים לאורך החוף, ואנפות לבנות עומדות כמו סימני פיסוק."
+            }
+          },
+          {
+            "text": "Eucalyptus trees whisper where pioneers planted them, and the heights stand guard to the east.",
+            "t": {
+              "he": "עצי אקליפטוס לוחשים במקום שבו החלוצים נטעו אותם, והרמה עומדת על המשמר במזרח."
+            }
+          },
+          {
+            "text": "Sit in the shade with the fishermen, and watch the light walk on the water.",
+            "t": {
+              "he": "שבו בצל עם הדייגים, ותראו את האור הולך על המים."
+            }
+          },
+          {
+            "text": "The lake measures twenty one by thirteen kilometres, small enough to love.",
+            "t": {
+              "he": "האגם הוא עשרים ואחד על שלושה עשר קילומטר, קטן מספיק לאהוב."
+            }
+          }
+        ]
+      },
+      {
+        "id": "history",
+        "title": "The springs of Hamat",
+        "title_t": {
+          "he": "המעיינות החמים של חמת"
+        },
+        "lines": [
+          {
+            "text": "Two thousand years ago, Romans soaked in the hot springs at Hamat, seventeen mineral springs by the shore.",
+            "cue": "waterfall_mist",
+            "t": {
+              "he": "לפני אלפיים שנה, רומאים טבלו במעיינות החמים בחמת, שבעה עשר מעיינות מינרליים על שפת האגם."
+            }
+          },
+          {
+            "text": "Fishermen have cast the same round nets ever since, and the little silver musht still crowd the shallows.",
+            "cue": "fishing_boats_return",
+            "t": {
+              "he": "דייגים משליכים את אותן רשתות עגולות מאז, והמושטים הכסופים הקטנים עדיין מצטופפים במים הרדודים."
+            }
+          },
+          {
+            "text": "Centuries came and went above these hills, but the lake kept its rhythm.",
+            "t": {
+              "he": "מאות שנים באו והלכו מעל הגבעות האלה, אבל האגם שמר על הקצב שלו."
+            }
+          },
+          {
+            "text": "People still swim where they swam, and the water still warms the same shoulders.",
+            "t": {
+              "he": "אנשים עדיין שוחים במקום שבו הם שחו, והמים עדיין מחממים את אותן כתפיים."
+            }
+          },
+          {
+            "text": "History here is not in museums. It is in the water, the fisher nets, and the stones.",
+            "t": {
+              "he": "ההיסטוריה כאן לא נמצאת במוזיאונים. היא נמצאת במים, ברשתות הדייגים, ובאבנים העתיקות."
+            }
+          },
+          {
+            "text": "Seventeen springs bubble up at sixty degrees, hot as fresh tea.",
+            "t": {
+              "he": "שבעה עשר מעיינות מבעבעים בשישים מעלות, חמים כמו תה טרי."
+            }
+          }
+        ]
+      },
+      {
+        "id": "invention",
+        "title": "Where the kibbutz was born",
+        "title_t": {
+          "he": "המקום שבו נולד הקיבוץ"
+        },
+        "lines": [
+          {
+            "text": "Beside this lake, the kibbutz was born, and the idea travelled the world.",
+            "cue": "sunrise_sweep",
+            "t": {
+              "he": "ליד האגם הזה הקיבוץ נולד, והרעיון טייל בעולם."
+            }
+          },
+          {
+            "text": "In nineteen ten, twelve young pioneers settled the shore south of the water and called it Degania.",
+            "t": {
+              "he": "באלף תשע מאות ועשר, שנים עשר חלוצים צעירים התיישבו על החוף מדרום למים וקראו לו דגניה."
+            }
+          },
+          {
+            "text": "They shared everything, work, meals, decisions, and children, and hundreds of villages followed.",
+            "t": {
+              "he": "הם חלקו הכל, עבודה, ארוחות, החלטות, וילדים, ומאות כפרים הלכו בעקבותיהם."
+            }
+          },
+          {
+            "text": "People still farm together here, and argue together louder.",
+            "t": {
+              "he": "אנשים עדיין מעבדים יחד כאן, ומתווכחים יחד בקול רם יותר."
+            }
+          },
+          {
+            "text": "Twelve dreamers, one lakeshore, and an idea big enough for a country.",
+            "cue": "picnic",
+            "t": {
+              "he": "שנים עשר חולמים, חוף אגם אחד, ורעיון גדול מספיק למדינה שלמה."
+            }
+          },
+          {
+            "text": "Ten men and two women share one roof, one table, and one dream.",
+            "t": {
+              "he": "עשרה גברים ושתי נשים חולקים גג אחד, שולחן אחד, וחלום אחד."
+            }
+          }
+        ]
+      },
+      {
+        "id": "life",
+        "title": "We live by the lake's moods",
+        "title_t": {
+          "he": "אנחנו חיים לפי מצב הרוח של הכנרת"
+        },
+        "lines": [
+          {
+            "text": "Everyone lives by the lake's moods. When it is calm all are calm, and when it wrinkles all hurry home.",
+            "cue": "fishing_boats_return",
+            "t": {
+              "he": "כולם חיים לפי מצבי הרוח של האגם. כשהוא רגוע כולם רגועים, וכשהוא מתקמט כולם ממהרים הביתה."
+            }
+          },
+          {
+            "text": "The little musht fish gets eaten grilled with lemon, within sight of the water.",
+            "cue": "picnic",
+            "t": {
+              "he": "את דגי המושט הקטנים אוכלים על האש עם לימון, מול המים."
+            }
+          },
+          {
+            "text": "Olives and bananas get picked in the morning, and the wind gets read before a boat launches.",
+            "t": {
+              "he": "זיתים ובננות קוטפים בבוקר המוקדם, ואת הרוח קוראים היטב לפני שמשיקים סירה."
+            }
+          },
+          {
+            "text": "The Kinneret feeds everyone, and every table praises it, first bite to last.",
+            "t": {
+              "he": "הכנרת מאכילה את כולם, וכל שולחן משבח אותה, מהביס הראשון עד האחרון."
+            }
+          },
+          {
+            "text": "In autumn half a billion wings beat overhead, and white storks rest in the fields.",
+            "cue": "storks",
+            "t": {
+              "he": "בסתיו חצי מיליארד כנפיים חובטות מעל, וחסידות לבנות נחות בשדות."
+            }
+          },
+          {
+            "text": "Ask a fisherman for directions and you will get lunch, a story, and directions.",
+            "t": {
+              "he": "תשאלו דייג איך להגיע ותקבלו ארוחת צהריים, סיפור, והוראות הגעה."
+            }
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "The lake rises",
+        "title_t": {
+          "he": "הכנרת עולה"
+        },
+        "lines": [
+          {
+            "text": "Happy tidings from February of twenty twenty four. The lake was rising.",
+            "t": {
+              "he": "בשורות שמחות מפברואר אלפיים עשרים וארבע. האגם עלה."
+            }
+          },
+          {
+            "text": "After weeks of winter storms, the water climbed by almost a metre in a single month.",
+            "cue": "passing_shower",
+            "t": {
+              "he": "אחרי שבועות של סופות חורף, המים עלו בכמעט מטר בחודש אחד."
+            }
+          },
+          {
+            "text": "It rose to within an arm's length of full, and fishermen grinned from ear to ear.",
+            "cue": "fishing_boats_return",
+            "t": {
+              "he": "הוא עלה עד כמעט מלא לגמרי, והדייגים חייכו מאוזן לאוזן."
+            }
+          },
+          {
+            "text": "The beach guards on duty smiled, and the gulls acted as if the whole place belonged to them.",
+            "t": {
+              "he": "המצילים על החוף חייכו, והשחפים התנהגו כאילו כל המקום שייך להם."
+            }
+          },
+          {
+            "text": "Rain is the favourite visitor here, and that winter it stayed for dinner.",
+            "t": {
+              "he": "הגשם הוא האורח האהוב כאן, ובאותו חורף הוא נשאר לארוחת ערב."
+            }
+          },
+          {
+            "text": "Seventy three centimetres under full, the closest to full since ninety two.",
+            "t": {
+              "he": "שבעים ושלושה סנטימטר מתחת למלא, הכי קרוב למלא מאז תשעים ושתיים."
+            }
+          }
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Dag maluach, the salty fish",
+        "title_t": {
+          "he": "דג מלוח, משחק הפסלים"
+        },
+        "lines": [
+          {
+            "text": "The statues game here is dag maluach, which means the salty fish.",
+            "cue": "fish_jump",
+            "t": {
+              "he": "משחק הפסלים כאן הוא דג מלוח, שפירושו הדג המלוח."
+            }
+          },
+          {
+            "text": "One child is the fisherman at the wall while the rest creep up behind.",
+            "t": {
+              "he": "ילד אחד הוא הדייג ליד הקיר בזמן שהשאר מתגנבים מאחור."
+            }
+          },
+          {
+            "text": "When the fisherman spins around, everyone must freeze, mid splash and mid giggle.",
+            "t": {
+              "he": "כשהדייג מסתובב, כולם חייבים לקפוא, באמצע ההתזה ובאמצע הצחוק."
+            }
+          },
+          {
+            "text": "Anyone caught wiggling is sent back to start the voyage again.",
+            "t": {
+              "he": "מי שנתפס זז נשלח בחזרה להתחיל את המסע מחדש."
+            }
+          },
+          {
+            "text": "The first to reach the wall becomes the fisherman, and the sea fills with giggles.",
+            "cue": "fishing_boats_return",
+            "t": {
+              "he": "הראשון שמגיע לקיר הופך לדייג החדש, והים כולו מתמלא בצחוקים."
+            }
+          },
+          {
+            "text": "Freeze mid splash and hold it, because the fisherman's eyes miss nothing.",
+            "t": {
+              "he": "קפאו באמצע ההתזה והחזיקו מעמד, כי עיני הדייג לא מפספסות דבר."
+            }
+          }
+        ]
+      },
+      {
+        "id": "kindness",
+        "title": "Sharing one catch",
+        "title_t": {
+          "he": "חולקים שלל אחד"
+        },
+        "lines": [
+          {
+            "text": "Here is how Galilee cares. Everyone shares everything, like the pioneers of Degania taught.",
+            "t": {
+              "he": "ככה הגליל דואג. כולם חולקים הכל, כמו שהחלוצים של דגניה לימדו."
+            }
+          },
+          {
+            "text": "Work, meals, decisions, and children were held in common, and the habit stuck.",
+            "t": {
+              "he": "עבודה, ארוחות, החלטות, וילדים הוחזקו במשותף, וההרגל נשאר."
+            }
+          },
+          {
+            "text": "No table is too small for one more plate of grilled musht and lemon.",
+            "cue": "picnic",
+            "t": {
+              "he": "אף שולחן לא קטן מדי לעוד צלחת של מושט על האש עם לימון."
+            }
+          },
+          {
+            "text": "Fishermen mend each other's nets before mending their own, or so the shore says.",
+            "cue": "fishing_boats_return",
+            "t": {
+              "he": "דייגים מתקנים את הרשתות אחד של השני לפני שהם מתקנים את שלהם, או כך אומר החוף."
+            }
+          },
+          {
+            "text": "From this low blue lake to every table on earth, one family shares one catch.",
+            "t": {
+              "he": "מהאגם הכחול הנמוך הזה עד כל שולחן בעולם, משפחה אחת חולקת שלל אחד."
+            }
+          },
+          {
+            "text": "Mended nets catch more fish, and mended friendships catch even more.",
+            "t": {
+              "he": "רשתות מתוקנות תופסות יותר דגים, וחברויות מתוקנות תופסות עוד יותר."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
